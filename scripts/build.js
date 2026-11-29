@@ -189,6 +189,7 @@ function build() {
     const figures=(a.images||[]).map(img=>'<figure><img loading="lazy" src="'+escape(safeUrl(img.src))+'" alt="'+escape(img.alt[lang])+'"><figcaption>'+s.imageCredit+': '+escape(img.credit)+'</figcaption></figure>').join("");
     const paragraphs=(a.body[lang]||[]).map(sec=>'<section class="article-section">'+(sec.heading?'<h2>'+escape(sec.heading)+'</h2>':'')+(sec.paragraphs||[]).map(p=>'<p>'+escape(p)+'</p>').join("")+'</section>').join("");
     const links='<aside class="source"><h2>'+s.source+'</h2><a rel="noopener noreferrer" target="_blank" href="'+safeUrl(a.source.url)+'">'+escape(a.source.name)+' ↗</a>'+
+      (a.references||[]).map(r=>'<a rel="noopener noreferrer" target="_blank" href="'+escape(safeUrl(r.url))+'">'+escape(r.label[lang])+' ↗</a>').join("")+
       (a.facebookPost?'<a rel="noopener noreferrer" target="_blank" href="'+safeUrl(a.facebookPost)+'">'+s.fb+' ↗</a>':'')+
       (a.facebookReel?'<a rel="noopener noreferrer" target="_blank" href="'+safeUrl(a.facebookReel)+'">'+s.reel+' ↗</a>':'')+'</aside>';
     const json = JSON.stringify({"@context":"https://schema.org","@type":"NewsArticle",headline:a.title[lang],datePublished:a.date,description:a.summary[lang],mainEntityOfPage:site.origin+uri,isAccessibleForFree:true,author:{"@type":"Organization",name:"VERTI"},publisher:{"@type":"Organization",name:"VERTI"},citation:a.source.url}).replace(/</g,"\\u003c");
