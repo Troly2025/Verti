@@ -123,7 +123,7 @@ function build() {
   function nav(lang,langLink) {
     const s = strings[lang];
     return '<a class="skip" href="#main">Skip to content</a><header class="site-header"><div class="shell header-row"><a class="logo" href="'+prefix(lang)+'" aria-label="VERTI homepage">VER<span>TI</span><small>INSIGHT & INNOVATION</small></a>'+
-    '<nav aria-label="Main navigation"><a href="'+prefix(lang)+'#latest">'+s.navLatest+'</a><a href="'+prefix(lang)+'#coverage">'+s.navTopics+'</a><a href="'+prefix(lang)+'#mission">'+s.navAbout+'</a><a href="'+prefix(lang)+'archive/">'+s.navArchive+'</a></nav>'+
+    '<nav aria-label="Main navigation"><a href="'+prefix(lang)+'#latest">'+s.navLatest+'</a><a href="'+prefix(lang)+'#coverage">'+s.navTopics+'</a><a href="'+prefix(lang)+'#mission">'+s.navAbout+'</a><a href="'+prefix(lang)+'archive/">'+s.navArchive+'</a><a href="'+prefix(lang)+'#contact">'+contactTitle(lang)+'</a></nav>'+
     '<div class="lang" role="group" aria-label="Language"><a href="'+(lang==="vi"?langLink:langLink.replace(/\/en\//,"/"))+'" class="'+(lang==="vi"?"active":"")+'" lang="vi" hreflang="vi">VI</a><a href="'+(lang==="en"?langLink:langLink.replace(/^(\/)(?!en\/)/,"/en/"))+'" class="'+(lang==="en"?"active":"")+'" lang="en" hreflang="en">EN</a></div></div></header>';
   }
   function langNav(lang,otherUri) {
@@ -134,11 +134,18 @@ function build() {
   function header(lang,uriVi,uriEn) {
     const s = strings[lang];
     return '<a class="skip" href="#main">Skip to main content</a><header class="site-header"><div class="shell header-row"><a class="logo" href="'+prefix(lang)+'">VER<span>TI</span><small>INSIGHT & INNOVATION</small></a>'+
-    '<nav aria-label="Navigation"><a href="'+prefix(lang)+'#latest">'+s.navLatest+'</a><a href="'+prefix(lang)+'#coverage">'+s.navTopics+'</a><a href="'+prefix(lang)+'#mission">'+s.navAbout+'</a><a href="'+prefix(lang)+'archive/">'+s.navArchive+'</a></nav>'+
+    '<nav aria-label="Navigation"><a href="'+prefix(lang)+'#latest">'+s.navLatest+'</a><a href="'+prefix(lang)+'#coverage">'+s.navTopics+'</a><a href="'+prefix(lang)+'#mission">'+s.navAbout+'</a><a href="'+prefix(lang)+'archive/">'+s.navArchive+'</a><a href="'+prefix(lang)+'#contact">'+contactTitle(lang)+'</a></nav>'+
     '<div class="lang" role="group" aria-label="Chọn ngôn ngữ / Choose language"><a class="'+(lang==="vi"?"active":"")+'" href="'+uriVi+'" lang="vi" hreflang="vi">VI</a><a class="'+(lang==="en"?"active":"")+'" href="'+uriEn+'" lang="en" hreflang="en">EN</a></div></div></header>';
   }
+  const contactTitle = lang => lang === "vi" ? "Liên hệ" : "Contact";
+  function contactLinks() {
+    return '<ul class="contact-links"><li><a href="'+escape(safeUrl(site.contact.whatsapp.url))+'"><strong>WhatsApp:</strong> '+escape(site.contact.whatsapp.number)+'</a></li><li><strong>Zalo:</strong> '+escape(site.contact.zalo.number)+'</li></ul>';
+  }
+  function contactSection(lang) {
+    return '<section id="contact" class="contact-panel" aria-labelledby="contact-title"><h2 id="contact-title">'+contactTitle(lang)+'</h2>'+contactLinks()+'</section>';
+  }
   function footer(lang) {
-    return '<footer><div class="shell foot"><div>© '+new Date().getUTCFullYear()+' VERTI · verti.ch</div><p>'+strings[lang].note+'</p><div class="footlinks"><a href="https://www.wipo.int/" target="_blank" rel="noopener noreferrer">WIPO</a><a href="https://www.wto.org/" target="_blank" rel="noopener noreferrer">WTO</a><a href="'+safeUrl(site.facebook)+'" target="_blank" rel="noopener noreferrer">Facebook</a></div></div></footer></body></html>';
+    return '<footer><div class="shell foot"><div>© '+new Date().getUTCFullYear()+' VERTI · verti.ch</div><p>'+strings[lang].note+'</p><div class="foot-contact"><a href="'+prefix(lang)+'#contact"><strong>'+contactTitle(lang)+'</strong></a>'+contactLinks()+'</div><div class="footlinks"><a href="https://www.wipo.int/" target="_blank" rel="noopener noreferrer">WIPO</a><a href="https://www.wto.org/" target="_blank" rel="noopener noreferrer">WTO</a><a href="'+safeUrl(site.facebook)+'" target="_blank" rel="noopener noreferrer">Facebook</a></div></div></footer></body></html>';
   }
   function card(a,lang,heading="h3") {
     const cat = categories.find(c=>c.id===a.category);
@@ -156,7 +163,7 @@ function build() {
       '<section class="hero"><div class="shell hero-inner"><p class="kicker">'+s.kicker+'</p><h1>'+ (lang==="vi"?'Tin tức công nghệ,<br><em>sở hữu trí tuệ</em><br>và thương mại thế giới':'Technology,<br><em>intellectual property</em><br>and world trade') +'</h1><p class="hero-desc">'+s.lead+'</p><div class="hero-actions"><a class="btn gold" href="#latest">'+s.action+'</a><a class="btn outline" target="_blank" rel="noopener noreferrer" href="'+safeUrl(site.facebook)+'">'+s.follow+'</a></div><div class="hero-tags"><span>01 / INNOVATION</span><span>02 / INTELLECTUAL PROPERTY</span><span>03 / WORLD TRADE</span></div></div></section>'+
       '<main id="main" class="shell main"><section id="latest" class="latest"><div class="section-head"><div><p class="eyebrow">NEWSROOM</p><h2>'+s.section+'</h2></div><a class="all-link" href="'+uri+'archive/">'+s.all+' →</a></div>'+cards+'</section>'+
       '<section id="coverage" class="coverage"><div class="section-head"><div><p class="eyebrow">EDITORIAL COVERAGE</p><h2>'+s.coverage+'</h2></div></div><div class="topics">'+categoryCards+'</div></section>'+
-      '<section id="mission" class="mission"><div><p class="eyebrow">ABOUT VERTI</p><h2>'+s.aboutTitle+'</h2><p>'+s.about+'</p></div><div><p class="eyebrow">EDITORIAL PRINCIPLES</p><h2>'+s.principlesTitle+'</h2><p>'+s.principles+'</p></div></section></main>'+footer(lang);
+      '<section id="mission" class="mission"><div><p class="eyebrow">ABOUT VERTI</p><h2>'+s.aboutTitle+'</h2><p>'+s.about+'</p></div><div><p class="eyebrow">EDITORIAL PRINCIPLES</p><h2>'+s.principlesTitle+'</h2><p>'+s.principles+'</p></div></section>'+contactSection(lang)+'</main>'+footer(lang);
   }
   function archive(lang) {
     const s=strings[lang], uri=prefix(lang)+"archive/";

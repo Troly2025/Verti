@@ -1,0 +1,72 @@
+name: Verti contact details release
+on:
+  push:
+    branches: [main]
+    paths: ['.github/releases/wipo-verti-contact-29nov-web.json']
+permissions:
+  contents: read
+jobs:
+  website:
+    if: github.repository == 'Troly2025/Verti' && github.event.before == '9cd30055d5f2ab3cf01a569ac20ed73abdc9421a' && github.run_attempt == 1
+    concurrency:
+      group: verti-cloudflare-production-worker
+      cancel-in-progress: false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Validate site and exact static bundle
+        run: |
+          test "$(git rev-parse HEAD~1)" = 9cd30055d5f2ab3cf01a569ac20ed73abdc9421a
+          printf "%s  %s\n" "dd622f2014ae333f480466eaf7d8918b74af43c78a2c8d0b8149d7b4f9f68d4b" "content/articles.json" | sha256sum -c -
+          npm test
+          bash scripts/test-worker-release.sh
+          npm run build
+          test "$(python3 scripts/verti-dist-digest.py)" = "$(jq -er .dist_sha256 .github/releases/wipo-verti-contact-29nov-web.json)"
+          for f in dist/index.html dist/en/index.html; do
+            grep -Fq 'id="contact"' "$f"
+            test "$(grep -Fo '+41 76543 5869' "$f" | wc -l)" -eq 2
+            test "$(grep -Fo '+84 91 78910 56' "$f" | wc -l)" -eq 2
+          done
+          npm ci --ignore-scripts --no-fund --no-audit
+      - name: Stage verified pages
+        id: stage
+        env:
+          CLOUDFLARE_ACCOUNT_ID: d29afda5c9fd5a4bb66ffdab0e1d5ab1
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          VERTI_OPERATION: stage
+          WRANGLER_SEND_METRICS: 'false'
+        run: bash scripts/worker-release.sh
+      - name: Promote only that stage
+        env:
+          CLOUDFLARE_ACCOUNT_ID: d29afda5c9fd5a4bb66ffdab0e1d5ab1
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          VERTI_OPERATION: promote
+          VERTI_VERSION_ID: ${{ steps.stage.outputs.version_id }}
+          VERTI_EXPECTED_ACTIVE_VERSION: ${{ steps.stage.outputs.previous_version }}
+          WRANGLER_SEND_METRICS: 'false'
+        run: bash scripts/worker-release.sh
+      - name: Verify live contact section and footers
+        shell: bash
+        run: |
+          set -euo pipefail
+          for p in '' en/ archive/ en/archive/ articles/wipo-st94-trao-doi-du-lieu-shtt/ en/articles/wipo-st94-trao-doi-du-lieu-shtt/; do
+            found=false
+            for i in $(seq 1 10); do
+              if curl -fsSL --max-time 12 "https://verti.ch/$p?release=verti-contact-29nov" > /tmp/verti-contact-page && cmp -s /tmp/verti-contact-page "dist/${p}index.html"; then
+                found=true
+                break
+              fi
+              sleep 3
+            done
+            test "$found" = true
+            echo "CONTACT VERIFIED /$p"
+          done

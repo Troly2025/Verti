@@ -1,6 +1,15 @@
 {
   "origin": "https://verti.ch",
   "facebook": "https://www.facebook.com/profile.php?id=61585655446351",
+  "contact": {
+    "whatsapp": {
+      "number": "+41 76543 5869",
+      "url": "https://wa.me/41765435869"
+    },
+    "zalo": {
+      "number": "+84 91 78910 56"
+    }
+  },
   "categories": [
     {
       "id": "wipo-webcast",
