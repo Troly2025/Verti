@@ -1,0 +1,30 @@
+name: WIPO manual 29 Nov 0951 UTC Facebook recovery
+on:
+  push:
+    branches: [main]
+    paths: ['.github/releases/wipo-29nov-0951-full.json']
+permissions:
+  contents: read
+jobs:
+  facebook:
+    if: github.repository == 'Troly2025/Verti' && github.event.before == 'cdfeaad73b440213b9a875db960050234a495bae' && github.run_attempt == 1
+    concurrency:
+      group: verti-facebook-manual-publication
+      cancel-in-progress: false
+    environment: facebook-production
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 3
+          persist-credentials: false
+      - name: Verify pinned batch
+        run: |
+          test "$(git rev-parse HEAD^)" = cdfeaad73b440213b9a875db960050234a495bae
+          python3 -I scripts/wipo-29nov-0951-full.py --check
+      - name: Publish one bundle per eligible source
+        env:
+          FACEBOOK_PAGE_ACCESS_TOKEN: ${{ secrets.FACEBOOK_PAGE_ACCESS_TOKEN }}
+        run: python3 -I scripts/wipo-29nov-0951-full.py

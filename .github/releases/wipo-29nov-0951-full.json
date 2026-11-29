@@ -1,0 +1,18 @@
+{
+  "files": {
+    "src/images/arizona-spacex-cochise-du-lieu-giay-phep-va-cap-dien.jpg": "87b8eeee61ce9d113515f52639552a75ec3d7c696277819937765fefe30ddabb",
+    "src/images/innowwide-thuy-si-viet-nam-khao-sat-thi-truong-2026.jpg": "7cfc6f2056bf31165ca38074934b0665c205498bb95a24bed49c2f554fa25006",
+    "scripts/wipo-29nov-0951-full.py": "f58951bec4dea0a82fac59392e319493f90369d5338522afddd7c6d081099b34",
+    "wipo-29nov-0951-full/batch.json": "15a53db214f4645dfadebdd98255b39912186dcd6c116d42d426dff6aa1db51b",
+    "wipo-29nov-0951-full/arizona-spacex-cochise-du-lieu-giay-phep-va-cap-dien.mp4": "3abc7d576db277832345ca8ea5c6087b46b04b3366674123f80908e3f2f182c9",
+    "wipo-29nov-0951-full/innowwide-thuy-si-viet-nam-khao-sat-thi-truong-2026.mp4": "9eee5224a1916d46c88f8789a85bfcd9a148bc97d8d9b489d633c4a2671c7541"
+  },
+  "website": {
+    "articles/arizona-spacex-cochise-du-lieu-giay-phep-va-cap-dien/": "d790584f527d5525315d8f4975525f6fa6803328cb78d80d185beb49f72b5c10",
+    "en/articles/arizona-spacex-cochise-du-lieu-giay-phep-va-cap-dien/": "d9ad9cca384f48bc2642c364b34e82cd8920decf5c8894c8ad489202419b5454",
+    "images/arizona-spacex-cochise-du-lieu-giay-phep-va-cap-dien.jpg": "87b8eeee61ce9d113515f52639552a75ec3d7c696277819937765fefe30ddabb",
+    "articles/innowwide-thuy-si-viet-nam-khao-sat-thi-truong-2026/": "9709d728b87bdc8cddd34bbb9f0f7f755cdd3d71f14a1de6394ed0c2a97a2c73",
+    "en/articles/innowwide-thuy-si-viet-nam-khao-sat-thi-truong-2026/": "33e10fa8cb25f59d2a229d1801664aa262eea26ffc69f03d97abe6db6d65d4a6",
+    "images/innowwide-thuy-si-viet-nam-khao-sat-thi-truong-2026.jpg": "7cfc6f2056bf31165ca38074934b0665c205498bb95a24bed49c2f554fa25006"
+  }
+}
