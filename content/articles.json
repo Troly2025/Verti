@@ -1,6 +1,153 @@
 {
   "articles": [
     {
+      "slug": "wipo-dao-tao-tinh-nguyen-vien-sang-che",
+      "category": "wipo-news",
+      "date": "2026-11-29",
+      "status": "published",
+      "title": {
+        "vi": "WIPO miễn học phí một khóa chuyên sâu mỗi năm cho tình nguyện viên sáng chế đủ điều kiện",
+        "en": "WIPO waives one advanced course fee a year for eligible volunteer patent specialists"
+      },
+      "summary": {
+        "vi": "Chương trình hỗ trợ nhà sáng chế (IAP) ưu đãi 100% học phí một khóa trực tuyến có giảng viên hướng dẫn. Người tham gia phải đăng ký trên nền tảng IAP và đã hỗ trợ ít nhất một hồ sơ.",
+        "en": "The Inventor Assistance Program offers eligible volunteers a full fee waiver for one tutor-led online course. They must be registered on the programme platform and have helped with at least one case."
+      },
+      "source": {
+        "name": "WIPO · Inventor Assistance Program",
+        "url": "https://www.wipo.int/en/web/inventor-assistance-program/w/news/2026/new-learning-opportunity-for-iap-volunteers-from-the-wipo-academy"
+      },
+      "sources_extra": [
+        "https://www.wipo.int/en/web/inventor-assistance-program/"
+      ],
+      "images": [
+        {
+          "src": "/images/wipo-dao-tao-tinh-nguyen-vien-sang-che.jpg",
+          "alt": {
+            "vi": "Minh họa hồ sơ sáng chế trên bàn làm việc",
+            "en": "Illustration of a draft patent application on a desk"
+          },
+          "credit": "Verti · Minh họa đồ họa, không phải ảnh tư liệu / Original editorial illustration"
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Ai được hưởng?",
+            "paragraphs": [
+              "WIPO công bố ngày 26/11 chương trình công nhận đóng góp của tình nguyện viên đã hỗ trợ miễn phí cho nhà sáng chế và doanh nghiệp nhỏ. Tình nguyện viên cần có đăng ký trên nền tảng trực tuyến của IAP và đã hỗ trợ tối thiểu một hồ sơ. Đây là quyền chọn khóa học dành cho người đủ điều kiện, không phải một học bổng mở cho mọi nhà sáng chế."
+            ]
+          },
+          {
+            "heading": "Được học gì và khi nào?",
+            "paragraphs": [
+              "Mỗi năm, người đủ điều kiện có thể chọn một khóa sở hữu trí tuệ nâng cao hoặc chuyên ngành do Học viện WIPO tổ chức trực tuyến có hướng dẫn. Việc đăng ký vẫn phụ thuộc lịch, ngôn ngữ và yêu cầu đầu vào của khóa. WIPO cho biết Học viện sẽ chủ động liên hệ nhóm đủ điều kiện vào đầu tháng 1."
+            ]
+          },
+          {
+            "heading": "Vì sao đáng chú ý?",
+            "paragraphs": [
+              "Miễn học phí là một cách bồi dưỡng người đang cung cấp dịch vụ chuyên môn không thu phí. Tác động thực tế sẽ phụ thuộc số người đủ điều kiện, loại khóa phù hợp và việc kiến thức được áp dụng cho hồ sơ thật. Thông báo không mở thêm quốc gia tham gia hay bảo đảm cấp bằng sáng chế."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Who qualifies?",
+            "paragraphs": [
+              "WIPO announced the award on 26 November to recognise volunteers who help inventors and small businesses pro bono. Volunteers must be registered on the IAP online platform and have supported at least one case. This is a training benefit for eligible volunteers, not an open scholarship for inventors."
+            ]
+          },
+          {
+            "heading": "What is covered, and when?",
+            "paragraphs": [
+              "Eligible volunteers can choose one advanced or specialised tutor-led online intellectual property course each year. Availability still depends on the course schedule, language and prerequisites. WIPO says its Academy will contact eligible volunteers in early January."
+            ]
+          },
+          {
+            "heading": "Why it matters",
+            "paragraphs": [
+              "A fee waiver can help maintain the skills of professionals already providing free assistance. Its impact will depend on uptake, relevant courses and whether volunteers apply what they learn to real cases. The announcement does not expand the programme to new countries or guarantee patent grants."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "egmof-ai-thiet-ke-khung-co-kim",
+      "category": "frontier-tech",
+      "date": "2026-11-29",
+      "status": "published",
+      "title": {
+        "vi": "AI gợi ý khung cơ kim giữ hydro: kết quả mô phỏng đáng chú ý, chưa phải vật liệu đã thử",
+        "en": "AI proposes porous frameworks for hydrogen uptake, but the evidence is still computational"
+      },
+      "summary": {
+        "vi": "Công trình của Seunghee Han và các đồng tác giả tách mục tiêu vật liệu khỏi bước dựng cấu trúc. Bài phản biện công bố ngày 28/11/2026; ý tưởng đã xuất hiện trên arXiv năm 2025.",
+        "en": "Seunghee Han and colleagues split the design problem into a property step and a structure step. The peer-reviewed paper appeared on 28 November 2026, after an arXiv preprint in 2025."
+      },
+      "source": {
+        "name": "Nature Communications · bài nghiên cứu",
+        "url": "https://www.nature.com/articles/s41467-026-79640-0"
+      },
+      "sources_extra": [
+        "https://arxiv.org/abs/2511.03122",
+        "https://api.crossref.org/works/10.1038/s41467-026-79640-0"
+      ],
+      "images": [
+        {
+          "src": "/images/egmof-ai-thiet-ke-khung-co-kim.jpg",
+          "alt": {
+            "vi": "Minh họa lỗ rỗng trong một mạng phân tử giả định, không phải cấu trúc cụ thể trong nghiên cứu",
+            "en": "An illustrative pore in a hypothetical molecular network, not a structure from the study"
+          },
+          "credit": "Verti · Minh họa đồ họa, không phải ảnh tư liệu / Original editorial illustration"
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Bài toán đi ngược từ tính chất đến cấu trúc",
+            "paragraphs": [
+              "Khung cơ kim (MOF) là mạng tinh thể gồm nút kim loại và các cầu nối hữu cơ. Khoảng trống trong mạng có thể giữ phân tử khí. Nhưng nhiều cấu trúc có thể hình dung chưa có số đo hoặc dữ liệu gán nhãn, nên rất khó chọn ngay mẫu đạt mục tiêu. EGMOF dùng một mô hình khuếch tán để dự đoán các đặc trưng hóa học từ tính chất mong muốn, rồi dùng một mô hình Transformer để đề xuất cấu trúc phù hợp với các đặc trưng đó."
+            ]
+          },
+          {
+            "heading": "Đọc đúng hai con số",
+            "paragraphs": [
+              "Trên bộ dữ liệu hấp phụ hydro, nhóm báo cáo trên 94% cấu trúc hợp lệ theo phép kiểm tra của nghiên cứu và tỷ lệ đạt mục tiêu 90% theo thước đo của họ. Mô hình vẫn hữu ích khi giảm dữ liệu huấn luyện xuống 1.000 mẫu. Nhóm cũng thử sinh cấu trúc có điều kiện trên 29 bộ dữ liệu về các tính chất khác nhau. Không thể lấy tỷ lệ của bài toán hydro áp cho tất cả các bài toán còn lại."
+            ]
+          },
+          {
+            "heading": "Khoảng cách tới ứng dụng",
+            "paragraphs": [
+              "Mức hấp phụ dự đoán và tính hợp lệ cấu trúc là phép sàng lọc, không phải chứng nhận vật liệu có thể tổng hợp hoặc chạy ổn định trong thiết bị. Nếu dùng quy trình này để chọn ứng viên, bước có giá trị nhất tiếp theo là tổng hợp và đo hấp phụ thực ở nhiệt độ, áp suất, độ ẩm dự kiến, rồi kiểm tra khả năng nhả khí và độ bền qua nhiều chu kỳ."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Working backward from a target property",
+            "paragraphs": [
+              "A metal-organic framework (MOF) is a crystal made of metal nodes and organic linkers. Its pores can take up gas molecules. Yet much of the design space has no measured or labelled data. EGMOF first translates a target property into chemical descriptors with a diffusion model, then uses a Transformer to propose a structure consistent with those descriptors."
+            ]
+          },
+          {
+            "heading": "What the two percentages actually mean",
+            "paragraphs": [
+              "On a hydrogen-uptake dataset, the team reported over 94% structural validity under its checks and a 90% hit rate by its metric. The system still performed with 1,000 training examples. The authors also tested conditional generation across 29 property datasets. The hydrogen results should not be read as performance guarantees for other properties."
+            ]
+          },
+          {
+            "heading": "What it would take to use this",
+            "paragraphs": [
+              "Predicted uptake and structural validity are screening results, not proof that a material can be made or will work in a device. A useful next step would be to synthesise candidates and measure uptake under the intended temperature, pressure and humidity, then test gas release and repeat-cycle durability."
+            ]
+          }
+        ]
+      }
+    },
+    {
       "slug": "innowwide-thuy-si-viet-nam-khao-sat-thi-truong-2026",
       "date": "2026-11-29",
       "category": "cooperation",

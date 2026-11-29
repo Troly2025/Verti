@@ -1,0 +1,16 @@
+{
+  "dist_sha256": "d3855f1246b8e55254f5848e99abff3d13a1956bc0f30f3319fc3e77a09943ca",
+  "website": {
+    "articles/egmof-ai-thiet-ke-khung-co-kim/": "90667e001af34dfe40f5bddff224955fb09070d9e6595aba640069fade99780b",
+    "en/articles/egmof-ai-thiet-ke-khung-co-kim/": "5e12bed3cf49bec643f02e26a201bc92f89007d074208d8eb29e466a40629e9d",
+    "images/egmof-ai-thiet-ke-khung-co-kim.jpg": "a4756e54f208ab19a1e84ad4c64dae06dc4c8587a5e70b19e9b4e34dea397d9d",
+    "articles/wipo-dao-tao-tinh-nguyen-vien-sang-che/": "fda92d60e1723a1851cea9a63aa852b0b1c7eb7d91b78b2d3c76155edf2734c3",
+    "en/articles/wipo-dao-tao-tinh-nguyen-vien-sang-che/": "edc16c9f6e923ca0e4dd7ce2953b0274c191f6f7b3c58539bfc31828a68e9b6b",
+    "images/wipo-dao-tao-tinh-nguyen-vien-sang-che.jpg": "bb285e8113a52af01641f1f4396c87f1d3f8172c87b94b7b109ecd4886ba81a9"
+  },
+  "files": {
+    "content/articles.json": "f9849d00fd1a0d10a7478c2fe2e76f40b0e8c398697740e4d35148dd687dff5e",
+    "src/images/egmof-ai-thiet-ke-khung-co-kim.jpg": "a4756e54f208ab19a1e84ad4c64dae06dc4c8587a5e70b19e9b4e34dea397d9d",
+    "src/images/wipo-dao-tao-tinh-nguyen-vien-sang-che.jpg": "bb285e8113a52af01641f1f4396c87f1d3f8172c87b94b7b109ecd4886ba81a9"
+  }
+}
