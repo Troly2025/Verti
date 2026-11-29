@@ -1,6 +1,88 @@
 {
   "articles": [
     {
+      "slug": "vernier-bang-xep-hang-mo-hinh-du-bao-chuoi-thoi-gian",
+      "date": "2026-11-29",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Vernier: hơn nhau một bậc chưa chắc dự báo tốt hơn",
+        "en": "Vernier: one leaderboard place may not mean a better forecast"
+      },
+      "summary": {
+        "vi": "Một bản thảo về dự báo chuỗi thời gian cho thấy khoảng cách giữa các mô hình đứng gần nhau có thể nhỏ hơn mức bảng xếp hạng phân biệt được. Kết quả gợi ý nên xem dữ liệu thử và độ bất định, không chỉ nhìn thứ hạng.",
+        "en": "A time-series forecasting preprint finds that gaps between neighbouring models can be smaller than the leaderboard can resolve. The findings favour examining the test data and uncertainty rather than relying on rank alone."
+      },
+      "source": {
+        "name": "Arya Sikder và Sriram Pillutla, arXiv:2611.31619v1, 23/11/2026",
+        "url": "https://arxiv.org/abs/2611.31619v1"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "97 cấu hình không phải 97 nguồn độc lập",
+            "paragraphs": [
+              "Trong bản thảo đăng ngày 23/11, Arya Sikder và Sriram Pillutla đề xuất Vernier để ước tính mức chênh lệch mà một bảng đánh giá dự báo chuỗi thời gian có thể phân biệt. GIFT-Eval có 97 cấu hình nhưng chỉ lấy từ 28 bộ dữ liệu; các cấu hình khác nhau của cùng một bộ có thể biến động cùng chiều. Phương pháp tính đến sự phụ thuộc này khi so sánh các mô hình dự báo trên dữ liệu chưa gặp."
+            ]
+          },
+          {
+            "heading": "Một bậc chưa chắc là khác biệt thật",
+            "paragraphs": [
+              "Với GIFT-Eval, tác giả ước tính độ phân giải là 6,8 bậc theo thước đo hạng trung bình; khoảng cách trung vị giữa hai hạng liền kề trong nhóm 10 đầu chỉ là 0,91. Sau hiệu chỉnh cho nhiều phép so sánh, không cặp liền kề nào trong nhóm này được phân biệt có ý nghĩa theo các kiểm định được báo cáo. Không đủ bằng chứng phân biệt không đồng nghĩa các mô hình ngang nhau."
+            ]
+          },
+          {
+            "heading": "Khi đổi điều kiện thử, kết quả cũng đổi",
+            "paragraphs": [
+              "Trong thử nghiệm riêng với 70 cấu hình, dùng 512 bước lịch sử thay cho độ dài theo tài liệu làm tăng sai số trung bình hình học của hai mô hình khoảng 15,3% và một mô hình 6,2%; tác giả không xác lập được hiệu ứng cho mô hình thứ tư. BOOM là ngoại lệ trong số các bảng nghiên cứu: theo cách coi 2.554 chuỗi là các nguồn độc lập, bộ dữ liệu này phân biệt được các hạng đầu tốt hơn. Các con số gắn với mẫu và giả định của từng phép thử."
+            ]
+          },
+          {
+            "heading": "Cách dùng thực tế",
+            "paragraphs": [
+              "Nếu chọn mô hình cho dữ liệu bán hàng hoặc phụ tải, nơi hợp lý để bắt đầu là thử các ứng viên gần nhau trên dữ liệu riêng với cùng cửa sổ lịch sử và tiêu chí đã chốt. Kết quả của nghiên cứu chưa cho biết ứng viên nào sẽ tốt nhất cho một doanh nghiệp cụ thể."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "97 configurations do not mean 97 independent data sources",
+            "paragraphs": [
+              "In a preprint posted on 23 November, Arya Sikder and Sriram Pillutla propose Vernier, a tool that estimates the difference a time-series forecasting leaderboard can resolve. GIFT-Eval contains 97 configurations drawn from only 28 datasets, and results on configurations from the same dataset can move together. The method accounts for that dependence when comparing forecasts on unseen datasets."
+            ]
+          },
+          {
+            "heading": "Adjacent positions are not always distinguishable",
+            "paragraphs": [
+              "For GIFT-Eval, the authors estimate a resolution of 6.8 places in mean-rank units, against a median adjacent gap of 0.91 among the top ten. After adjustment for multiple comparisons, none of the adjacent pairs separated under the reported tests. A failure to distinguish models does not establish equal performance."
+            ]
+          },
+          {
+            "heading": "Test conditions can shift the results",
+            "paragraphs": [
+              "In a separate test across 70 configurations, using 512 history steps instead of the documented context increased geometric mean scaled error by 15.3% for two models and 6.2% for a third. The authors did not establish an effect for the fourth. BOOM was the exception among the studied boards: treating its 2,554 series as independent sources gave it finer resolution at the top. These estimates depend on the particular samples and assumptions."
+            ]
+          },
+          {
+            "heading": "What a buyer can do",
+            "paragraphs": [
+              "For sales or load forecasting, a practical next step is to test close contenders on local data using the same history window and agreed evaluation criteria. The study does not identify the best choice for a particular organisation."
+            ]
+          }
+        ]
+      },
+      "status": "published",
+      "images": [
+        {
+          "src": "/images/vernier-bang-xep-hang-mo-hinh-du-bao-chuoi-thoi-gian.jpg",
+          "alt": {
+            "vi": "Minh họa hai chuyên viên so sánh các đường dự báo",
+            "en": "Illustration of two analysts comparing forecast curves"
+          },
+          "credit": "Verti · Minh họa tạo bằng AI / AI-generated illustration"
+        }
+      ]
+    },
+    {
       "slug": "oecd-ban-do-cong-nghe-dong-goi-ban-dan",
       "date": "2026-11-29",
       "category": "frontier-tech",
