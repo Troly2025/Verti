@@ -1,0 +1,21 @@
+{
+  "website": {
+    "articles/egmof-ai-thiet-ke-khung-co-kim/": "90667e001af34dfe40f5bddff224955fb09070d9e6595aba640069fade99780b",
+    "en/articles/egmof-ai-thiet-ke-khung-co-kim/": "5e12bed3cf49bec643f02e26a201bc92f89007d074208d8eb29e466a40629e9d",
+    "images/egmof-ai-thiet-ke-khung-co-kim.jpg": "a4756e54f208ab19a1e84ad4c64dae06dc4c8587a5e70b19e9b4e34dea397d9d",
+    "articles/wipo-dao-tao-tinh-nguyen-vien-sang-che/": "fda92d60e1723a1851cea9a63aa852b0b1c7eb7d91b78b2d3c76155edf2734c3",
+    "en/articles/wipo-dao-tao-tinh-nguyen-vien-sang-che/": "edc16c9f6e923ca0e4dd7ce2953b0274c191f6f7b3c58539bfc31828a68e9b6b",
+    "images/wipo-dao-tao-tinh-nguyen-vien-sang-che.jpg": "bb285e8113a52af01641f1f4396c87f1d3f8172c87b94b7b109ecd4886ba81a9",
+    "articles/wipo-wto-senior-officials-2027/": "8dda564c6455d489c1907f997d81d902587bacd46eb7c6725dda72fd9cf02fe5",
+    "en/articles/wipo-wto-senior-officials-2027/": "0f8558ff15796fdd5f15f02c169e5fba192107dda55d76b2491166450a3bb1f8"
+  },
+  "files": {
+    "src/images/egmof-ai-thiet-ke-khung-co-kim.jpg": "a4756e54f208ab19a1e84ad4c64dae06dc4c8587a5e70b19e9b4e34dea397d9d",
+    "src/images/wipo-dao-tao-tinh-nguyen-vien-sang-che.jpg": "bb285e8113a52af01641f1f4396c87f1d3f8172c87b94b7b109ecd4886ba81a9",
+    "scripts/wipo-29nov-1500-meta.py": "55e8a6363d6d1d945e0f537c8099b379fb6a53171a7542758247fe93d2f51526",
+    "wipo-29nov-1500-meta/batch.json": "86a7cb7193ce7c78a672effb3d52a017bcc83a18d1edc9a184a997c3590e00e0",
+    "wipo-29nov-1500-meta/egmof-ai-thiet-ke-khung-co-kim.mp4": "0dce9727c1e62e95ca37d52afb9cef1ce52769ac9cca300fead298686445e972",
+    "wipo-29nov-1500-meta/wipo-dao-tao-tinh-nguyen-vien-sang-che.mp4": "0371a43a7826f2afe1d469988ed39f3089e4f7dfedcbe6188e84a1a0ea839335",
+    "wipo-29nov-1500-meta/wipo-wto-senior-officials-2027.mp4": "cd1671276a936ef40c8f884a1171703be2f0e509e0988320b291078e5817433e"
+  }
+}
