@@ -1,6 +1,88 @@
 {
   "articles": [
     {
+      "slug": "oecd-ban-do-cong-nghe-dong-goi-ban-dan",
+      "date": "2026-11-29",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "OECD đề xuất cách lập bản đồ năng lực đóng gói bán dẫn",
+        "en": "OECD proposes a way to map semiconductor packaging capabilities"
+      },
+      "summary": {
+        "vi": "OECD phân loại 13 dạng đóng gói mạch tích hợp và đề xuất theo dõi năng lực lắp ráp, kiểm thử và đóng gói đến cấp dây chuyền. Báo cáo đưa ra phương pháp đo, chưa phải bản đồ công suất thực tế của các nước.",
+        "en": "The OECD classifies 13 integrated-circuit package archetypes and proposes tracking assembly, test and packaging capabilities down to individual production lines. It offers a measurement framework, not a finished map of countries’ capacity."
+      },
+      "source": {
+        "name": "OECD, Semiconductor Packaging Technologies, 25/11/2026",
+        "url": "https://www.oecd.org/en/publications/semiconductor-packaging-technologies_f1a8a5ac-en.html"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Không chỉ là lớp vỏ",
+            "paragraphs": [
+              "Trong bán dẫn, đóng gói giúp bảo vệ khuôn chip, đưa tín hiệu và nguồn điện ra ngoài, đồng thời có thể kết nối nhiều khuôn chip trong cùng một mô-đun. Báo cáo công bố ngày 25/11/2026 của Tổ chức Hợp tác và Phát triển Kinh tế (OECD) phân loại 13 dạng đóng gói mạch tích hợp. Hai tiêu chí kỹ thuật chính là mức độ tích hợp và độ phức tạp của quy trình; báo cáo cũng xét yêu cầu riêng của chip công suất, cảm biến, quang tử và tần số vô tuyến."
+            ]
+          },
+          {
+            "heading": "Khác nhau ở cách nối và bố trí khuôn chip",
+            "paragraphs": [
+              "Ở dạng 2D truyền thống, các kết nối có thể dùng dây nối hoặc gắn khuôn chip úp xuống đế. Báo cáo tách riêng các biến thể 2D lắp ráp ở quy mô phiến bán dẫn hoặc tấm lớn. Trong kiến trúc 2,5D, nhiều khuôn chip đặt cạnh nhau và giao tiếp qua đế trung gian hoặc cầu nối. Kiến trúc 3D xếp chồng các khuôn chip theo chiều dọc. Mức tích hợp cao hơn không mặc nhiên tốt hơn: lựa chọn còn phụ thuộc vào công suất, nhiệt, băng thông và chi phí."
+            ]
+          },
+          {
+            "heading": "Nên đo năng lực ở cấp dây chuyền",
+            "paragraphs": [
+              "OECD đề xuất lập bản đồ ở ba cấp: doanh nghiệp, cơ sở và dây chuyền. Việc cùng ghi nhận một cơ sở có thể làm nhiều loại gói không có nghĩa mỗi loại đều có một dây chuyền riêng. Nếu thiết bị được chia sẻ, cộng thẳng các công suất danh nghĩa có thể đếm trùng; còn so bằng số lượng gói mà không nêu kích thước hoặc quy trình có thể đặt những dây chuyền rất khác nhau lên cùng thước đo."
+            ]
+          },
+          {
+            "heading": "Dùng khung này để hỏi gì tại Việt Nam?",
+            "paragraphs": [
+              "Một ứng dụng là yêu cầu doanh nghiệp mô tả riêng công đoạn họ làm được, quy mô lắp ráp, năng lực kiểm thử và trạng thái từ thử nghiệm tới sản xuất. Nhờ vậy, có thể phân biệt công đoạn lắp ráp phổ biến với tích hợp mật độ cao mà không mặc định cái nào là lựa chọn tốt nhất. Đây là gợi ý sử dụng khung phân loại, không phải số liệu mới về năng lực nhà máy Việt Nam hay dự báo đầu tư."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "More than a protective shell",
+            "paragraphs": [
+              "A semiconductor package protects the die, provides power and signal connections, and may integrate several dies into one module. A report published on 25 November 2026 by the Organisation for Economic Co-operation and Development (OECD) classifies 13 integrated-circuit package archetypes. It considers the degree of integration, process complexity and specialised requirements for power devices, sensors, photonics and radio-frequency applications."
+            ]
+          },
+          {
+            "heading": "How the dies are placed and connected",
+            "paragraphs": [
+              "Conventional 2D packages can use wire bonds or a die mounted face-down on a substrate. The report separates 2D variants assembled at wafer or panel scale. In 2.5D architectures, side-by-side dies communicate through an interposer or bridge. In 3D, dies are stacked vertically. Higher integration is not automatically better: power, heat, bandwidth and cost also matter."
+            ]
+          },
+          {
+            "heading": "Why mapping at line level matters",
+            "paragraphs": [
+              "The OECD proposes mapping companies, facilities and production lines. One site’s ability to make several package types does not imply a dedicated line for each. Adding nominal capacity across package types can double-count shared equipment. Counting packages without stating size or process can also mask major differences between lines."
+            ]
+          },
+          {
+            "heading": "What this could help establish in Viet Nam",
+            "paragraphs": [
+              "A practical use would be to have companies report the steps they perform, assembly scale, testing capabilities and whether a line is experimental or in production. That would distinguish established assembly operations from high-density integration without assuming one is always preferable. This is an application of the framework, not new measurement of Vietnamese factories or an investment forecast."
+            ]
+          }
+        ]
+      },
+      "status": "published",
+      "images": [
+        {
+          "src": "/images/oecd-ban-do-cong-nghe-dong-goi-ban-dan.jpg",
+          "alt": {
+            "vi": "Minh họa kỹ thuật viên quan sát máy đặt khuôn chip trên đế đóng gói",
+            "en": "Illustration of an engineer observing a die placement tool at a packaging station"
+          },
+          "credit": "Verti · Minh họa tạo bằng AI / AI-generated illustration"
+        }
+      ]
+    },
+    {
       "slug": "soi-quang-loi-rong-do-axetilen-ap-suat",
       "date": "2026-11-29",
       "category": "frontier-tech",
