@@ -1,0 +1,16 @@
+{
+  "files": {
+    "scripts/wipo-29nov-0951-fb.py": "15c15b0ad9fcd8b5eef1fe3fb4f484fd78abf9867130074dd48687e2f0f76e0a",
+    "wipo-29nov-0951-fb/batch.json": "15a53db214f4645dfadebdd98255b39912186dcd6c116d42d426dff6aa1db51b",
+    "src/images/arizona-spacex-cochise-du-lieu-giay-phep-va-cap-dien.jpg": "87b8eeee61ce9d113515f52639552a75ec3d7c696277819937765fefe30ddabb",
+    "src/images/innowwide-thuy-si-viet-nam-khao-sat-thi-truong-2026.jpg": "7cfc6f2056bf31165ca38074934b0665c205498bb95a24bed49c2f554fa25006"
+  },
+  "website": {
+    "articles/arizona-spacex-cochise-du-lieu-giay-phep-va-cap-dien/": "d790584f527d5525315d8f4975525f6fa6803328cb78d80d185beb49f72b5c10",
+    "en/articles/arizona-spacex-cochise-du-lieu-giay-phep-va-cap-dien/": "d9ad9cca384f48bc2642c364b34e82cd8920decf5c8894c8ad489202419b5454",
+    "images/arizona-spacex-cochise-du-lieu-giay-phep-va-cap-dien.jpg": "87b8eeee61ce9d113515f52639552a75ec3d7c696277819937765fefe30ddabb",
+    "articles/innowwide-thuy-si-viet-nam-khao-sat-thi-truong-2026/": "9709d728b87bdc8cddd34bbb9f0f7f755cdd3d71f14a1de6394ed0c2a97a2c73",
+    "en/articles/innowwide-thuy-si-viet-nam-khao-sat-thi-truong-2026/": "33e10fa8cb25f59d2a229d1801664aa262eea26ffc69f03d97abe6db6d65d4a6",
+    "images/innowwide-thuy-si-viet-nam-khao-sat-thi-truong-2026.jpg": "7cfc6f2056bf31165ca38074934b0665c205498bb95a24bed49c2f554fa25006"
+  }
+}
