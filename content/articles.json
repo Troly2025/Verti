@@ -1,6 +1,216 @@
 {
   "articles": [
     {
+      "slug": "soi-quang-loi-rong-do-axetilen-ap-suat",
+      "date": "2026-11-29",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Sợi quang lõi rỗng phát hiện axetilen ở mức 6,2 phần tỷ",
+        "en": "Hollow-core fibre detects acetylene at 6.2 parts per billion"
+      },
+      "summary": {
+        "vi": "Một nhóm do Đại học Bách khoa Hồng Kông dẫn dắt đo được axetilen ở mức 6,2 phần tỷ trong sợi quang lõi rỗng dài 73 cm sau 200 giây. Cùng nền tảng còn ghi nhận biến động áp suất với khoảng lấy phổ 80 mili giây. Đây là hai phép đo khác nhau.",
+        "en": "A Hong Kong Polytechnic University-led team reached an acetylene detection limit of 6.2 parts per billion after 200 seconds in a 73 cm hollow-core fibre. The same platform tracked pressure changes at 80-millisecond acquisition intervals in a separate experiment."
+      },
+      "source": {
+        "url": "https://www.nature.com/articles/s41467-026-79825-7",
+        "name": "Peng và cộng sự / Peng et al., Nature Communications, 27/11/2026"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Đọc tín hiệu âm do khí hấp thụ ánh sáng",
+            "paragraphs": [
+              "Trong nghiên cứu công bố ngày 27/11, hai lược tần số quang tạo các nhịp điều biến khác nhau. Khí hấp thụ ánh sáng, sinh dao động âm; khi kích thích gần tần số cộng hưởng của các mao quản quanh lõi rỗng, tín hiệu được khuếch đại. Tín hiệu này giúp nhận biết khí, còn vị trí và độ rộng đỉnh cộng hưởng cho biết thông tin cơ học."
+            ]
+          },
+          {
+            "heading": "Hai con số đo hai việc",
+            "paragraphs": [
+              "Bảng 1 của nghiên cứu cho giới hạn phát hiện axetilen 6,2 phần tỷ ở 1.531 nm sau 200 giây. Khoảng 80 mili giây là thời gian lấy phổ trong thử nghiệm theo dõi cộng hưởng khi áp suất thay đổi, không phải thời gian đạt độ nhạy 6,2 phần tỷ. Thiết bị thí nghiệm còn phải ghép phổ khi cần bao quát toàn dải cộng hưởng."
+            ]
+          },
+          {
+            "heading": "Bước cần kiểm chứng tiếp",
+            "paragraphs": [
+              "Phép đo có thể hữu ích cho giám sát khí vết, nhưng mới được chứng minh với cấu hình và mẫu khí trong phòng thí nghiệm. Trước khi ứng dụng, cần kiểm tra độ chọn lọc trong hỗn hợp khí, hiệu chuẩn khi nhiệt độ đổi và hiệu năng trong thiết bị nhỏ gọn."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Reading sound created when gas absorbs light",
+            "paragraphs": [
+              "In the 27 November study, two optical frequency combs generated a set of modulation beats. Absorption by the gas drives sound, amplified near the resonance of glass capillaries around the hollow core. Signal strength carries information about gas absorption, while the position and width of a resonance contain mechanical information."
+            ]
+          },
+          {
+            "heading": "Two numbers describe different tests",
+            "paragraphs": [
+              "Table 1 reports a 6.2 parts-per-billion acetylene detection limit at 1,531 nm after 200 seconds. The 80-millisecond interval describes spectral acquisition while tracking acoustic resonances during pressure changes, not the time needed to reach the detection limit. The lab apparatus still required spectral stitching to cover the full acoustic range."
+            ]
+          },
+          {
+            "heading": "What needs testing next",
+            "paragraphs": [
+              "The technique could prove useful for trace-gas monitoring, but the paper demonstrates a specific laboratory setup and gas sample. Mixed-gas selectivity, calibration under changing temperatures and performance in a compact instrument remain practical tests."
+            ]
+          }
+        ]
+      },
+      "status": "published",
+      "images": [
+        {
+          "src": "/images/soi-quang-loi-rong-do-axetilen-ap-suat.jpg",
+          "alt": {
+            "vi": "Minh họa: Sợi quang lõi rỗng phát hiện axetilen ở mức 6,2 phần tỷ",
+            "en": "Illustration: Hollow-core fibre detects acetylene at 6.2 parts per billion"
+          },
+          "credit": "Verti · Minh họa tạo bằng AI / AI-generated illustration"
+        }
+      ]
+    },
+    {
+      "slug": "wipo-spark-sang-che-startup-giay-phep",
+      "date": "2026-11-29",
+      "category": "publications",
+      "title": {
+        "vi": "Gần nửa startup khoa học trong mẫu WIPO có đơn sáng chế đã công bố",
+        "en": "Nearly half of deep-science startups in WIPO’s sample had published patent applications"
+      },
+      "summary": {
+        "vi": "Báo cáo SPARK đối chiếu 24.490 startup khoa học chuyên sâu có vốn đầu tư mạo hiểm. Điểm đáng chú ý không chỉ là tỷ lệ có đơn sáng chế, mà còn là phần giao dịch cấp phép có thể không hiện trong hồ sơ chuyển nhượng.",
+        "en": "WIPO’s SPARK report examined 24,490 venture-backed deep-science startups. It highlights both patenting activity and a measurement gap: a licence may not appear in records of patent ownership changes."
+      },
+      "source": {
+        "url": "https://doi.org/10.34667/tind.60368",
+        "name": "WIPO, SPARK: Patenting in Deep Science Startups and Spinouts, 26/11/2026"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "49,7% trong mẫu khảo sát",
+            "paragraphs": [
+              "Tính đến tháng 3/2026, 49,7% startup khoa học chuyên sâu trong mẫu có ít nhất một đơn sáng chế đã công bố, so với 15,4% nhóm đối chiếu ngoài khoa học chuyên sâu. Báo cáo đối chiếu dữ liệu Dealroom–WIPO với các họ sáng chế trong Patsnap; nhóm nghiên cứu gồm doanh nghiệp thành lập giai đoạn 2010–2025. Đây là đơn đã công bố, không đồng nghĩa bằng đã được cấp, và mẫu có vốn đầu tư mạo hiểm không đại diện cho mọi doanh nghiệp mới."
+            ]
+          },
+          {
+            "heading": "Chuyển quyền sở hữu khác cấp phép",
+            "paragraphs": [
+              "Một trường có thể giữ quyền sở hữu sáng chế và cấp phép sử dụng cho doanh nghiệp tách ra từ phòng thí nghiệm. Nếu không thay đổi chủ sở hữu, hồ sơ chuyển nhượng không thể hiện giao dịch đó. Vì vậy, số trường hợp chuyển nhượng không đo hết việc công nghệ được đưa ra thị trường."
+            ]
+          },
+          {
+            "heading": "Theo dõi gì để đánh giá thương mại hóa?",
+            "paragraphs": [
+              "Với viện, trường ở Việt Nam, có thể theo dõi riêng chủ sở hữu, phạm vi quyền sử dụng của doanh nghiệp và mốc thương mại có thể kiểm chứng, chẳng hạn thử nghiệm với khách hàng hoặc hợp đồng cấp phép. Đây là gợi ý về cách đo. Chênh lệch tỷ lệ trong mẫu WIPO không chứng minh sáng chế làm tăng khả năng gọi vốn."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "49.7% in the study sample",
+            "paragraphs": [
+              "As of March 2026, 49.7% of deep-science startups in the sample had at least one published patent application, compared with 15.4% of the comparison group outside deep science. The report links Dealroom–WIPO data with Patsnap patent families and covers startups formed from 2010 to 2025. A published application is not a granted patent, and the venture-backed sample does not cover all startups."
+            ]
+          },
+          {
+            "heading": "Ownership transfers are not licences",
+            "paragraphs": [
+              "A university can retain ownership of an invention while licensing its use to a lab spinout. Where title does not change, assignment records do not show the licence. So the number of assignment events does not capture every route to market."
+            ]
+          },
+          {
+            "heading": "What to track alongside patents",
+            "paragraphs": [
+              "Vietnamese universities and institutes could track ownership, the company’s licence scope and verifiable milestones such as a customer trial or licensing agreement separately. This is a measurement suggestion. The difference in patenting rates in WIPO’s sample does not show that applying for patents causes fundraising success."
+            ]
+          }
+        ]
+      },
+      "status": "published",
+      "images": [
+        {
+          "src": "/images/wipo-spark-sang-che-startup-giay-phep.jpg",
+          "alt": {
+            "vi": "Minh họa: Gần nửa startup khoa học trong mẫu WIPO có đơn sáng chế đã công bố",
+            "en": "Illustration: Nearly half of deep-science startups in WIPO’s sample had published patent applications"
+          },
+          "credit": "Verti · Minh họa tạo bằng AI / AI-generated illustration"
+        }
+      ]
+    },
+    {
+      "slug": "my-qatar-hop-tac-ai-khoang-san-quan-trong",
+      "date": "2026-11-29",
+      "category": "cooperation",
+      "title": {
+        "vi": "Mỹ và Qatar ký hai văn kiện về AI và khoáng sản quan trọng",
+        "en": "US and Qatar sign agreements on AI and critical minerals"
+      },
+      "summary": {
+        "vi": "Bên lề đối thoại chiến lược tại Washington ngày 23/11, hai nước ký một thỏa thuận thúc đẩy hợp tác trí tuệ nhân tạo và một biên bản ghi nhớ về khai thác, chế biến khoáng sản quan trọng. Chưa có thông tin xác nhận một dự án đã vận hành.",
+        "en": "At the 23 November strategic dialogue in Washington, the two countries signed an AI acceleration partnership and a memorandum on critical minerals mining and processing. The announcements do not establish that a project is operational."
+      },
+      "source": {
+        "url": "https://www.moci.gov.qa/en/news/602",
+        "name": "Bộ Thương mại và Công nghiệp Qatar / Qatar Ministry of Commerce and Industry, 25/11/2026"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Hai hướng hợp tác khác nhau",
+            "paragraphs": [
+              "Theo thông báo ngày 25/11 của Qatar, thỏa thuận AI đề cập bán dẫn tiên tiến, hạ tầng số và khuyến khích đầu tư khu vực tư nhân. Văn kiện khoáng sản hướng đến đa dạng hóa nguồn cung đất hiếm và khoáng sản quan trọng, với khả năng hợp tác trong khai thác và chế biến. Hai văn kiện được ký bên lề đối thoại chiến lược lần thứ tám."
+            ]
+          },
+          {
+            "heading": "Không phải một dự án đã đi vào hoạt động",
+            "paragraphs": [
+              "Qatar đặt các văn kiện trong bối cảnh hợp tác sẵn có dưới Pax Silica. Đây không phải thông báo Qatar mới gia nhập sáng kiến đó. Thông báo xác nhận chữ ký và mục tiêu, song không nêu cơ sở chế biến cụ thể, sản lượng theo hợp đồng hay điều kiện cấp vốn."
+            ]
+          },
+          {
+            "heading": "Mốc để phân biệt hợp tác với triển khai",
+            "paragraphs": [
+              "Những dấu hiệu nên theo dõi là doanh nghiệp được chọn, quyền tiếp cận công nghệ, nguồn và địa điểm chế biến, phương án đầu tư và cam kết tiêu thụ. Từ góc độ Việt Nam, cấu trúc hai văn kiện cho thấy có thể đặt hợp tác số và đa dạng hóa nguồn cung trong một cuộc đối thoại, nhưng không có căn cứ từ thông báo để gắn Việt Nam với các cam kết đó."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Two different tracks",
+            "paragraphs": [
+              "Qatar’s 25 November announcement says the AI agreement covers advanced semiconductors and digital infrastructure and aims to encourage private investment. The minerals memorandum seeks to diversify supplies of critical minerals and rare earths and opens scope for cooperation on mining and processing. Both were signed on the sidelines of the eighth strategic dialogue."
+            ]
+          },
+          {
+            "heading": "No operational project confirmed",
+            "paragraphs": [
+              "Qatar presents these instruments in the context of existing Pax Silica cooperation. The signing does not mark Qatar joining that initiative. The ministry confirms signatures and objectives but does not identify an operating processing facility, contracted output or financing terms."
+            ]
+          },
+          {
+            "heading": "What would show implementation",
+            "paragraphs": [
+              "Watch for named companies, technology access conditions, sources and processing sites, investment terms and offtake agreements. From Viet Nam’s perspective the structure illustrates how digital cooperation and supply diversification can sit in the same dialogue, not that Viet Nam has committed to either agreement."
+            ]
+          }
+        ]
+      },
+      "status": "published",
+      "images": [
+        {
+          "src": "/images/my-qatar-hop-tac-ai-khoang-san-quan-trong.jpg",
+          "alt": {
+            "vi": "Minh họa: Mỹ và Qatar ký hai văn kiện về AI và khoáng sản quan trọng",
+            "en": "Illustration: US and Qatar sign agreements on AI and critical minerals"
+          },
+          "credit": "Verti · Minh họa tạo bằng AI / AI-generated illustration"
+        }
+      ]
+    },
+    {
       "slug": "wipo-st94-trao-doi-du-lieu-shtt",
       "category": "wipo-webcast",
       "date": "2026-11-29",
