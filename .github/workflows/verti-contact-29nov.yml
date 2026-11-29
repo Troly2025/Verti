@@ -2,12 +2,12 @@ name: Verti contact details release
 on:
   push:
     branches: [main]
-    paths: ['.github/releases/wipo-verti-contact-29nov-web.json']
+    paths: ['.github/releases/verti-contact-29nov-v2.json']
 permissions:
   contents: read
 jobs:
   website:
-    if: github.repository == 'Troly2025/Verti' && github.event.before == '9cd30055d5f2ab3cf01a569ac20ed73abdc9421a' && github.run_attempt == 1
+    if: github.repository == 'Troly2025/Verti' && github.event.before == 'ff024c7f4dec2d0923b47ab644d7953aed00384d' && github.run_attempt == 1
     concurrency:
       group: verti-cloudflare-production-worker
       cancel-in-progress: false
@@ -25,12 +25,12 @@ jobs:
           package-manager-cache: false
       - name: Validate site and exact static bundle
         run: |
-          test "$(git rev-parse HEAD~1)" = 9cd30055d5f2ab3cf01a569ac20ed73abdc9421a
+          test "$(git rev-parse HEAD~1)" = ff024c7f4dec2d0923b47ab644d7953aed00384d
           printf "%s  %s\n" "dd622f2014ae333f480466eaf7d8918b74af43c78a2c8d0b8149d7b4f9f68d4b" "content/articles.json" | sha256sum -c -
           npm test
           bash scripts/test-worker-release.sh
           npm run build
-          test "$(python3 scripts/verti-dist-digest.py)" = "$(jq -er .dist_sha256 .github/releases/wipo-verti-contact-29nov-web.json)"
+          test "$(python3 scripts/verti-dist-digest.py)" = "$(jq -er .dist_sha256 .github/releases/verti-contact-29nov-v2.json)"
           for f in dist/index.html dist/en/index.html; do
             grep -Fq 'id="contact"' "$f"
             test "$(grep -Fo '+41 76543 5869' "$f" | wc -l)" -eq 2
