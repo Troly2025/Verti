@@ -1,0 +1,11 @@
+{
+  "base": "f22aa4289e11337bd09fe81fbab31d2186bb59a2",
+  "sha256": {
+    "scripts/wipo-29nov-0853-fb.py": "14a1c99340ba46944b45502aac01d072dd5edc8399da09ed2d27c18ddf7b364e",
+    "wipo-29nov-0853-fb/batch.json": "b3f697ca2d1913e3a1bd103ef415b7016ce628f11f6ffcde85fdc50e8b71165a",
+    "wipo-29nov-0853-fb/soi-quang-loi-rong-do-axetilen-ap-suat/soi-quang-loi-rong-do-axetilen-ap-suat.mp4": "b012c89208d3923e9fce1ec56ff0c02f3d8c29b38a16a800a3fdbbec968d705c",
+    "wipo-29nov-0853-fb/phosphate-dien-cuc-dong-nitrate-amoniac/phosphate-dien-cuc-dong-nitrate-amoniac.mp4": "9a72b3ad5036e5789b84576245d88f1755c68f1261c4307944be8b3efeac3527",
+    "src/images/soi-quang-loi-rong-do-axetilen-ap-suat.jpg": "861cc100670c101e62731ba2e64d3af08522e084e866c592afb827ab1719432f",
+    "src/images/phosphate-dien-cuc-dong-nitrate-amoniac.jpg": "ecf6c7f8d4c78bdc9e03e68c4d1778d4db5988c332c659bd647f5cf8059296fc"
+  }
+}
