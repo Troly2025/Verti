@@ -1,0 +1,18 @@
+{
+  "website": {
+    "articles/hydro-nuoc-bien-xuc-tac-9000-gio/": "39c018935e5eb38403a7aabb92d8b120adf6cbe0ad186bf0f881dff24e237c89",
+    "en/articles/hydro-nuoc-bien-xuc-tac-9000-gio/": "36a42554891cf434f009f1b685ff1849a307572841c255ce790675578ea7bcbe",
+    "images/hydro-nuoc-bien-xuc-tac-9000-gio.jpg": "f04ac880437f3f1a5e2199968eb5e31e2e944d977335f3b908df9f2102d78b3e",
+    "articles/drbench-pro-ai-nghien-cuu-bo-sot/": "83da89cbc89649a1224145c5c8f2598b5b324f9d119647b3538b0aacb3a146ae",
+    "en/articles/drbench-pro-ai-nghien-cuu-bo-sot/": "8a7e5ed1c6e35ccccd5bb5f393decaa64cdf03a8d46dbccb92b6469d55a9449c",
+    "images/drbench-pro-ai-nghien-cuu-bo-sot.jpg": "9cc4455c8fe44deddc2ce2d771884cf1d07033b772438403ebcc40a407903796"
+  },
+  "files": {
+    "scripts/wipo-30nov-0600-meta.py": "51f5aba21d8d9bc6e6502f44535ee1a6cdb3c0cb3117271ed8a078092b012179",
+    "wipo-30nov-0600-meta/batch.json": "1d27967b4fce218d5f3c4efebea840ef33e4bef8cf194333f7d6c375f600d4dc",
+    "src/images/hydro-nuoc-bien-xuc-tac-9000-gio.jpg": "f04ac880437f3f1a5e2199968eb5e31e2e944d977335f3b908df9f2102d78b3e",
+    "wipo-30nov-0600-meta/hydro-nuoc-bien-xuc-tac-9000-gio.mp4": "6576afe4edaf9953e35de023c22b4d56f93eb25f540ae8a72705414fb8f74dc6",
+    "src/images/drbench-pro-ai-nghien-cuu-bo-sot.jpg": "9cc4455c8fe44deddc2ce2d771884cf1d07033b772438403ebcc40a407903796",
+    "wipo-30nov-0600-meta/drbench-pro-ai-nghien-cuu-bo-sot.mp4": "ee3eb09b26a8cbb5e19f9a00ccda63aadcb761bb384df0a6d18cbaae156cfe54"
+  }
+}
