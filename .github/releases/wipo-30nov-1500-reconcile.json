@@ -1,0 +1,18 @@
+{
+  "website": {
+    "articles/co2-tu-khong-khi-dien-phan-1000-gio/": "3986614119efaee43f1ef2971a8e6abd3034afd0c91274ee3e9cd7308f70166f",
+    "en/articles/co2-tu-khong-khi-dien-phan-1000-gio/": "0c1044e44ecf33fc677d6a08bb63ac9e930d910ade1147db17ca5195e6c3ab90",
+    "images/co2-tu-khong-khi-dien-phan-1000-gio.jpg": "3f085bfae9cea09562549c5e0cda3de9ad5f87090c283297db2d0575cef525e7",
+    "articles/wipo-khoa-soan-don-sang-che-2027/": "af04820fbd1c43b0e08c2c4433306c851574664bf7d93e707efacce5864f59c8",
+    "en/articles/wipo-khoa-soan-don-sang-che-2027/": "11134665a036a39f5a48c0e8ccee7dd21e2ae918b72a85d44600a138e3b205b9",
+    "images/wipo-khoa-soan-don-sang-che-2027.jpg": "bf47f4ad8af8147dda3ffd58a4f440a78618eaadb0260b342e2ff279e222ab22"
+  },
+  "files": {
+    "wipo-30nov-1500-meta/batch.json": "ff7b30c798ed062268b817fc02726cb3bb85d470a9ba40eb8b1dacb18d1a3899",
+    "src/images/co2-tu-khong-khi-dien-phan-1000-gio.jpg": "3f085bfae9cea09562549c5e0cda3de9ad5f87090c283297db2d0575cef525e7",
+    "wipo-30nov-1500-meta/co2-tu-khong-khi-dien-phan-1000-gio.mp4": "51b7975cea2eb89dbaccd9d72ec39ad37a959c57525bfade5b45870ff5251665",
+    "src/images/wipo-khoa-soan-don-sang-che-2027.jpg": "bf47f4ad8af8147dda3ffd58a4f440a78618eaadb0260b342e2ff279e222ab22",
+    "wipo-30nov-1500-meta/wipo-khoa-soan-don-sang-che-2027.mp4": "a2ec16703e63baec970d408b896e99220677b59054cec3f296b284465c20318e",
+    "scripts/wipo-30nov-1500-reconcile.py": "b4d1aafe798a6238d8ba56bdde2032c75f3dfc2e18dfe7623a83208fb66084cb"
+  }
+}
