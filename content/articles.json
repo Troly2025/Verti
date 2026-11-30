@@ -1,6 +1,155 @@
 {
   "articles": [
     {
+      "slug": "hydro-nuoc-bien-xuc-tac-9000-gio",
+      "category": "frontier-tech",
+      "date": "2026-11-30",
+      "status": "published",
+      "title": {
+        "vi": "Chất xúc tác tạo hydro từ nước biển: 9.000 giờ được đo ở điều kiện nào?",
+        "en": "The 9,000-hour seawater hydrogen result comes with an important condition"
+      },
+      "summary": {
+        "vi": "Một nhóm nghiên cứu tại Trung Quốc báo cáo chất xúc tác hoạt động 9.000 giờ trong nước biển bổ sung kiềm. Đó không phải thời gian vận hành của cả thiết bị, cũng không phải kết quả với nước biển tự nhiên không bổ sung kiềm.",
+        "en": "A team in China reports a catalyst test lasting 9,000 hours in seawater with added alkali. That is not the operating lifetime of a complete device, nor a result for natural seawater without added alkali."
+      },
+      "source": {
+        "name": "Bai Xu và cộng sự / Bai Xu and colleagues · Nature Synthesis",
+        "url": "https://www.nature.com/articles/s44160-026-01226-x"
+      },
+      "sources_extra": [
+        "https://static-content.springer.com/esm/art%3A10.1038%2Fs44160-026-01226-x/MediaObjects/44160_2026_1226_MOESM1_ESM.pdf"
+      ],
+      "images": [
+        {
+          "src": "/images/hydro-nuoc-bien-xuc-tac-9000-gio.jpg",
+          "alt": {
+            "vi": "Minh họa thiết bị điện hóa nhỏ trong phòng thí nghiệm ven biển",
+            "en": "Editorial illustration of a small electrochemical cell in a coastal laboratory"
+          },
+          "credit": "Verti · Minh họa AI, không phải ảnh thí nghiệm / AI illustration, not an experiment photograph"
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Thử độ bền của chất xúc tác, không phải của nhà máy",
+            "paragraphs": [
+              "Nghiên cứu đăng trên Nature Synthesis ngày 27/11/2026 của Bai Xu và cộng sự, trong đó có các nhóm tại Đại học Hàng không Vũ trụ Bắc Kinh và Đại học Tô Châu, thử vật liệu Ni@Mo-CoOₓ trên điện cực tạo hydro. Ion clo trong nước biển có thể làm hỏng vật liệu. Nhóm mô tả một lớp vô định hình vừa chống ăn mòn vừa tham gia phản ứng, thay vì chỉ phủ thêm một lớp chắn."
+            ]
+          },
+          {
+            "heading": "9.000 giờ, 1.000 giờ và khoảng 20 giờ là ba phép thử khác nhau",
+            "paragraphs": [
+              "Bảng bổ sung số 2 ghi thử nghiệm chất xúc tác kéo dài 9.000 giờ ở mật độ dòng 1 A/cm² trong nhóm điện ly nước biển được bổ sung kiềm. Hình bổ sung 30c cho thấy phép thử riêng trong nước biển tự nhiên kéo dài khoảng 20 giờ ở mật độ dòng xấp xỉ 1 A/cm². Không thể dùng mốc 9.000 giờ thay cho kết quả trong hình này.",
+              "Thiết bị hoàn chỉnh dùng màng trao đổi anion, không dùng kim loại quý theo mô tả của nhóm, được báo cáo vận hành 1.000 giờ ở 1 A/cm², điện áp 1,81 V và 60°C. Đó là một cấu hình, quy mô và phép thử khác."
+            ]
+          },
+          {
+            "heading": "Còn phải đo gì trước khi nghĩ tới sản xuất?",
+            "paragraphs": [
+              "Mốc độ bền giúp khoanh vùng một rào cản kỹ thuật, nhưng chưa cho biết giá thành hydro tại một nhà máy ven biển. Để so sánh với phương án xử lý nước trước khi điện phân, cần số liệu về lượng kiềm tiêu hao, xử lý dòng thải, độ bền trên nhiều mô-đun và chi phí khi nguồn nước thay đổi. Đây là điều cần kiểm chứng tiếp, không phải kết quả của nghiên cứu."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "A catalyst durability test, not a plant-scale result",
+            "paragraphs": [
+              "Published in Nature Synthesis on 27 November 2026, the study by Bai Xu and colleagues, including researchers from Beihang University and Soochow University, tested Ni@Mo-CoOₓ on a hydrogen-producing electrode. Chloride ions can damage materials in seawater. The team describes an amorphous layer that both resists corrosion and helps drive the reaction."
+            ]
+          },
+          {
+            "heading": "9,000 hours, 1,000 hours and about 20 hours refer to different experiments",
+            "paragraphs": [
+              "Supplementary Table 2 reports a 9,000-hour catalyst test at 1 A/cm² in the category of seawater electrolytes with added alkali. Supplementary Figure 30c separately shows an approximately 20-hour test in natural seawater at around 1 A/cm². The 9,000-hour figure does not describe that test.",
+              "The authors separately report that a complete noble-metal-free anion-exchange membrane electrolyser ran for 1,000 hours at 1 A/cm², 1.81 V and 60°C. This was a different setup and test."
+            ]
+          },
+          {
+            "heading": "What would matter for coastal production?",
+            "paragraphs": [
+              "The durability result addresses one barrier but does not establish the cost of hydrogen from a coastal plant. A comparison with pretreating the water would need measurements of alkali consumption, waste treatment and durability across multiple modules and changing feedwaters. Those are next questions, not results from this study."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "drbench-pro-ai-nghien-cuu-bo-sot",
+      "category": "frontier-tech",
+      "date": "2026-11-30",
+      "status": "published",
+      "title": {
+        "vi": "AI nghiên cứu chuyên sâu có thể viết đúng mà vẫn bỏ sót điều quan trọng",
+        "en": "Deep research agents can get the facts right and still miss what matters"
+      },
+      "summary": {
+        "vi": "Trong bộ thử DRBench Pro, hệ thống dẫn đầu 16 công cụ đạt 57,04% theo thước đo bao quát kiến thức của nhóm nghiên cứu. Con số này đo những gì báo cáo đề cập tới, không phải tỷ lệ câu sai.",
+        "en": "The top system among 16 tools tested on DRBench Pro scored 57.04% on the authors’ knowledge-coverage metric. That measures what a report covers, not how often its statements are wrong."
+      },
+      "source": {
+        "name": "Han Huang và cộng sự / Han Huang and colleagues · arXiv",
+        "url": "https://arxiv.org/abs/2611.34852"
+      },
+      "sources_extra": [
+        "https://arxiv.org/html/2611.34852v1",
+        "https://zjureal.com/DRBenchPro/"
+      ],
+      "images": [
+        {
+          "src": "/images/drbench-pro-ai-nghien-cuu-bo-sot.jpg",
+          "alt": {
+            "vi": "Minh họa người nghiên cứu đối chiếu tài liệu với sơ đồ kiến thức trên máy tính",
+            "en": "Editorial illustration of a researcher comparing a document with a knowledge map on a computer"
+          },
+          "credit": "Verti · Minh họa AI / AI illustration"
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Một bài viết trôi chảy vẫn có thể thiếu cả một hướng nghiên cứu",
+            "paragraphs": [
+              "Trong bản thảo đăng ngày 25/11/2026, nhóm tác giả thuộc Đại học Chiết Giang và Tencent (Trung Quốc) xây dựng 144 bài thử trên 24 lĩnh vực với 44.102 tiêu chí. Họ dùng các mối liên hệ trong Wikipedia để tạo cây tham chiếu, rồi chỉ giao câu hỏi cho công cụ, không đưa sẵn danh sách cần kiểm tra."
+            ]
+          },
+          {
+            "heading": "57,04% là điểm gì?",
+            "paragraphs": [
+              "Công trình chấm riêng độ rộng, tức báo cáo đã đi qua bao nhiêu hướng quan trọng, và độ sâu, tức theo được các mối liên hệ xa đến đâu. Điểm tổng hợp lấy trung bình nhân của hai thước đo. Trong 16 công cụ được nhóm thử, điểm cao nhất là 57,04%. Kết quả không có nghĩa công cụ sai 42,96% số câu, cũng không đại diện cho mọi đề tài."
+            ]
+          },
+          {
+            "heading": "Bài học cho người dùng báo cáo AI",
+            "paragraphs": [
+              "Trước khi tin một báo cáo đã tìm đủ, hãy yêu cầu công cụ kê ra các hướng đã kiểm tra, nguồn gốc quan trọng và phần còn thiếu. Với báo cáo chính sách hoặc sáng chế, danh sách ấy vẫn cần so với cơ sở dữ liệu chuyên ngành. Đây là gợi ý thực hành của Verti: bộ thử dựa trên cây kiến thức Wikipedia và mới ở dạng bản thảo, chưa đủ để kết luận cách làm nào hiệu quả với mọi hồ sơ."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "A fluent report can still miss an entire line of inquiry",
+            "paragraphs": [
+              "In a preprint posted on 25 November 2026, researchers from Zhejiang University and Tencent (China) constructed 144 cases across 24 domains with 44,102 scoring criteria. They built reference trees from related Wikipedia entries and gave the agents the research questions without revealing the scoring checklist."
+            ]
+          },
+          {
+            "heading": "What does 57.04% measure?",
+            "paragraphs": [
+              "The authors score breadth, or which major lines of inquiry are covered, separately from depth, or how far each chain of related evidence is pursued. The overall score is their geometric mean. The best of 16 tested agents reached 57.04%. It does not follow that 42.96% of its sentences were wrong, or that the same score applies to every research topic."
+            ]
+          },
+          {
+            "heading": "How to use an AI report without taking completeness for granted",
+            "paragraphs": [
+              "Ask the tool to list the lines of inquiry it covered, the key primary sources and the gaps it could not close. For policy or patent work, compare that list with specialist databases. That is a practical editorial recommendation, not a demonstrated effect from this preprint: the benchmark uses Wikipedia-derived knowledge trees and has not established that one approach works for every brief."
+            ]
+          }
+        ]
+      }
+    },
+    {
       "slug": "acap-robot-hai-tay-phoi-hop",
       "category": "frontier-tech",
       "date": "2026-11-30",

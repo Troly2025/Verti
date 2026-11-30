@@ -1,0 +1,16 @@
+{
+  "dist_sha256": "b9fc9c71c57ebe3f9dc122baa55db95dad7b194460377bf47b5df8fd4b50f9dc",
+  "website": {
+    "articles/hydro-nuoc-bien-xuc-tac-9000-gio/": "39c018935e5eb38403a7aabb92d8b120adf6cbe0ad186bf0f881dff24e237c89",
+    "en/articles/hydro-nuoc-bien-xuc-tac-9000-gio/": "36a42554891cf434f009f1b685ff1849a307572841c255ce790675578ea7bcbe",
+    "images/hydro-nuoc-bien-xuc-tac-9000-gio.jpg": "f04ac880437f3f1a5e2199968eb5e31e2e944d977335f3b908df9f2102d78b3e",
+    "articles/drbench-pro-ai-nghien-cuu-bo-sot/": "83da89cbc89649a1224145c5c8f2598b5b324f9d119647b3538b0aacb3a146ae",
+    "en/articles/drbench-pro-ai-nghien-cuu-bo-sot/": "8a7e5ed1c6e35ccccd5bb5f393decaa64cdf03a8d46dbccb92b6469d55a9449c",
+    "images/drbench-pro-ai-nghien-cuu-bo-sot.jpg": "9cc4455c8fe44deddc2ce2d771884cf1d07033b772438403ebcc40a407903796"
+  },
+  "files": {
+    "content/articles.json": "4c4e3cb73bed4564f56d581a736fd9ebf5756c292a0240a3a73f7263f3668f66",
+    "src/images/hydro-nuoc-bien-xuc-tac-9000-gio.jpg": "f04ac880437f3f1a5e2199968eb5e31e2e944d977335f3b908df9f2102d78b3e",
+    "src/images/drbench-pro-ai-nghien-cuu-bo-sot.jpg": "9cc4455c8fe44deddc2ce2d771884cf1d07033b772438403ebcc40a407903796"
+  }
+}
