@@ -1,0 +1,96 @@
+[
+  {
+    "slug": "acap-robot-hai-tay-phoi-hop",
+    "category": "frontier-tech",
+    "date": "2026-11-30",
+    "status": "published",
+    "title": {
+      "vi": "Thử nghiệm ACAP: Một robot, nhiều tác nhân điều khiển, bớt thời gian chờ",
+      "en": "One robot, several controllers: ACAP cuts waiting time in lab tests"
+    },
+    "summary": {
+      "vi": "Khi hai cánh tay không cần chờ nhau, chúng có thể làm việc đồng thời. Bản thảo ACAP báo cáo mức giảm 28,2% của thước đo thời gian so với một tác nhân điều khiển toàn robot trong bộ thử nghiệm của nhóm.",
+      "en": "When two robot arms do not need to wait for each other, they can work in parallel. The ACAP preprint reports a 28.2% reduction on a timing metric against a single-controller baseline in the authors' tests."
+    },
+    "source": {
+      "name": "Zexin He và cộng sự / Zexin He and colleagues · arXiv preprint",
+      "url": "https://arxiv.org/abs/2611.31205"
+    },
+    "sources_extra": [
+      "https://arxiv.org/html/2611.31205v1"
+    ],
+    "images": [
+      {
+        "src": "/images/acap-robot-hai-tay-phoi-hop.jpg",
+        "alt": {
+          "vi": "Minh họa hai cánh tay robot cùng xử lý một tấm vải trên bàn thí nghiệm",
+          "en": "Editorial illustration of two robot arms handling a piece of fabric"
+        },
+        "credit": "Verti · Minh họa AI, không phải ảnh thí nghiệm / AI illustration, not an experiment photograph"
+      }
+    ],
+    "body": {
+      "vi": [
+        {
+          "heading": "Hai tay không nhất thiết phải chờ nhau",
+          "paragraphs": [
+            "Trong bản thảo công bố ngày 23/11/2026, nhóm từ Đại học Công nghệ Nanyang, Đại học Oxford và ACE Robotics thử chia quyền điều khiển một robot cho nhiều tác nhân phần mềm. Khi hai tay có thể thao tác độc lập, phần việc của một tay không phải chờ tác nhân đang xử lý tay kia. Nếu cùng nâng một vật, một tác nhân điều phối có thể đổi cách phân quyền để hai tay phối hợp."
+          ]
+        },
+        {
+          "heading": "28,2% là kết quả so với phương án nào?",
+          "paragraphs": [
+            "Nhóm báo cáo 72 lượt chạy trên robot thật, qua 25 tổ hợp nhiệm vụ và cấu hình. So với phương án dùng một tác nhân điều khiển toàn robot, ACAP giảm 28,2% thước đo thời gian sau khi cân bằng trọng số giữa các nhiệm vụ. Đây không phải tỷ lệ tăng năng suất nhà máy hay mức giảm thời gian của mọi tác vụ."
+          ]
+        },
+        {
+          "heading": "Giới hạn trước khi đưa vào dây chuyền",
+          "paragraphs": [
+            "Bản thảo nêu hệ thống chưa có lớp chuyên biệt để kiểm tra va chạm ở cấp chuyển động. Vì thế, một màn trình diễn phối hợp không chứng minh robot đã an toàn cạnh người lao động. Để đánh giá giá trị sản xuất, cần thử trên nhiều ca lặp và đo cả lỗi, thời gian khôi phục, cũng như thời gian giám sát. Đây là bước nên kiểm tra tiếp, không phải kết quả đã chứng minh."
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "Two arms do not always need to wait for each other",
+          "paragraphs": [
+            "In a preprint released on 23 November 2026, researchers from Nanyang Technological University, the University of Oxford and ACE Robotics split control of a robot among several software agents. When two arms have separate work, one can proceed without waiting for the agent handling the other. To lift an object together, a coordinator can reassign control so the arms work in concert."
+          ]
+        },
+        {
+          "heading": "What is the 28.2% comparison?",
+          "paragraphs": [
+            "The team reports 72 physical robot trials across 25 combinations of task and setup. On its task-balanced timing metric, ACAP reduced time cost by 28.2% compared with a single agent controlling the robot. That does not establish a factory productivity gain or the time saved on every individual task."
+          ]
+        },
+        {
+          "heading": "The gap between a demonstration and a production line",
+          "paragraphs": [
+            "The authors note that there is no separate collision-checking layer at the motion level. A demonstration of coordination therefore does not establish that the robot is safe around workers. Factory trials would also need to measure errors, recovery time and human supervision across repeated shifts. Those are questions to test next, not demonstrated results."
+          ]
+        }
+      ]
+    },
+    "sync": {
+      "anchors": [
+        "ACAP"
+      ],
+      "anchor_pairs": [
+        [
+          "ACAP",
+          "2611.31205"
+        ]
+      ],
+      "credit": "Verti · Minh họa AI, không phải ảnh thí nghiệm / AI illustration, not an experiment photograph",
+      "pages": [
+        "articles/acap-robot-hai-tay-phoi-hop/",
+        "en/articles/acap-robot-hai-tay-phoi-hop/",
+        "images/acap-robot-hai-tay-phoi-hop.jpg"
+      ],
+      "backfill": false,
+      "photo": "src/images/acap-robot-hai-tay-phoi-hop.jpg",
+      "source_date": "23/11/2026",
+      "reel_title": "Vì sao tay robot còn lại phải đứng chờ?"
+    }
+  }
+]

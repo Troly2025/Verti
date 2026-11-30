@@ -1,0 +1,13 @@
+{
+  "website": {
+    "articles/acap-robot-hai-tay-phoi-hop/": "92acfee744843441c6bc52009fd879eca01e1b06ade3d8ed470fbf5fd9e9583e",
+    "en/articles/acap-robot-hai-tay-phoi-hop/": "013bb36c455fa3e6f0e2271bb0469f5a6e0c7aa69a793ab0b99a7d1e77e87255",
+    "images/acap-robot-hai-tay-phoi-hop.jpg": "7e612417dfbf83bc73cf642bc389315cf2cb162556b4f10ab4444de1cc9f28a3"
+  },
+  "files": {
+    "scripts/wipo-30nov-0200-meta.py": "28d16d416704db05c768c3bf2d664d867a46f18cc765d6245e3f1991411b9d6e",
+    "wipo-30nov-0200-meta/batch.json": "466c03203a66ed0d821e846657131865c66e1e7d857866cd72b8478d283b941a",
+    "src/images/acap-robot-hai-tay-phoi-hop.jpg": "7e612417dfbf83bc73cf642bc389315cf2cb162556b4f10ab4444de1cc9f28a3",
+    "wipo-30nov-0200-meta/acap-robot-hai-tay-phoi-hop.mp4": "7e53ca426e4be741a61e78cab2b21eb72f3640ee13d6403c47aaf51d83a3df1d"
+  }
+}
