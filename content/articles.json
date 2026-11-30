@@ -1,6 +1,160 @@
 {
   "articles": [
     {
+      "slug": "co2-tu-khong-khi-dien-phan-1000-gio",
+      "category": "frontier-tech",
+      "date": "2026-11-30",
+      "status": "published",
+      "title": {
+        "vi": "CO₂ từ không khí thành khí CO: phép thử 1.000 giờ cho thấy điều gì?",
+        "en": "Turning captured CO₂ into CO: what a 1,000-hour test shows"
+      },
+      "summary": {
+        "vi": "Một nhóm tại Mỹ và Hàn Quốc đưa dung dịch thu CO₂ thẳng vào thiết bị điện phân. Thiết bị thử chạy ổn định 1.000 giờ; 22 GJ cho một tấn khí CO là mức năng lượng ước tính của cả quy trình, không phải số đo nhà máy.",
+        "en": "A US–South Korean team fed its CO₂ capture liquid directly into an electrolyser. The test cell ran steadily for 1,000 hours, while 22 GJ per tonne of CO is a modeled energy requirement, not a plant measurement."
+      },
+      "source": {
+        "name": "Hengzhou Liu và cộng sự / Hengzhou Liu and colleagues · Nature Energy",
+        "url": "https://www.nature.com/articles/s41560-026-02158-8"
+      },
+      "sources_extra": [
+        "https://static-content.springer.com/esm/art%3A10.1038%2Fs41560-026-02158-8/MediaObjects/41560_2026_2158_MOESM1_ESM.pdf"
+      ],
+      "images": [
+        {
+          "src": "/images/co2-tu-khong-khi-dien-phan-1000-gio.jpg",
+          "alt": {
+            "vi": "Minh họa kỹ sư bên cụm thiết bị điện hóa trong phòng thí nghiệm",
+            "en": "Illustration of an engineer beside electrochemical equipment in a laboratory"
+          },
+          "credit": "Verti · Minh họa AI, không phải ảnh phòng thí nghiệm của nhóm / AI illustration, not a photograph of the researchers’ laboratory"
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Bỏ qua bước tách CO₂ tinh khiết trước phản ứng",
+            "paragraphs": [
+              "Ngày 27/11/2026, Hengzhou Liu và cộng sự công bố trên Nature Energy một cách kết hợp thu CO₂ trực tiếp từ không khí với điện phân. Thay vì giải phóng CO₂ khỏi dung dịch rồi nén hoặc đưa khí tinh khiết vào thiết bị khác, nhóm đưa dung dịch đã hấp thụ CO₂ vào thiết bị điện hóa để tạo carbon monoxide (CO), một nguyên liệu trung gian của công nghiệp hóa chất.",
+              "Điểm kỹ thuật là điều tiết lượng proton chuyển qua màng: chúng giúp giải phóng CO₂ tại chỗ từ dạng đã hòa tan, nhưng proton dư cũng có thể làm phản ứng tạo hydro cạnh tranh với tạo CO. Tác giả cấp hydro vào điện cực đối diện để tạo proton; đây không phải thiết bị chỉ cần không khí và điện."
+            ]
+          },
+          {
+            "heading": "1.000 giờ đo được, 22 GJ/tấn tính từ mô hình",
+            "paragraphs": [
+              "Nhóm báo cáo thử độ bền khoảng 1.000 giờ ở 100 mA/cm² với điện áp xấp xỉ 1 V. Họ báo cáo mức sử dụng CO₂ trên 90% cho cấu hình nghiên cứu; con số này không có nghĩa thu được 90% CO₂ trong luồng không khí đi qua.",
+              "Phụ lục mô hình hóa cả quy trình vào khoảng 22 GJ cho mỗi tấn CO. Trong giả định của nhóm, tạo 72 kg hydro cho mỗi tấn CO đã cần khoảng 11,52 GJ, với máy điện phân nước đạt hiệu suất 75% theo nhiệt trị thấp. Do đó không thể suy từ điện áp gần 1 V ra chi phí điện của nhà máy hoặc bỏ khoản năng lượng tạo hydro."
+            ]
+          },
+          {
+            "heading": "Giá trị khí CO và câu hỏi còn mở",
+            "paragraphs": [
+              "Phép thử cho thấy một đường để bớt khâu xử lý giữa thu CO₂ và sản xuất nguyên liệu hóa chất. Khả năng cạnh tranh còn phụ thuộc giá và nguồn điện, khả năng tuần hoàn dung dịch, duy trì độ bền khi tăng quy mô và công đoạn làm sạch khí. Nghiên cứu không chứng minh loại bỏ carbon ròng: điều đó còn tùy nguồn năng lượng và lượng carbon được giữ lại hay phát thải khi sử dụng sản phẩm."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Bypassing the release of a purified CO₂ feed",
+            "paragraphs": [
+              "On 27 November 2026, Hengzhou Liu and colleagues reported a way to combine direct air capture with electrolysis in Nature Energy. Instead of releasing a clean stream of carbon dioxide from a capture liquid before sending the gas to a separate device, their setup fed the loaded liquid into an electrochemical cell to produce carbon monoxide (CO), an industrial chemical feedstock.",
+              "Controlling proton transport through the membrane is the key. The protons help release CO₂ locally from the dissolved capture species, but too many can favour competing hydrogen production. Hydrogen supplied at the opposing electrode provides the protons, so the device does not run on air and electricity alone."
+            ]
+          },
+          {
+            "heading": "Measured durability versus modeled energy",
+            "paragraphs": [
+              "The team reports a roughly 1,000-hour durability test at 100 mA/cm² and around 1 V. The reported CO₂ utilization above 90% refers to the study configuration; it is not the share of atmospheric CO₂ captured from the air flowing through a contactor.",
+              "The supplementary model puts total process energy at about 22 GJ per tonne of CO. Producing the assumed 72 kg of hydrogen alone accounts for about 11.52 GJ per tonne in the model, assuming a water electrolyser with 75% lower-heating-value efficiency. The cell voltage therefore cannot stand in for the full plant energy bill."
+            ]
+          },
+          {
+            "heading": "What the work leaves open",
+            "paragraphs": [
+              "The experiment points to a way to remove a processing step between capture and chemical production. Competitiveness still depends on power price and supply, recycling the capture liquid, durability at scale and gas purification. The research does not establish net carbon removal: that depends on energy emissions and whether the carbon remains stored or returns to the atmosphere when the product is used."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "wipo-khoa-soan-don-sang-che-2027",
+      "category": "wipo-news",
+      "date": "2026-11-30",
+      "status": "published",
+      "title": {
+        "vi": "WIPO mở tuyển khóa soạn đơn sáng chế 2027, hạn 15/01",
+        "en": "WIPO opens applications for its 2027 patent drafting course"
+      },
+      "summary": {
+        "vi": "Khóa tiếng Anh có ba giai đoạn, gồm một tuần học trực tiếp tại Geneva. Đợt tuyển kết thúc ngày 15/01/2027; học phí không bao gồm chi phí đi lại và lưu trú.",
+        "en": "The English-language course has three phases, including a week in person in Geneva. Applications close on 15 January 2027; fees do not cover travel or accommodation."
+      },
+      "source": {
+        "name": "WIPO Academy · thông báo tuyển 30/11/2026 / 30 November 2026 announcement",
+        "url": "https://www.wipo.int/en/web/wipo-academy/w/news/2026/wipo-international-patent-drafting-training-program"
+      },
+      "sources_extra": [
+        "https://welc.wipo.int/watc/training/ipdtp/en"
+      ],
+      "images": [
+        {
+          "src": "/images/wipo-khoa-soan-don-sang-che-2027.jpg",
+          "alt": {
+            "vi": "Minh họa hai người trao đổi về nguyên mẫu cơ khí và bản vẽ",
+            "en": "Illustration of two people discussing a mechanical prototype and drawings"
+          },
+          "credit": "Verti · Minh họa AI, không phải ảnh khóa học / AI illustration, not a photograph of the course"
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Từ mô tả giải pháp đến phạm vi bảo hộ",
+            "paragraphs": [
+              "Ngày 30/11/2026, Học viện WIPO thông báo mở tuyển khóa Soạn đơn sáng chế quốc tế lần thứ sáu, phối hợp với Liên đoàn Quốc tế các Luật sư Sở hữu trí tuệ (FICPI). Khóa đào tạo bằng tiếng Anh tập trung vào cách phân tích sáng chế, viết bản mô tả và soạn yêu cầu bảo hộ. WIPO khuyến khích đại diện sáng chế, nhân viên chuyển giao công nghệ, người hỗ trợ nhà sáng chế và các nhà nghiên cứu nộp hồ sơ."
+            ]
+          },
+          {
+            "heading": "Lịch học và điều kiện nên kiểm tra",
+            "paragraphs": [
+              "Hạn đăng ký là 15/01/2027. Giai đoạn nhập môn trực tuyến từ 13/04 đến 12/06; thực hành tại trụ sở WIPO ở Geneva từ 21–25/06; cố vấn trực tuyến từ 27/07 đến 29/10. Học viên hoàn thành các giai đoạn và đạt đánh giá cuối khóa được cấp chứng chỉ WIPO. Buổi giới thiệu dự kiến 15:30 ngày 15/12/2026, giờ Geneva.",
+              "Thông báo mới nêu bằng cử nhân luật hoặc khoa học, công nghệ, hoặc ít nhất một năm kinh nghiệm chuyên môn/nghiên cứu về soạn đơn hay xử lý đơn sáng chế. Yêu cầu thêm tiếng Anh nói và viết, kiến thức sáng chế tương đương khóa DL-301. Trang đăng ký mô tả điều kiện học vấn khác với bản tin, nên người chưa có bằng cử nhân và chưa đủ một năm kinh nghiệm cần xác nhận với ban tổ chức trước khi dựa vào điều kiện nhẹ hơn."
+            ]
+          },
+          {
+            "heading": "Học phí không bao gồm chuyến đi Geneva",
+            "paragraphs": [
+              "Trang đăng ký ghi mức chuẩn 1.200 USD cho chuyên gia và người không phải sinh viên ở nhóm nước phát triển; mức 600 USD dành cho nhóm nước đang phát triển và nền kinh tế chuyển đổi, 400 USD cho nhóm nước kém phát triển nhất. Có số lượng học bổng hạn chế; người nộp hồ sơ cần kiểm tra nhóm phí áp dụng cho mình, không mặc nhiên coi đã được miễn hoặc cấp hỗ trợ. Học phí không bao gồm đi lại, đưa đón và lưu trú cho tuần học ở Geneva.",
+              "Với nhóm nghiên cứu hoặc trường đại học có ý định nộp đơn, giá trị thực tế có thể nằm ở việc luyện chuyển một nguyên mẫu thành bản mô tả đủ rõ và bộ yêu cầu bảo hộ phù hợp. Chứng chỉ không thay thế yêu cầu hành nghề ở từng nước."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "From describing the invention to defining the claims",
+            "paragraphs": [
+              "On 30 November 2026, the WIPO Academy opened applications for its sixth International Patent Drafting Training Program, offered with the International Federation of Intellectual Property Attorneys (FICPI). The course is taught in English and covers invention analysis, specifications and claims. WIPO encourages patent agents, technology transfer staff, people who work with inventors and researchers to apply."
+            ]
+          },
+          {
+            "heading": "Dates and eligibility to check",
+            "paragraphs": [
+              "Applications close on 15 January 2027. Online fundamentals run from 13 April to 12 June, followed by a Geneva workshop on 21–25 June and online mentoring from 27 July to 29 October. Participants who complete the programme and pass the final assessment receive a WIPO certificate. An information session is scheduled for 15 December 2026 at 15:30 Geneva time.",
+              "The new announcement specifies a bachelor’s degree in law or science and technology, or at least one year of professional or research experience in patent drafting or prosecution. It also calls for spoken and written English and patent knowledge equivalent to the WIPO DL-301 course. The application portal describes the educational route differently, so candidates with neither a bachelor’s degree nor the required experience should confirm eligibility before relying on the lower threshold."
+            ]
+          },
+          {
+            "heading": "The fee does not cover the trip to Geneva",
+            "paragraphs": [
+              "The course portal lists a standard USD 1,200 fee for professionals and non-students in developed countries, USD 600 for candidates in developing countries and economies in transition, and USD 400 for least-developed countries. Scholarships are limited; confirm the fee category before relying on a discount or funding. Travel, transport and lodging for the Geneva workshop are not included.",
+              "For a research or university team considering an application, practical value may come from learning to turn a prototype into a clear disclosure and well-framed claims. The certificate does not substitute for a jurisdiction’s professional accreditation requirements."
+            ]
+          }
+        ]
+      }
+    },
+    {
       "slug": "hydro-nuoc-bien-xuc-tac-9000-gio",
       "category": "frontier-tech",
       "date": "2026-11-30",
