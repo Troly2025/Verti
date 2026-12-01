@@ -1,6 +1,479 @@
 {
   "articles": [
     {
+      "slug": "sccr49-thong-qua-chuong-trinh-nghi-su-quyen-tac-gia",
+      "category": "wipo-webcast",
+      "date": "2026-12-01",
+      "status": "published",
+      "title": {
+        "vi": "SCCR/49 thông qua chương trình nghị sự, mở mục mới về quyền tác giả",
+        "en": "SCCR/49 agrees its agenda and opens a new track for emerging copyright issues"
+      },
+      "summary": {
+        "vi": "Ủy ban quyền tác giả của WIPO chốt chương trình ngày 1/12 sau khi dung hòa đề xuất về môi trường số. Mục mới rộng hơn kỹ thuật số; chưa có quyết định về nghĩa vụ quyền tác giả.",
+        "en": "WIPO’s copyright committee agreed its agenda on 1 December after finding a compromise on digital copyright. The new track is broader than digital issues alone; the decision did not create copyright obligations."
+      },
+      "source": {
+        "name": "WIPO Webcast · SCCR/49, Day 2 Morning",
+        "url": "https://webcast.wipo.int/video/SCCR_49_2026-12-01_ca841855-5fa1-49d8-ab1d-08df4f885415?lang=en&startTime=1332.63"
+      },
+      "sources_extra": [
+        "https://www.wipo.int/meetings/en/details.jsp?meeting_id=94028",
+        "https://commons.wikimedia.org/wiki/File:WIPO_Conference_Hall.jpg",
+        "https://creativecommons.org/licenses/by-sa/4.0/",
+        "https://commons.wikimedia.org/wiki/File:WIPO_Headquarters.jpg"
+      ],
+      "images": [
+        {
+          "src": "/images/sccr49-thong-qua-chuong-trinh-nghi-su-quyen-tac-gia.jpg",
+          "alt": {
+            "vi": "Ô cửa lấy sáng của phòng hội nghị WIPO",
+            "en": "Window of the WIPO Conference Hall"
+          },
+          "credit": "Emmanuel Berrod / WIPO, CC BY-SA 4.0. Ảnh tư liệu đã thu nhỏ. / Resized archive photo."
+        },
+        {
+          "src": "/images/sccr49-thong-qua-chuong-trinh-nghi-su-quyen-tac-gia-2.jpg",
+          "alt": {
+            "vi": "Khu trụ sở WIPO tại Geneva",
+            "en": "WIPO headquarters in Geneva"
+          },
+          "credit": "Emmanuel Berrod / WIPO, CC BY-SA 4.0. Ảnh tư liệu đã thu nhỏ. / Resized archive photo."
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Thỏa hiệp cuối buổi sáng",
+            "paragraphs": [
+              "Khi phiên toàn thể nối lại tại Geneva, Chủ tọa cho biết Ủy ban đã đạt đồng thuận sau trao đổi về đề xuất của Nhóm Mỹ Latinh và Caribe (GRULAC). Đề xuất ban đầu là lập mục thường trực riêng về quyền tác giả trong môi trường số; văn bản đọc tại phiên họp thay bằng mục 7 bổ sung, dành cho công việc tương lai về các vấn đề mới của quyền tác giả. Chủ tọa nêu môi trường số, trí tuệ nhân tạo và các công nghệ tương lai là những ví dụ."
+            ]
+          },
+          {
+            "heading": "Những hồ sơ vẫn còn trên bàn",
+            "paragraphs": [
+              "Mục 8 tiếp tục liệt kê dự thảo kế hoạch về quyền tác giả trong môi trường số, đề xuất của Indonesia về quản trị tiền bản quyền số và hai nội dung về trí tuệ nhân tạo: phiên chia sẻ thông tin về AI tạo sinh và nghiên cứu về huấn luyện AI. Việc ghi các nội dung này vào chương trình không đồng nghĩa với thông qua từng đề xuất. Ban Thư ký cũng đọc mục 6 gộp các nội dung về giới hạn và ngoại lệ."
+            ]
+          },
+          {
+            "heading": "Điều cần theo dõi",
+            "paragraphs": [
+              "Mục mới tạo chỗ để bàn các vấn đề phát sinh mà không giới hạn vào một công nghệ. Cần theo dõi kết luận của phiên họp và văn bản được công bố để biết Ủy ban chọn đề tài nào hoặc giao việc gì. Nội dung trên dựa vào phần toàn thể công khai, không suy diễn quan điểm của từng đoàn trong tham vấn không chính thức."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "The morning compromise",
+            "paragraphs": [
+              "When the plenary resumed in Geneva, the chair said the committee had reached consensus after discussing a proposal from the Latin American and Caribbean Group (GRULAC). The original proposal sought a standalone standing item on copyright in the digital environment. The agenda read into the record instead introduced supplementary item 7 on future work on emerging copyright issues. The chair cited digital issues, AI and future technologies as examples."
+            ]
+          },
+          {
+            "heading": "Proposals still on the table",
+            "paragraphs": [
+              "Item 8 retains the draft digital copyright work plan, Indonesia’s proposal on digital royalty governance and two AI-related items: an information session on generative AI and a study on AI training. Listing them does not amount to adopting the proposals. The Secretariat also read out a combined item 6 on limitations and exceptions."
+            ]
+          },
+          {
+            "heading": "What to watch",
+            "paragraphs": [
+              "The wording gives the committee space to discuss emerging issues without committing to one technology. The session’s conclusions and published documents will show which topics, if any, move into specific work. This account is based on the public plenary, not on positions taken in informal consultations."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "wipo-bao-hiem-so-huu-tri-tue-ho-so-doanh-nghiep",
+      "category": "publications",
+      "date": "2026-12-01",
+      "status": "published",
+      "title": {
+        "vi": "WIPO: Muốn bảo hiểm quyền sở hữu trí tuệ, hãy kiểm tra hồ sơ sở hữu trước",
+        "en": "WIPO guide: Before insuring intellectual property, check who owns it"
+      },
+      "summary": {
+        "vi": "Cẩm nang Insuring Innovation chỉ ra những giấy tờ doanh nghiệp nhỏ nên có trước khi trao đổi với nhà bảo hiểm hoặc bên nhận chuyển giao.",
+        "en": "WIPO’s Insuring Innovation guide explains what small companies should have ready before approaching an insurer or a potential licensee."
+      },
+      "source": {
+        "name": "WIPO · Insuring Innovation",
+        "url": "https://www.wipo.int/publications/en/details.jsp?id=4889&plang=EN"
+      },
+      "sources_extra": [
+        "https://www.wipo.int/web-publications/insuring-innovation-a-pocket-guide-to-ip-and-insurance-for-smes/en/5-practical-ways-smes-can-manage-ip-assets.html",
+        "https://www.wipo.int/en/web/business/topical-dialogues/insurance"
+      ],
+      "images": [
+        {
+          "src": "/images/wipo-bao-hiem-so-huu-tri-tue-ho-so-doanh-nghiep.jpg",
+          "alt": {
+            "vi": "Ba nhóm hồ sơ bảo hiểm sở hữu trí tuệ",
+            "en": "Three types of records for intellectual property insurance"
+          },
+          "credit": "Minh họa biên tập Verti, không phải ảnh của WIPO. / Verti editorial illustration, not a WIPO image."
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Hồ sơ nào nên có?",
+            "paragraphs": [
+              "WIPO liệt kê ba nhóm: danh mục quyền và tài sản chưa đăng ký theo từng thị trường; bằng chứng chuyển giao quyền từ người tạo ra tài sản; và cách doanh nghiệp đang kiểm soát rủi ro. Hồ sơ nên cho biết doanh nghiệp dùng công nghệ của bên thứ ba theo điều kiện nào và đã cam kết gì với khách hàng hoặc đối tác."
+            ]
+          },
+          {
+            "heading": "Ví dụ với nhóm phát triển phần mềm",
+            "paragraphs": [
+              "Một nhóm có thể đăng ký nhãn hiệu nhưng vẫn thiếu hợp đồng chuyển giao mã do sáng lập viên viết trước khi lập công ty hoặc do nhà thầu phát triển. Hợp đồng với khách hàng có thể đã bảo đảm rằng sản phẩm không xâm phạm quyền của người khác. Trước khi hỏi báo giá, việc hữu ích là đánh dấu từng điểm thiếu, người giữ tài liệu và thị trường dự kiến bán."
+            ]
+          },
+          {
+            "heading": "Đọc đúng phạm vi",
+            "paragraphs": [
+              "Cẩm nang đi cùng đối thoại WIPO về bảo hiểm ngày 1/12. Bảo hiểm không tự động chi trả mọi tranh chấp; cần xem quyền, lãnh thổ, thời điểm và điều khoản loại trừ. Cẩm nang không nói về bảo hiểm tài sản bảo đảm cho khoản vay bằng quyền sở hữu trí tuệ và không thay thế tư vấn về một hợp đồng cụ thể."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What records to prepare",
+            "paragraphs": [
+              "WIPO groups the paperwork into an inventory of rights and unregistered assets by market, a trail showing how ownership passed from the creators to the business, and records of how the company manages risk. A company should also know which third-party licences it relies on and what it has promised customers and partners."
+            ]
+          },
+          {
+            "heading": "A software example",
+            "paragraphs": [
+              "A team might have a registered trademark but no assignment for code a founder wrote before incorporation or work delivered by a contractor. A customer contract may already include a promise about non-infringement. Before asking for a quote, identify the missing document, who holds it, and where the company plans to sell."
+            ]
+          },
+          {
+            "heading": "What the guide does not say",
+            "paragraphs": [
+              "The guide accompanies WIPO’s 1 December insurance dialogue. Coverage depends on the rights, countries, timing and exclusions in a policy; it does not automatically cover every dispute. The guide does not cover insurance for IP used as loan collateral and does not answer questions about an individual policy."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "wto-nhua-hai-quan-hs-2028-chai-lo",
+      "category": "wto-news",
+      "date": "2026-12-01",
+      "status": "published",
+      "title": {
+        "vi": "WTO chốt vòng kỹ thuật về nhựa; mã chai lọ dùng một lần sẽ tách trong HS 2028",
+        "en": "WTO plastics talks close a technical round as HS 2028 separates single-use bottles"
+      },
+      "summary": {
+        "vi": "Đối thoại WTO ngày 27/11 bàn đo lường thương mại và phân loại hải quan. Việc tách mã chai lọ là sửa đổi riêng của hệ thống HS, không phải lệnh cấm hay thay đổi thuế từ cuộc họp.",
+        "en": "The WTO’s 27 November plastics dialogue discussed trade measurement and customs classification. The new bottle codes come from a separate HS revision, not a ban or tax change agreed at the meeting."
+      },
+      "source": {
+        "name": "WTO · Dialogue on Plastics Pollution",
+        "url": "https://www.wto.org/english/news_e/news26_e/ppesp_27nov26_568_e.htm"
+      },
+      "sources_extra": [
+        "https://www.bazg.admin.ch/fr/revision-systeme-harmonise-modifications-2028",
+        "https://www.bazg.admin.ch/dam/bazg/de/dokumente/verfahren-betrieb/grundlagen-und-wirtschaftsmassnahmen/zolltarif/tares/Recommandation_2028.pdf.download.pdf/Recommandation_2028.pdf#page=59",
+        "https://commons.wikimedia.org/wiki/File:Bottle_Filling_Machine.jpg",
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ],
+      "images": [
+        {
+          "src": "/images/wto-nhua-hai-quan-hs-2028-chai-lo.jpg",
+          "alt": {
+            "vi": "Máy chiết rót chai",
+            "en": "Bottle filling machine"
+          },
+          "credit": "Ivanov id / Wikimedia Commons, CC BY-SA 4.0. Ảnh máy chiết rót minh họa đã thu nhỏ. / Resized illustrative photograph."
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Điều mới tại WTO",
+            "paragraphs": [
+              "Các bên tham gia đối thoại khép lại vòng thảo luận kỹ thuật đầu tiên sau MC14. Cuộc họp 27/11 xét ba nhóm vấn đề: vật liệu thay thế bền vững, phương pháp thống kê dòng thương mại và phân loại hải quan. Đây là trao đổi kỹ thuật, chưa phải kết quả đàm phán ràng buộc."
+            ]
+          },
+          {
+            "heading": "Hai mã để nhận diện khác nhau",
+            "paragraphs": [
+              "Trong văn bản sửa đổi riêng do Tổ chức Hải quan Thế giới thông qua, nhóm bình, chai, lọ bằng nhựa hiện thuộc phân nhóm 3923.30 được tách thành 3923.31 cho loại dùng một lần và 3923.39 cho loại khác. Cơ quan hải quan Thụy Sĩ nêu ngày hiệu lực của bản sửa đổi HS là 1/1/2028. Tách mã giúp theo dõi riêng nhóm hàng; không tự đặt thuế suất, lệnh cấm hay ưu đãi xuất xứ."
+            ]
+          },
+          {
+            "heading": "Việc doanh nghiệp có thể làm",
+            "paragraphs": [
+              "Nhà xuất khẩu có thể làm việc với bên nhập khẩu để rà từng mã sản phẩm, mục đích sử dụng, tài liệu thiết kế và cách sử dụng lại nếu có. Khi khai thực tế, kiểm tra danh mục và ngày áp dụng của chính thị trường nhập khẩu, cùng quy tắc xuất xứ nếu xin ưu đãi; không đổi mã khai ngay chỉ từ bản tin."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What changed at the WTO",
+            "paragraphs": [
+              "Dialogue participants wrapped up their first technical round following MC14. On 27 November, they discussed sustainable substitutes, methods for measuring trade flows, and customs classification. That was technical work, not a binding negotiating outcome."
+            ]
+          },
+          {
+            "heading": "Why two codes matter",
+            "paragraphs": [
+              "A separate World Customs Organization revision splits the existing 3923.30 group for plastic carboys, bottles, flasks and similar articles into 3923.31 for single-use products and 3923.39 for other products. Swiss customs gives 1 January 2028 as the date the HS changes enter into force. Separate codes make it possible to track trade separately. They do not, by themselves, change duties or impose bans."
+            ]
+          },
+          {
+            "heading": "What exporters can do now",
+            "paragraphs": [
+              "Exporters can review product codes with importers, starting with intended use, design records and any documented reuse. Before making a declaration, check the national tariff schedule and application date for the destination, and check the origin rules separately if claiming a preference."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "eu-tap-huan-eudr-8-10-thang-12",
+      "category": "editorial",
+      "date": "2026-12-01",
+      "status": "published",
+      "title": {
+        "vi": "EU mở hai buổi hướng dẫn nộp hồ sơ chống phá rừng ngày 8 và 10/12",
+        "en": "EU schedules two sessions on filing deforestation due diligence statements"
+      },
+      "summary": {
+        "vi": "Ủy ban châu Âu hướng dẫn trực tuyến cho bên trực tiếp nộp hồ sơ. Nhà cung ứng Việt Nam có thể chuẩn bị dữ liệu vùng trồng và lô hàng với nhà nhập khẩu.",
+        "en": "The European Commission is offering live demonstrations for operators filing statements. Vietnamese suppliers can work with importers to prepare plot and shipment data."
+      },
+      "source": {
+        "name": "European Commission · EUDR Information System",
+        "url": "https://green-forum.ec.europa.eu/nature-and-biodiversity/deforestation-regulation-implementation/information-system-deforestation-regulation_en"
+      },
+      "sources_extra": [
+        "https://us06web.zoom.us/webinar/register/WN_TWy9Db9LQ7Kz4pFveebmeg",
+        "https://us06web.zoom.us/webinar/register/WN_j2dysCNJRveTwqvsccVUww",
+        "https://acceptance.eudr.webcloud.ec.europa.eu/tracesnt/help/eudr-documentation/operator/geojson-description.html",
+        "https://en.mae.gov.vn/ec-clarifies-due-diligence-requirements-under-eudr-for-vietnamese-exporters-9783.htm",
+        "https://commons.wikimedia.org/wiki/File:C%C3%A2y_c%C3%A0_ph%C3%AA_%E1%BB%9F_Vi%E1%BB%87t_Nam.jpg",
+        "https://creativecommons.org/licenses/by-sa/4.0/",
+        "https://commons.wikimedia.org/wiki/File:Flower_coffee_robusta_in_the_highlands.jpg",
+        "https://creativecommons.org/licenses/by-sa/3.0/"
+      ],
+      "images": [
+        {
+          "src": "/images/eu-tap-huan-eudr-8-10-thang-12.jpg",
+          "alt": {
+            "vi": "Cây cà phê ở Đắk Lắk",
+            "en": "Coffee tree in Đắk Lắk"
+          },
+          "credit": "ThiênĐế98 / Wikimedia Commons, CC BY-SA 4.0. Ảnh Đắk Lắk năm 2018, đã thu nhỏ. / Resized 2018 Đắk Lắk photograph."
+        },
+        {
+          "src": "/images/eu-tap-huan-eudr-8-10-thang-12-2.jpg",
+          "alt": {
+            "vi": "Hoa cà phê vối Đắk Lắk",
+            "en": "Robusta coffee flowers in Đắk Lắk"
+          },
+          "credit": "DXLINH / Wikimedia Commons, CC BY-SA 3.0. Ảnh tư liệu. / Archive photograph."
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Hai lịch, cùng chủ đề",
+            "paragraphs": [
+              "Ủy ban châu Âu công bố hai buổi trực tuyến để hướng dẫn cách nộp tuyên bố thẩm định theo Quy định chống phá rừng của EU (EUDR). Cả hai bắt đầu 14:00 giờ Geneva, tức 20:00 giờ Việt Nam, vào ngày 8 hoặc 10/12/2026. Có link đăng ký riêng cho mỗi ngày; số chỗ chưa được xác minh. Đối tượng chính là bên trực tiếp nộp tuyên bố, không phải mặc nhiên mọi nhà cung ứng."
+            ]
+          },
+          {
+            "heading": "Một việc nên thử cùng nhà nhập khẩu",
+            "paragraphs": [
+              "Ủy ban có môi trường ACCEPTANCE để tập nộp, đăng ký riêng và không có hiệu lực pháp lý. Hãy thử kiểm tra tệp tọa độ vùng trồng GeoJSON, rồi đối chiếu riêng hồ sơ mua, nhập kho và mã lô hàng. Một tệp tọa độ hợp lệ không phát hiện được việc nhiều bên cùng khai trùng sản lượng. Bộ Nông nghiệp và Môi trường từng nêu ví dụ một hộ thu 10 tấn cà phê nhưng bán cho nhiều người mua."
+            ]
+          },
+          {
+            "heading": "Phạm vi của buổi đào tạo",
+            "paragraphs": [
+              "Buổi tập huấn minh họa thao tác trên hệ thống. Không phải buổi xác nhận tuân thủ cho từng doanh nghiệp, không thay tài liệu chứng minh nguồn gốc hay cuộc đối thoại giữa nhà nhập khẩu EU và doanh nghiệp Việt Nam."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Two dates, the same focus",
+            "paragraphs": [
+              "The Commission has listed two online demonstrations for upstream operators submitting due diligence statements under the EU Deforestation Regulation (EUDR). Both start at 14:00 Geneva time, or 20:00 in Viet Nam, on either 8 or 10 December 2026. Separate registration links are available; seat availability has not been verified."
+            ]
+          },
+          {
+            "heading": "What to test with an importer",
+            "paragraphs": [
+              "The separate ACCEPTANCE server is for practice and submissions there have no legal effect. Test the plot file in GeoJSON first, then reconcile purchase records, inventory and shipment lot IDs separately. Valid coordinates do not prove that several buyers have not claimed more than the actual harvest. Viet Nam’s agriculture and environment ministry cited the example of a grower selling a 10-tonne coffee harvest to several buyers."
+            ]
+          },
+          {
+            "heading": "What the training does not do",
+            "paragraphs": [
+              "The sessions demonstrate the software. They do not certify a company’s compliance, replace proof of origin, or substitute for a discussion between European importers and Vietnamese suppliers."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "semicon-japan-2026-dong-goi-chip-thuy-si",
+      "category": "future-research",
+      "date": "2026-12-01",
+      "status": "published",
+      "title": {
+        "vi": "SEMICON Japan 9–11/12: xem công nghệ đóng gói chip và các gian hàng Thụy Sĩ",
+        "en": "SEMICON Japan, 9–11 December: advanced packaging and Swiss exhibitors"
+      },
+      "summary": {
+        "vi": "SEMI tổ chức triển lãm tại Tokyo Big Sight. Lịch có phiên về tự động hóa công đoạn sau chế tạo; bản đồ có gian chung Swissmem và Switzerland Global Enterprise.",
+        "en": "SEMI is holding its exhibition at Tokyo Big Sight. The programme includes a back-end automation summit, and Swissmem and Switzerland Global Enterprise share a booth."
+      },
+      "source": {
+        "name": "SEMI · SEMICON Japan",
+        "url": "https://www.semiconjapan.org/"
+      },
+      "sources_extra": [
+        "https://expo.semi.org/japan2026/Public/EventMap.aspx",
+        "https://www.semiconjapan.org/jp/standard",
+        "https://www.semiconjapan.org/en/about/visitor-faq",
+        "https://commons.wikimedia.org/wiki/File:Tokyo_Big_Sight_conference_center.jpg",
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ],
+      "images": [
+        {
+          "src": "/images/semicon-japan-2026-dong-goi-chip-thuy-si.jpg",
+          "alt": {
+            "vi": "Tòa hội nghị Tokyo Big Sight ở Ariake",
+            "en": "Tokyo Big Sight Conference Tower in Ariake"
+          },
+          "credit": "Daniel Dobkin / Wikimedia Commons, CC BY-SA 4.0. Ảnh địa điểm năm 2015, đã thu nhỏ. / Resized 2015 venue photograph."
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Giờ, địa điểm và cách tham dự",
+            "paragraphs": [
+              "SEMICON Japan diễn ra ngày 9–11/12 tại Tokyo Big Sight. Theo chương trình SEMI, phiên SATAS về tự động hóa và chuẩn hóa công đoạn sau chế tạo diễn ra 13:30–15:00 giờ Nhật ngày 9/12 (05:30–07:00 Geneva; 11:30–13:00 Việt Nam), phòng 605–606, tòa hội nghị, sân khấu Sakura. Khách triển lãm cần đăng ký qua trang chính thức; chưa kiểm tra chỗ còn lại tại phiên."
+            ]
+          },
+          {
+            "heading": "Tại sao nên xem danh mục gian hàng?",
+            "paragraphs": [
+              "Bản đồ SEMI xếp Swissmem và Switzerland Global Enterprise ở E7990, Evatec ở E3808. Có thể dùng danh sách để tìm đầu mối trao đổi về thiết bị, giao diện dữ liệu và cách thử nghiệm trước khi đưa máy vào dây chuyền. Hội nghị không phải thông báo dự án, hợp đồng hay xác nhận doanh nghiệp Việt Nam tham dự."
+            ]
+          },
+          {
+            "heading": "Câu hỏi hữu ích cho doanh nghiệp",
+            "paragraphs": [
+              "Nếu đang lên kế hoạch cho dây chuyền đóng gói, nên hỏi nhà cung cấp có hỗ trợ dữ liệu truy vết từng lô và chuẩn giao tiếp nào, có thể kiểm chứng độ lặp lại ra sao, và thử nghiệm với mẫu của khách hàng ở đâu. Những câu hỏi đó cụ thể hơn việc chỉ hỏi máy có sẵn hay không."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "When, where and how to attend",
+            "paragraphs": [
+              "SEMICON Japan runs from 9 to 11 December at Tokyo Big Sight. The SATAS summit on back-end automation and standards is scheduled for 13:30–15:00 Japan time on 9 December (05:30–07:00 Geneva; 11:30–13:00 Viet Nam), in Conference Tower rooms 605–606 at TechSTAGE SAKURA. Visitors register through the official site; availability at the session was not verified."
+            ]
+          },
+          {
+            "heading": "Who is on the floor plan",
+            "paragraphs": [
+              "SEMI lists Swissmem and Switzerland Global Enterprise at E7990 and Evatec at E3808. The directory offers a starting point for discussions on equipment, data interfaces and tool qualification. It is not evidence of a new commercial deal or Vietnamese attendance."
+            ]
+          },
+          {
+            "heading": "What to ask vendors",
+            "paragraphs": [
+              "A packaging team can ask what interfaces and lot records a machine supports, how it demonstrates repeatability, and where it can be tested using customer samples. Those questions are more useful at an exhibition than asking only whether the machine is available."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "mem-ttt-robot-hai-tay-bo-nho",
+      "category": "frontier-tech",
+      "date": "2026-12-01",
+      "status": "published",
+      "title": {
+        "vi": "Mem-TTT giúp robot hai tay nhớ việc vừa làm trong bốn bài thử",
+        "en": "Mem-TTT helps a two-armed robot remember what it just did in four tests"
+      },
+      "summary": {
+        "vi": "Bản thảo báo cáo trung bình 4 tác vụ trên robot thật tăng từ 33,5% lên 77,8%. Đây không phải tỷ lệ chung của mọi lượt hay bằng chứng robot đạt độ tin cậy sản xuất.",
+        "en": "The preprint reports a four-task mean rising from 33.5% to 77.8% on a physical robot. This is not the pooled success rate or proof of production reliability."
+      },
+      "source": {
+        "name": "Ye và cộng sự · Mem-TTT, arXiv",
+        "url": "https://arxiv.org/abs/2611.35793"
+      },
+      "sources_extra": [
+        "https://arxiv.org/html/2611.35793v1",
+        "https://mem-ttt.github.io/"
+      ],
+      "images": [
+        {
+          "src": "/images/mem-ttt-robot-hai-tay-bo-nho.jpg",
+          "alt": {
+            "vi": "Tỷ lệ trung bình theo tác vụ trước và sau khi bổ sung bộ nhớ",
+            "en": "Mean task success before and after adding memory"
+          },
+          "credit": "Biểu đồ minh họa Verti từ số liệu bản thảo, không phải ảnh robot thử nghiệm. / Verti illustration from preprint data; not a photograph of the robot."
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Nhớ cả khi thông tin không còn trong tầm nhìn",
+            "paragraphs": [
+              "Nhóm của Mingzhe Ye thử bộ nhớ bổ sung cho mô hình điều khiển robot dựa trên hình ảnh và ngôn ngữ. Hệ thống giữ thông tin từ hình ảnh và những thao tác đã thực hiện. Một số bài thử bắt robot ghi nhớ vật đã thấy trước khi nắp đóng, số lần đã bấm nút hoặc phần bát đã lau bị che khuất."
+            ]
+          },
+          {
+            "heading": "Đọc đúng hai cách tính",
+            "paragraphs": [
+              "Trong bản thảo, trung bình không trọng số của bốn tác vụ robot hai tay tăng từ 33,5% lên 77,8%. Nếu gộp 105 lượt thử mỗi phương pháp, kết quả là 29/105 so với 75/105, tức 27,6% và 71,4%. Hai số khác nhau do số lượt ở các tác vụ không bằng nhau."
+            ]
+          },
+          {
+            "heading": "Điều cần kiểm chứng tiếp",
+            "paragraphs": [
+              "Bộ nhớ có thể hữu ích khi robot phải làm nhiều bước và camera không còn thấy dấu mốc ban đầu. Tuy nhiên, đây là bốn tác vụ của nhóm tác giả, chưa được tái lập độc lập cho nhà máy hay cho nhiều loại robot. Các bài thử cần mở rộng sang vật, chuỗi thao tác và điều kiện chiếu sáng chưa gặp."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Remembering what is no longer visible",
+            "paragraphs": [
+              "Mingzhe Ye and colleagues added a memory module to a robot policy that uses images and language. The system stores information from visual observations and actions. Tests include remembering which item was seen before a lid closed, how many times a button was pressed, and which part of a bowl had already been wiped when it became obscured."
+            ]
+          },
+          {
+            "heading": "Two ways to count the results",
+            "paragraphs": [
+              "The unweighted mean across four two-arm tasks rose from 33.5% to 77.8% in the preprint. Pooling all 105 trials per method instead gives 29/105 versus 75/105, or 27.6% and 71.4%. The figures differ because the four tasks contribute unequal numbers of trials."
+            ]
+          },
+          {
+            "heading": "What to test next",
+            "paragraphs": [
+              "Memory could help with multi-step tasks when a camera can no longer see the original cue. The authors tested four tasks; the result does not establish reliability across robots or factories. Useful follow-ups would test different objects, longer tasks and unfamiliar lighting."
+            ]
+          }
+        ]
+      }
+    },
+    {
       "slug": "wto-g90-tham-van-can-can-thanh-toan-tri-gia-hai-quan",
       "date": "2026-12-01",
       "category": "wto-news",
