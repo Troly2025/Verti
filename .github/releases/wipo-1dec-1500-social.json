@@ -1,0 +1,34 @@
+{
+  "files": {
+    "scripts/wipo-1dec-1500-social.py": "f769ca7eae7b92bc5d031f0c701b40be14eb3b34d554b8b1605db7671a1b3a71",
+    "wipo-1dec-1500-social/batch.json": "7e7befcb2cf7a0a040b41d5701b31537e70403fadfda54f2b1914e3ba890ee2c",
+    "wipo-1dec-1500-social/sccr49-thong-qua-chuong-trinh-nghi-su-quyen-tac-gia.mp4": "95d12f5c38daf72f0e7705a981251a13d6331085db4d50f7dc11858ca5157e81",
+    "wipo-1dec-1500-social/wipo-bao-hiem-so-huu-tri-tue-ho-so-doanh-nghiep.mp4": "5ad92d2b8bf22ca89055d191b237c4700e6fef87ad84d3c020f6f53955f4cf1f",
+    "wipo-1dec-1500-social/wto-nhua-hai-quan-hs-2028-chai-lo.mp4": "0bbdab2199354303ebfb315516b7e0266149d925ed5c926b4a2233895a710a1e",
+    "wipo-1dec-1500-social/eu-tap-huan-eudr-8-10-thang-12.mp4": "3a6dcdf07873c67c38c1ab1d6091ab17a5c318fc32d82a0f1a40e231f083ccf9",
+    "wipo-1dec-1500-social/semicon-japan-2026-dong-goi-chip-thuy-si.mp4": "5f247ba50a19e91773a9dd63f7db332f684ad03a7e6879368c7635822d6039dd",
+    "wipo-1dec-1500-social/mem-ttt-robot-hai-tay-bo-nho.mp4": "8dde67afce79ba7f60cf6a25b13630f205ae0711f905c8cd20af018a9e1b006f"
+  },
+  "website": {
+    "articles/sccr49-thong-qua-chuong-trinh-nghi-su-quyen-tac-gia/": "e6aed0902bf0ade68840f96a96f54ff613cfb361699a721312132bdb73f6e4c1",
+    "en/articles/sccr49-thong-qua-chuong-trinh-nghi-su-quyen-tac-gia/": "881dc417417ec9676522de72c4836014c0d7a37b00acf81c2892db79a39367ed",
+    "images/sccr49-thong-qua-chuong-trinh-nghi-su-quyen-tac-gia.jpg": "ff2e882820edbf64746b06032e2fdd8f0af91343247089701bce05c276753f23",
+    "images/sccr49-thong-qua-chuong-trinh-nghi-su-quyen-tac-gia-2.jpg": "f4f03ad8aee4b0daac2db8f71bf2c4ee367ef3996d3ab04b640d04ee255b55ca",
+    "articles/wipo-bao-hiem-so-huu-tri-tue-ho-so-doanh-nghiep/": "ec404f295339f8d43f9fcea156d7543ac1da50e6cf0f10c65558dad92707f01e",
+    "en/articles/wipo-bao-hiem-so-huu-tri-tue-ho-so-doanh-nghiep/": "af4710727bdae99aa6dd46d9a6618f0c984b8f8462dcb6bbc257da8fe84a35bb",
+    "images/wipo-bao-hiem-so-huu-tri-tue-ho-so-doanh-nghiep.jpg": "a6c9f2b06e8d36bd4cb0ad80a2c9d6941f2bf298477f94639449efdc4018de32",
+    "articles/wto-nhua-hai-quan-hs-2028-chai-lo/": "292bcf99cabd751d60ed33967ce565938018850ca2e65070c8a6a60747f8e5d8",
+    "en/articles/wto-nhua-hai-quan-hs-2028-chai-lo/": "d3dcaba5c119e1186be2d95ff356738fcd13bbb0a46794d7b17df47c15fd7c63",
+    "images/wto-nhua-hai-quan-hs-2028-chai-lo.jpg": "8fd4756d088383dc1b29b1433ee8511c4f6948ce83a640747aaf0b51122bc803",
+    "articles/eu-tap-huan-eudr-8-10-thang-12/": "02837d1cad11d87a570764615b6cf5f43c1d9101245be80cff6fa63d21a15921",
+    "en/articles/eu-tap-huan-eudr-8-10-thang-12/": "a6a1e19782054c5f700c1c48abb49e649e9f88dafc5f0fa27231e6c07baebc8d",
+    "images/eu-tap-huan-eudr-8-10-thang-12.jpg": "7b0fdb6289038977f4f07f12b69b9e9c355eff7088efc4bd466bfa9a3dd62211",
+    "images/eu-tap-huan-eudr-8-10-thang-12-2.jpg": "a9655446be0a1a50af5ab4d2b8678eab06b9603ad3eb0b066408fd7f0011661c",
+    "articles/semicon-japan-2026-dong-goi-chip-thuy-si/": "01e659974b08f47a036664678f5ba77be8d3688c0b49745c8e6c3c387fe637be",
+    "en/articles/semicon-japan-2026-dong-goi-chip-thuy-si/": "327f60ce9a3fb108c7bafad9285959e3b5d98c05eb8d803f508f0365d7a58c18",
+    "images/semicon-japan-2026-dong-goi-chip-thuy-si.jpg": "8c5a763dadc78d4ffacec2c6e809c029a7b1613c56d827fcdc88252a2e59b9de",
+    "articles/mem-ttt-robot-hai-tay-bo-nho/": "3f070be038e5d4207ef927b97f8b125a39d7a9c8858bb40ba379737f2975225c",
+    "en/articles/mem-ttt-robot-hai-tay-bo-nho/": "0fbed762e8eee346d53c0e4d940c6a0cd4477fb1463f68833273f5cc9c872a32",
+    "images/mem-ttt-robot-hai-tay-bo-nho.jpg": "f4cb3b52166d1c4485da6cb860e15504b7f4f49d9d01a6d7a8f4c84813570e9d"
+  }
+}

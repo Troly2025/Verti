@@ -1,0 +1,30 @@
+name: WIPO 1 Dec 1500 Geneva Facebook verified batch
+on:
+  push:
+    branches: [main]
+    paths: ['.github/releases/wipo-1dec-1500-social.json']
+permissions:
+  contents: read
+jobs:
+  facebook:
+    if: github.repository == 'Troly2025/Verti' && github.event.before == '73d6845d958a86d066a7151e0c63504ff7f57a26' && github.run_attempt == 1
+    concurrency:
+      group: verti-facebook-manual-publication
+      cancel-in-progress: false
+    environment: facebook-production
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 3
+          persist-credentials: false
+      - name: Verify pinned batch
+        run: |
+          test "$(git rev-parse HEAD^)" = 73d6845d958a86d066a7151e0c63504ff7f57a26
+          python3 -I scripts/wipo-1dec-1500-social.py --check
+      - name: Publish missing articles and validated clips
+        env:
+          FACEBOOK_PAGE_ACCESS_TOKEN: ${{ secrets.FACEBOOK_PAGE_ACCESS_TOKEN }}
+        run: python3 -I scripts/wipo-1dec-1500-social.py
