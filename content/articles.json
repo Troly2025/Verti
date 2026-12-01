@@ -1,6 +1,156 @@
 {
   "articles": [
     {
+      "slug": "wto-g90-tham-van-can-can-thanh-toan-tri-gia-hai-quan",
+      "date": "2026-12-01",
+      "category": "wto-news",
+      "status": "published",
+      "title": {
+        "vi": "WTO dự kiến tham vấn đầu 2027 về hai đề xuất của G-90",
+        "en": "WTO chair plans early 2027 talks on two G-90 proposals"
+      },
+      "summary": {
+        "vi": "Tại Geneva ngày 30/11, chủ tọa đàm phán thương mại và phát triển WTO cho biết dự định tham vấn về thủ tục cán cân thanh toán và trị giá hải quan cho các nước kém phát triển. Chưa có quy định mới.",
+        "en": "On 30 November in Geneva, the WTO trade and development negotiations chair signalled early 2027 consultations on balance-of-payments procedures and customs valuation for least developed countries. No new rules were agreed."
+      },
+      "source": {
+        "name": "WTO · Trade Negotiations Committee",
+        "url": "https://www.wto.org/english/news_e/news26_e/tnc_30nov26_570_e.htm"
+      },
+      "sources_extra": [
+        "https://www.wto.org/english/news_e/news26_e/devel_26nov26_567_e.htm",
+        "https://commons.wikimedia.org/wiki/File:WTO_@_Parc_William_Rappard_@_Gen%C3%A8ve_(50632005518).jpg",
+        "https://creativecommons.org/licenses/by/2.0/"
+      ],
+      "images": [
+        {
+          "src": "/images/wto-g90-tham-van-can-can-thanh-toan-tri-gia-hai-quan.jpg",
+          "alt": {
+            "vi": "Trụ sở WTO nhìn từ công viên William Rappard ở Geneva",
+            "en": "WTO headquarters from Parc William Rappard in Geneva"
+          },
+          "credit": "Guilhem Vellut / Wikimedia Commons, CC BY 2.0. Ảnh trụ sở năm 2020, thu nhỏ; không phải ảnh phiên họp. / 2020 headquarters photo, resized; not a meeting photograph."
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Điều mới sau cuộc họp ngày 26/11",
+            "paragraphs": [
+              "Ngày 30/11, tại Ủy ban Đàm phán Thương mại WTO, Đại sứ Kadra Ahmed Hassan của Djibouti cho biết bà dự định mời các thành viên quan tâm tham vấn không chính thức đầu 2027 để xác định phần việc cụ thể. Đề xuất được G-90 nêu tại cuộc họp chuyên đề ngày 26/11; một số thành viên còn cần thời gian nghiên cứu. WTO chưa công bố ngày tham vấn cụ thể."
+            ]
+          },
+          {
+            "heading": "Hai vấn đề không giống nhau",
+            "paragraphs": [
+              "Nhánh thứ nhất liên quan đến đơn giản hóa thủ tục đối với biện pháp cán cân thanh toán theo Điều XVIII:B của GATT. Đây là cơ chế cho phép thành viên đang phát triển gặp khó khăn cán cân thanh toán tạm thời hạn chế nhập khẩu theo điều kiện hiện hành. Nhánh thứ hai xem xét linh hoạt về trị giá hải quan cho các nước kém phát triển; thông cáo ngày 30/11 nhắc đến đề xuất liên quan trị giá tối thiểu. Đây là cách xác định căn cứ tính thuế, không phải đề xuất đổi mức thuế suất."
+            ]
+          },
+          {
+            "heading": "Việt Nam nên theo dõi gì?",
+            "paragraphs": [
+              "Việt Nam có thể theo dõi đề xuất thủ tục thứ nhất trong vai trò thành viên đang phát triển. Phần linh hoạt về trị giá được mô tả là dành cho các nước kém phát triển, không phải ưu đãi cho Việt Nam. Mốc đáng chú ý tiếp theo là phạm vi tham vấn và văn bản công khai làm rõ đối tượng, điều kiện và phương án. Doanh nghiệp không nên thay đổi cách khai trị giá hay tính chi phí nhập khẩu chỉ vì có cuộc tham vấn."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What changed after the 26 November discussion",
+            "paragraphs": [
+              "On 30 November at the WTO Trade Negotiations Committee, Djibouti’s Ambassador Kadra Ahmed Hassan said she intended to hold informal consultations with interested members in early 2027 to identify concrete areas of work. The G-90 had raised its approach on 26 November, and some members said they needed more time to examine it. The WTO did not announce a specific consultation date."
+            ]
+          },
+          {
+            "heading": "Two distinct questions",
+            "paragraphs": [
+              "The first concerns simpler procedures for temporary balance-of-payments measures that eligible developing members can use under GATT Article XVIII:B. The second concerns customs valuation flexibilities for least developed countries; the 30 November account mentions a minimum valuation proposal. Customs valuation determines the base on which duty is calculated, not the duty rate itself."
+            ]
+          },
+          {
+            "heading": "What Viet Nam should watch",
+            "paragraphs": [
+              "Viet Nam can follow the first track as a developing WTO member. The valuation flexibility described in the update targets least developed countries, not Viet Nam. The next useful signals will be the scope of consultations and publicly available text defining who and what would be covered. Companies should not change their customs declarations or import cost assumptions on the basis of a consultation."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "pocketrl-hau-huan-luyen-ai-mot-rtx-5090",
+      "date": "2026-12-01",
+      "category": "frontier-tech",
+      "status": "published",
+      "title": {
+        "vi": "PocketRL thử hậu huấn luyện mô hình AI 7 tỷ tham số trên một RTX 5090",
+        "en": "PocketRL tests post-training a seven-billion-parameter AI model on one RTX 5090"
+      },
+      "summary": {
+        "vi": "Nhóm DualverseAI báo cáo một lượt hậu huấn luyện dưới 8 giờ và ước tính tiền thuê GPU là 4,71 USD. Đây không phải chi phí tạo mô hình từ đầu và kết quả chưa được xác nhận bằng tái lập độc lập.",
+        "en": "DualverseAI reports a selected post-training run in under eight hours, estimating GPU rental at $4.71. This was not the cost of training a model from scratch and the result has yet to be independently reproduced."
+      },
+      "source": {
+        "name": "DualverseAI · PocketRL preprint",
+        "url": "https://arxiv.org/html/2611.37942v1"
+      },
+      "sources_extra": [
+        "https://arxiv.org/abs/2611.37942",
+        "https://commons.wikimedia.org/wiki/File:Palit_GeForce_RTX_5090_Gamerock_20250530_HOF4032.png",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "images": [
+        {
+          "src": "/images/pocketrl-hau-huan-luyen-ai-mot-rtx-5090.jpg",
+          "alt": {
+            "vi": "Card Palit GeForce RTX 5090 Gamerock nhìn từ trên",
+            "en": "A Palit GeForce RTX 5090 Gamerock graphics card viewed from above"
+          },
+          "credit": "PantheraLeo1359531 / Wikimedia Commons, CC BY 4.0. Ảnh minh họa, thu nhỏ và đổi định dạng; không phải GPU của nhóm. / Illustrative image, resized and converted; not the GPU used in the experiment."
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Một thí nghiệm, không phải toàn bộ vòng đời mô hình",
+            "paragraphs": [
+              "Trong bản thảo công bố ngày 27/11, Stephen Chung và Wenyu Du mô tả một lượt hậu huấn luyện mô hình ngôn ngữ có sẵn 7 tỷ tham số. Thí nghiệm sử dụng học tăng cường với phần thưởng có thể kiểm chứng, chạy trên một RTX 5090 và không chuyển tính toán sang CPU. Nhóm báo cáo mức giảm bộ nhớ 84% trong thiết lập được thử."
+            ]
+          },
+          {
+            "heading": "Tiền thuê GPU được tính ra sao?",
+            "paragraphs": [
+              "Tác giả ước tính 4,71 USD cho một lượt hoàn thành dưới 8 giờ. Đây là phép tính tiền thuê tài nguyên theo giả định giá của nhóm, không phải hóa đơn chuẩn hoặc tổng chi phí nghiên cứu, dữ liệu và thiết bị. So sánh với các cấu hình cùng nhóm quy mô trong bài báo cũng không nói rằng mọi mô hình hoặc bài toán sẽ có tỷ lệ tiết kiệm tương tự."
+            ]
+          },
+          {
+            "heading": "Cách giảm bộ nhớ và điều cần kiểm lại",
+            "paragraphs": [
+              "Nhóm nén các thông tin cập nhật được lưu cho từng lớp và giữ phần sai số làm tròn để tránh đánh mất thay đổi nhỏ khi cập nhật trọng số. Nếu tái lập được, cách làm có thể giúp phòng thí nghiệm nhỏ thử một số bài toán hậu huấn luyện trên thiết bị phổ thông. Các bài kiểm tra trong nghiên cứu tập trung vào lập luận toán học; khả năng chuyển sang nhiệm vụ khác, độ ổn định và chi phí với cấu hình khác vẫn cần kiểm chứng."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "One experiment, not the cost of a foundation model",
+            "paragraphs": [
+              "In their 27 November preprint, Stephen Chung and Wenyu Du describe a post-training run on an existing seven-billion-parameter language model. They used reinforcement learning with verifiable rewards on one RTX 5090 without shifting computation to the CPU. They report an 84% reduction in training memory in the setup they tested."
+            ]
+          },
+          {
+            "heading": "What the rental estimate covers",
+            "paragraphs": [
+              "The authors estimate $4.71 in GPU rental for a run lasting less than eight hours. This depends on their rental assumptions and excludes research, data and hardware costs. Comparisons with the other similarly sized model runs in the study do not establish equivalent savings for every model or task."
+            ]
+          },
+          {
+            "heading": "How it saves memory and what to test next",
+            "paragraphs": [
+              "The approach compresses the information used to update each layer and retains a rounding remainder so small weight changes are not lost. If reproduced, it could let smaller labs run some post-training experiments on readily available hardware. The paper’s tests focus on mathematical reasoning; transfer to other workloads, stability and costs on other configurations remain open."
+            ]
+          }
+        ]
+      }
+    },
+    {
       "slug": "gian-hang-thuy-si-vietwater-2027",
       "date": "2026-12-01",
       "category": "cooperation",

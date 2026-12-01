@@ -1,0 +1,8 @@
+{
+  "verification": "Both exact Graph URLs opened as a logged-out reader after dismissing the dismissible login prompt and showed the correct full public article and its two comments.",
+  "sha256": {
+    "scripts/wipo-1dec-0600-links.py": "9118e65656dea1f6b57da9dafb61fd86439b2483d604870ac6d6918c759a25bd",
+    "scripts/wipo-1dec-0200-meta.py": "648b4743d3b67fcdc441ca367747dfc60d837abc8afee7ff916a723987875aa8",
+    ".github/workflows/wipo-1dec-0600-links.yml": "c38cf111d00e093a16a0a5f59095bd185caa5750fdf7e3a35faf7813b1417bef"
+  }
+}
