@@ -1,0 +1,17 @@
+{
+  "files": {
+    "scripts/wipo-1dec-0600-social.py": "c49e6b2a9325cba33550b3f2adcb5019eafa41a126e26ec680965301115bceb5",
+    "wipo-1dec-0600-social/batch.json": "783a042bc6d25ee84e5fa0c64ab69ecac56d8fb5c27cb7a4a45cb795ff473167",
+    ".github/workflows/wipo-1dec-0600-social.yml": "bd15312ad4fc10e5d388f4ca270e507102746c2f005a7ba3abd9d1cc80b08501",
+    "wipo-1dec-0600-social/wto-g90-tham-van-can-can-thanh-toan-tri-gia-hai-quan.mp4": "5e972d14ad962a6b848eeed1e3ee569a0ba330ca28798214c655c30f84b5ddf0",
+    "wipo-1dec-0600-social/pocketrl-hau-huan-luyen-ai-mot-rtx-5090.mp4": "2fb4057ee31aa46e89089c207759ac3eaa13b1b691e6bdecb90071116d629061"
+  },
+  "website": {
+    "articles/wto-g90-tham-van-can-can-thanh-toan-tri-gia-hai-quan/": "2bcb5a6f0776cf20a77d6b6a2e8fd9df174851eac166ebf01f482a181ad1a8d3",
+    "en/articles/wto-g90-tham-van-can-can-thanh-toan-tri-gia-hai-quan/": "7a437658c6440b2c186a2375f6c519ca006c48c88770e35569d2a26dbcdeafd1",
+    "images/wto-g90-tham-van-can-can-thanh-toan-tri-gia-hai-quan.jpg": "8467b770860bfa6e1ca710d924001aef2211a17cfadec101e2720ea27818fb03",
+    "articles/pocketrl-hau-huan-luyen-ai-mot-rtx-5090/": "c1924713ecfc732f3b77d3cf0c9277a35a2d337bee2bb34fb2e838d0f505bbcb",
+    "en/articles/pocketrl-hau-huan-luyen-ai-mot-rtx-5090/": "a53d77237b14121de3dc2e3b336ee13be935b6cbbf734f979d70fc5ee34c62bb",
+    "images/pocketrl-hau-huan-luyen-ai-mot-rtx-5090.jpg": "bf69fc723812002c2861ae06e598c12eec56dde01193b81bccfdacf499409de3"
+  }
+}
