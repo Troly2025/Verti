@@ -1,6 +1,161 @@
 {
   "articles": [
     {
+      "slug": "gian-hang-thuy-si-vietwater-2027",
+      "date": "2026-12-01",
+      "category": "cooperation",
+      "status": "published",
+      "title": {
+        "vi": "Gian hàng Thụy Sĩ mở đăng ký tại Vietwater 2027 ở TP.HCM",
+        "en": "Swiss Pavilion opens exhibitor registration for Vietwater 2027 in Ho Chi Minh City"
+      },
+      "summary": {
+        "vi": "Swissenviro nhận đăng ký trưng bày công nghệ nước và môi trường tại TP.HCM, với hạn 6/8/2027. Đây là đầu mối tìm đối tác phân phối hoặc tích hợp hệ thống, không phải một gói mua sắm.",
+        "en": "Swissenviro is taking applications for its water and environmental technology pavilion in Ho Chi Minh City until 6 August 2027. It offers a route to distribution or integration partners, not a procurement contract."
+      },
+      "source": {
+        "name": "Swissenviro · Vietwater & WETV Expo",
+        "url": "https://swissenviro.ch/exhibitions/vietwater-wetv-expo"
+      },
+      "sources_extra": [
+        "https://swissenviro.ch/exhibitions?market=75",
+        "https://www.vietwater.com/lich-su-kien-2/",
+        "https://chinhphu.vn/?classid=2&docid=220391&pageid=27160"
+      ],
+      "images": [
+        {
+          "src": "/images/gian-hang-thuy-si-vietwater-2027.jpg",
+          "alt": {
+            "vi": "Minh họa hai kỹ sư trao đổi cạnh thiết bị bơm tại một triển lãm công nghệ nước",
+            "en": "Illustration of two engineers by a pump display at a water technology exhibition"
+          },
+          "credit": "Verti · Minh họa AI, không phải ảnh sự kiện / AI illustration, not an event photograph"
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Hạn đăng ký và chi phí công bố",
+            "paragraphs": [
+              "Swissenviro dự kiến tổ chức gian hàng Thụy Sĩ tại Vietwater & WETV Expo ngày 3–5/11/2027, ở Trung tâm Hội chợ và Triển lãm Sài Gòn (SECC). Danh mục của đơn vị này ghi hạn đăng ký 6/8/2027. Trang Vietwater của Informa xác nhận ngày và địa điểm, nhưng một phần chương trình vẫn mang nhãn kỳ cũ.",
+              "Hồ sơ 2027 niêm yết gói startup khoảng 2 m² giá 2.950 CHF, gian 6 m² giá 6.450 CHF và trưng bày tài liệu giá 500 CHF. Phí đăng ký 850 CHF được nêu riêng, có miễn cho thành viên một số nhóm. Chưa rõ cách áp dụng cho hình thức chỉ trưng bày tài liệu; doanh nghiệp nên xác nhận giá trọn gói, thuế, điều kiện tham gia và diện tích còn trống với Swissenviro. Đầu mối công khai: Urs Heutschi, urs.heutschi@swissenviro.ch."
+            ]
+          },
+          {
+            "heading": "Cơ hội cho doanh nghiệp Thụy Sĩ và Việt Nam",
+            "paragraphs": [
+              "Hãng Thụy Sĩ có thiết bị quan trắc, bơm công nghiệp hoặc xử lý nước có thể dùng triển lãm để tìm nhà phân phối, đơn vị tích hợp và dịch vụ bảo trì tại chỗ. Nên chuẩn bị thông số thiết bị, yêu cầu hiệu chuẩn, chi phí bảo trì và khả năng kết nối hệ thống để đối tác so sánh.",
+              "Doanh nghiệp Việt Nam có thể dùng sự kiện để tìm công nghệ hoặc đối tác triển khai tại Việt Nam. Chưa xác nhận chương trình kết nối riêng cho 2027, danh sách doanh nghiệp Thụy Sĩ tham gia hay cơ hội bán hàng vào Thụy Sĩ từ thông báo này."
+            ]
+          },
+          {
+            "heading": "Tín hiệu nhu cầu riêng: quan trắc các lưu vực miền Bắc",
+            "paragraphs": [
+              "Quyết định 2317/QĐ-TTg ngày 25/11/2026 phê duyệt đề án phục hồi Bắc Hưng Hải, Nhuệ–Đáy và Ngũ Huyện Khê. Mục III.3 đề cập quan trắc tự động liên tục, kết nối dữ liệu quốc gia, và nêu các điểm như Tân Lang, Cầu Giẽ và cầu Đình Tràng. Đây là tín hiệu chính sách độc lập đáng theo dõi để hiểu nhu cầu thiết bị và tích hợp dữ liệu. Chưa xác minh gói thầu cụ thể, bên mua hoặc liên hệ nào giữa đề án và gian hàng."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Application deadline and listed prices",
+            "paragraphs": [
+              "Swissenviro plans to hold its pavilion at Vietwater & WETV Expo on 3–5 November 2027 at the Saigon Exhibition and Convention Center (SECC). Its exhibition listing gives 6 August 2027 as the application deadline. Vietwater organiser Informa confirms the dates and venue, but some programme entries on its website still refer to past editions.",
+              "The 2027 form lists CHF 2,950 for a roughly 2 m² startup package, CHF 6,450 for a 6 m² stand and CHF 500 for brochure display. It lists a separate CHF 850 registration fee with exemptions for named member groups. Whether that fee applies to brochure-only exhibitors is unclear. Confirm the total cost, tax, eligibility and available space with Swissenviro. Its published contact is Urs Heutschi, urs.heutschi@swissenviro.ch."
+            ]
+          },
+          {
+            "heading": "What firms on either side could do",
+            "paragraphs": [
+              "Swiss suppliers of water-monitoring equipment, industrial pumps or treatment systems could look for distributors, systems integrators and local maintenance partners. Agreeing on calibration, servicing and data integration would be as important as comparing hardware specifications.",
+              "Vietnamese firms could use the show to assess technology and identify implementation partners for Viet Nam. The notice does not confirm a dedicated 2027 matching programme, a list of Swiss participants or an opportunity to sell into Switzerland."
+            ]
+          },
+          {
+            "heading": "A separate policy signal in northern Viet Nam",
+            "paragraphs": [
+              "Decision 2317/QĐ-TTg of 25 November 2026 approves a restoration plan for the Bắc Hưng Hải, Nhuệ–Đáy and Ngũ Huyện Khê systems. Section III.3 envisages continuous automated monitoring connected to the national data system and names sites such as Tân Lang, Cầu Giẽ and Đình Tràng bridge. It is a useful signal for equipment and data integration, but no open tender, specific buyer or link to the exhibition has been verified."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "viet-nam-han-quoc-vkist-giai-doan-hai",
+      "date": "2026-12-01",
+      "category": "cooperation",
+      "status": "published",
+      "title": {
+        "vi": "Việt Nam và Hàn Quốc trao văn kiện triển khai VKIST giai đoạn 2",
+        "en": "Viet Nam and South Korea exchange documents for the next phase of VKIST"
+      },
+      "summary": {
+        "vi": "Hai bên trao quyết định phê duyệt dự án và văn bản trao đổi về viện trợ tại Seoul ngày 26/11. Dự án 2026–2033 hướng tới nghiên cứu có thể ứng dụng tại doanh nghiệp; chưa có bằng chứng về giải ngân hay một đợt tuyển dự án cho công ty.",
+        "en": "The two sides exchanged the project approval and aid documents in Seoul on 26 November. The 2026–2033 programme aims to connect research with industry, but the exchange does not show a disbursement or an open call for companies."
+      },
+      "source": {
+        "name": "Viện Khoa học và Công nghệ Việt Nam – Hàn Quốc (VKIST)",
+        "url": "https://vkist.gov.vn/vi/post/viet-nam-han-quoc-trao-van-kien-trien-khai-du-an-vkist-rd-tri-gia-30-trieu-usd-906.htm"
+      },
+      "sources_extra": [
+        "https://mst.gov.vn/viet-nam-han-quoc-thuc-day-hop-tac-nghien-cuu-phat-trien-va-thuong-mai-hoa-cong-nghe-197261127190754541.htm",
+        "https://mst.gov.vn/vkist-va-kist-thuc-day-thuong-mai-hoa-ket-qua-tu-8-nhiem-vu-nghien-cuu-197261120225715358.htm"
+      ],
+      "images": [
+        {
+          "src": "/images/viet-nam-han-quoc-vkist-giai-doan-hai.jpg",
+          "alt": {
+            "vi": "Minh họa nghiên cứu quy trình xử lý chất lỏng trong phòng thí nghiệm thí điểm",
+            "en": "Illustration of fluid-processing research at a pilot laboratory"
+          },
+          "credit": "Verti · Minh họa AI, không phải ảnh sự kiện / AI illustration, not an event photograph"
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Từ kế hoạch sang văn kiện triển khai",
+            "paragraphs": [
+              "Theo Viện Khoa học và Công nghệ Việt Nam – Hàn Quốc (VKIST), lễ trao văn kiện ngày 26/11 tại Seoul diễn ra trong buổi làm việc với Cơ quan Hợp tác quốc tế Hàn Quốc (KOICA). Viện nêu viện trợ không hoàn lại 39 tỷ won, tương đương khoảng 30 triệu USD theo tỷ giá tham chiếu mà phía dự án sử dụng. Đây là quy mô viện trợ công bố, không phải số tiền đã chuyển."
+            ]
+          },
+          {
+            "heading": "Nhà máy có thể đưa bài toán vào nghiên cứu",
+            "paragraphs": [
+              "Một ví dụ có từ trước là nghiên cứu chung của VKIST và Viện Khoa học và Công nghệ Hàn Quốc (KIST) tại Hyundai Aluminum Vina. Bộ Khoa học và Công nghệ cho biết nhóm phát triển hệ thống thu hồi nhôm từ nước thải anod hóa để tạo phèn nhôm và đã nộp đơn sáng chế. Chưa có bằng chứng công khai về hợp đồng chuyển giao hệ thống đó, doanh số hay vận hành ổn định lâu dài.",
+              "Giá trị của mô hình này là xuất phát từ một dòng thải có thật và một nhà máy cụ thể. Để chuyển thành ứng dụng thương mại, các bên còn phải kiểm tra chi phí vận hành, độ ổn định, chất lượng sản phẩm đầu ra, ai chịu chi phí thử nghiệm và cách phân chia quyền với kết quả."
+            ]
+          },
+          {
+            "heading": "Điều cần theo dõi trong năm 2027",
+            "paragraphs": [
+              "Bộ Khoa học và Công nghệ đề nghị cụ thể hóa kế hoạch 2027 và đề nghị phía KIST xem xét khả năng hỗ trợ vườn ươm công nghệ công nghiệp tại Cần Thơ. Đề nghị này không đồng nghĩa Cần Thơ đã được phân bổ vốn giai đoạn 2. Chưa thấy lịch gọi đề xuất hoặc tiêu chí dành cho doanh nghiệp. Dấu mốc đáng theo dõi là kế hoạch triển khai công khai, danh sách đề tài và cách doanh nghiệp đề xuất bài toán thí điểm."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "From planning to formal project documents",
+            "paragraphs": [
+              "According to the Viet Nam–Korea Institute of Science and Technology (VKIST), the 26 November exchange in Seoul took place during a meeting with the Korea International Cooperation Agency (KOICA). VKIST describes KRW 39 billion in non-reimbursable aid, about USD 30 million at the project’s reference exchange rate. That is the announced funding scale, not an amount already paid out."
+            ]
+          },
+          {
+            "heading": "An industrial problem can set the research agenda",
+            "paragraphs": [
+              "One earlier example comes from joint work by VKIST and the Korea Institute of Science and Technology (KIST) at Hyundai Aluminum Vina. Viet Nam’s science ministry says the team developed a system to recover aluminum from anodizing wastewater for alum production and filed a patent application. It did not report a transfer contract, sales or sustained commercial operation for the system.",
+              "The case is useful because it starts with a real waste stream at a named factory. Commercial use would still depend on operating costs, reliability, output quality, who pays for the trial and how rights to the results are allocated."
+            ]
+          },
+          {
+            "heading": "What to watch in 2027",
+            "paragraphs": [
+              "Viet Nam’s science ministry called for a concrete 2027 work plan and asked KIST to explore support for the industrial technology incubator in Cần Thơ. This is not a confirmed allocation to the city under phase two. A public implementation plan, a project list or a mechanism for businesses to submit pilot problems would be a meaningful next step."
+            ]
+          }
+        ]
+      }
+    },
+    {
       "slug": "co2-tu-khong-khi-dien-phan-1000-gio",
       "category": "frontier-tech",
       "date": "2026-11-30",
