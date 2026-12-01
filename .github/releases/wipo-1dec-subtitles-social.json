@@ -1,0 +1,13 @@
+{
+  "files": {
+    "scripts/wipo-1dec-subtitles-social.py": "3a1b4182d148b7cf83770c617e38f3e0095437e7291fed59893bbc4ed5c2ca09",
+    "wipo-1dec-subtitles-social/batch.json": "1c29a87d3349d8a4dfd37a36f5185df91c1534fc44db68f348f18feea537d0e9",
+    "wipo-1dec-subtitles-social/vi.mp4": "ab8117d433da2cf86335b55dc4ffebf2194f6babfd7bbe1f74fc0ea48818e718",
+    "wipo-1dec-subtitles-social/en.mp4": "c33c5bf357c410ae2fad72193d3b357a6e197e0b355a66a0978680a6ebdaf63c"
+  },
+  "website": {
+    "articles/algeria-wipo-trung-tam-ho-tro-so-huu-tri-tue-startup/": "db63bfaf048c62e6b77e6b4854db2d643cf6f0864b3067c3733224645ff84f48",
+    "en/articles/algeria-wipo-trung-tam-ho-tro-so-huu-tri-tue-startup/": "574a96bc1ac4d75c6d15b54de10b11c869ddc1d4868dfd29a1773ad362eb1627",
+    "images/algeria-wipo-trung-tam-ho-tro-so-huu-tri-tue-startup.jpg": "6785ac133237fa54bd64e3249380ab8f2af04c6a1dd330061957b489def57a3c"
+  }
+}

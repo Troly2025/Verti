@@ -1,0 +1,81 @@
+{
+  "slug": "algeria-wipo-trung-tam-ho-tro-so-huu-tri-tue-startup",
+  "category": "wipo-news",
+  "date": "2026-12-01",
+  "status": "published",
+  "title": {
+    "vi": "Algeria thử cách đưa tư vấn sở hữu trí tuệ đến startup",
+    "en": "Algeria’s new IP centre gives start-ups a route from workshops to advice"
+  },
+  "summary": {
+    "vi": "Khoảng 30 startup dự hoạt động đầu tiên của Trung tâm Sở hữu trí tuệ cho doanh nghiệp tại Alger. Bước tiếp theo dự kiến là tư vấn riêng cho các doanh nghiệp được chọn.",
+    "en": "Around 30 Algerian start-ups attended the centre’s first workshop in Algiers. Selected businesses are expected to receive individual advice next."
+  },
+  "source": {
+    "name": "WIPO Algeria Office",
+    "url": "https://www.wipo.int/en/web/office-algeria/w/news/2026/renforcent-partenariat-propri%C3%A9t%C3%A9-intellectuelle-service-croissance-entreprises"
+  },
+  "sources_extra": [
+    "https://www.wipo.int/meetings/en/details.jsp?meeting_id=94968",
+    "https://www.wipo.int/en/web/business/w/news/2026/wipo-and-algeria-venture-join-forces-to-launch-a-joint-ip-for-business-center-for-algerian-startups-and-smes",
+    "https://commons.wikimedia.org/wiki/File:Algiers_Bay.jpg",
+    "https://creativecommons.org/licenses/by-sa/4.0/"
+  ],
+  "images": [
+    {
+      "src": "/images/algeria-wipo-trung-tam-ho-tro-so-huu-tri-tue-startup.jpg",
+      "alt": {
+        "vi": "Vịnh Alger",
+        "en": "Algiers Bay"
+      },
+      "credit": "Soheib mehdaoui / Wikimedia Commons, CC BY-SA 4.0. Ảnh tư liệu đã chỉnh kích thước, không phải ảnh buổi tập huấn. / Resized archive image, not a photograph of the workshop."
+    }
+  ],
+  "body": {
+    "vi": [
+      {
+        "heading": "Từ thỏa thuận đến hoạt động đầu tiên",
+        "paragraphs": [
+          "Văn phòng WIPO tại Algeria cho biết ngày 23/11/2026, trung tâm tổ chức buổi tập huấn đầu tiên tại Alger cho khoảng 30 startup thuộc nhiều ngành. Hoạt động này triển khai thỏa thuận WIPO và Algeria Venture ký ngày 9/9/2026, sau ba đợt tư vấn quản trị sở hữu trí tuệ trước đó."
+        ]
+      },
+      {
+        "heading": "Bảo hộ gì và dùng vào việc gì?",
+        "paragraphs": [
+          "Chương trình đi từ nhận diện tài sản như phần mềm, nhãn hiệu và bí quyết đến việc chọn cái gì cần bảo hộ, bảo hộ khi nào và có thể khai thác qua cấp phép, hợp tác hay nhượng quyền ra sao. Theo WIPO, doanh nghiệp được chọn sẽ có buổi tư vấn riêng với chuyên gia. Một đợt hỗ trợ chuyên sâu dự kiến vào năm 2027."
+        ]
+      },
+      {
+        "heading": "Điểm đáng theo dõi",
+        "paragraphs": [
+          "Mô hình có thể hữu ích cho các vườn ươm muốn nối buổi tập huấn chung với khuyến nghị cho từng doanh nghiệp. Tuy nhiên, số người dự chưa cho biết bao nhiêu doanh nghiệp sẽ được tư vấn hoặc đạt hợp đồng thương mại. Đó mới là các kết quả cần theo dõi."
+        ]
+      }
+    ],
+    "en": [
+      {
+        "heading": "From an agreement to a first workshop",
+        "paragraphs": [
+          "WIPO’s Algeria office says the centre held its first workshop in Algiers on 23 November 2026, with around 30 start-ups from several sectors. It follows a 9 September 2026 agreement between WIPO and Algeria Venture, building on three earlier intellectual property management clinics."
+        ]
+      },
+      {
+        "heading": "What to protect and how to use it",
+        "paragraphs": [
+          "The programme took companies from identifying assets such as software, brands and know-how to deciding what to protect, when to act and whether licensing, partnerships or franchising could help. WIPO says selected businesses will receive individual advice. A deeper management clinic is planned for 2027."
+        ]
+      },
+      {
+        "heading": "What to watch",
+        "paragraphs": [
+          "Incubators could use this model to connect group training with advice for individual businesses. Attendance does not show how many companies will receive follow-up advice or sign commercial deals. Those are the outcomes to watch."
+        ]
+      }
+    ]
+  },
+  "sync": {
+    "photo": "src/images/algeria-wipo-trung-tam-ho-tro-so-huu-tri-tue-startup.jpg",
+    "source_name": "WIPO",
+    "credit": "Soheib mehdaoui / Wikimedia Commons, CC BY-SA 4.0. Ảnh tư liệu đã chỉnh kích thước, không phải ảnh buổi tập huấn. / Resized archive image, not a photograph of the workshop. https://commons.wikimedia.org/wiki/File:Algiers_Bay.jpg https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}
