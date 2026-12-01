@@ -1,0 +1,18 @@
+{
+  "files": {
+    "scripts/wipo-1dec-0200-meta.py": "648b4743d3b67fcdc441ca367747dfc60d837abc8afee7ff916a723987875aa8",
+    "wipo-1dec-0200-meta/batch.json": "ca7c15382f5902f262ee6eb45de7f1cf4fc1b10a89eb9a61b1b4f71818df379f",
+    "src/images/gian-hang-thuy-si-vietwater-2027.jpg": "18f928a0a3c2ce800b737d491630a2deed582dacb8397ebec5d7a520c912fa0f",
+    "wipo-1dec-0200-meta/gian-hang-thuy-si-vietwater-2027.mp4": "6a29ee0f48b10d7ab9cc114138a50f953fbd664ecce39f7d7ae2948a4f52b634",
+    "src/images/viet-nam-han-quoc-vkist-giai-doan-hai.jpg": "e74559fe3e88109b1446ea7396abb0cd4c73ad578446c2c4797a8c7233d960bb",
+    "wipo-1dec-0200-meta/viet-nam-han-quoc-vkist-giai-doan-hai.mp4": "6b42682122eef84815c4a774ed19598d89a29d7323b75a06026dce83ce5079a4"
+  },
+  "website": {
+    "articles/gian-hang-thuy-si-vietwater-2027/": "371625dc69b5548ab56283ca3d6a27f987fab1b5d7c690d1639bd1aa6f3da6be",
+    "en/articles/gian-hang-thuy-si-vietwater-2027/": "bf85b1b7addd438ff6e138bfd7ea786169edbd744a8e26be500a4118a7108b37",
+    "images/gian-hang-thuy-si-vietwater-2027.jpg": "18f928a0a3c2ce800b737d491630a2deed582dacb8397ebec5d7a520c912fa0f",
+    "articles/viet-nam-han-quoc-vkist-giai-doan-hai/": "d79ee1393e710c8c94038d077980e916c424e9a4f944dad95806e0a8b2e10929",
+    "en/articles/viet-nam-han-quoc-vkist-giai-doan-hai/": "234606b2089fddb6b8f19aaf9a8b57db05c23dc7fb0c216da85b2362b7c58b33",
+    "images/viet-nam-han-quoc-vkist-giai-doan-hai.jpg": "e74559fe3e88109b1446ea7396abb0cd4c73ad578446c2c4797a8c7233d960bb"
+  }
+}
