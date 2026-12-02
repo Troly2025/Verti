@@ -1,0 +1,17 @@
+{
+  "base": "87b208fb182658495cc10a3b0b1396cd12629662",
+  "files": {
+    "scripts/wipo-2dec-manual-articles.py": "f1c608c97ba3839634ef5b44a9cec09ca7ecc2da60a43035e87a6618dd7b6ff9",
+    "wipo-2dec-manual-articles/batch.json": "6b304f55e6a5f4d1828858a8de33d7b75404d15c5d6fb62dcb60ffe299585f85",
+    "wipo-2dec-manual-articles/utm-city2city-tu-van-thanh-pho-9-12.b64": "6b2676191af4ebaa7b809f6a0234d9cd5119df49899c0764d11d8fa58ae76857",
+    "wipo-2dec-manual-articles/who-wipo-wto-san-xuat-san-pham-y-te.b64": "b28cab6771e63f51a6efeac37775a876be785dfadefdd3d8fe4cfce87288ab8e"
+  },
+  "website": {
+    "articles/who-wipo-wto-san-xuat-san-pham-y-te/": "da578ea450b9c35a9881875709d2248a342b368e2379f98539de8e794178a83c",
+    "en/articles/who-wipo-wto-san-xuat-san-pham-y-te/": "8b0aa2ec7b948466a1248ceedcaf911410dffe1db2f5a4865112294fad7f61a0",
+    "images/who-wipo-wto-san-xuat-san-pham-y-te.svg": "804a3524f8597591218cf6fed9502d43038d6acf80f72c7fcd9e34734605c486",
+    "articles/utm-city2city-tu-van-thanh-pho-9-12/": "1be1f33bb28df04c98719eed4a26ee8f0ef71679fac0f4639aff0803447bcb50",
+    "en/articles/utm-city2city-tu-van-thanh-pho-9-12/": "43b73c9b50453d9563f8d3c3d1e55678a7f451271a074b0fc7e3dfce96db2b0f",
+    "images/utm-city2city-tu-van-thanh-pho-9-12.svg": "551ad3ae5b64d193cdde6cc12a47009cd4f923d1d8925492a490ce4d17546be4"
+  }
+}
