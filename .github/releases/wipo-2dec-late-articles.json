@@ -1,0 +1,25 @@
+{
+  "files": {
+    "scripts/wipo-2dec-late-articles.py": "f5c249c5af1b2d65471ef2622a9db7cc8cee6e9a5db5af6af28c1b8e1ff5a94c",
+    "wipo-2dec-late-articles/batch.json": "c84253130577aea2c842aa17852be27d635ce5872bd0238e5a85654679889cc6",
+    "wipo-2dec-manual-articles/who-wipo-wto-san-xuat-san-pham-y-te.b64": "b28cab6771e63f51a6efeac37775a876be785dfadefdd3d8fe4cfce87288ab8e",
+    "wipo-2dec-manual-articles/utm-city2city-tu-van-thanh-pho-9-12.b64": "6b2676191af4ebaa7b809f6a0234d9cd5119df49899c0764d11d8fa58ae76857",
+    "src/images/sccr49-ngoai-le-ban-quyen-bao-ton-tiep-can-giao-duc.jpg": "e4359bcf0d4501cd96c97a94366653f221e2d367229b7707e3ddfcfecd6c07d0",
+    "src/images/wipo-30-nam-hai-hiep-uoc-internet.jpg": "945c59a38ada4c37a4a544c4d7b5f2268ff52ee73e8086f98c3b9e91f03cf0e6"
+  },
+  "website": {
+    "articles/who-wipo-wto-san-xuat-san-pham-y-te/": "8ffaf2fe94c58e2c42385e76b3474c94870a293b94d22e92b414a5de2e52627b",
+    "en/articles/who-wipo-wto-san-xuat-san-pham-y-te/": "89296881ba8a8f25395503bc89c52a7ce64047f7aaeace1f5549b820a231a625",
+    "images/who-wipo-wto-san-xuat-san-pham-y-te.svg": "804a3524f8597591218cf6fed9502d43038d6acf80f72c7fcd9e34734605c486",
+    "articles/utm-city2city-tu-van-thanh-pho-9-12/": "6f74fd693a87de97e2182a9fd4a0b55e40f9530201fb4c3dbc3163cc8f89c0f1",
+    "en/articles/utm-city2city-tu-van-thanh-pho-9-12/": "d9a274a969b4a470d39717a65369d9f02c4636a6ddec5cceb4eda69300745bda",
+    "images/utm-city2city-tu-van-thanh-pho-9-12.svg": "551ad3ae5b64d193cdde6cc12a47009cd4f923d1d8925492a490ce4d17546be4",
+    "articles/sccr49-ngoai-le-ban-quyen-bao-ton-tiep-can-giao-duc/": "ceb494a8d7d1b4b17e7362547d83d70d9e3af06bd72ddc44c72f30e2d89978d8",
+    "en/articles/sccr49-ngoai-le-ban-quyen-bao-ton-tiep-can-giao-duc/": "6bbffec6e0e015180d4aebf1234d5e6304419497e1575366d7195465125945c6",
+    "images/sccr49-ngoai-le-ban-quyen-bao-ton-tiep-can-giao-duc.jpg": "e4359bcf0d4501cd96c97a94366653f221e2d367229b7707e3ddfcfecd6c07d0",
+    "articles/wipo-30-nam-hai-hiep-uoc-internet/": "3dbbf589e9ac3d444d2b7741ff62374d3c8b2b23d7c561f28d3fc770ff3b50aa",
+    "en/articles/wipo-30-nam-hai-hiep-uoc-internet/": "a74c9a82b1e3d0d7088bf0f24db92b4dd18fd3c2157a39f187013dcc8cdc3d99",
+    "images/wipo-30-nam-hai-hiep-uoc-internet.jpg": "945c59a38ada4c37a4a544c4d7b5f2268ff52ee73e8086f98c3b9e91f03cf0e6"
+  },
+  "base": "30e97f5381af61bccadccd4985b561ee8b38b0d8"
+}
