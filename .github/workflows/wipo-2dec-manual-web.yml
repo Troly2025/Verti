@@ -1,0 +1,56 @@
+name: WIPO 2 December manual website
+on:
+  push:
+    branches: [main]
+    paths: ['.github/releases/wipo-2dec-manual-web.json']
+permissions:
+  contents: read
+jobs:
+  website:
+    if: github.repository == 'Troly2025/Verti' && github.event.before == 'aa155d0c68e5c8aad32d81f83891eac134b304e5' && github.run_attempt == 1
+    concurrency:
+      group: verti-cloudflare-production-worker
+      cancel-in-progress: false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Validate site and exact static bundle
+        run: |
+          test "$(git rev-parse HEAD~1)" = aa155d0c68e5c8aad32d81f83891eac134b304e5
+          printf "%s  %s\n" "1a58b76f187999d48d9cf0a1c7919c5a660447f90a189ea4d91e228bf3271b29" "content/articles.json" | sha256sum -c -
+          npm test
+          bash scripts/test-worker-release.sh
+          npm run build
+          test "$(python3 scripts/verti-dist-digest.py)" = "$(jq -er .dist_sha256 .github/releases/wipo-2dec-manual-web.json)"
+          for f in dist/index.html dist/en/index.html; do
+            grep -Fq 'id="contact"' "$f"
+            test "$(grep -Fo '+41 76543 5869' "$f" | wc -l)" -eq 2
+            test "$(grep -Fo '+84 91 78910 56' "$f" | wc -l)" -eq 2
+          done
+          npm ci --ignore-scripts --no-fund --no-audit
+      - name: Stage verified pages
+        id: stage
+        env:
+          CLOUDFLARE_ACCOUNT_ID: d29afda5c9fd5a4bb66ffdab0e1d5ab1
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          VERTI_OPERATION: stage
+          WRANGLER_SEND_METRICS: 'false'
+        run: bash scripts/worker-release.sh
+      - name: Promote only that stage
+        env:
+          CLOUDFLARE_ACCOUNT_ID: d29afda5c9fd5a4bb66ffdab0e1d5ab1
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          VERTI_OPERATION: promote
+          VERTI_VERSION_ID: ${{ steps.stage.outputs.version_id }}
+          VERTI_EXPECTED_ACTIVE_VERSION: ${{ steps.stage.outputs.previous_version }}
+          WRANGLER_SEND_METRICS: 'false'
+        run: bash scripts/worker-release.sh
