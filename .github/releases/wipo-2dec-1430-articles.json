@@ -1,0 +1,24 @@
+{
+  "files": {
+    "wipo-2dec-1430-articles/efta-viet-nam-thuy-si-moc-trinh-quoc-hoi-2027.jpg": "787ec183e13a62011513293b428bd5f0a3f36f7b269fe784b152d166154eccad",
+    "wipo-2dec-1430-articles/eu-ho-chieu-so-vat-lieu-xay-dung-hoi-thao-4-12.jpg": "5b6b77023e2e45db73593520a429411441f51d5a8dbf1ee0fa6f1a9adcb69661",
+    "wipo-2dec-1430-articles/nedo-khao-sat-300-de-tai-tiet-kiem-nang-luong.jpg": "4babb9b58577c5a14d94f257208a9f5cc9d5430b425198ddc1e2ccc33d868b48",
+    "wipo-2dec-1430-articles/wipo-manaus-chi-dan-dia-ly-brazil-peru.jpg": "1c013417522d5976e7fa917fad03f7104b949e9bf5f1ff01657296eba9d126ff",
+    "wipo-2dec-1430-articles/batch.json": "4cd8a7361aba6ba05cba21efd91a9e30d17cfeb24afe0d0de0102f837be1172f",
+    "scripts/wipo-2dec-1430-articles.py": "6f6770b0b0bb7ff6382e226f08b60b47a8c832a2b05bac68ad518e81f9982422"
+  },
+  "website": {
+    "articles/efta-viet-nam-thuy-si-moc-trinh-quoc-hoi-2027/": "9729b496246d11f2de8a240b0a6e0f2d4e52bdb805ea1fbf6f7642367668b4d5",
+    "en/articles/efta-viet-nam-thuy-si-moc-trinh-quoc-hoi-2027/": "6ef5e72b5d1153f123f2c4d8b0ded93e7f78957826c478553ecb4bab06921f8b",
+    "images/efta-viet-nam-thuy-si-moc-trinh-quoc-hoi-2027.svg": "6d69bef98daaca477c12e08e963381458146a1e00fdad673c532d2a0ef899ea9",
+    "articles/eu-ho-chieu-so-vat-lieu-xay-dung-hoi-thao-4-12/": "f03f65c04bb64712d6491bd10599e1232e791a6af0be5bcd4e427b69c6c84700",
+    "en/articles/eu-ho-chieu-so-vat-lieu-xay-dung-hoi-thao-4-12/": "6dd03017f62e2fb39e4a9cde6b3c5ca59ed6cac27ba4a5ad5859f94376de8f39",
+    "images/eu-ho-chieu-so-vat-lieu-xay-dung-hoi-thao-4-12.svg": "9aa6e86946f13344d7264d13223eaa05a66fbd54468a461bbfa63cb7fa1f1ac9",
+    "articles/nedo-khao-sat-300-de-tai-tiet-kiem-nang-luong/": "0458950060fd284b460ec261e19e986e9348e74ba637dbf8bd50f90997163d04",
+    "en/articles/nedo-khao-sat-300-de-tai-tiet-kiem-nang-luong/": "c8b4b1e340d3a3a85a530d3ce4e878554d42fc8915fe8de666d038dbb055f0b9",
+    "images/nedo-khao-sat-300-de-tai-tiet-kiem-nang-luong.svg": "e500e3cce1f9d07b51882a435113c7e7febe4e6f3e366e60de0059a786faaa88",
+    "articles/wipo-manaus-chi-dan-dia-ly-brazil-peru/": "2c2859a0371290dfe16a8f6fa4f90c47857692b8c4835f1528f3a0da5935ab75",
+    "en/articles/wipo-manaus-chi-dan-dia-ly-brazil-peru/": "b2f4902280784e9b4c6c046b3c11581edfb237abfb82dae628fd8d3eb5f9d57c",
+    "images/wipo-manaus-chi-dan-dia-ly-brazil-peru.svg": "e047d3c48a4287b52dfe1ba3ca1c3e582ccf4567a33415c99fd6adba3b43f554"
+  }
+}
