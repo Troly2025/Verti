@@ -1,6 +1,96 @@
 {
   "articles": [
     {
+      "slug": "cern-fcc-ket-qua-tham-van-phap-thuy-si",
+      "status": "published",
+      "date": "2026-12-02",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "CERN công bố kết quả tham vấn Pháp–Thụy Sĩ về máy gia tốc FCC",
+        "en": "CERN releases French and Swiss public consultation reports on the FCC"
+      },
+      "summary": {
+        "vi": "Hai báo cáo được công bố ngày 02/12. Công chúng có thể nghe trình bày kết quả trực tuyến ngày 03/12 và 08/12; CERN dự kiến trả lời chính thức đầu tháng 3/2027.",
+        "en": "Two reports were released on 2 December. Public online presentations follow on 3 and 8 December, and CERN expects to issue its formal response in early March 2027."
+      },
+      "source": {
+        "name": "CERN",
+        "url": "https://home.cern/participation-citoyenne-sur-le-fcc-les-bilans-francais-et-suisse-sont-publies/"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Công bố hai báo cáo, chưa phê duyệt dự án",
+            "paragraphs": [
+              "CERN cho biết sau khoảng bốn tháng tham vấn, các bên nộp hơn 80 tập ý kiến và người tham gia đặt hơn 350 câu hỏi. Báo cáo phía Pháp do nhóm điều hành tranh luận công khai và Chủ tịch Ủy ban Quốc gia về tranh luận công khai (CNDP) công bố. Phía Thụy Sĩ công bố báo cáo tham vấn và bản tổng hợp của đơn vị đánh giá. Đây là dữ liệu đầu vào cho bước xem xét, không phải quyết định xây dựng."
+            ]
+          },
+          {
+            "heading": "Hai buổi trực tuyến để nghe kết quả",
+            "paragraphs": [
+              "Phía Pháp trình bày ngày 03/12, 19:00–20:00 giờ Geneva (01:00–02:00 ngày 04/12 giờ Việt Nam). Form đăng ký: https://www.debatpublic.fr/projet-accelerateur-particules/inscription-reunion-presentation-compte-rendu . Phía Thụy Sĩ trình bày ngày 08/12, 18:30–19:30 giờ Geneva (00:30–01:30 ngày 09/12 giờ Việt Nam); CERN công bố đường vào Teams: https://teams.microsoft.com/meet/338646203271976?p=JdIDnHXoEg19JP7K8E . Đường Teams là link vào buổi họp, không phải đơn đăng ký."
+            ]
+          },
+          {
+            "heading": "Bước tiếp theo đáng theo dõi",
+            "paragraphs": [
+              "Máy va chạm vòng tương lai (FCC) đang được nghiên cứu với đường hầm khoảng 91 km ở vùng biên giới Pháp–Thụy Sĩ. CERN dự kiến trả lời chính thức vào đầu tháng 3/2027. Với các viện và doanh nghiệp theo dõi hạ tầng nghiên cứu, phản hồi đó có thể cho thấy nhóm câu hỏi môi trường, hạ tầng và ảnh hưởng địa phương nào cần làm rõ tiếp; không có căn cứ coi việc công bố báo cáo là mở mua sắm."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Consultation reports, not project approval",
+            "paragraphs": [
+              "CERN says that after about four months of consultation, stakeholders submitted more than 80 position notebooks and participants asked more than 350 questions. The French material includes a report from the public debate team and an assessment from the chair of the National Commission for Public Debate (CNDP). The Swiss material includes a consultation report and an evaluator’s summary. These reports inform the process; they do not authorise construction."
+            ]
+          },
+          {
+            "heading": "Two online presentations",
+            "paragraphs": [
+              "The French presentation is on 3 December, 19:00–20:00 Geneva time (01:00–02:00 on 4 December in Viet Nam). Register at https://www.debatpublic.fr/projet-accelerateur-particules/inscription-reunion-presentation-compte-rendu . The Swiss presentation is on 8 December, 18:30–19:30 Geneva time (00:30–01:30 on 9 December in Viet Nam). CERN provides this Teams access link: https://teams.microsoft.com/meet/338646203271976?p=JdIDnHXoEg19JP7K8E . It opens the meeting rather than a registration form."
+            ]
+          },
+          {
+            "heading": "What to watch next",
+            "paragraphs": [
+              "The proposed Future Circular Collider (FCC) would use a tunnel of roughly 91 km across the French–Swiss border area. CERN expects to issue its formal response in early March 2027. That response can help research organisations and businesses see which environmental, infrastructure and local questions remain. Publication of the reports does not mean that procurement has opened."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/cern-fcc-ket-qua-tham-van-phap-thuy-si.jpg",
+          "alt": {
+            "vi": "Minh họa đường hầm máy gia tốc tròn dưới địa hình vùng biên giới Pháp và Thụy Sĩ",
+            "en": "Illustration of a circular accelerator tunnel beneath terrain along the French–Swiss border"
+          },
+          "credit": "Minh họa ý niệm, không phải bản đồ tuyến / Concept illustration, not a route map: Verti"
+        }
+      ],
+      "sources_extra": [
+        "https://www.debatpublic.fr/projet-accelerateur-particules/inscription-reunion-presentation-compte-rendu",
+        "https://teams.microsoft.com/meet/338646203271976?p=JdIDnHXoEg19JP7K8E"
+      ],
+      "references": [
+        {
+          "url": "https://www.debatpublic.fr/projet-accelerateur-particules/inscription-reunion-presentation-compte-rendu",
+          "label": {
+            "vi": "Đăng ký webinar phía Pháp 03/12",
+            "en": "Register for the French webinar on 3 December"
+          }
+        },
+        {
+          "url": "https://teams.microsoft.com/meet/338646203271976?p=JdIDnHXoEg19JP7K8E",
+          "label": {
+            "vi": "Vào Teams, buổi phía Thụy Sĩ 08/12",
+            "en": "Join the Swiss session on Teams on 8 December"
+          }
+        }
+      ]
+    },
+    {
       "slug": "sccr49-ngoai-le-ban-quyen-bao-ton-tiep-can-giao-duc",
       "status": "published",
       "date": "2026-12-02",

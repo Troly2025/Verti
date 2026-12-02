@@ -1,0 +1,13 @@
+{
+  "base": "b40fa3be9be10271c8cb0b220818e4a30c25e45e",
+  "files": {
+    "scripts/wipo-2dec-cern-social.py": "1290edcd10f69d0b66a6d805e256b7df61522b7adbdf19cb9556e81d6e7f963a",
+    "wipo-2dec-cern-social/batch.json": "3a51712bcefa19bc62d6688cf8fab3180a40bfc85e7c709920d96f9bd5e94f84",
+    "src/images/cern-fcc-ket-qua-tham-van-phap-thuy-si.jpg": "bd44b90989a0c2d813f9346b1f52f81f655b2a3d37e86820b99183301473e5a0"
+  },
+  "website": {
+    "articles/cern-fcc-ket-qua-tham-van-phap-thuy-si/": "1e578ebe08a866fed6cd66ea74467e7077c9c0b89abab51aca16ba10131cf0a5",
+    "en/articles/cern-fcc-ket-qua-tham-van-phap-thuy-si/": "81c56566fe912060663722d8dcf6dd01a338dcbf914447dede4d20f93ccc27d6",
+    "images/cern-fcc-ket-qua-tham-van-phap-thuy-si.jpg": "bd44b90989a0c2d813f9346b1f52f81f655b2a3d37e86820b99183301473e5a0"
+  }
+}
