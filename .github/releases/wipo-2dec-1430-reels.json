@@ -1,0 +1,28 @@
+{
+  "files": {
+    "scripts/wipo-2dec-1430-reels.py": "2404365b41c00a8cc1d5c5a0e2bc987080e703b13aa80f883bdfd15da2ff6470",
+    "wipo-2dec-1430-reels/batch.json": "e374b64b55e8f19c6c5a9964c4fd0706cdb6e1ca46213ac7a592f6c49a962018",
+    "wipo-2dec-1430-reels/efta-viet-nam-thuy-si-moc-trinh-quoc-hoi-2027/vi.mp4": "01e4851e5cca9fe14107370dd9251621dcabb401787f00c1dcaf7f2ed9dbb522",
+    "wipo-2dec-1430-reels/efta-viet-nam-thuy-si-moc-trinh-quoc-hoi-2027/en.mp4": "8010749d48aa914e04fd4ded18a395ae9e2d8fa96b62f6e2403386e0515c5c37",
+    "wipo-2dec-1430-reels/eu-ho-chieu-so-vat-lieu-xay-dung-hoi-thao-4-12/vi.mp4": "04934a9672527bdc44ee29d0bda7a725df87f462c85bb5298471eb07d6ff7df4",
+    "wipo-2dec-1430-reels/eu-ho-chieu-so-vat-lieu-xay-dung-hoi-thao-4-12/en.mp4": "d8fcb46e1da97d88214e22270415307285d25ce20983532bd4fd9c76f214e5ba",
+    "wipo-2dec-1430-reels/nedo-khao-sat-300-de-tai-tiet-kiem-nang-luong/vi.mp4": "ed9bb79d885ce24c473eabb481870aff10688e7df1d954b4e336f66bfe760cfa",
+    "wipo-2dec-1430-reels/nedo-khao-sat-300-de-tai-tiet-kiem-nang-luong/en.mp4": "60b2bbde9d70771db8898d6312dae83e5718a14db84ab2599dea198b6fff1997",
+    "wipo-2dec-1430-reels/wipo-manaus-chi-dan-dia-ly-brazil-peru/vi.mp4": "256150bb0df34968cfa7f9bd60a6e3dcd6d0241d5d9022fbb6013ab4ed23672c",
+    "wipo-2dec-1430-reels/wipo-manaus-chi-dan-dia-ly-brazil-peru/en.mp4": "282dcebe468208fee5b01680e677b5cdf4acf6b0e21d2d2248dc0fa1fd535c28"
+  },
+  "website": {
+    "articles/efta-viet-nam-thuy-si-moc-trinh-quoc-hoi-2027/": "9729b496246d11f2de8a240b0a6e0f2d4e52bdb805ea1fbf6f7642367668b4d5",
+    "en/articles/efta-viet-nam-thuy-si-moc-trinh-quoc-hoi-2027/": "6ef5e72b5d1153f123f2c4d8b0ded93e7f78957826c478553ecb4bab06921f8b",
+    "images/efta-viet-nam-thuy-si-moc-trinh-quoc-hoi-2027.svg": "6d69bef98daaca477c12e08e963381458146a1e00fdad673c532d2a0ef899ea9",
+    "articles/eu-ho-chieu-so-vat-lieu-xay-dung-hoi-thao-4-12/": "f03f65c04bb64712d6491bd10599e1232e791a6af0be5bcd4e427b69c6c84700",
+    "en/articles/eu-ho-chieu-so-vat-lieu-xay-dung-hoi-thao-4-12/": "6dd03017f62e2fb39e4a9cde6b3c5ca59ed6cac27ba4a5ad5859f94376de8f39",
+    "images/eu-ho-chieu-so-vat-lieu-xay-dung-hoi-thao-4-12.svg": "9aa6e86946f13344d7264d13223eaa05a66fbd54468a461bbfa63cb7fa1f1ac9",
+    "articles/nedo-khao-sat-300-de-tai-tiet-kiem-nang-luong/": "0458950060fd284b460ec261e19e986e9348e74ba637dbf8bd50f90997163d04",
+    "en/articles/nedo-khao-sat-300-de-tai-tiet-kiem-nang-luong/": "c8b4b1e340d3a3a85a530d3ce4e878554d42fc8915fe8de666d038dbb055f0b9",
+    "images/nedo-khao-sat-300-de-tai-tiet-kiem-nang-luong.svg": "e500e3cce1f9d07b51882a435113c7e7febe4e6f3e366e60de0059a786faaa88",
+    "articles/wipo-manaus-chi-dan-dia-ly-brazil-peru/": "2c2859a0371290dfe16a8f6fa4f90c47857692b8c4835f1528f3a0da5935ab75",
+    "en/articles/wipo-manaus-chi-dan-dia-ly-brazil-peru/": "b2f4902280784e9b4c6c046b3c11581edfb237abfb82dae628fd8d3eb5f9d57c",
+    "images/wipo-manaus-chi-dan-dia-ly-brazil-peru.svg": "e047d3c48a4287b52dfe1ba3ca1c3e582ccf4567a33415c99fd6adba3b43f554"
+  }
+}
