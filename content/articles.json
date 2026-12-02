@@ -1,6 +1,146 @@
 {
   "articles": [
     {
+      "slug": "sccr49-ngoai-le-ban-quyen-bao-ton-tiep-can-giao-duc",
+      "status": "published",
+      "date": "2026-12-02",
+      "category": "wipo-webcast",
+      "title": {
+        "vi": "SCCR/49: Ba nhóm ngoại lệ bản quyền vào bàn thảo luận",
+        "en": "SCCR/49 takes up three areas for copyright exceptions"
+      },
+      "summary": {
+        "vi": "Chiều 02/12 tại Geneva, Ủy ban Thường trực về quyền tác giả và quyền liên quan (SCCR) của WIPO xem xét văn bản làm việc về bảo tồn, giáo dục và người khuyết tật ngoài phạm vi Hiệp ước Marrakesh. Các đoàn còn khác nhau về việc kết quả nên có tính ràng buộc hay chỉ là hướng dẫn.",
+        "en": "On 2 December in Geneva, WIPO’s Standing Committee on Copyright and Related Rights examined a working paper on preservation, education and access for people with disabilities outside the scope of the Marrakesh Treaty. Delegations remained divided over binding rules versus guidance."
+      },
+      "source": {
+        "name": "WIPO Webcast",
+        "url": "https://webcast.wipo.int/docx/SCCR_49_2026-12-02_048bb6ff-294f-4a38-9fd0-08df4c9fc633_en_mp4_en.verbatim.docx"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Văn bản mới được đưa ra thảo luận",
+            "paragraphs": [
+              "Điều phối viên trình bày SCCR/49/5, gồm các phần về mục tiêu và nguyên tắc, những trường hợp ngoại lệ cụ thể, và khả năng hỗ trợ triển khai của WIPO. Trọng tâm thực tế là điều kiện sao chép phục vụ bảo tồn, tiếp cận tác phẩm ở định dạng phù hợp, và sử dụng tác phẩm cho giáo dục, kể cả khi việc dạy và học chuyển sang môi trường số. Đây là văn bản thảo luận, chưa phải quy tắc đã được thông qua."
+            ]
+          },
+          {
+            "heading": "Các nhóm chưa thống nhất về hình thức",
+            "paragraphs": [
+              "Nhóm châu Phi muốn thảo luận trực tiếp trên văn bản, kể cả đề xuất SCCR/47/8, và để ngỏ các hình thức như hiệp ước hoặc khuyến nghị chung. Liên minh châu Âu không ủng hộ văn kiện ràng buộc nhưng sẵn sàng thảo luận hướng dẫn không ràng buộc. Hoa Kỳ và Nhóm B nhấn mạnh dư địa hiện có trong khuôn khổ quốc tế, trong đó có phép thử ba bước."
+            ]
+          },
+          {
+            "heading": "Điều nên theo dõi",
+            "paragraphs": [
+              "Với một thư viện hoặc trường đại học Việt Nam, vấn đề không chỉ là có được số hóa tài liệu hay không, mà còn là bản sao có thể được dùng cho ai, trong phạm vi nào và với biện pháp bảo vệ nào. Đoạn webcast công khai kết thúc khi Chủ tọa chuyển sang họp không chính thức; chưa thể suy từ đó ra kết quả đàm phán."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "The text under discussion",
+            "paragraphs": [
+              "The facilitator introduced SCCR/49/5, which covers objectives and principles, specific exceptions and possible implementation support from WIPO. Practical questions include copying for preservation, access in appropriate formats and use in education, including digital teaching and learning. The working paper was not an adopted rule."
+            ]
+          },
+          {
+            "heading": "No agreement on legal form",
+            "paragraphs": [
+              "The African Group supported text-based discussions, including on its SCCR/47/8 proposal, and left open options such as a treaty or joint recommendation. The European Union opposed a binding instrument but remained open to non-binding guidance. The United States and Group B emphasised the flexibility available under the current framework, including the three-step test."
+            ]
+          },
+          {
+            "heading": "What to watch",
+            "paragraphs": [
+              "For a Vietnamese library or university, getting permission to digitise a work is only one question. Who can use the copy, in what setting and under what safeguards matters too. The public webcast ends as the chair moves to informal discussions, so it does not establish the outcome of those talks."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/sccr49-ngoai-le-ban-quyen-bao-ton-tiep-can-giao-duc.jpg",
+          "alt": {
+            "vi": "Minh họa sách, máy quét và lớp học số",
+            "en": "Illustration of a book, scanner and digital classroom"
+          },
+          "credit": "Minh họa gốc Verti / Original illustration: Verti"
+        }
+      ]
+    },
+    {
+      "slug": "wipo-30-nam-hai-hiep-uoc-internet",
+      "status": "published",
+      "date": "2026-12-02",
+      "category": "wipo-webcast",
+      "title": {
+        "vi": "30 năm hai Hiệp ước Internet WIPO: từ tải tệp đến xem theo yêu cầu",
+        "en": "Thirty years of WIPO’s Internet Treaties: why on-demand access matters"
+      },
+      "summary": {
+        "vi": "Tại tọa đàm ngày 02/12 ở Geneva, WIPO nhìn lại cách hai hiệp ước năm 1996 đưa quyền tác giả và quyền liên quan vào môi trường số. Một điểm vẫn sát với dịch vụ hôm nay: công chúng có thể tự chọn lúc và nơi truy cập tác phẩm hoặc bản ghi.",
+        "en": "At a 2 December panel in Geneva, WIPO looked back at how two 1996 treaties brought copyright and related rights into the digital environment. One idea remains central to today’s services: users can choose where and when to access a work or recording."
+      },
+      "source": {
+        "name": "WIPO Webcast",
+        "url": "https://webcast.wipo.int/docx/OTHER_30TH_ANNIVERSARY_1_2026-12-02_47b19556-9793-48c6-b334-64f3c344c245_en_mp4_en.verbatim.docx"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Hai hiệp ước, hai nhóm quyền",
+            "paragraphs": [
+              "Ngày 20/12/1996, hội nghị ngoại giao thông qua Hiệp ước WIPO về quyền tác giả (WCT) và Hiệp ước WIPO về biểu diễn và bản ghi âm (WPPT). WCT liên quan đến tác phẩm của tác giả; WPPT tập trung vào người biểu diễn và nhà sản xuất bản ghi âm trong phạm vi hiệp ước. Cả hai có hiệu lực quốc tế năm 2002."
+            ]
+          },
+          {
+            "heading": "Vì sao quyền cung cấp theo yêu cầu quan trọng",
+            "paragraphs": [
+              "Phó Tổng giám đốc WIPO Pascal Faure nhấn mạnh quyền kiểm soát việc đưa nội dung lên để công chúng truy cập tại thời điểm và địa điểm tự chọn. Với một bản nhạc phát theo yêu cầu, cần phân biệt quyền đối với tác phẩm và quyền đối với bản ghi âm. Hai hiệp ước không tự quy định tỷ lệ chia tiền cho mọi dịch vụ."
+            ]
+          },
+          {
+            "heading": "Điểm Việt Nam có thể rút ra",
+            "paragraphs": [
+              "Theo WIPO Lex, WCT có hiệu lực với Việt Nam ngày 17/02/2022, WPPT ngày 01/07/2022. Bài học thực tế cho đơn vị khai thác nội dung số là xác định từng lớp quyền và phạm vi giấy phép, thay vì coi mua một tệp hoặc có quyền với bản ghi là đã có mọi quyền. Tọa đàm nhìn lại lịch sử và thách thức mới, không phải phiên thông qua văn kiện về trí tuệ nhân tạo."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Two treaties, different rights",
+            "paragraphs": [
+              "The diplomatic conference adopted the WIPO Copyright Treaty (WCT) and the WIPO Performances and Phonograms Treaty (WPPT) on 20 December 1996. The former addresses authors’ works; the latter covers performers and phonogram producers within its scope. Both entered into force internationally in 2002."
+            ]
+          },
+          {
+            "heading": "What on-demand access changed",
+            "paragraphs": [
+              "WIPO Deputy Director General Pascal Faure highlighted the right to control making content available so that people can access it at a time and place of their choosing. For an on-demand music track, the rights in the composition and the recording are distinct. The treaties do not determine the revenue split for every digital service."
+            ]
+          },
+          {
+            "heading": "Why it matters in Viet Nam",
+            "paragraphs": [
+              "WIPO Lex records entry into force for Viet Nam on 17 February 2022 for the WCT and 1 July 2022 for the WPPT. A practical lesson for digital services is to identify each layer of rights and its licence scope. Buying a file or obtaining recording rights does not necessarily clear every use. The panel was a historical review, not a decision on an artificial intelligence instrument."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/wipo-30-nam-hai-hiep-uoc-internet.jpg",
+          "alt": {
+            "vi": "Minh họa đĩa ghi âm và đường truyền kỹ thuật số",
+            "en": "Illustration of a sound recording and a digital network"
+          },
+          "credit": "Minh họa gốc Verti / Original illustration: Verti"
+        }
+      ]
+    },
+    {
       "slug": "who-wipo-wto-san-xuat-san-pham-y-te",
       "category": "wipo-news",
       "title": {
