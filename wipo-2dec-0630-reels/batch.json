@@ -1,0 +1,232 @@
+[
+  {
+    "slug": "sccr49-ba-diem-vuong-hiep-uoc-phat-song",
+    "category": "wipo-webcast",
+    "date": "2026-12-02",
+    "status": "published",
+    "title": {
+      "vi": "Hiệp ước phát sóng tại WIPO: ba điểm vướng chưa được giải quyết",
+      "en": "WIPO broadcasting treaty: three questions remain open"
+    },
+    "summary": {
+      "vi": "Tại phiên chiều 1/12, các đoàn thảo luận về phạm vi bảo hộ, quyền đối với bản ghi và giới hạn, ngoại lệ. Ủy ban chưa thông qua hiệp ước.",
+      "en": "Delegates discussed scope, rights over recordings, and limitations and exceptions on 1 December. The committee did not adopt a treaty at that sitting."
+    },
+    "source": {
+      "name": "WIPO, dự thảo SCCR/49/3",
+      "url": "https://www.wipo.int/meetings/en/doc_details.jsp?doc_id=665129"
+    },
+    "sources_extra": [
+      "https://www.wipo.int/meetings/en/doc_details.jsp?doc_id=665130",
+      "https://webcast.wipo.int/docx/SCCR_49_2026-12-01_f37405d4-2abc-4c7f-6016-08df471d1ea8_en_mp4_en.verbatim.docx"
+    ],
+    "images": [
+      {
+        "src": "/images/sccr49-ba-diem-vuong-hiep-uoc-phat-song.jpg",
+        "alt": {
+          "vi": "Hình minh họa biên tập",
+          "en": "Editorial illustration"
+        },
+        "credit": "Minh họa gốc của Verti, không phải ảnh sự kiện hoặc ảnh thí nghiệm. / Original Verti illustration, not an event or experiment photograph."
+      }
+    ],
+    "body": {
+      "vi": [
+        {
+          "heading": "Ai được bảo hộ?",
+          "paragraphs": [
+            "Chiều 1/12 tại Geneva, Ủy ban Thường trực về Quyền tác giả và Quyền liên quan của WIPO bàn mục 5. Một câu hỏi là tổ chức chỉ phát qua mạng có thuộc phạm vi dự thảo hay không, khác với đài truyền thống cũng phát qua mạng. SCCR/49/4 nêu các phương án thảo luận, không phải phần đã thống nhất của SCCR/49/3."
+          ]
+        },
+        {
+          "heading": "Bảo hộ tín hiệu hay còn quyền đối với bản ghi?",
+          "paragraphs": [
+            "Hoa Kỳ ủng hộ cập nhật bảo hộ chống đánh cắp tín hiệu, nhưng không chấp nhận các điều về bản ghi và việc sử dụng sau khi ghi như đang đề xuất. Nhóm châu Phi nhấn mạnh cách tiếp cận dựa trên tín hiệu và không làm suy yếu ngoại lệ hiện có cho giáo dục, nghiên cứu, thư viện và lưu trữ. Liên minh châu Âu tiếp tục coi một hiệp ước có hiệu quả chống xâm phạm tín hiệu là ưu tiên."
+          ]
+        },
+        {
+          "heading": "Điều cần theo dõi",
+          "paragraphs": [
+            "Điểm then chốt là cách phân định bảo hộ tín hiệu với quyền đối với nội dung mang trên tín hiệu. Cách viết về ghi lại và ngoại lệ sẽ ảnh hưởng đến phạm vi bảo hộ trong tương lai nếu đạt đồng thuận. Các ý kiến nêu trên được đối chiếu với transcript tự động của WIPO; đó không phải biên bản chính thức, và phiên chiều không tạo nghĩa vụ mới."
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "Who would qualify?",
+          "paragraphs": [
+            "WIPO’s Standing Committee on Copyright and Related Rights took up item 5 in Geneva on 1 December. One unresolved question is whether the draft covers online-only organizations, distinct from conventional broadcasters that also transmit online. SCCR/49/4 presents options for discussion, not agreed parts of SCCR/49/3."
+          ]
+        },
+        {
+          "heading": "Signals, recordings and exceptions",
+          "paragraphs": [
+            "The United States supported updating protection against signal theft but rejected the proposed fixation and post-fixation provisions. The African Group emphasized a signal-based approach and preserving existing exceptions for education, research, libraries and archives. The European Union continued to prioritize a treaty effective against signal piracy."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "The issue is where to draw the line between protecting a signal and controlling the programming it carries. Fixation and exceptions could affect the scope of any future agreement. The public WIPO machine transcript helps identify interventions; it is not an official record, and the sitting created no new obligations."
+          ]
+        }
+      ]
+    },
+    "post_id": "927870153743820_122156415411188514",
+    "sync": {
+      "credit": "Minh họa gốc của Verti, không phải ảnh sự kiện hoặc ảnh thí nghiệm. / Original Verti illustration, not an event or experiment photograph."
+    },
+    "languages": [
+      "vi",
+      "en"
+    ]
+  },
+  {
+    "slug": "han-quoc-nguon-euv-tinh-the-25-diem",
+    "category": "frontier-tech",
+    "date": "2026-12-02",
+    "status": "published",
+    "title": {
+      "vi": "Chia tia laser thành 25 điểm để tăng công suất nguồn EUV nhỏ gọn",
+      "en": "Splitting a laser into 25 spots boosts compact EUV output"
+    },
+    "summary": {
+      "vi": "Nhóm nghiên cứu Hàn Quốc đo công suất sáng tại bước sóng 73 nm cao gấp 36 lần so với chiếu một điểm trong cùng thí nghiệm. Đây chưa phải nguồn cho máy quang khắc thương mại.",
+      "en": "A South Korean team measured 36 times more power at 73 nm than with a single spot in its experiment. The result is not a commercial lithography source."
+    },
+    "source": {
+      "name": "Nature Communications",
+      "url": "https://www.nature.com/articles/s41467-026-79834-6"
+    },
+    "sources_extra": [],
+    "images": [
+      {
+        "src": "/images/han-quoc-nguon-euv-tinh-the-25-diem.jpg",
+        "alt": {
+          "vi": "Hình minh họa biên tập",
+          "en": "Editorial illustration"
+        },
+        "credit": "Minh họa gốc của Verti, không phải ảnh sự kiện hoặc ảnh thí nghiệm. / Original Verti illustration, not an event or experiment photograph."
+      }
+    ],
+    "body": {
+      "vi": [
+        {
+          "heading": "Giải bài toán hư hại tinh thể",
+          "paragraphs": [
+            "Nhóm tại KAIST và Đại học Quốc gia Chonnam dùng bộ điều biến ánh sáng chia tia laser hồng ngoại gần thành nhiều điểm chiếu trên một tinh thể magiê oxit. Thay vì tăng năng lượng tại một điểm đến mức có thể làm hỏng tinh thể, cách làm này phân bố chùm chiếu để giữ từng điểm dưới ngưỡng hư hại."
+          ]
+        },
+        {
+          "heading": "Kết quả đo thực tế",
+          "paragraphs": [
+            "Với mảng 5 × 5 điểm, công suất đo được tăng lần lượt khoảng 10, 17 và 36 lần tại 115, 89 và 73 nm so với cấu hình một điểm. Nghiên cứu ghi nhận công suất ổn định trong biên độ 5% trong một giờ. Đây là tỷ lệ so trong thí nghiệm, không phải số liệu hiệu suất hay năng suất của thiết bị sản xuất."
+          ]
+        },
+        {
+          "heading": "Ý nghĩa và giới hạn",
+          "paragraphs": [
+            "Nguồn nhỏ gọn có thể phục vụ đo lường hoặc nghiên cứu vật liệu bán dẫn nếu tích hợp được vào thiết bị thực tế. Các bước sóng được báo cáo khác 13,5 nm dùng trong quang khắc EUV thương mại; bài công bố không chứng minh có thể thay nguồn của máy quang khắc. Bài báo được công bố sớm ngày 1/12/2026, trước bản hoàn chỉnh của tạp chí."
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "Working around crystal damage",
+          "paragraphs": [
+            "Researchers at KAIST and Chonnam National University used a spatial light modulator to divide a near-infrared laser into multiple spots on a magnesium oxide crystal. Spreading the drive beam keeps individual spots below the damage threshold rather than increasing the power at one spot."
+          ]
+        },
+        {
+          "heading": "What the team measured",
+          "paragraphs": [
+            "With a 5-by-5 array, measured output power rose by factors of about 10, 17 and 36 at 115, 89 and 73 nm, respectively, relative to a single spot. The researchers reported stability within 5% over one hour. These are laboratory comparisons, not production throughput or conversion efficiency."
+          ]
+        },
+        {
+          "heading": "Where it could help",
+          "paragraphs": [
+            "Compact sources could support semiconductor metrology or materials research if engineers can integrate them into practical instruments. The reported wavelengths differ from the 13.5 nm used in commercial EUV lithography. The paper, released on 1 December 2026 ahead of the final journal version, does not demonstrate a replacement lithography source."
+          ]
+        }
+      ]
+    },
+    "post_id": "927870153743820_122156415603188514",
+    "sync": {
+      "credit": "Minh họa gốc của Verti, không phải ảnh sự kiện hoặc ảnh thí nghiệm. / Original Verti illustration, not an event or experiment photograph."
+    },
+    "languages": [
+      "vi",
+      "en"
+    ]
+  },
+  {
+    "slug": "iedm-2026-hoi-nghi-linh-kien-ban-dan",
+    "category": "frontier-tech",
+    "date": "2026-12-02",
+    "status": "published",
+    "title": {
+      "vi": "IEEE IEDM 2026: hội nghị linh kiện bán dẫn diễn ra từ 12–16/12",
+      "en": "IEEE IEDM 2026 meets from 12 to 16 December"
+    },
+    "summary": {
+      "vi": "Hội nghị tại San Francisco có triển lãm từ 14–16/12. Theo IEEE, phần ghi hình bắt đầu mở từ 21/12 theo điều kiện đăng ký.",
+      "en": "The San Francisco conference includes an exhibition from 14 to 16 December. IEEE says recorded access begins on 21 December, subject to registration."
+    },
+    "source": {
+      "name": "IEEE IEDM, thông tin đăng ký",
+      "url": "https://ieee-iedm.org/attendee/registration-details/"
+    },
+    "sources_extra": [
+      "https://ieee-iedm.org/expo-exhibitors/become-an-exhibitor/"
+    ],
+    "images": [
+      {
+        "src": "/images/iedm-2026-hoi-nghi-linh-kien-ban-dan.jpg",
+        "alt": {
+          "vi": "Hình minh họa biên tập",
+          "en": "Editorial illustration"
+        },
+        "credit": "Minh họa gốc của Verti, không phải ảnh sự kiện hoặc ảnh thí nghiệm. / Original Verti illustration, not an event or experiment photograph."
+      }
+    ],
+    "body": {
+      "vi": [
+        {
+          "heading": "Lịch và địa điểm",
+          "paragraphs": [
+            "IEEE International Electron Devices Meeting diễn ra từ 12 đến 16/12/2026 tại Hilton San Francisco Union Square, theo giờ địa phương San Francisco. Triển lãm diễn ra từ 14 đến 16/12, không phải trong toàn bộ thời gian hội nghị."
+          ]
+        },
+        {
+          "heading": "Ai nên theo dõi?",
+          "paragraphs": [
+            "Sự kiện phù hợp với giới nghiên cứu, doanh nghiệp và kỹ sư làm linh kiện bán dẫn. Người không đến trực tiếp có thể kiểm tra gói OnDemand của ban tổ chức; phần ghi hình dự kiến mở ngày 21/12. Xem trang đăng ký chính thức để biết phí, phạm vi truy cập và hạn của từng gói."
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "Dates and venue",
+          "paragraphs": [
+            "The IEEE International Electron Devices Meeting runs from 12 to 16 December 2026 at the Hilton San Francisco Union Square, on San Francisco local dates. The exhibition runs from 14 to 16 December rather than throughout the conference."
+          ]
+        },
+        {
+          "heading": "Who should follow it?",
+          "paragraphs": [
+            "The programme is relevant to semiconductor device researchers, engineers and companies. Those not attending in person can check the organizer’s OnDemand option, with recorded access scheduled to start on 21 December. See the official registration page for fees, access and deadlines."
+          ]
+        }
+      ]
+    },
+    "post_id": "927870153743820_122156415927188514",
+    "sync": {
+      "credit": "Minh họa gốc của Verti, không phải ảnh sự kiện hoặc ảnh thí nghiệm. / Original Verti illustration, not an event or experiment photograph."
+    },
+    "languages": [
+      "vi",
+      "en"
+    ]
+  }
+]

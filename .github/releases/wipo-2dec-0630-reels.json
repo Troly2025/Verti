@@ -1,0 +1,23 @@
+{
+  "files": {
+    "scripts/wipo-2dec-0630-reels.py": "7ac212e21f5741e9b77a46a07f923c3fdbeae4c48599fffe5f40dc0d6c3486dd",
+    "wipo-2dec-0630-reels/batch.json": "496b5b6081f306b23a693977230c7279a258d2ccbe93ef1b70fb2948d1fb2de6",
+    "wipo-2dec-0630-reels/sccr49-ba-diem-vuong-hiep-uoc-phat-song/vi.mp4": "825e76176f004030c8369164312cf9eabf4a7aabd0b66e8ff3d3c3f084ab0fd9",
+    "wipo-2dec-0630-reels/sccr49-ba-diem-vuong-hiep-uoc-phat-song/en.mp4": "2c8a6717c951fc455af1e199efe9c50d934d956e70c1d48d7f39e99811cca39b",
+    "wipo-2dec-0630-reels/han-quoc-nguon-euv-tinh-the-25-diem/vi.mp4": "f5fa4629eee8195456420a77f60c60084c25e009d92e7e728558f880a856a140",
+    "wipo-2dec-0630-reels/han-quoc-nguon-euv-tinh-the-25-diem/en.mp4": "22df9fbdac92361f246b41b8e5f6c574cb12fba4fdf9f7196c4bebfe5dcf4801",
+    "wipo-2dec-0630-reels/iedm-2026-hoi-nghi-linh-kien-ban-dan/vi.mp4": "2705f96d07aa5ce04510de632fb4b3dcbbd67ca21af1e227d2bae6a60db5b344",
+    "wipo-2dec-0630-reels/iedm-2026-hoi-nghi-linh-kien-ban-dan/en.mp4": "fbf0ad6de169a8bfdbb30ea09526cb87d8ccde0e5b94e35977bdde8ad1b01ff8"
+  },
+  "website": {
+    "articles/sccr49-ba-diem-vuong-hiep-uoc-phat-song/": "4c897d25285ce5505c92175bd06a24343e541e9fe22073ceba22fdddb9c0749e",
+    "en/articles/sccr49-ba-diem-vuong-hiep-uoc-phat-song/": "15440209c9b7d0b87dee6076ef38086894a02dab47deca570f8a89ff8b0a37eb",
+    "images/sccr49-ba-diem-vuong-hiep-uoc-phat-song.jpg": "03e43d8ac1a920d56adc44df4190eeb599a60c01176bf85cb42e46cc2aaec604",
+    "articles/han-quoc-nguon-euv-tinh-the-25-diem/": "41a1fe13a349136dae1beba62262b0acee233ba126342de464a970217c904e69",
+    "en/articles/han-quoc-nguon-euv-tinh-the-25-diem/": "cf3e243f4802f450f1fa469bf45a401d84ffbe016f65b7116c1dd732209dad61",
+    "images/han-quoc-nguon-euv-tinh-the-25-diem.jpg": "2bafc768565024fa823d86e4a8e405698940e07a74a285cce2a7a333c6cc8101",
+    "articles/iedm-2026-hoi-nghi-linh-kien-ban-dan/": "5977224873879a688c2801f756550fa65f6f100a3b7a022ac7a75b2bfbd87145",
+    "en/articles/iedm-2026-hoi-nghi-linh-kien-ban-dan/": "dba89b53b02aa46469895f93f1c01520f1f17fd8bb2d9cf5e899610176f9d79a",
+    "images/iedm-2026-hoi-nghi-linh-kien-ban-dan.jpg": "298d5b2b567f2edab2b6cc289a66e8e46875913eb747ca6073da2fde847db0cc"
+  }
+}
