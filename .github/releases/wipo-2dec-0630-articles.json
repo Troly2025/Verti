@@ -1,0 +1,20 @@
+{
+  "files": {
+    "scripts/wipo-2dec-0630-articles.py": "e2e4b143e061a4a4afbd51270504359b79c745ee96e865ab11c3a7892d3e23cb",
+    "wipo-2dec-0630-articles/batch.json": "4492eba3abc8184e18fa4a16fb68677ae72d094a9d0cf5e09bae23e393ad734e",
+    "src/images/sccr49-ba-diem-vuong-hiep-uoc-phat-song.jpg": "03e43d8ac1a920d56adc44df4190eeb599a60c01176bf85cb42e46cc2aaec604",
+    "src/images/han-quoc-nguon-euv-tinh-the-25-diem.jpg": "2bafc768565024fa823d86e4a8e405698940e07a74a285cce2a7a333c6cc8101",
+    "src/images/iedm-2026-hoi-nghi-linh-kien-ban-dan.jpg": "298d5b2b567f2edab2b6cc289a66e8e46875913eb747ca6073da2fde847db0cc"
+  },
+  "website": {
+    "articles/sccr49-ba-diem-vuong-hiep-uoc-phat-song/": "4c897d25285ce5505c92175bd06a24343e541e9fe22073ceba22fdddb9c0749e",
+    "en/articles/sccr49-ba-diem-vuong-hiep-uoc-phat-song/": "15440209c9b7d0b87dee6076ef38086894a02dab47deca570f8a89ff8b0a37eb",
+    "images/sccr49-ba-diem-vuong-hiep-uoc-phat-song.jpg": "03e43d8ac1a920d56adc44df4190eeb599a60c01176bf85cb42e46cc2aaec604",
+    "articles/han-quoc-nguon-euv-tinh-the-25-diem/": "41a1fe13a349136dae1beba62262b0acee233ba126342de464a970217c904e69",
+    "en/articles/han-quoc-nguon-euv-tinh-the-25-diem/": "cf3e243f4802f450f1fa469bf45a401d84ffbe016f65b7116c1dd732209dad61",
+    "images/han-quoc-nguon-euv-tinh-the-25-diem.jpg": "2bafc768565024fa823d86e4a8e405698940e07a74a285cce2a7a333c6cc8101",
+    "articles/iedm-2026-hoi-nghi-linh-kien-ban-dan/": "5977224873879a688c2801f756550fa65f6f100a3b7a022ac7a75b2bfbd87145",
+    "en/articles/iedm-2026-hoi-nghi-linh-kien-ban-dan/": "dba89b53b02aa46469895f93f1c01520f1f17fd8bb2d9cf5e899610176f9d79a",
+    "images/iedm-2026-hoi-nghi-linh-kien-ban-dan.jpg": "298d5b2b567f2edab2b6cc289a66e8e46875913eb747ca6073da2fde847db0cc"
+  }
+}
