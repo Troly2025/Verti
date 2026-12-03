@@ -1,0 +1,324 @@
+[
+  {
+    "slug": "wipo-tranh-chap-ten-mien-gf-mq",
+    "status": "published",
+    "date": "2026-12-03",
+    "category": "wipo-news",
+    "source": {
+      "url": "https://www.wipo.int/en/web/amc/w/news-domain-name-disputes/2026/new-dispute-resolution-services-for-.gf-french-guiana-and-.mq-martinique-",
+      "name": "WIPO"
+    },
+    "title": {
+      "vi": "WIPO nhận xử lý tranh chấp tên miền .GF và .MQ",
+      "en": "WIPO adds dispute resolution for .GF and .MQ domain names"
+    },
+    "summary": {
+      "vi": "Từ 01/12/2026, hai tên miền quốc gia dành cho Guiana thuộc Pháp và Martinique áp dụng chính sách AFNIC và cơ chế giải quyết tranh chấp ngoài tòa theo luật Pháp, theo thông báo của WIPO ngày 02/12.",
+      "en": "From 1 December 2026 the country-code domains for French Guiana and Martinique are subject to AFNIC naming rules and the applicable French alternative dispute resolution procedures, WIPO announced on 2 December."
+    },
+    "body": {
+      "vi": [
+        {
+          "heading": "Nộp đơn qua đâu?",
+          "paragraphs": [
+            "WIPO quản lý thủ tục PARL EXPERT. Đơn được nộp bằng tiếng Pháp trên nền tảng của chương trình; một chuyên gia do WIPO chỉ định xem xét. Thông báo đề cập đến cả quyền sở hữu trí tuệ và quyền nhân thân."
+          ]
+        },
+        {
+          "heading": "Không phải mọi tên miền đều cùng một thủ tục",
+          "paragraphs": [
+            "Việc hai đuôi tên miền vào cùng hệ thống không làm thay đổi quy định của .VN. Doanh nghiệp Việt Nam trước khi khiếu nại nên kiểm tra tên miền, căn cứ quyền và dữ liệu đăng ký ở đúng cơ chế, thay vì áp dụng mặc định bộ hồ sơ dùng cho một tên miền khác."
+          ]
+        },
+        {
+          "heading": "Việc có thể chuẩn bị trước",
+          "paragraphs": [
+            "Lưu bằng chứng quyền và thời điểm sử dụng, tên miền và ngày tra cứu, nội dung có liên quan và các trao đổi đã có. Điều kiện cụ thể và biện pháp xử lý cần kiểm tra trên trang WIPO/AFNIC; một thông báo mở thủ tục không bảo đảm kết quả của từng vụ."
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "Where to file",
+          "paragraphs": [
+            "WIPO administers the PARL EXPERT procedure. Complaints are submitted in French on the programme platform and considered by one expert appointed by WIPO. The announcement addresses both intellectual property and personality rights."
+          ]
+        },
+        {
+          "heading": "Different domains, different rules",
+          "paragraphs": [
+            "Adding the two domains does not change the rules for .VN. A Vietnamese business considering a complaint should verify the domain, the rights it relies on and the correct process rather than reuse the requirements of another domain by default."
+          ]
+        },
+        {
+          "heading": "What businesses can prepare",
+          "paragraphs": [
+            "Keep evidence of rights and their dates, the domain and date of the lookup, relevant content and any correspondence. Check the applicable WIPO and AFNIC materials for the conditions and available remedies; the announcement does not predict any case outcome."
+          ]
+        }
+      ]
+    },
+    "images": [
+      {
+        "src": "/images/wipo-tranh-chap-ten-mien-gf-mq.jpg",
+        "alt": {
+          "vi": "Minh họa biên tập: WIPO nhận xử lý tranh chấp tên miền .GF và .MQ",
+          "en": "Editorial illustration: WIPO adds dispute resolution for .GF and .MQ domain names"
+        },
+        "credit": "Minh họa gốc / Original illustration: Verti"
+      }
+    ],
+    "references": [],
+    "post_id": "927870153743820_122156555565188514",
+    "languages": [
+      "vi",
+      "en"
+    ],
+    "sync": {
+      "credit": "Minh họa gốc Verti / Original illustration by Verti"
+    }
+  },
+  {
+    "slug": "chip-quang-tu-nguon-sang-va-dau-do-chung-tam-ban-dan",
+    "status": "published",
+    "date": "2026-12-03",
+    "category": "frontier-tech",
+    "source": {
+      "url": "https://www.nature.com/articles/s41586-026-11355-0",
+      "name": "Nature"
+    },
+    "title": {
+      "vi": "Chip quang tử lượng tử tích hợp nguồn sáng và đầu dò trên cùng nền tảng",
+      "en": "Quantum photonic chips bring light sources and detectors onto one platform"
+    },
+    "summary": {
+      "vi": "Bài báo ngày 02/12 trên Nature mô tả nền tảng tích hợp lớp bán dẫn III–V với mạch dẫn sáng silicon nitride. Nhóm nghiên cứu đưa cả nguồn sáng và đầu dò lên nền tảng chế tạo quy mô tấm bán dẫn.",
+      "en": "A Nature paper published on 2 December describes a platform that couples active III–V semiconductor layers to silicon nitride photonic circuits and integrates light sources and detectors at wafer scale."
+    },
+    "body": {
+      "vi": [
+        {
+          "heading": "Tích hợp giải quyết điểm nghẽn nào?",
+          "paragraphs": [
+            "Mạch dẫn ánh sáng cần ít tổn hao, trong khi nguồn và đầu dò cần vật liệu có tính chất quang điện phù hợp. Tích hợp các lớp cho phép phân công hai vai trò đó trên một nền tảng, thay vì đòi một vật liệu tự làm mọi việc."
+          ]
+        },
+        {
+          "heading": "Con số trên linh kiện, không phải cả hệ thống",
+          "paragraphs": [
+            "Bài báo cho biết tổn hao ghép giữa các lớp dưới 0,025 dB, nguồn ánh sáng vướng víu sáng hơn 5–10 lần trong so sánh của nhóm, và hiệu suất lượng tử đầu dò ước khoảng 99%, với độ bất định −12/+1 điểm phần trăm. Các con số không đại diện cho hiệu năng một máy tính lượng tử hoàn chỉnh."
+          ]
+        },
+        {
+          "heading": "Bước chuyển từ mẫu thử sang sản xuất",
+          "paragraphs": [
+            "Điểm cần theo dõi là tỷ lệ linh kiện đạt chuẩn trên nhiều tấm bán dẫn, suy hao sau khi đóng gói và khả năng tiếp cận dây chuyền chế tạo. Một hướng đánh giá cho nhóm quang tử Việt Nam là đo riêng tổn hao tại giao diện và sau đóng gói, thay vì suy từ một con số đầu dò ra cả hệ thống."
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "Why the layers matter",
+          "paragraphs": [
+            "A circuit needs low-loss optical guidance, while sources and detectors need different optoelectronic properties. Integrating layers lets the platform allocate these roles to different materials rather than requiring one material to do everything."
+          ]
+        },
+        {
+          "heading": "Device metrics, not system benchmarks",
+          "paragraphs": [
+            "The study reports interlayer coupling loss below 0.025 dB, entangled-light sources five to ten times brighter under its comparison, and estimated detector quantum efficiency of about 99%, with uncertainty of −12/+1 percentage points. These are not performance figures for a complete quantum computer."
+          ]
+        },
+        {
+          "heading": "From demonstration to manufacturing",
+          "paragraphs": [
+            "Next questions include yield across wafers, total loss after packaging and availability of fabrication services. For photonics teams in Viet Nam, measuring interface loss and packaged-system loss separately is more informative than treating a detector figure as a system benchmark."
+          ]
+        }
+      ]
+    },
+    "images": [
+      {
+        "src": "/images/chip-quang-tu-nguon-sang-va-dau-do-chung-tam-ban-dan.jpg",
+        "alt": {
+          "vi": "Minh họa biên tập: Chip quang tử lượng tử tích hợp nguồn sáng và đầu dò trên cùng nền tảng",
+          "en": "Editorial illustration: Quantum photonic chips bring light sources and detectors onto one platform"
+        },
+        "credit": "Minh họa gốc / Original illustration: Verti"
+      }
+    ],
+    "references": [],
+    "post_id": "927870153743820_122156555679188514",
+    "languages": [
+      "vi",
+      "en"
+    ],
+    "sync": {
+      "credit": "Minh họa gốc Verti / Original illustration by Verti"
+    }
+  },
+  {
+    "slug": "who-wipo-wto-san-xuat-san-pham-y-te",
+    "category": "wipo-news",
+    "title": {
+      "vi": "WHO, WIPO và WTO: Đầu tư nhà máy y tế thôi chưa đủ",
+      "en": "WHO, WIPO and WTO: What makes local health manufacturing sustainable?"
+    },
+    "summary": {
+      "vi": "Bản tổng kết công bố ngày 02/12 ghi nhận vai trò của sức mua bền vững, năng lực quản lý chất lượng và các chính sách phối hợp. Hội thảo tại Geneva có sự tham gia của Đại sứ Việt Nam.",
+      "en": "A 2 December recap highlights sustained demand, quality oversight and coordinated policy. Viet Nam’s ambassador took part in the Geneva symposium."
+    },
+    "source": {
+      "name": "WIPO",
+      "url": "https://www.wipo.int/en/web/global-health/w/news/2026/who-wipo-wto-symposium-explores-enabling-ecosystems-for-local-and-regional-manufacturing-of-health-technologies"
+    },
+    "sources_extra": [
+      "https://www.wipo.int/en/web/global-health/w/news/2026/who-wipo-and-the-wto-to-hold-13th-joint-technical-symposium"
+    ],
+    "body": {
+      "vi": [
+        {
+          "heading": "Nhà máy phải có thị trường",
+          "paragraphs": [
+            "Hội thảo kỹ thuật ba bên lần thứ 13 diễn ra ngày 25/11/2026 tại Trung tâm Hội nghị Quốc tế Geneva, do Tổ chức Y tế Thế giới (WHO) chủ trì, phối hợp với Tổ chức Sở hữu trí tuệ thế giới (WIPO) và Tổ chức Thương mại Thế giới (WTO). Bản tổng kết ngày 02/12 của WIPO nêu hai điều kiện đáng chú ý: nhu cầu đủ ổn định để duy trì sản xuất và cơ chế khuyến khích nghiên cứu, phát triển."
+          ]
+        },
+        {
+          "heading": "Ba nhóm chính sách phải đi cùng nhau",
+          "paragraphs": [
+            "Các phiên thảo luận liên hệ mục tiêu y tế công cộng với chính sách công nghiệp, sở hữu trí tuệ và thương mại. Chuyển giao công nghệ và công cụ số có thể hỗ trợ năng lực sản xuất; nhưng khả năng bảo đảm chất lượng, tiếp cận đầu vào và tiếp cận cả thị trường khu vực mới quyết định liệu sản xuất có đứng vững sau giai đoạn đầu tư. WIPO liệt kê Đại sứ Việt Nam cùng đại diện chính phủ, doanh nghiệp và các tổ chức quốc tế trong số người tham gia. Bản tin không xác nhận gói đầu tư hay cam kết sản xuất nào cho Việt Nam."
+          ]
+        },
+        {
+          "heading": "Một câu hỏi thực tế cho Việt Nam",
+          "paragraphs": [
+            "Với một dây chuyền thiết bị chẩn đoán hoặc vật tư y tế, đầu bài nên bắt đầu từ nhu cầu mua có thể dự báo, yêu cầu chất lượng và năng lực nhà cung ứng, rồi mới tính đến quy mô nhà máy. Đó là hàm ý chính sách của bài viết, không phải kết luận chính thức hay một chương trình tài trợ được ba tổ chức công bố."
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "A factory needs a market",
+          "paragraphs": [
+            "The 13th Trilateral Technical Symposium took place on 25 November 2026 at the International Conference Centre Geneva, hosted by the World Health Organization (WHO) and co-organized with the World Intellectual Property Organization (WIPO) and the World Trade Organization (WTO). WIPO’s 2 December recap identifies two conditions that stand out: lasting demand and effective incentives for research and development."
+          ]
+        },
+        {
+          "heading": "Three policy areas have to work together",
+          "paragraphs": [
+            "The panels linked public-health goals to industrial, intellectual-property and trade policy. Technology transfer and digital tools can build capability, but quality assurance, access to inputs and reach into regional markets help determine whether production can last beyond the initial investment. WIPO listed Viet Nam’s ambassador among participants from government, industry and international organizations. The recap did not announce an investment package or a manufacturing commitment for Viet Nam."
+          ]
+        },
+        {
+          "heading": "A practical question for Viet Nam",
+          "paragraphs": [
+            "For a diagnostic-device or medical-supplies line, a sensible starting point is predictable purchasing demand, applicable quality requirements and supplier capabilities, before sizing a factory. That is an editorial implication, not a formal conclusion or a funding programme announced by the three organizations."
+          ]
+        }
+      ]
+    },
+    "status": "published",
+    "date": "2026-12-02",
+    "images": [
+      {
+        "src": "/images/who-wipo-wto-san-xuat-san-pham-y-te.svg",
+        "alt": {
+          "vi": "Minh họa nhà máy, kiểm định và chuỗi cung ứng y tế",
+          "en": "Illustration of manufacturing, quality checks and a health supply chain"
+        },
+        "credit": "Minh họa gốc Verti / Original Verti illustration"
+      }
+    ],
+    "post_id": "927870153743820_122156516301188514",
+    "languages": [
+      "vi",
+      "en"
+    ],
+    "sync": {
+      "credit": "Minh họa gốc Verti / Original illustration by Verti"
+    }
+  },
+  {
+    "slug": "utm-city2city-tu-van-thanh-pho-9-12",
+    "category": "cooperation",
+    "title": {
+      "vi": "City2City mở hai phiên trực tuyến ngày 09/12 cho các thành phố",
+      "en": "City2City offers two online briefings for cities on 9 December"
+    },
+    "summary": {
+      "vi": "Hai phiên Zoom lúc 16:00 và 23:00 giờ Việt Nam giải thích cách ghép cặp thành phố và nộp hồ sơ. Đây là chương trình trao đổi kinh nghiệm đô thị, không phải cam kết cấp vốn cho dự án.",
+      "en": "Two Zoom briefings explain city-to-city matching and the application process. The programme supports peer learning; it does not promise capital for a project."
+    },
+    "source": {
+      "name": "Urban Transitions Mission",
+      "url": "https://urbantransitionsmission.org/invitation-discover-the-utm-city2city-programme-join-our-info-sessions-on-wednesday-9-december/"
+    },
+    "sources_extra": [
+      "https://c40.zoom.us/meeting/register/So8hA8qMTlu4ojjLBCxtpw",
+      "https://c40.zoom.us/meeting/register/EsSeADnWQUKx4u59zwHDtg",
+      "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/urban-transitions-mission-opens-its-third-city2city-call-cities-worldwide-2026-11-30_en"
+    ],
+    "body": {
+      "vi": [
+        {
+          "heading": "Hai lựa chọn giờ dự",
+          "paragraphs": [
+            "Urban Transitions Mission (UTM) tổ chức hai phiên giới thiệu trực tuyến vào 10:00 và 17:00 giờ Geneva ngày 09/12/2026, tức 16:00 và 23:00 tại Việt Nam. Ban tổ chức công bố hai đường đăng ký Zoom riêng ở phần nguồn. Hai phiên cùng giới thiệu đợt trao đổi thứ ba, ví dụ từ các cặp thành phố và tiêu chí ghép cặp. Đăng ký dự phiên giới thiệu không phải nộp hồ sơ tham gia chương trình."
+          ]
+        },
+        {
+          "heading": "Thành phố nào có thể nộp?",
+          "paragraphs": [
+            "Theo UTM, thành phố cần có ít nhất 50.000 dân, kế hoạch hành động khí hậu được thông qua cho toàn đô thị và đã tham gia hoặc cam kết tham gia Global Covenant of Mayors trong ba tháng. Địa phương cần cử một đầu mối có thẩm quyền làm việc bằng tiếng Anh. Thành phố chưa vào mạng lưới UTM có thể nộp đồng thời hai đề nghị bằng cùng biểu mẫu; hạn đợt này là 15/01/2027."
+          ]
+        },
+        {
+          "heading": "Có thể chuẩn bị gì từ Việt Nam?",
+          "paragraphs": [
+            "Một địa phương có thể mang tới buổi hỏi đáp một vấn đề cụ thể, chẳng hạn tuyến xe buýt cần điện hóa hoặc khu vực ngập cần theo dõi, kèm số liệu đang có và câu hỏi muốn học từ thành phố đối tác. Đợt này không tự bảo đảm một đối tác, khoản tài trợ xây dựng hay suất tham gia cho bất kỳ đô thị Việt Nam nào."
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "Two times to join",
+          "paragraphs": [
+            "The Urban Transitions Mission (UTM) will host two online briefings on 9 December 2026 at 10:00 and 17:00 Geneva time, or 16:00 and 23:00 in Viet Nam. The organizer provides a separate Zoom registration link for each slot in the sources. Both introduce the third exchange round, examples from current pairings and the matchmaking criteria. Registering for the briefing does not submit a programme application."
+          ]
+        },
+        {
+          "heading": "Which cities can apply?",
+          "paragraphs": [
+            "UTM lists a minimum population of 50,000, an adopted citywide climate plan and participation in the Global Covenant of Mayors, or a commitment to join it within three months. Cities need an officially mandated lead who can work in English. Cities not yet in the UTM cohort can apply to join the cohort and the exchange together on the same form. The deadline is 15 January 2027."
+          ]
+        },
+        {
+          "heading": "What a Vietnamese city can bring",
+          "paragraphs": [
+            "An applicant might bring a specific problem, such as electrifying a bus route or tracking a flood-prone area, together with baseline data and a question for a peer city. The call does not guarantee a match, funding for construction or a place for any Vietnamese city."
+          ]
+        }
+      ]
+    },
+    "status": "published",
+    "date": "2026-12-02",
+    "images": [
+      {
+        "src": "/images/utm-city2city-tu-van-thanh-pho-9-12.svg",
+        "alt": {
+          "vi": "Minh họa kết nối hai thành phố và cuộc họp trực tuyến",
+          "en": "Illustration of connected cities and an online briefing"
+        },
+        "credit": "Minh họa gốc Verti / Original Verti illustration"
+      }
+    ],
+    "post_id": "927870153743820_122156516439188514",
+    "languages": [
+      "vi",
+      "en"
+    ],
+    "sync": {
+      "credit": "Minh họa gốc Verti / Original illustration by Verti"
+    }
+  }
+]

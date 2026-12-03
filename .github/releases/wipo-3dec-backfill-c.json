@@ -1,0 +1,24 @@
+{
+  "files": {
+    "scripts/wipo-3dec-backfill-c.py": "f86237c768863453eb54eab86ebf9c4d517de78a7ba40e80bec68a823bec51fa",
+    "wipo-3dec-backfill-c/batch.json": "f37834fc319b5c807e4ff0a5a4db80d6cc2852dfc50520534449ce17e50c6a97",
+    "wipo-3dec-backfill-c/wipo-tranh-chap-ten-mien-gf-mq/vi.mp4": "218b6955e6adfef10d2c28c13e777fb5c895e31c14d72792940021a61e0ecede",
+    "wipo-3dec-backfill-c/wipo-tranh-chap-ten-mien-gf-mq/en.mp4": "3987f70f10a9bf34bef67749e91b3fa9c0be2d0ae5561378afd8cdeb1fcbc812",
+    "wipo-3dec-backfill-c/chip-quang-tu-nguon-sang-va-dau-do-chung-tam-ban-dan/vi.mp4": "07c7e786f43ad48891acd5871c8754337067c5da31c1cba8fff76f6ed776fb51",
+    "wipo-3dec-backfill-c/chip-quang-tu-nguon-sang-va-dau-do-chung-tam-ban-dan/en.mp4": "48fde311d01f2980b12cf7d12f1aa01f78a8c871104428e6f6320670e16035d6",
+    "wipo-3dec-backfill-c/who-wipo-wto-san-xuat-san-pham-y-te/vi.mp4": "810c9d0842bca3604693b2ed32de1853bb1641af9ca8069cf97744da3290be90",
+    "wipo-3dec-backfill-c/who-wipo-wto-san-xuat-san-pham-y-te/en.mp4": "3c39829fc423f26745b4c5c1b3ab248d85ca0516bfec8035535ef09c238111d6",
+    "wipo-3dec-backfill-c/utm-city2city-tu-van-thanh-pho-9-12/vi.mp4": "48f4b7826f95343a934aa095af9149cbcbdac98568a303d5639aebb64440cd77",
+    "wipo-3dec-backfill-c/utm-city2city-tu-van-thanh-pho-9-12/en.mp4": "f07b4b1314ff6bf51d018a79f4df1fd8f5269882d8ad494d6ff71ea60f060348"
+  },
+  "website": {
+    "articles/wipo-tranh-chap-ten-mien-gf-mq/": "f4a9cf444b8a4cd35f5983868fe561940e8431e4331fd0ab8cf30a6005e6dd41",
+    "en/articles/wipo-tranh-chap-ten-mien-gf-mq/": "1b61299ce8a6c3dcd288205baab457835f9175c81585de2de329cd2e189f6c83",
+    "articles/chip-quang-tu-nguon-sang-va-dau-do-chung-tam-ban-dan/": "f9aea5bdd7f54bd46f86ee4cf7c5c1e4a3712b07de54d40c5a64db01a6e95af1",
+    "en/articles/chip-quang-tu-nguon-sang-va-dau-do-chung-tam-ban-dan/": "a767d4c7f6a8fb02172c189c9e17903f5c824d96ea320eea4c7e002044f2f9b6",
+    "articles/who-wipo-wto-san-xuat-san-pham-y-te/": "24e0ef03f1bfc1567eeffb705cf58dc1ca997a5d2cb0317a67754b65f7ad1bfd",
+    "en/articles/who-wipo-wto-san-xuat-san-pham-y-te/": "d23e6a52c4da9ad5c2eaa16ad39204879dd0bdb921e3924c092f1dc91b809e28",
+    "articles/utm-city2city-tu-van-thanh-pho-9-12/": "8b58014e686fdfa745c6883f54a23b1d81948ba69563740cec153ff3ad225928",
+    "en/articles/utm-city2city-tu-van-thanh-pho-9-12/": "d68f06b3f58785445d61d812a42fc60621bdf09f74a0fb8f81d9fec3a5d5c62d"
+  }
+}
