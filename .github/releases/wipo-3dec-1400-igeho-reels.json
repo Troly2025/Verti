@@ -1,0 +1,12 @@
+{
+  "files": {
+    "scripts/wipo-3dec-1400-igeho-reels.py": "29aa0d3f7adabbb0e1c8d34faef1aebcead65621e220727d0d90b33e90da784c",
+    "wipo-3dec-1400-igeho-reels/batch.json": "150ff1d510be6a3d9afaa3b3d6e9f346ae692da34d2573b0604cff733e1b7228",
+    "wipo-3dec-1400-igeho-reels/ca-phe-thuc-pham-viet-igeho-basel-2027/vi.mp4": "b53dcb8e427ef27c1797779af7d6f4f8d4939ad675b066c21918b5cd3767bd9e",
+    "wipo-3dec-1400-igeho-reels/ca-phe-thuc-pham-viet-igeho-basel-2027/en.mp4": "7f5b030ffbfa8efb79672d64227829a85f53763f7b8ffa69a447a98c8f393344"
+  },
+  "website": {
+    "articles/ca-phe-thuc-pham-viet-igeho-basel-2027/": "5bb01ff66575f7fc9111eab5c94fb9b2938a45f270274ec3befea64a9b3f3fc4",
+    "en/articles/ca-phe-thuc-pham-viet-igeho-basel-2027/": "006aa32cff46e74dc8063ad2147f6616424bedc5dc6cb095ee6f2d11efb6125a"
+  }
+}
