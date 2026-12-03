@@ -221,6 +221,7 @@ function build() {
   write("robots.txt","User-agent: *\nAllow: /\nSitemap: "+site.origin+"/sitemap.xml\n");
   const rssItems=published.slice(0,30).map(a=>'<item><title>'+escape(a.title.vi)+'</title><link>'+escape(site.origin+articlePath(a,"vi"))+'</link><guid>'+escape(site.origin+articlePath(a,"vi"))+'</guid><pubDate>'+new Date(a.date).toUTCString()+'</pubDate><description>'+escape(a.summary.vi)+'</description></item>').join("");
   write("rss.xml",'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>VERTI</title><link>'+site.origin+'</link><description>Vietnamese and English science, IP and world trade news</description><language>vi</language>'+rssItems+'</channel></rss>');
+  if (fs.existsSync(path.join(root,"src/_redirects"))) fs.copyFileSync(path.join(root,"src/_redirects"),path.join(out,"_redirects"));
   write("_headers","/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n");
   console.log("VERTI: built "+published.length+" verified published stories in VI and EN; total output pages "+urls.length);
 }
