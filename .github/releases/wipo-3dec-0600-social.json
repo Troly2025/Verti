@@ -1,0 +1,25 @@
+{
+  "base": "b7295448625a080a6ae9121f41f5367e22fef046",
+  "files": {
+    "scripts/wipo-3dec-0600-social.py": "7d0b355bf90999986de8d998b2c4f09a1108831c5e7d083e01be7e6c1cbffb62",
+    "wipo-3dec-0600-social/batch.json": "96393befeb0bb86f7b7ba984b8129a6c38572f10dfb04047668c672d7f68ae87",
+    "src/images/wipo-rio-thuc-hien-hiep-uoc-nguon-gen.jpg": "f9b9b5b4128e0290ef6c8ba8c2d1221de95c9c605598a1c0541d6a086414da2f",
+    "src/images/wipo-tranh-chap-ten-mien-gf-mq.jpg": "0b802d9681e81aefe0334a6a970e60d02cf95f44f17c719c3a2ac59d2d1da033",
+    "src/images/chip-quang-tu-nguon-sang-va-dau-do-chung-tam-ban-dan.jpg": "33c22f28fd0506612f3459754f399a138b78e08e1f7c78550085c23e3cf22f14",
+    "src/images/nghi-dinh-384-hai-phep-thu-xuat-xu.jpg": "b1445ff664fd905e5f6c3d61f1bbb77f2a3aade844db45e23643754909d5cb2d"
+  },
+  "website": {
+    "articles/wipo-rio-thuc-hien-hiep-uoc-nguon-gen/": "e6fa695a7f728cb7814c10782e85ea69b671001d09a966df599f420378e0f4b9",
+    "en/articles/wipo-rio-thuc-hien-hiep-uoc-nguon-gen/": "bfdc2c133d4a9afb514e3764d22cee6c251fed6b5e2f2b0d72a4f38b3b27db4f",
+    "images/wipo-rio-thuc-hien-hiep-uoc-nguon-gen.jpg": "f9b9b5b4128e0290ef6c8ba8c2d1221de95c9c605598a1c0541d6a086414da2f",
+    "articles/wipo-tranh-chap-ten-mien-gf-mq/": "f4a9cf444b8a4cd35f5983868fe561940e8431e4331fd0ab8cf30a6005e6dd41",
+    "en/articles/wipo-tranh-chap-ten-mien-gf-mq/": "1b61299ce8a6c3dcd288205baab457835f9175c81585de2de329cd2e189f6c83",
+    "images/wipo-tranh-chap-ten-mien-gf-mq.jpg": "0b802d9681e81aefe0334a6a970e60d02cf95f44f17c719c3a2ac59d2d1da033",
+    "articles/chip-quang-tu-nguon-sang-va-dau-do-chung-tam-ban-dan/": "f9aea5bdd7f54bd46f86ee4cf7c5c1e4a3712b07de54d40c5a64db01a6e95af1",
+    "en/articles/chip-quang-tu-nguon-sang-va-dau-do-chung-tam-ban-dan/": "a767d4c7f6a8fb02172c189c9e17903f5c824d96ea320eea4c7e002044f2f9b6",
+    "images/chip-quang-tu-nguon-sang-va-dau-do-chung-tam-ban-dan.jpg": "33c22f28fd0506612f3459754f399a138b78e08e1f7c78550085c23e3cf22f14",
+    "articles/nghi-dinh-384-hai-phep-thu-xuat-xu/": "6f56c62a890c64c7d955ed9b040213d7507d51ed453c8629cc5668f39779dfdd",
+    "en/articles/nghi-dinh-384-hai-phep-thu-xuat-xu/": "2d1a1d320d4a01d64d9aa7af0ea62d11a066a3cd156f0455db57c47351321f33",
+    "images/nghi-dinh-384-hai-phep-thu-xuat-xu.jpg": "b1445ff664fd905e5f6c3d61f1bbb77f2a3aade844db45e23643754909d5cb2d"
+  }
+}

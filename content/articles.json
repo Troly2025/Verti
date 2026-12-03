@@ -1,6 +1,298 @@
 {
   "articles": [
     {
+      "slug": "wipo-rio-thuc-hien-hiep-uoc-nguon-gen",
+      "status": "published",
+      "date": "2026-12-03",
+      "category": "wipo-news",
+      "source": {
+        "url": "https://www.wipo.int/en/web/office-brazil/w/news/2026/latin-american-countries-exchange-perspectives-on-the-wipo-gratk-treaty-in-rio-de-janeiro",
+        "name": "WIPO"
+      },
+      "title": {
+        "vi": "Chín nước trao đổi tại Rio về thực hiện hiệp ước WIPO về nguồn gen",
+        "en": "Nine countries discuss implementing WIPO’s genetic resources treaty in Rio"
+      },
+      "summary": {
+        "vi": "WIPO ngày 02/12 đưa tin hội thảo kỹ thuật tại Rio de Janeiro, tổ chức ngày 24–25/11 với Viện Sở hữu công nghiệp Brazil. Chín nước và đại diện Cộng đồng Andes cùng thảo luận cách chuẩn bị triển khai hiệp ước.",
+        "en": "On 2 December WIPO reported on a technical workshop held in Rio de Janeiro on 24–25 November with Brazil’s industrial property office. Nine countries and a representative of the Andean Community discussed preparation for implementation."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Bàn về triển khai, không phải công bố phê chuẩn",
+            "paragraphs": [
+              "Các nước gồm Brazil, Bolivia, Chile, Colombia, Cộng hòa Dominica, Ecuador, Paraguay, Peru và Uruguay. Thảo luận xoay quanh việc chuẩn bị quy định sáng chế, phối hợp giữa cơ quan và tham vấn cộng đồng bản địa, địa phương. Bản tin không thông báo thêm nước phê chuẩn."
+            ]
+          },
+          {
+            "heading": "Vì sao quy trình thực tế quan trọng",
+            "paragraphs": [
+              "Hiệp ước WIPO về sở hữu trí tuệ, nguồn gen và tri thức truyền thống gắn với nguồn gen đã được thông qua năm 2024. Từ góc nhìn của người nộp đơn, điều cần làm rõ là thông tin nào phải khai báo, khi nào và ở đâu có thể kiểm chứng; từ phía cơ quan, cần phân công đầu mối và thiết kế cách tham vấn. Đây là các câu hỏi triển khai, không phải kết quả ràng buộc được chốt tại Rio."
+            ]
+          },
+          {
+            "heading": "Góc nhìn cho Việt Nam",
+            "paragraphs": [
+              "Bài học có thể tham khảo là thử một hồ sơ giả định để xem thông tin đi qua cơ quan sáng chế, đầu mối quản lý nguồn gen và cộng đồng như thế nào. Cần đọc văn bản của từng nước trước khi suy rằng cùng một biểu mẫu hoặc một cơ chế sẽ phù hợp ở mọi nơi."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Implementation, not new ratifications",
+            "paragraphs": [
+              "Brazil, Bolivia, Chile, Colombia, the Dominican Republic, Ecuador, Paraguay, Peru and Uruguay took part. The event addressed patent rules, coordination across agencies and consultation with Indigenous Peoples and local communities. WIPO did not announce a new ratification in its workshop report."
+            ]
+          },
+          {
+            "heading": "Why procedures matter",
+            "paragraphs": [
+              "The WIPO Treaty on Intellectual Property, Genetic Resources and Associated Traditional Knowledge was adopted in 2024. Applicants need to know what should be disclosed and how they can substantiate it. Authorities need to clarify responsibilities and consultation practices. These are implementation questions, not binding outcomes from the Rio workshop."
+            ]
+          },
+          {
+            "heading": "A possible comparison for Viet Nam",
+            "paragraphs": [
+              "A useful exercise would be to walk a hypothetical application through the patent office, the relevant genetic resources authority and any necessary consultation. Each country’s actual rules should be checked before assuming that one form or procedure fits all."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/wipo-rio-thuc-hien-hiep-uoc-nguon-gen.jpg",
+          "alt": {
+            "vi": "Minh họa biên tập: Chín nước trao đổi tại Rio về thực hiện hiệp ước WIPO về nguồn gen",
+            "en": "Editorial illustration: Nine countries discuss implementing WIPO’s genetic resources treaty in Rio"
+          },
+          "credit": "Minh họa gốc / Original illustration: Verti"
+        }
+      ],
+      "references": []
+    },
+    {
+      "slug": "wipo-tranh-chap-ten-mien-gf-mq",
+      "status": "published",
+      "date": "2026-12-03",
+      "category": "wipo-news",
+      "source": {
+        "url": "https://www.wipo.int/en/web/amc/w/news-domain-name-disputes/2026/new-dispute-resolution-services-for-.gf-french-guiana-and-.mq-martinique-",
+        "name": "WIPO"
+      },
+      "title": {
+        "vi": "WIPO nhận xử lý tranh chấp tên miền .GF và .MQ",
+        "en": "WIPO adds dispute resolution for .GF and .MQ domain names"
+      },
+      "summary": {
+        "vi": "Từ 01/12/2026, hai tên miền quốc gia dành cho Guiana thuộc Pháp và Martinique áp dụng chính sách AFNIC và cơ chế giải quyết tranh chấp ngoài tòa theo luật Pháp, theo thông báo của WIPO ngày 02/12.",
+        "en": "From 1 December 2026 the country-code domains for French Guiana and Martinique are subject to AFNIC naming rules and the applicable French alternative dispute resolution procedures, WIPO announced on 2 December."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Nộp đơn qua đâu?",
+            "paragraphs": [
+              "WIPO quản lý thủ tục PARL EXPERT. Đơn được nộp bằng tiếng Pháp trên nền tảng của chương trình; một chuyên gia do WIPO chỉ định xem xét. Thông báo đề cập đến cả quyền sở hữu trí tuệ và quyền nhân thân."
+            ]
+          },
+          {
+            "heading": "Không phải mọi tên miền đều cùng một thủ tục",
+            "paragraphs": [
+              "Việc hai đuôi tên miền vào cùng hệ thống không làm thay đổi quy định của .VN. Doanh nghiệp Việt Nam trước khi khiếu nại nên kiểm tra tên miền, căn cứ quyền và dữ liệu đăng ký ở đúng cơ chế, thay vì áp dụng mặc định bộ hồ sơ dùng cho một tên miền khác."
+            ]
+          },
+          {
+            "heading": "Việc có thể chuẩn bị trước",
+            "paragraphs": [
+              "Lưu bằng chứng quyền và thời điểm sử dụng, tên miền và ngày tra cứu, nội dung có liên quan và các trao đổi đã có. Điều kiện cụ thể và biện pháp xử lý cần kiểm tra trên trang WIPO/AFNIC; một thông báo mở thủ tục không bảo đảm kết quả của từng vụ."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Where to file",
+            "paragraphs": [
+              "WIPO administers the PARL EXPERT procedure. Complaints are submitted in French on the programme platform and considered by one expert appointed by WIPO. The announcement addresses both intellectual property and personality rights."
+            ]
+          },
+          {
+            "heading": "Different domains, different rules",
+            "paragraphs": [
+              "Adding the two domains does not change the rules for .VN. A Vietnamese business considering a complaint should verify the domain, the rights it relies on and the correct process rather than reuse the requirements of another domain by default."
+            ]
+          },
+          {
+            "heading": "What businesses can prepare",
+            "paragraphs": [
+              "Keep evidence of rights and their dates, the domain and date of the lookup, relevant content and any correspondence. Check the applicable WIPO and AFNIC materials for the conditions and available remedies; the announcement does not predict any case outcome."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/wipo-tranh-chap-ten-mien-gf-mq.jpg",
+          "alt": {
+            "vi": "Minh họa biên tập: WIPO nhận xử lý tranh chấp tên miền .GF và .MQ",
+            "en": "Editorial illustration: WIPO adds dispute resolution for .GF and .MQ domain names"
+          },
+          "credit": "Minh họa gốc / Original illustration: Verti"
+        }
+      ],
+      "references": []
+    },
+    {
+      "slug": "chip-quang-tu-nguon-sang-va-dau-do-chung-tam-ban-dan",
+      "status": "published",
+      "date": "2026-12-03",
+      "category": "frontier-tech",
+      "source": {
+        "url": "https://www.nature.com/articles/s41586-026-11355-0",
+        "name": "Nature"
+      },
+      "title": {
+        "vi": "Chip quang tử lượng tử tích hợp nguồn sáng và đầu dò trên cùng nền tảng",
+        "en": "Quantum photonic chips bring light sources and detectors onto one platform"
+      },
+      "summary": {
+        "vi": "Bài báo ngày 02/12 trên Nature mô tả nền tảng tích hợp lớp bán dẫn III–V với mạch dẫn sáng silicon nitride. Nhóm nghiên cứu đưa cả nguồn sáng và đầu dò lên nền tảng chế tạo quy mô tấm bán dẫn.",
+        "en": "A Nature paper published on 2 December describes a platform that couples active III–V semiconductor layers to silicon nitride photonic circuits and integrates light sources and detectors at wafer scale."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Tích hợp giải quyết điểm nghẽn nào?",
+            "paragraphs": [
+              "Mạch dẫn ánh sáng cần ít tổn hao, trong khi nguồn và đầu dò cần vật liệu có tính chất quang điện phù hợp. Tích hợp các lớp cho phép phân công hai vai trò đó trên một nền tảng, thay vì đòi một vật liệu tự làm mọi việc."
+            ]
+          },
+          {
+            "heading": "Con số trên linh kiện, không phải cả hệ thống",
+            "paragraphs": [
+              "Bài báo cho biết tổn hao ghép giữa các lớp dưới 0,025 dB, nguồn ánh sáng vướng víu sáng hơn 5–10 lần trong so sánh của nhóm, và hiệu suất lượng tử đầu dò ước khoảng 99%, với độ bất định −12/+1 điểm phần trăm. Các con số không đại diện cho hiệu năng một máy tính lượng tử hoàn chỉnh."
+            ]
+          },
+          {
+            "heading": "Bước chuyển từ mẫu thử sang sản xuất",
+            "paragraphs": [
+              "Điểm cần theo dõi là tỷ lệ linh kiện đạt chuẩn trên nhiều tấm bán dẫn, suy hao sau khi đóng gói và khả năng tiếp cận dây chuyền chế tạo. Một hướng đánh giá cho nhóm quang tử Việt Nam là đo riêng tổn hao tại giao diện và sau đóng gói, thay vì suy từ một con số đầu dò ra cả hệ thống."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Why the layers matter",
+            "paragraphs": [
+              "A circuit needs low-loss optical guidance, while sources and detectors need different optoelectronic properties. Integrating layers lets the platform allocate these roles to different materials rather than requiring one material to do everything."
+            ]
+          },
+          {
+            "heading": "Device metrics, not system benchmarks",
+            "paragraphs": [
+              "The study reports interlayer coupling loss below 0.025 dB, entangled-light sources five to ten times brighter under its comparison, and estimated detector quantum efficiency of about 99%, with uncertainty of −12/+1 percentage points. These are not performance figures for a complete quantum computer."
+            ]
+          },
+          {
+            "heading": "From demonstration to manufacturing",
+            "paragraphs": [
+              "Next questions include yield across wafers, total loss after packaging and availability of fabrication services. For photonics teams in Viet Nam, measuring interface loss and packaged-system loss separately is more informative than treating a detector figure as a system benchmark."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/chip-quang-tu-nguon-sang-va-dau-do-chung-tam-ban-dan.jpg",
+          "alt": {
+            "vi": "Minh họa biên tập: Chip quang tử lượng tử tích hợp nguồn sáng và đầu dò trên cùng nền tảng",
+            "en": "Editorial illustration: Quantum photonic chips bring light sources and detectors onto one platform"
+          },
+          "credit": "Minh họa gốc / Original illustration: Verti"
+        }
+      ],
+      "references": []
+    },
+    {
+      "slug": "nghi-dinh-384-hai-phep-thu-xuat-xu",
+      "status": "published",
+      "date": "2026-12-03",
+      "category": "cooperation",
+      "source": {
+        "url": "https://moit.gov.vn/tin-tuc/nghi-dinh-so-384-2026-nd-cp-hoan-thien-hanh-lang-phap-ly-ve-xuat-xu-hang-viet.html",
+        "name": "Bộ Công Thương"
+      },
+      "title": {
+        "vi": "Một sản phẩm, hai phép thử xuất xứ: chuẩn bị gì trước 01/01?",
+        "en": "One product, two origin tests: what to prepare before 1 January"
+      },
+      "summary": {
+        "vi": "Nghị định 384/2026/NĐ-CP có hiệu lực 01/01/2027 và quy định xuất xứ đối với hàng sản xuất và lưu thông trong nước. Giải thích ngày 02/12 của Bộ Công Thương nhắc doanh nghiệp không đánh đồng nơi sản xuất với xuất xứ pháp lý.",
+        "en": "Viet Nam’s Decree 384/2026 takes effect on 1 January 2027 for domestically produced and circulated goods. A 2 December ministry explanation stresses that a manufacturing location does not by itself settle legal origin."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Bài kiểm tra trong nước",
+            "paragraphs": [
+              "Với hàng không thuần túy, Điều 3 và Điều 6 quy định chuyển nhóm mã HS bốn số từ nguyên liệu không có xuất xứ hoặc hàm lượng giá trị Việt Nam tối thiểu 30% tính trên giá xuất xưởng. Điều 6(4) cho tính các công đoạn tạo giá trị đủ điều kiện tại Việt Nam cho hàng công nghệ thông tin và công nghệ số, gồm phát triển, lập trình hoặc kiểm thử tích hợp. Không phải mọi công đoạn lắp ráp đơn giản đều xác lập xuất xứ."
+            ]
+          },
+          {
+            "heading": "Hai việc cho doanh nghiệp Thụy Sĩ và nhà cung ứng Việt Nam",
+            "paragraphs": [
+              "Với hàng bán nội địa, đối chiếu bảng vật tư, mã HS, chứng từ đầu vào và chi phí đủ điều kiện với giá xuất xưởng. Với lô xuất khẩu, dùng hồ sơ đó làm dữ liệu đầu vào rồi áp dụng riêng quy định xuất khẩu và của nước nhập khẩu. Ngưỡng 30% nội địa không phải bằng chứng hưởng ưu đãi thuế EFTA."
+            ]
+          },
+          {
+            "heading": "Kiểm phiếu nhãn và chứng từ",
+            "paragraphs": [
+              "Điều 9 yêu cầu lưu hồ sơ chứng minh; Điều 12 cho tiếp tục dùng nhãn trên hàng đã ghi xuất xứ Việt Nam hợp pháp trước ngày hiệu lực đến khi hàng hết hạn sử dụng. Bài không suy từ điều này ra quyền dùng bao bì trống đã in, hay coi đây là thông báo mua hàng."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "The domestic test",
+            "paragraphs": [
+              "For non-wholly obtained goods, Articles 3 and 6 provide a four-digit tariff heading change from non-originating materials or at least 30% Viet Nam value content on the ex-works price. Article 6(4) allows qualifying value-creating domestic work on IT and digital goods, including development, programming or integrated testing. Simple assembly does not in itself establish origin."
+            ]
+          },
+          {
+            "heading": "What Swiss-linked manufacturers and Vietnamese suppliers can do",
+            "paragraphs": [
+              "For domestic sales, reconcile the bill of materials, tariff headings, input evidence and qualifying costs with the ex-works price. For exported units, use the shared evidence but apply Vietnamese export-origin and importing-country rules separately. The domestic 30% threshold does not demonstrate EFTA preference."
+            ]
+          },
+          {
+            "heading": "Check the labels and supporting records",
+            "paragraphs": [
+              "Article 9 requires supporting records. Article 12 covers goods already lawfully carrying a Vietnamese-origin label before the effective date, allowing the label through product expiry. That does not by itself establish an allowance to use leftover printed packaging. This is regulatory intelligence, not a purchase opportunity."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/nghi-dinh-384-hai-phep-thu-xuat-xu.jpg",
+          "alt": {
+            "vi": "Minh họa biên tập: Một sản phẩm, hai phép thử xuất xứ: chuẩn bị gì trước 01/01?",
+            "en": "Editorial illustration: One product, two origin tests: what to prepare before 1 January"
+          },
+          "credit": "Minh họa gốc / Original illustration: Verti"
+        }
+      ],
+      "references": [
+        {
+          "url": "https://vanban.chinhphu.vn/?docid=219934&pageid=27160",
+          "label": {
+            "vi": "Nghị định đã ký",
+            "en": "Signed decree"
+          }
+        }
+      ]
+    },
+    {
       "slug": "cern-fcc-ket-qua-tham-van-phap-thuy-si",
       "status": "published",
       "date": "2026-12-02",
