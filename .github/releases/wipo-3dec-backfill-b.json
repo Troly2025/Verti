@@ -1,0 +1,20 @@
+{
+  "files": {
+    "scripts/wipo-3dec-backfill-b.py": "858e9e0cc3ceb4063ab005bacea70f4cc710c87848656fbffaad0f3cb500294a",
+    "wipo-3dec-backfill-b/batch.json": "42a23795ee3f45a536bca9f43bba26e5fd1cee3bebc9d12ca55fdeb332943178",
+    "wipo-3dec-backfill-b/cern-fcc-ket-qua-tham-van-phap-thuy-si/vi.mp4": "eb7687b540a47f3f6d3d18b73b0143f3a3040da88cc115ee3b2876781580305b",
+    "wipo-3dec-backfill-b/cern-fcc-ket-qua-tham-van-phap-thuy-si/en.mp4": "3cd9bc030db71a6f54e0223c37baf227564d262ab90451c412fad0da64c75874",
+    "wipo-3dec-backfill-b/wipo-rio-thuc-hien-hiep-uoc-nguon-gen/vi.mp4": "6fd471c44e1fb49266d1a0d6d612bd7da7d44a00b84337a5273bdd025ec9aa7f",
+    "wipo-3dec-backfill-b/wipo-rio-thuc-hien-hiep-uoc-nguon-gen/en.mp4": "d1499f7abfad30edb1b8bb089ac024ec916c5191145e04e897b0a3047516037f",
+    "wipo-3dec-backfill-b/nghi-dinh-384-hai-phep-thu-xuat-xu/vi.mp4": "dae39554e1c62a2f61ad483db98c5e8b165b1795d53f2d024eb1559889d51612",
+    "wipo-3dec-backfill-b/nghi-dinh-384-hai-phep-thu-xuat-xu/en.mp4": "049bce066089bfb5f7f297f36d86300a27ee6f7e7360792cf4e9d10c695af6bb"
+  },
+  "website": {
+    "articles/cern-fcc-ket-qua-tham-van-phap-thuy-si/": "7cae88562e6f608fc66146cd7d58d028fc3aa45d97e65e663d4f0b67a12a7436",
+    "en/articles/cern-fcc-ket-qua-tham-van-phap-thuy-si/": "66478973ff6edf8efe1e14d2898997ce557cfaabb107fccbf38f98c09c8afdb9",
+    "articles/wipo-rio-thuc-hien-hiep-uoc-nguon-gen/": "e6fa695a7f728cb7814c10782e85ea69b671001d09a966df599f420378e0f4b9",
+    "en/articles/wipo-rio-thuc-hien-hiep-uoc-nguon-gen/": "bfdc2c133d4a9afb514e3764d22cee6c251fed6b5e2f2b0d72a4f38b3b27db4f",
+    "articles/nghi-dinh-384-hai-phep-thu-xuat-xu/": "6f56c62a890c64c7d955ed9b040213d7507d51ed453c8629cc5668f39779dfdd",
+    "en/articles/nghi-dinh-384-hai-phep-thu-xuat-xu/": "2d1a1d320d4a01d64d9aa7af0ea62d11a066a3cd156f0455db57c47351321f33"
+  }
+}
