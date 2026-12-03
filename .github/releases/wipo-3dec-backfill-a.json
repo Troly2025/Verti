@@ -1,0 +1,12 @@
+{
+  "files": {
+    "scripts/wipo-3dec-backfill-a.py": "efe9b114c56f231dc24f95bb39b6cf2fb336b176f0e99585cd46305cdc2cc301",
+    "wipo-3dec-backfill-a/batch.json": "a2f1bb1187def7e5a1027296ead8eade4992fb00284e7f55f768be2a6e304b99",
+    "wipo-3dec-backfill-a/sccr49-ngoai-le-ban-quyen-bao-ton-tiep-can-giao-duc/vi.mp4": "a7f9a89ead956f6113e135e8e1e089968afe5953a0539c608d47a7009a2cb172",
+    "wipo-3dec-backfill-a/sccr49-ngoai-le-ban-quyen-bao-ton-tiep-can-giao-duc/en.mp4": "c5eca9e6ec0b49d4c448aef70a3972e33337351327423aaf647c48a615bc53ec"
+  },
+  "website": {
+    "articles/sccr49-ngoai-le-ban-quyen-bao-ton-tiep-can-giao-duc/": "e9fdd5612c197772bd2f4bcd2d0e6e485b260641fe706231aa13e78b55db4f1b",
+    "en/articles/sccr49-ngoai-le-ban-quyen-bao-ton-tiep-can-giao-duc/": "a349ee99b16e7cfa184d2464b5520c6fd0114b72c7934ca63385ae94a9afbae0"
+  }
+}
