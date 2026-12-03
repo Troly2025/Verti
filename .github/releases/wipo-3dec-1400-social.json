@@ -1,0 +1,17 @@
+{
+  "base": "44519cd249f40be8a2411872eb16093ad5e960fd",
+  "files": {
+    "scripts/wipo-3dec-1400-social.py": "c07a73e5a0081c92fce0fd55deb25b35f1a1e0fa93b603ccb552edf0b40540a6",
+    "wipo-3dec-1400-social/batch.json": "738a0f5ac341992f7173e9259d70953c6919cfcf98e08d43ca15815a20839c9b",
+    "src/images/wipo-truong-sa-doi-moi-xep-hang-41.jpg": "c961108b1170e998834e2dae7c29dab1141ad10dffb7c01579db0c876acc6668",
+    "src/images/ca-phe-thuc-pham-viet-igeho-basel-2027.jpg": "5158fc1e787556140b12b2a68160d85011e2f2fdce0a9ebd2bfcab3415cbce7a"
+  },
+  "website": {
+    "articles/wipo-truong-sa-doi-moi-xep-hang-41/": "7e36d6506d3f4e7ba795b7029e314fcc1a4917dba984983ba38637031c166a83",
+    "en/articles/wipo-truong-sa-doi-moi-xep-hang-41/": "21307863eb764c9d77d74be087d9f72b7a1deb696d459562cf1de2a02bf572d1",
+    "images/wipo-truong-sa-doi-moi-xep-hang-41.jpg": "c961108b1170e998834e2dae7c29dab1141ad10dffb7c01579db0c876acc6668",
+    "articles/ca-phe-thuc-pham-viet-igeho-basel-2027/": "5bb01ff66575f7fc9111eab5c94fb9b2938a45f270274ec3befea64a9b3f3fc4",
+    "en/articles/ca-phe-thuc-pham-viet-igeho-basel-2027/": "006aa32cff46e74dc8063ad2147f6616424bedc5dc6cb095ee6f2d11efb6125a",
+    "images/ca-phe-thuc-pham-viet-igeho-basel-2027.jpg": "5158fc1e787556140b12b2a68160d85011e2f2fdce0a9ebd2bfcab3415cbce7a"
+  }
+}
