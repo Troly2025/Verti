@@ -1,0 +1,12 @@
+{
+  "files": {
+    "scripts/wipo-3dec-changsha-reels.py": "62ffc02efb729c363f7657dc7be2c6418dea4004bb2d708f3223220535f6a610",
+    "wipo-3dec-changsha-reels/batch.json": "527c1babad82fcfe9aeea8128d66e74a76c6738157fa1e9df872ee67c981b2e9",
+    "wipo-3dec-changsha-reels/wipo-changsha-ho-nam-doi-moi-xep-hang-41/vi.mp4": "8b3a1b41aefd2def9523e3cef2d4d4e75f5e0ccd3b99566bbf1ac46978b9368f",
+    "wipo-3dec-changsha-reels/wipo-changsha-ho-nam-doi-moi-xep-hang-41/en.mp4": "f3aab96ae55e4bfe8f91a85fe878a0ea9747bcca053bc2d0475ca9d6a5f27a34"
+  },
+  "website": {
+    "articles/wipo-changsha-ho-nam-doi-moi-xep-hang-41/": "1b7f97f7676a49f1b0f6a02895f4b9369b8d0afb28d9f29b53bcd0d0746a7e4c",
+    "en/articles/wipo-changsha-ho-nam-doi-moi-xep-hang-41/": "6e45abb921b99f85570635fd9a36dfd04d182d2c148bb50885da4003861076cc"
+  }
+}
