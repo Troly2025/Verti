@@ -1,0 +1,12 @@
+{
+  "files": {
+    "scripts/wipo-3dec-0600-reels.py": "0c0a403c49d6054b8e7277876f230c243ac0105c8cef7c89121d3db5d301d43a",
+    "wipo-3dec-0600-reels/batch.json": "4a720aa87955cf76916ab63a93a280e056b328d339833fc4c786393588afeb23",
+    "wipo-3dec-0600-reels/wipo-30-nam-hai-hiep-uoc-internet/vi.mp4": "348d6dc25c2b694a289f483e404cd812446ceebcb2b7e48369bb1f756b67ea4c",
+    "wipo-3dec-0600-reels/wipo-30-nam-hai-hiep-uoc-internet/en.mp4": "a110040479779d070c0985d21c3ac2b75451d81384080f03de510382d3f04646"
+  },
+  "website": {
+    "articles/wipo-30-nam-hai-hiep-uoc-internet/": "5070399f28a5bd183e958d57558ee9698b029d5e9fd40186d593db6f6963f140",
+    "en/articles/wipo-30-nam-hai-hiep-uoc-internet/": "9906b0e46f9535984364e01297cc231b974f6e1b96e4b3229792500bb64a0f4b"
+  }
+}
