@@ -1,0 +1,252 @@
+[
+  {
+    "slug": "sccr49-ai-tao-sinh-du-lieu-cap-phep",
+    "category": "wipo-news",
+    "date": "2026-12-04",
+    "status": "published",
+    "title": {
+      "vi": "SCCR/49: Từ dữ liệu tiếng Estonia đến cách Hàn Quốc cấp phép huấn luyện AI",
+      "en": "SCCR/49: From Estonian data to Korea’s approach to AI training licences"
+    },
+    "summary": {
+      "vi": "Ngày 03/12 tại Geneva, phiên chia sẻ công khai của WIPO bàn về cách dùng tác phẩm để huấn luyện AI tạo sinh. Đây là trao đổi kinh nghiệm, không phải quyết định của ủy ban.",
+      "en": "At a public WIPO session in Geneva on 3 December, speakers compared approaches to the use of creative works in AI training. The session shared experience; the committee did not take a decision on these approaches."
+    },
+    "source": {
+      "name": "WIPO SCCR/49",
+      "url": "https://www.wipo.int/meetings/en/details.jsp?meeting_id=94028"
+    },
+    "sources_extra": [
+      "https://webcast.wipo.int/docx/SCCR_49_2026-12-03_242e2fe1-05fc-47e2-57c0-08df4bc3b27b_en_mp4_en.verbatim.docx",
+      "https://www.kogl.or.kr/info/licenseTypeAi.do"
+    ],
+    "body": {
+      "vi": [
+        {
+          "heading": "Khi dữ liệu không phản ánh đúng một nền văn hóa",
+          "paragraphs": [
+            "Đại diện Estonia minh họa bằng ảnh phong cảnh: cùng một yêu cầu, kết quả của các mô hình có thể chung chung hoặc mang đặc điểm của vùng khác. Ví dụ không phải phép đo độ chính xác, nhưng đặt câu hỏi thiết thực: dữ liệu có đủ để mô hình phân biệt các cộng đồng ngôn ngữ nhỏ không?"
+          ]
+        },
+        {
+          "heading": "Tách mục đích huấn luyện khỏi quyền sử dụng thông thường",
+          "paragraphs": [
+            "Hàn Quốc giới thiệu nhãn cấp phép dành riêng cho huấn luyện AI có thể đi cùng một số giấy phép hiện hữu đối với tác phẩm công. Ban hội thảo cũng trao đổi về cách xác định quyền, cấp phép trên quy mô lớn và thực thi. Brazil nhấn mạnh thù lao cho người sáng tạo; đại diện Ủy ban châu Âu mô tả những hướng đang được xem xét, chưa phải quy định mới."
+          ]
+        },
+        {
+          "heading": "Bài học thực hành",
+          "paragraphs": [
+            "Đơn vị xây dựng ngữ liệu tiếng Việt hoặc tiếng dân tộc có thể ghi ở cấp tệp: nguồn, người có quyền cấp phép và các mục đích được phép. Việc một tài liệu được đọc trên mạng không tự xác nhận rằng có quyền huấn luyện, phát hành lại dữ liệu hoặc dùng đầu ra thương mại. Nguồn: transcript máy của WIPO, không phải biên bản chính thức."
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "When training data miss cultural details",
+          "paragraphs": [
+            "Estonia used landscape images to illustrate how identical prompts can produce generic pictures or details associated with other regions. It was not an accuracy benchmark, but it raised a practical question about whether models have enough representative data for smaller language communities."
+          ]
+        },
+        {
+          "heading": "Permission to train can differ from permission to reuse",
+          "paragraphs": [
+            "Korea described an AI-training licence that can accompany certain existing licences for public works. Panellists discussed rights information, licensing at scale and enforcement. Brazil stressed creator remuneration, while the European Commission described options under consideration, not new rules."
+          ]
+        },
+        {
+          "heading": "A practical takeaway",
+          "paragraphs": [
+            "Projects collecting Vietnamese or minority-language material can record provenance, who can grant consent and permitted uses at file level. Online availability does not by itself establish permission to train models, redistribute datasets or use outputs commercially. Source: WIPO’s automated transcript, not an official record."
+          ]
+        }
+      ]
+    },
+    "images": [
+      {
+        "src": "/images/sccr49-ai-tao-sinh-du-lieu-cap-phep.jpg",
+        "alt": {
+          "vi": "Đồ họa minh họa chủ đề: SCCR/49: Từ dữ liệu tiếng Estonia đến cách Hàn Quốc cấp phép huấn luyện AI",
+          "en": "Editorial illustration: SCCR/49: From Estonian data to Korea’s approach to AI training licences"
+        },
+        "credit": "Minh họa / Illustration: Verti"
+      }
+    ],
+    "sync": {
+      "credit": "Minh họa / Illustration: Verti",
+      "source_name": "WIPO SCCR/49",
+      "photo": "src/images/sccr49-ai-tao-sinh-du-lieu-cap-phep.jpg",
+      "pages": [
+        "articles/sccr49-ai-tao-sinh-du-lieu-cap-phep/",
+        "en/articles/sccr49-ai-tao-sinh-du-lieu-cap-phep/",
+        "images/sccr49-ai-tao-sinh-du-lieu-cap-phep.jpg"
+      ]
+    }
+  },
+  {
+    "slug": "ha-noi-go-global-2026-2030-ho-tro-thi-truong",
+    "category": "cooperation",
+    "date": "2026-12-04",
+    "status": "published",
+    "title": {
+      "vi": "Hà Nội phê duyệt Go Global: Doanh nghiệp cần kiểm tra gì trước khi đặt gian hàng?",
+      "en": "Hanoi approves Go Global: what firms should check before booking a trade fair"
+    },
+    "summary": {
+      "vi": "Chương trình 2026–2030 đã được phê duyệt. Nghị quyết của thành phố quy định hỗ trợ tới 70% một số chi phí xúc tiến quốc tế, nhưng chưa xác nhận đợt nhận hồ sơ hoặc hội chợ Thụy Sĩ được hỗ trợ.",
+      "en": "The 2026–2030 programme is approved. A city resolution provides for support covering up to 70% of certain international promotion costs, but no first intake or approved Swiss fair has been confirmed."
+    },
+    "source": {
+      "name": "Cổng thông tin điện tử Chính phủ",
+      "url": "https://thanglong.chinhphu.vn/ha-noi-ho-tro-doanh-nghiep-vuon-ra-thi-truong-quoc-te-103261202122905573.htm"
+    },
+    "sources_extra": [
+      "https://cdn.thuvienphapluat.vn/uploads/Hoidapphapluat/2026/LNMT/Thang_6/260627/NQ-48-HDND.pdf"
+    ],
+    "body": {
+      "vi": [
+        {
+          "heading": "Hai khoản hỗ trợ, hai điều kiện chi phí",
+          "paragraphs": [
+            "Quyết định 6473/QĐ-UBND ngày 27/11 ban hành chương trình. Nghị quyết 48/2026/NQ-HĐND nêu hai khoản riêng, mỗi khoản tối đa 100 triệu đồng/doanh nghiệp/năm: 70% chi phí đào tạo và kết nối thị trường ở nước ngoài; hoặc 70% chi phí đủ điều kiện cho thuê địa điểm, thiết kế, dựng gian và vận chuyển sản phẩm trưng bày. Không coi hai mức trần là khoản tiền doanh nghiệp đương nhiên nhận."
+          ]
+        },
+        {
+          "heading": "Có liên quan gì đến thị trường Thụy Sĩ?",
+          "paragraphs": [
+            "Doanh nghiệp Hà Nội có ngành chính thuộc danh mục, chẳng hạn y tế, logistics hoặc nông nghiệp công nghệ cao, có thể chuẩn bị kế hoạch gặp người mua, tiêu chuẩn sản phẩm và dự toán. Đối tác Thụy Sĩ có thể dùng chương trình như một tín hiệu tìm nhà cung ứng; chưa có công bố về đơn đặt hàng, đối tác hoặc phê duyệt một hội chợ cụ thể."
+          ]
+        },
+        {
+          "heading": "Việc cần xác nhận trước khi chi tiền",
+          "paragraphs": [
+            "Kiểm tra phụ lục ngành và điều kiện tuyển chọn, cơ quan tiếp nhận, mốc nộp và yêu cầu duyệt chi phí trước khi đặt gian. Chưa có căn cứ áp dụng hỗ trợ này cho Igeho Basel."
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "Two distinct types of eligible cost",
+          "paragraphs": [
+            "Decision 6473/QĐ-UBND adopted the programme on 27 November. Resolution 48/2026/NQ-HĐND describes separate provisions for 70% of eligible overseas training and business connections, and 70% of eligible fair space, booth design and construction, and exhibit transport costs. Each has a cap of VND 100 million per firm per year. These caps are not automatic awards."
+          ]
+        },
+        {
+          "heading": "What it could mean for Swiss trade",
+          "paragraphs": [
+            "Hanoi businesses in an eligible principal line such as health, logistics or high-tech agriculture can prepare a buyer shortlist, product standards and a budget. Swiss counterparts may find it a useful future sourcing signal, not evidence of an order, partner agreement or approved fair."
+          ]
+        },
+        {
+          "heading": "What to verify before spending",
+          "paragraphs": [
+            "Check sector and firm eligibility, application opening, the responsible office and whether costs need prior approval. Reimbursement for Igeho Basel has not been confirmed."
+          ]
+        }
+      ]
+    },
+    "images": [
+      {
+        "src": "/images/ha-noi-go-global-2026-2030-ho-tro-thi-truong.jpg",
+        "alt": {
+          "vi": "Đồ họa minh họa chủ đề: Hà Nội phê duyệt Go Global: Doanh nghiệp cần kiểm tra gì trước khi đặt gian hàng?",
+          "en": "Editorial illustration: Hanoi approves Go Global: what firms should check before booking a trade fair"
+        },
+        "credit": "Minh họa / Illustration: Verti"
+      }
+    ],
+    "sync": {
+      "credit": "Minh họa / Illustration: Verti",
+      "source_name": "Cổng thông tin điện tử Chính phủ",
+      "photo": "src/images/ha-noi-go-global-2026-2030-ho-tro-thi-truong.jpg",
+      "pages": [
+        "articles/ha-noi-go-global-2026-2030-ho-tro-thi-truong/",
+        "en/articles/ha-noi-go-global-2026-2030-ho-tro-thi-truong/",
+        "images/ha-noi-go-global-2026-2030-ho-tro-thi-truong.jpg"
+      ]
+    }
+  },
+  {
+    "slug": "nedo-innosuisse-tai-tro-deep-tech-hoi-thao-14-12",
+    "category": "cooperation",
+    "date": "2026-12-04",
+    "status": "published",
+    "title": {
+      "vi": "Nhật Bản và Thụy Sĩ đồng tài trợ deep tech: NEDO mở đăng ký buổi hướng dẫn 14/12",
+      "en": "Japan–Switzerland deep-tech funding: NEDO lists a 14 December briefing"
+    },
+    "summary": {
+      "vi": "NEDO cập nhật tài liệu hỏi đáp ngày 03/12. Đợt gọi là một ví dụ thực tế về cách hai cơ quan tài trợ phần công việc của mỗi nước trong cùng dự án R&D.",
+      "en": "NEDO updated its questions and answers on 3 December. The call shows how two agencies can fund their respective sides of a shared research and development project."
+    },
+    "source": {
+      "name": "NEDO",
+      "url": "https://www.nedo.go.jp/koubo/CA2_100541.html"
+    },
+    "sources_extra": [
+      "https://www.innosuisse.admin.ch/en/eureka-globalstars-call-with-japan"
+    ],
+    "body": {
+      "vi": [
+        {
+          "heading": "Mỗi phía tài trợ phần việc của mình",
+          "paragraphs": [
+            "NEDO tài trợ phần chi phí đủ điều kiện của doanh nghiệp Nhật, với điều kiện đối tác nhận hỗ trợ từ cơ quan của nước đối tác; tại Thụy Sĩ, đó là Innosuisse. Bên Nhật nêu mức tối đa hai phần ba, trần 100 triệu yên mỗi dự án; không áp mức này cho bên Thụy Sĩ. Các nhóm công nghệ được nêu gồm bán dẫn, tự động hóa, năng lượng và vật liệu."
+          ]
+        },
+        {
+          "heading": "Buổi hướng dẫn trực tuyến",
+          "paragraphs": [
+            "Buổi thứ ba của NEDO diễn ra 14/12 lúc 16:00–16:45 giờ Nhật (08:00–08:45 Geneva; 14:00–14:45 Việt Nam). Trang thông báo của NEDO có form Microsoft Teams; đơn vị tổ chức gửi đường tham dự qua email sau khi đăng ký. Hạn hồ sơ chung được hai bên công bố là 20/01/2027, kiểm tra giờ theo từng cổng."
+          ]
+        },
+        {
+          "heading": "Việt Nam có thể tham khảo gì?",
+          "paragraphs": [
+            "Việt Nam không nằm trong danh sách nước tham gia đợt gọi này. Thiết kế đáng lưu ý là mỗi bên có ngân sách, điều kiện và đầu mối riêng nhưng cùng đánh giá một dự án, có thỏa thuận hợp tác và phân công phần việc."
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "Each agency supports its own side",
+          "paragraphs": [
+            "NEDO supports eligible costs for Japanese firms provided the partner receives support from its national agency, Innosuisse in Switzerland. Japan lists up to two thirds of eligible costs, capped at JPY 100 million per project. This is not the Swiss funding rate. Themes include semiconductors, automation, energy and materials."
+          ]
+        },
+        {
+          "heading": "Online briefing",
+          "paragraphs": [
+            "NEDO’s third session is on 14 December, 16:00–16:45 Japan time (08:00–08:45 Geneva; 14:00–14:45 Viet Nam). Its call page links a Microsoft Teams registration form; the organizer sends joining details by email. The application date is 20 January 2027. Check the time on the respective portals."
+          ]
+        },
+        {
+          "heading": "Why it matters beyond the applicants",
+          "paragraphs": [
+            "Viet Nam is not a participating country in this call. The transferable idea is to define work packages and a consortium agreement under a common project, while each agency retains its own budget and national eligibility rules."
+          ]
+        }
+      ]
+    },
+    "images": [
+      {
+        "src": "/images/nedo-innosuisse-tai-tro-deep-tech-hoi-thao-14-12.jpg",
+        "alt": {
+          "vi": "Đồ họa minh họa chủ đề: Nhật Bản và Thụy Sĩ đồng tài trợ deep tech: NEDO mở đăng ký buổi hướng dẫn 14/12",
+          "en": "Editorial illustration: Japan–Switzerland deep-tech funding: NEDO lists a 14 December briefing"
+        },
+        "credit": "Minh họa / Illustration: Verti"
+      }
+    ],
+    "sync": {
+      "credit": "Minh họa / Illustration: Verti",
+      "source_name": "NEDO",
+      "photo": "src/images/nedo-innosuisse-tai-tro-deep-tech-hoi-thao-14-12.jpg",
+      "pages": [
+        "articles/nedo-innosuisse-tai-tro-deep-tech-hoi-thao-14-12/",
+        "en/articles/nedo-innosuisse-tai-tro-deep-tech-hoi-thao-14-12/",
+        "images/nedo-innosuisse-tai-tro-deep-tech-hoi-thao-14-12.jpg"
+      ]
+    }
+  }
+]
