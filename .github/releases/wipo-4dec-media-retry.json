@@ -1,0 +1,20 @@
+{
+  "files": {
+    "wipo-4dec-media-retry/sccr49-ai-tao-sinh-du-lieu-cap-phep/vi.mp4": "82fcb286f9c7797123becd1f5bbb695570ec49d2c3a332e63b20291943581aa6",
+    "wipo-4dec-media-retry/sccr49-ai-tao-sinh-du-lieu-cap-phep/en.mp4": "6ec4d6b4fb71dbc717c439b92602c3b6a92ebb3a6e7d9c34671671c66d6086cb",
+    "wipo-4dec-media-retry/ha-noi-go-global-2026-2030-ho-tro-thi-truong/vi.mp4": "4a7321aadfbd08a5eacd1ed25d10ae884deda6b71d461ea9b176e3f9194e4064",
+    "wipo-4dec-media-retry/ha-noi-go-global-2026-2030-ho-tro-thi-truong/en.mp4": "4104c3dd2c1ef79038c00916a1ab9f542a52352446207a80386e2c2b731473a5",
+    "wipo-4dec-media-retry/nedo-innosuisse-tai-tro-deep-tech-hoi-thao-14-12/vi.mp4": "bdb6907a29e75be316f20c3113aaa9f4e153a3690e0891daf8016d2482dada52",
+    "wipo-4dec-media-retry/nedo-innosuisse-tai-tro-deep-tech-hoi-thao-14-12/en.mp4": "c23e00f53144b846bfe8d3d1f73426d672ee9e8ad77732e305dd72dab6652b70",
+    "wipo-4dec-media-retry/batch.json": "30b231b8c69e2b033ccb1d642cb4b1c59edf7cf526ca169aed652fdc7e4f3d05",
+    "scripts/wipo-4dec-media-retry.py": "46824771bc5d7cf0488aa0c937649311159aac7611543806b7cacf13289c06bf"
+  },
+  "website": {
+    "articles/sccr49-ai-tao-sinh-du-lieu-cap-phep/": "65f57cca49909857729032c70e1d330143c54a3e302bdfee84a4d9f1a88402c6",
+    "en/articles/sccr49-ai-tao-sinh-du-lieu-cap-phep/": "402b492d1538298856db5c367b2fa26bdc3c679881768a25d9d37403eca84d98",
+    "articles/ha-noi-go-global-2026-2030-ho-tro-thi-truong/": "8e77b7e3e1439878b4f5934c5d80f64c1ed1fc22d1ddb382950d8e3c755c14aa",
+    "en/articles/ha-noi-go-global-2026-2030-ho-tro-thi-truong/": "e517553b624a7fe7c495ea3a16cd4e8b1287fbed46694689e6e93f69b409bd93",
+    "articles/nedo-innosuisse-tai-tro-deep-tech-hoi-thao-14-12/": "60d673d832bd14ecc1ef88a9654316833fcbc4586e896b355cc924be5aa9b08b",
+    "en/articles/nedo-innosuisse-tai-tro-deep-tech-hoi-thao-14-12/": "d05370a53661c9a63937f11b29a9bcbf2fbe6a7838ac7b0cb106c5842904fd7c"
+  }
+}
