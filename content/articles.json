@@ -1,6 +1,156 @@
 {
   "articles": [
     {
+      "slug": "hawaexpo-2027-noi-that-viet-nguoi-mua-thuy-si-pefc",
+      "category": "cooperation",
+      "date": "2026-12-04",
+      "status": "published",
+      "title": {
+        "vi": "HawaExpo 2027: Đầu mối tìm nguồn nội thất Việt Nam và gian PEFC cho hồ sơ gỗ",
+        "en": "HawaExpo 2027 offers buyers a sourcing route and a PEFC contact for timber records"
+      },
+      "summary": {
+        "vi": "Hội chợ nội thất tại TP.HCM mở đăng ký khách tham quan cho 03–06/03/2027. Nhà nhập khẩu có thể tìm nhà cung ứng; doanh nghiệp Việt có một đầu mối từ Geneva để trao đổi về hồ sơ chuỗi hành trình sản phẩm.",
+        "en": "The Ho Chi Minh City furniture fair has opened visitor registration for 3–6 March 2027. Importers can look for suppliers, while Vietnamese firms can discuss chain-of-custody documentation with a Geneva-based exhibitor."
+      },
+      "source": {
+        "name": "HawaExpo",
+        "url": "https://www.hawaexpo.com/register/"
+      },
+      "sources_extra": [
+        "https://secc.com.vn/events",
+        "https://www.hawaexpo.com/vip-buyer-program-2027/",
+        "https://www.hawaexpo.com/pefc-international-2027/",
+        "https://www.bafu.admin.ch/en/timber-importing-requires-due-diligence"
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Đến hội chợ bằng cách nào?",
+            "paragraphs": [
+              "HawaExpo diễn ra trực tiếp tại SECC, 799 Nguyễn Văn Linh, phường Tân Mỹ, TP.HCM, 09:00–17:00 giờ Việt Nam mỗi ngày từ 03 đến 06/03. Dùng biểu mẫu khách tham quan chính thức. Chương trình riêng cho người mua quốc tế xét hồ sơ có nhu cầu cụ thể; người được chọn có thể nhận hỗ trợ kết nối, thăm nhà máy và hai đêm khách sạn, với yêu cầu tham dự ít nhất hai ngày. Đăng ký tham quan không đồng nghĩa được chọn vào chương trình."
+            ]
+          },
+          {
+            "heading": "Doanh nghiệp Thụy Sĩ có thể chuẩn bị gì?",
+            "paragraphs": [
+              "Để chọn nhà cung cấp, nên chuẩn bị mô tả sản phẩm, vật liệu, khối lượng dự kiến, giá mục tiêu và thị trường bán. Hỏi rõ lead time và yêu cầu hồ sơ theo từng mã hàng trước khi sắp lịch gặp. Chưa có xác nhận về đơn mua hàng hay sự tham gia của một nhà nhập khẩu Thụy Sĩ cụ thể."
+            ]
+          },
+          {
+            "heading": "Doanh nghiệp Việt có thể hỏi gì tại gian B16?",
+            "paragraphs": [
+              "PEFC International, có trụ sở tại Geneva, được liệt kê ở Hội trường B1, gian B16. Có thể mang hồ sơ của một mẫu nội thất để hỏi về chứng nhận và liên kết giữa lô hàng, loài gỗ và nguồn khai thác. PEFC là đầu mối chứng nhận, không phải người mua. Với sản phẩm gỗ thuộc phạm vi quy định, trách nhiệm thẩm định tính hợp pháp vẫn thuộc về bên lần đầu đưa hàng ra thị trường Thụy Sĩ."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "How to attend",
+            "paragraphs": [
+              "HawaExpo runs in person at SECC, 799 Nguyen Van Linh, Tan My Ward, Ho Chi Minh City, from 09:00 to 17:00 local time each day on 3–6 March. Use the official visitor form. A separate programme selects international buyers with specific sourcing needs. Approved buyers can receive matching, factory visits and two hotel nights, with a minimum two-day attendance requirement. Visitor registration does not confirm admission to that programme."
+            ]
+          },
+          {
+            "heading": "What Swiss businesses can prepare",
+            "paragraphs": [
+              "Bring a sourcing brief with product specifications, materials, indicative volumes, target prices and the intended market. Ask exhibitors about lead times and product-specific documentation before setting meetings. No purchase order or participation by a specific Swiss importer was verified."
+            ]
+          },
+          {
+            "heading": "What Vietnamese suppliers can ask at booth B16",
+            "paragraphs": [
+              "Geneva-based PEFC International is listed in Hall B1, booth B16. Bring one furniture example and ask how to link a shipment to species, harvest origin and chain-of-custody documentation. PEFC is a certification contact, not a buyer. For timber products covered by Swiss rules, responsibility for legality due diligence remains with the operator first placing them on the Swiss market."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/hawaexpo-2027-noi-that-viet-nguoi-mua-thuy-si-pefc.jpg",
+          "alt": {
+            "vi": "Minh họa đồ nội thất gỗ và cảnh rừng",
+            "en": "Illustration of wooden furniture and a forest"
+          },
+          "credit": "Minh họa gốc Verti / Original Verti illustration"
+        }
+      ]
+    },
+    {
+      "slug": "sccr49-nghien-cuu-huan-luyen-ai-gop-y-15-01",
+      "category": "wipo-webcast",
+      "date": "2026-12-04",
+      "status": "published",
+      "title": {
+        "vi": "WIPO nhận đính chính cho nghiên cứu về huấn luyện AI và quyền tác giả đến 15/01",
+        "en": "WIPO welcomes factual corrections to its AI-training copyright study until 15 January"
+      },
+      "summary": {
+        "vi": "Tại phiên toàn thể SCCR/49 chiều 03/12 ở Geneva, Ban Thư ký WIPO công bố thời hạn gửi đính chính cho nghiên cứu SCCR/49/6. Đây là bước kiểm tra dữ kiện của nghiên cứu, không phải tham vấn về dự thảo điều ước.",
+        "en": "At the SCCR/49 plenary on 3 December in Geneva, the WIPO Secretariat announced a deadline for factual corrections to study SCCR/49/6. This is a factual review of the study, not a treaty consultation."
+      },
+      "source": {
+        "name": "WIPO, SCCR/49/6",
+        "url": "https://www.wipo.int/edocs/mdocs/copyright/en/sccr_49/sccr_49_6.pdf"
+      },
+      "sources_extra": [
+        "https://www.wipo.int/meetings/en/details.jsp?meeting_id=94028",
+        "https://webcast.wipo.int/docx/SCCR_49_2026-12-03_f720b917-67cb-40f7-f10c-08df46ee0323_en_mp4_en.verbatim.docx"
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "WIPO đang nhận loại góp ý nào?",
+            "paragraphs": [
+              "Trong phần giới thiệu nghiên cứu tại phiên toàn thể, Ban Thư ký cho biết có thể gửi đính chính hoặc bổ sung dữ kiện đến 15/01/2027 qua copyright.mail@wipo.int. Chi tiết xuất hiện quanh phút 22 của bản ghi. Phiên này khác phiên chia sẻ kinh nghiệm giữa các nước diễn ra sau đó."
+            ]
+          },
+          {
+            "heading": "Nên đối chiếu gì trong nghiên cứu?",
+            "paragraphs": [
+              "Nghiên cứu đặt các vấn đề như dữ liệu huấn luyện và những quy định về quyền tác giả cạnh nhau. Một bản góp ý hữu ích nên chỉ đúng trang, đoạn, luật hoặc trường hợp được mô tả, đồng thời nêu mốc hiệu lực và dẫn nguồn gốc. Cần phân biệt điều kiện để đọc hay truy cập tác phẩm với điều kiện để dùng tác phẩm huấn luyện mô hình."
+            ]
+          },
+          {
+            "heading": "Điều chưa được quyết định",
+            "paragraphs": [
+              "Thời hạn đính chính không làm phát sinh ngoại lệ mới, không xác nhận WIPO đã thống nhất về cấp phép và không đồng nghĩa rằng một hiệp ước đang được lấy ý kiến. Bản chép máy dùng để tra mốc; bản ghi phát biểu là nguồn đối chiếu khi cần trích nguyên văn."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What feedback is WIPO requesting?",
+            "paragraphs": [
+              "When introducing the study in plenary, the Secretariat said factual corrections and amendments could be sent to copyright.mail@wipo.int by 15 January 2027. The invitation appears about 22 minutes into the recording. This plenary presentation was separate from the later member-state information-sharing session."
+            ]
+          },
+          {
+            "heading": "What is worth checking?",
+            "paragraphs": [
+              "The study maps copyright questions against the use of training data. A useful correction identifies the exact page, paragraph, law or example, gives the relevant date and links to the underlying source. Permission to read or access a work should be distinguished from permission to use it for training."
+            ]
+          },
+          {
+            "heading": "What has not been decided",
+            "paragraphs": [
+              "The deadline creates no new exception, does not signal agreement on licensing, and is not a treaty consultation. Use the machine transcript to locate the discussion and the original recording to check exact wording."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/sccr49-nghien-cuu-huan-luyen-ai-gop-y-15-01.jpg",
+          "alt": {
+            "vi": "Minh họa sách mở và các luồng dữ liệu phục vụ phân tích",
+            "en": "Illustration of an open book and data streams for analysis"
+          },
+          "credit": "Minh họa gốc Verti / Original Verti illustration"
+        }
+      ]
+    },
+    {
       "slug": "sccr49-ai-tao-sinh-du-lieu-cap-phep",
       "category": "wipo-news",
       "date": "2026-12-04",
@@ -1069,10 +1219,17 @@
         "url": "https://www.efd.admin.ch/dam/fr/sd-web/f7XO6yGUAltF/auszug-2027-bund-fr.pdf#page=70"
       },
       "sources_extra": [
-        "https://www.efta.int/trade-relations/free-trade-network/viet-nam"
+        "https://www.efta.int/trade-relations/free-trade-network/viet-nam",
+        "https://moit.gov.vn/tin-tuc/thu-truong-luong-hoang-thai-tiep-dai-su-thuy-si-thomas-gass-den-chao-tu-biet-ket-thuc-nhiem-ky.html"
       ],
       "body": {
         "vi": [
+          {
+            "heading": "Cập nhật 04/12/2026: Việt Nam đang chuẩn bị trình phê duyệt",
+            "paragraphs": [
+              "Bộ Công Thương cho biết tại buổi tiếp Đại sứ Thụy Sĩ Thomas Gass ngày 04/12, Thứ trưởng Lương Hoàng Thái xác nhận Việt Nam đang thực hiện các bước nội bộ để trình phê duyệt. Phía Thụy Sĩ cho biết sẽ tiếp tục thúc đẩy thủ tục của mình. Chưa có ngày hiệu lực mới."
+            ]
+          },
           {
             "heading": "Bước nào nằm trong kế hoạch?",
             "paragraphs": [
@@ -1093,6 +1250,12 @@
           }
         ],
         "en": [
+          {
+            "heading": "Update, 4 December 2026: Viet Nam is preparing submission for approval",
+            "paragraphs": [
+              "Viet Nam’s Ministry of Industry and Trade reported that Deputy Minister Luong Hoang Thai, meeting outgoing Swiss Ambassador Thomas Gass on 4 December, confirmed domestic preparations to submit the agreement for approval. Switzerland said it would continue advancing its own procedures. No entry-into-force date was announced."
+            ]
+          },
           {
             "heading": "What exactly is scheduled?",
             "paragraphs": [

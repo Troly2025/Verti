@@ -1,0 +1,18 @@
+{
+  "dist_sha256": "c84938fbcc28aba604a04ca3c3af33969b9c78d312c1728ad2af5509bbbfec75",
+  "website": {
+    "articles/hawaexpo-2027-noi-that-viet-nguoi-mua-thuy-si-pefc/": "5ecc1c9914da07d835f245e23f0c8466ea4d822bfbb977783ff1c03fdc5c469a",
+    "en/articles/hawaexpo-2027-noi-that-viet-nguoi-mua-thuy-si-pefc/": "838d6e7cc0572ad3d1d9ef23a101da4a28ef46b085c321972fe70a17144452d1",
+    "images/hawaexpo-2027-noi-that-viet-nguoi-mua-thuy-si-pefc.jpg": "6efeb4311fd6af8c37dffdb6d399059f5814fff1d232b6e225141cb332d6ae31",
+    "articles/sccr49-nghien-cuu-huan-luyen-ai-gop-y-15-01/": "67e1c6075a355c937034af8a6d7e794c89de17517bd8d7a7256ce37004428479",
+    "en/articles/sccr49-nghien-cuu-huan-luyen-ai-gop-y-15-01/": "ef1d04c348591901fcc1eba5615818285a455065585e72e418a893e2e34a9c99",
+    "images/sccr49-nghien-cuu-huan-luyen-ai-gop-y-15-01.jpg": "b12a7e68ec2856b70bc4cd1732d69ef79c233a096d89d6be9c16111732c423c0"
+  },
+  "files": {
+    "scripts/wipo-4dec-1400-social.py": "47a7ec35258a2def8cb8653fabc3a02876d33ef7ad538b1c251fad802ad8f095",
+    "wipo-4dec-1400-social/batch.json": "a86fcfb63353731803fd96dfeac1c5a4e61508ba9b2e0114456214fad814314e",
+    "content/articles.json": "d47e1e662468bc518de5ac3f3004cf8431461116336a6aad05a2e96c1e231658",
+    "src/images/hawaexpo-2027-noi-that-viet-nguoi-mua-thuy-si-pefc.jpg": "6efeb4311fd6af8c37dffdb6d399059f5814fff1d232b6e225141cb332d6ae31",
+    "src/images/sccr49-nghien-cuu-huan-luyen-ai-gop-y-15-01.jpg": "b12a7e68ec2856b70bc4cd1732d69ef79c233a096d89d6be9c16111732c423c0"
+  }
+}
