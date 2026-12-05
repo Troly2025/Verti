@@ -1,0 +1,18 @@
+{
+  "website": {
+    "articles/crashtral-mo-phong-va-cham-o-to/": "5e7cadc8e6ed7dc51bbe10f1c08a71329d7124898e705c46456fda0baa3c2614",
+    "en/articles/crashtral-mo-phong-va-cham-o-to/": "549b665109c2b22380de443f6094a3ba24537eb3fbc316f0a057784a8fd9a9e5",
+    "images/crashtral-mo-phong-va-cham-o-to.jpg": "0c7f8a9f84d1d9bc9b6a13ced262bebb49154aa3f3cfe826c8c889a90d864a5a",
+    "articles/pin-the-ran-duong-ion-92-phan-tram/": "5e29797eb28762806c3a553d7394ddcb78dbf40f751f69c4e6e0a7e57f8acfd0",
+    "en/articles/pin-the-ran-duong-ion-92-phan-tram/": "1bb812c829b251c506c9b5b5e66e4d0163c7118953f9345fdaaeab650200bad9",
+    "images/pin-the-ran-duong-ion-92-phan-tram.jpg": "870b6bbaf3e4648b908e3d02700a750a76bc9cd018310b0361c60b84ef68d589"
+  },
+  "files": {
+    "wipo-5dec-1400-radar-media/batch.json": "c1eedbea81f5c4a44c2d53eebd8eb105fbb0e5f5c9fdaae3a92332e9c39a9d9e",
+    "scripts/wipo-5dec-1400-radar-media.py": "805fd473de60ebcd925200629fb155b4f4a3b200c4a2d4dfcdc7a6a42c9d3a10",
+    "wipo-5dec-1400-radar-media/crashtral-mo-phong-va-cham-o-to/vi.mp4": "fa0f3cc3c832c2ad2acfc3bead1d858de47ba2c0a73b4348dbaca16e6cec6c14",
+    "wipo-5dec-1400-radar-media/crashtral-mo-phong-va-cham-o-to/en.mp4": "1881f7cafe12722d04b1affe4ca27ddcbbad2bc2564e5e68012e3850c74f2fe8",
+    "wipo-5dec-1400-radar-media/pin-the-ran-duong-ion-92-phan-tram/vi.mp4": "ec38039cee395e2757a97309b712f17cb1d4c996c7999aea865200638bf44259",
+    "wipo-5dec-1400-radar-media/pin-the-ran-duong-ion-92-phan-tram/en.mp4": "4a7866a20e4997905c505011b536b1b23b7d148aaf72b3aef333752e8adcc77d"
+  }
+}
