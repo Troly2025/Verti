@@ -1,0 +1,170 @@
+[
+  {
+    "slug": "crashtral-mo-phong-va-cham-o-to",
+    "status": "published",
+    "date": "2026-12-05",
+    "category": "frontier-tech",
+    "title": {
+      "vi": "Crashtral: AI có thể rút ngắn bước mô phỏng va chạm ô tô đến đâu?",
+      "en": "Crashtral: How far can AI speed up vehicle-crash simulation?"
+    },
+    "summary": {
+      "vi": "Mistral AI thử dùng mô hình học từ 40.000 phép mô phỏng để dự đoán biến dạng khi xe va chạm trực diện. Kết quả hứa hẹn cho khâu sàng lọc thiết kế, chưa thay thế thử nghiệm an toàn.",
+      "en": "Mistral AI trained a model on 40,000 numerical simulations to predict deformation in frontal impacts. Its results point to faster design screening, not a substitute for safety testing."
+    },
+    "source": {
+      "name": "Mistral AI / arXiv",
+      "url": "https://arxiv.org/abs/2612.04257"
+    },
+    "body": {
+      "vi": [
+        {
+          "heading": "Từ mô phỏng sang dự đoán",
+          "paragraphs": [
+            "Bản thảo ngày 02/12/2026 mô tả mô hình lớn nhất có 1,5 tỷ tham số. Dữ liệu huấn luyện trước gồm các phép mô phỏng của tám thiết kế xe. Đầu ra là dự báo biến dạng trên lưới mô phỏng; nhóm báo cáo thời gian dự đoán tính bằng giây."
+          ]
+        },
+        {
+          "heading": "Con số 18 lần nghĩa là gì?",
+          "paragraphs": [
+            "Trong một thí nghiệm thích ứng với lưới chi tiết hơn, nhu cầu dữ liệu giảm khoảng 18 lần. Đây không phải cam kết giảm 18 lần chi phí, thời gian hay số mẫu trong mọi thiết kế. Đối chiếu dùng mô phỏng số, chưa phải thử va chạm vật lý."
+          ]
+        },
+        {
+          "heading": "Bước kiểm chứng tiếp theo",
+          "paragraphs": [
+            "Một cách dùng hợp lý là xếp hạng các phương án để ưu tiên phép mô phỏng đầy đủ. Cần thử độc lập trên mẫu xe và kiểu va chạm chưa gặp, đo sai số ở vùng biến dạng quan trọng và so với quy trình kiểm định hiện hành. Nhóm dự kiến mở trọng số tháng 01/2027, chưa công bố ngày cụ thể. Thông báo: https://mistral.ai/news/mistral-crash-dynamics/."
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "From simulation to prediction",
+          "paragraphs": [
+            "The 2 December 2026 preprint describes a largest variant with 1.5 billion parameters, pretrained on simulations of eight vehicle designs. The model predicts deformation on the simulation mesh, with inference reported in seconds."
+          ]
+        },
+        {
+          "heading": "What the 18-fold figure means",
+          "paragraphs": [
+            "The authors measured a roughly 18-fold reduction in adaptation data in one finer-mesh experiment. It is not a blanket reduction in costs, time or sample size. The comparison used numerical simulations, not physical crash tests."
+          ]
+        },
+        {
+          "heading": "What would make the result useful",
+          "paragraphs": [
+            "A reasonable first use is ranking candidate designs before full simulation. Independent tests should examine unseen vehicles, other impact types and error in safety-critical deformation zones. A weight release is planned for January 2027, with no exact date announced. Announcement: https://mistral.ai/news/mistral-crash-dynamics/."
+          ]
+        }
+      ]
+    },
+    "images": [
+      {
+        "src": "/images/crashtral-mo-phong-va-cham-o-to.jpg",
+        "alt": {
+          "vi": "Đồ họa minh họa: Crashtral: AI có thể rút ngắn bước mô phỏng va chạm ô tô đến đâu?",
+          "en": "Editorial illustration: Crashtral: How far can AI speed up vehicle-crash simulation?"
+        },
+        "credit": "Đồ họa minh họa gốc / Original editorial illustration: VERTI"
+      }
+    ],
+    "sync": {
+      "photo": "src/images/crashtral-mo-phong-va-cham-o-to.jpg",
+      "pages": [
+        "articles/crashtral-mo-phong-va-cham-o-to/",
+        "en/articles/crashtral-mo-phong-va-cham-o-to/",
+        "images/crashtral-mo-phong-va-cham-o-to.jpg"
+      ],
+      "anchors": [
+        "Crashtral",
+        "Mistral AI"
+      ],
+      "credit": "Minh họa gốc / Original editorial illustration: VERTI",
+      "source_name": "Mistral AI / arXiv"
+    }
+  },
+  {
+    "slug": "pin-the-ran-duong-ion-92-phan-tram",
+    "status": "published",
+    "date": "2026-12-05",
+    "category": "future-research",
+    "title": {
+      "vi": "Pin thể rắn: giữ đường dẫn ion khi điện cực chứa 92% vật liệu hoạt tính",
+      "en": "Solid-state batteries: Preserving ion pathways at 92% active material"
+    },
+    "summary": {
+      "vi": "Nhóm nghiên cứu Hàn Quốc dùng ba nhóm hạt để giữ mạng dẫn ion trong điện cực dương giàu vật liệu hoạt tính. Kết quả tải cao, thử chu kỳ và pin túi đến từ ba phép thử khác nhau.",
+      "en": "A South Korean team used three particle populations to sustain ion pathways in a high-active-material cathode. Its high-loading, cycling and pouch-cell results come from different tests."
+    },
+    "source": {
+      "name": "Nature Energy",
+      "url": "https://www.nature.com/articles/s41560-026-02168-6"
+    },
+    "body": {
+      "vi": [
+        {
+          "heading": "Nút thắt ở điện cực dương",
+          "paragraphs": [
+            "Khi tăng phần vật liệu lưu trữ điện, pha điện phân rắn có thể mất tính liên tục và làm khó dòng ion. Nhóm Seung Woo Nam và Yejin Shim dùng mô hình xếp hạt và thiết kế ba nhóm kích thước để giữ đường dẫn tại 92% vật liệu hoạt tính theo khối lượng."
+          ]
+        },
+        {
+          "heading": "Đọc ba phép thử riêng biệt",
+          "paragraphs": [
+            "Phép thử điện cực tải cao đạt 10,3 mAh/cm². Thử chu kỳ riêng với điện cực âm titanate lithium đạt 80,5% sau 2.000 chu kỳ, ở tải 2,9 mAh/cm² và mật độ dòng 8,7 mA/cm². Một pin túi khác, nén ở 4 MPa, giữ 87,3% dung lượng chu kỳ thứ hai sau 100 chu kỳ. Không gộp các số này thành thông số một pin."
+          ]
+        },
+        {
+          "heading": "Câu hỏi trước sản xuất",
+          "paragraphs": [
+            "Nghiên cứu gợi ý có thể cải thiện đường ion bằng cách thiết kế phân bố hạt, ngoài việc thay vật liệu. Để đánh giá khả năng sản xuất, cần kiểm tra cỡ điện cực lớn hơn, tính lặp lại giữa nhiều mẻ và kết quả khi giảm áp lực nén. Đây chưa phải thông số sản phẩm thương mại."
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "The cathode bottleneck",
+          "paragraphs": [
+            "Increasing the share of energy-storing material can break up the solid electrolyte paths that carry ions. Seung Woo Nam, Yejin Shim and colleagues used particle-packing models and three particle populations to maintain pathways at 92% active material by weight."
+          ]
+        },
+        {
+          "heading": "Three tests, three different conditions",
+          "paragraphs": [
+            "A high-loading cathode test reached 10.3 mAh/cm². A separate lithium titanate cycling test retained 80.5% after 2,000 cycles at 2.9 mAh/cm² and 8.7 mA/cm². A different pouch cell held 87.3% of its second-cycle capacity after 100 cycles at 4 MPa. These are not specifications for a single cell."
+          ]
+        },
+        {
+          "heading": "What still matters for manufacturing",
+          "paragraphs": [
+            "The work suggests that arranging particles can help preserve ionic transport alongside materials selection. Larger electrodes, repeatability across production batches and lower operating pressure remain important questions before commercial conclusions."
+          ]
+        }
+      ]
+    },
+    "images": [
+      {
+        "src": "/images/pin-the-ran-duong-ion-92-phan-tram.jpg",
+        "alt": {
+          "vi": "Đồ họa minh họa: Pin thể rắn: giữ đường dẫn ion khi điện cực chứa 92% vật liệu hoạt tính",
+          "en": "Editorial illustration: Solid-state batteries: Preserving ion pathways at 92% active material"
+        },
+        "credit": "Đồ họa minh họa gốc / Original editorial illustration: VERTI"
+      }
+    ],
+    "sync": {
+      "photo": "src/images/pin-the-ran-duong-ion-92-phan-tram.jpg",
+      "pages": [
+        "articles/pin-the-ran-duong-ion-92-phan-tram/",
+        "en/articles/pin-the-ran-duong-ion-92-phan-tram/",
+        "images/pin-the-ran-duong-ion-92-phan-tram.jpg"
+      ],
+      "anchors": [
+        "92%",
+        "titanate lithium"
+      ],
+      "credit": "Minh họa gốc / Original editorial illustration: VERTI",
+      "source_name": "Nature Energy"
+    }
+  }
+]

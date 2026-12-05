@@ -1,0 +1,18 @@
+{
+  "dist_sha256": "8e6d19d74c94055f25da3a100bc9dbc2e81338d574294a8d5adb5ad1119c56bd",
+  "website": {
+    "articles/crashtral-mo-phong-va-cham-o-to/": "5e7cadc8e6ed7dc51bbe10f1c08a71329d7124898e705c46456fda0baa3c2614",
+    "en/articles/crashtral-mo-phong-va-cham-o-to/": "549b665109c2b22380de443f6094a3ba24537eb3fbc316f0a057784a8fd9a9e5",
+    "images/crashtral-mo-phong-va-cham-o-to.jpg": "0c7f8a9f84d1d9bc9b6a13ced262bebb49154aa3f3cfe826c8c889a90d864a5a",
+    "articles/pin-the-ran-duong-ion-92-phan-tram/": "5e29797eb28762806c3a553d7394ddcb78dbf40f751f69c4e6e0a7e57f8acfd0",
+    "en/articles/pin-the-ran-duong-ion-92-phan-tram/": "1bb812c829b251c506c9b5b5e66e4d0163c7118953f9345fdaaeab650200bad9",
+    "images/pin-the-ran-duong-ion-92-phan-tram.jpg": "870b6bbaf3e4648b908e3d02700a750a76bc9cd018310b0361c60b84ef68d589"
+  },
+  "files": {
+    "scripts/wipo-5dec-1400-radar.py": "7754dd8a989164a65d822864ce86f919ef3db544aba1b5bfea7d806a95f291d0",
+    "wipo-5dec-1400-radar/batch.json": "082108d9681aa4c54fccf6c56239b44b565425a6c323d68456706ac11e13a314",
+    "content/articles.json": "b4b1d2af34dd5acbb4020e1f920bd3cd044f0566bbeb9b67f6830f75adecf497",
+    "src/images/crashtral-mo-phong-va-cham-o-to.jpg": "0c7f8a9f84d1d9bc9b6a13ced262bebb49154aa3f3cfe826c8c889a90d864a5a",
+    "src/images/pin-the-ran-duong-ion-92-phan-tram.jpg": "870b6bbaf3e4648b908e3d02700a750a76bc9cd018310b0361c60b84ef68d589"
+  }
+}
