@@ -1,0 +1,14 @@
+{
+  "dist_sha256": "7e144d9fdab433748cd82156672ef602d64a48a1c7b8e175620b058e5d82adc4",
+  "website": {
+    "articles/sccr49-be-mac-phat-song-ba-moc-gop-y/": "2abf251b35ec71241c35b44117acc15342e51089e3eb2654c863113838038aed",
+    "en/articles/sccr49-be-mac-phat-song-ba-moc-gop-y/": "352d6b0f460672f734ee8ade9800eab850a686c7d432d64bf51428f757214d65",
+    "images/sccr49-be-mac-phat-song-ba-moc-gop-y.jpg": "e16ec46073ac700511ad1646ba57996fa2b29177ba4766cc67ef9f4b607e40f9"
+  },
+  "files": {
+    "content/articles.json": "e2cb8aaa5e9ad21247bd3cbeaee5a3e4565eeacda39b2f4402c67672fb3256b6",
+    "scripts/wipo-5dec-0600-sccr-close.py": "060a74799d6a04b9f342c112846345d2bc86ab345e94e78f35fcfcca400fd44a",
+    "wipo-5dec-0600-sccr-close/batch.json": "22aacf16157406cdf9b0db12b2a0113ddc3d3d50d6a1954838c56e56fefad23e",
+    "src/images/sccr49-be-mac-phat-song-ba-moc-gop-y.jpg": "e16ec46073ac700511ad1646ba57996fa2b29177ba4766cc67ef9f4b607e40f9"
+  }
+}
