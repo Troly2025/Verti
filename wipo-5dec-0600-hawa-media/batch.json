@@ -1,0 +1,94 @@
+[
+  {
+    "slug": "hawaexpo-2027-noi-that-viet-nguoi-mua-thuy-si-pefc",
+    "category": "cooperation",
+    "date": "2026-12-04",
+    "status": "published",
+    "title": {
+      "vi": "HawaExpo 2027: Đầu mối tìm nguồn nội thất Việt Nam và gian PEFC cho hồ sơ gỗ",
+      "en": "HawaExpo 2027 offers buyers a sourcing route and a PEFC contact for timber records"
+    },
+    "summary": {
+      "vi": "Hội chợ nội thất tại TP.HCM mở đăng ký khách tham quan cho 03–06/03/2027. Nhà nhập khẩu có thể tìm nhà cung ứng; doanh nghiệp Việt có một đầu mối từ Geneva để trao đổi về hồ sơ chuỗi hành trình sản phẩm.",
+      "en": "The Ho Chi Minh City furniture fair has opened visitor registration for 3–6 March 2027. Importers can look for suppliers, while Vietnamese firms can discuss chain-of-custody documentation with a Geneva-based exhibitor."
+    },
+    "source": {
+      "name": "HawaExpo",
+      "url": "https://www.hawaexpo.com/register/"
+    },
+    "sources_extra": [
+      "https://secc.com.vn/events",
+      "https://www.hawaexpo.com/vip-buyer-program-2027/",
+      "https://www.hawaexpo.com/pefc-international-2027/",
+      "https://www.bafu.admin.ch/en/timber-importing-requires-due-diligence"
+    ],
+    "body": {
+      "vi": [
+        {
+          "heading": "Đến hội chợ bằng cách nào?",
+          "paragraphs": [
+            "HawaExpo diễn ra trực tiếp tại SECC, 799 Nguyễn Văn Linh, phường Tân Mỹ, TP.HCM, 09:00–17:00 giờ Việt Nam mỗi ngày từ 03 đến 06/03. Dùng biểu mẫu khách tham quan chính thức. Chương trình riêng cho người mua quốc tế xét hồ sơ có nhu cầu cụ thể; người được chọn có thể nhận hỗ trợ kết nối, thăm nhà máy và hai đêm khách sạn, với yêu cầu tham dự ít nhất hai ngày. Đăng ký tham quan không đồng nghĩa được chọn vào chương trình."
+          ]
+        },
+        {
+          "heading": "Doanh nghiệp Thụy Sĩ có thể chuẩn bị gì?",
+          "paragraphs": [
+            "Để chọn nhà cung cấp, nên chuẩn bị mô tả sản phẩm, vật liệu, khối lượng dự kiến, giá mục tiêu và thị trường bán. Hỏi rõ lead time và yêu cầu hồ sơ theo từng mã hàng trước khi sắp lịch gặp. Chưa có xác nhận về đơn mua hàng hay sự tham gia của một nhà nhập khẩu Thụy Sĩ cụ thể."
+          ]
+        },
+        {
+          "heading": "Doanh nghiệp Việt có thể hỏi gì tại gian B16?",
+          "paragraphs": [
+            "PEFC International, có trụ sở tại Geneva, được liệt kê ở Hội trường B1, gian B16. Có thể mang hồ sơ của một mẫu nội thất để hỏi về chứng nhận và liên kết giữa lô hàng, loài gỗ và nguồn khai thác. PEFC là đầu mối chứng nhận, không phải người mua. Với sản phẩm gỗ thuộc phạm vi quy định, trách nhiệm thẩm định tính hợp pháp vẫn thuộc về bên lần đầu đưa hàng ra thị trường Thụy Sĩ."
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "How to attend",
+          "paragraphs": [
+            "HawaExpo runs in person at SECC, 799 Nguyen Van Linh, Tan My Ward, Ho Chi Minh City, from 09:00 to 17:00 local time each day on 3–6 March. Use the official visitor form. A separate programme selects international buyers with specific sourcing needs. Approved buyers can receive matching, factory visits and two hotel nights, with a minimum two-day attendance requirement. Visitor registration does not confirm admission to that programme."
+          ]
+        },
+        {
+          "heading": "What Swiss businesses can prepare",
+          "paragraphs": [
+            "Bring a sourcing brief with product specifications, materials, indicative volumes, target prices and the intended market. Ask exhibitors about lead times and product-specific documentation before setting meetings. No purchase order or participation by a specific Swiss importer was verified."
+          ]
+        },
+        {
+          "heading": "What Vietnamese suppliers can ask at booth B16",
+          "paragraphs": [
+            "Geneva-based PEFC International is listed in Hall B1, booth B16. Bring one furniture example and ask how to link a shipment to species, harvest origin and chain-of-custody documentation. PEFC is a certification contact, not a buyer. For timber products covered by Swiss rules, responsibility for legality due diligence remains with the operator first placing them on the Swiss market."
+          ]
+        }
+      ]
+    },
+    "images": [
+      {
+        "src": "/images/hawaexpo-2027-noi-that-viet-nguoi-mua-thuy-si-pefc.jpg",
+        "alt": {
+          "vi": "Minh họa đồ nội thất gỗ và cảnh rừng",
+          "en": "Illustration of wooden furniture and a forest"
+        },
+        "credit": "Minh họa gốc Verti / Original Verti illustration"
+      }
+    ],
+    "sync": {
+      "pages": [
+        "articles/hawaexpo-2027-noi-that-viet-nguoi-mua-thuy-si-pefc/",
+        "en/articles/hawaexpo-2027-noi-that-viet-nguoi-mua-thuy-si-pefc/",
+        "images/hawaexpo-2027-noi-that-viet-nguoi-mua-thuy-si-pefc.jpg"
+      ],
+      "credit": "Minh họa gốc Verti / Original Verti illustration",
+      "source_name": "HawaExpo",
+      "photo": "src/images/hawaexpo-2027-noi-that-viet-nguoi-mua-thuy-si-pefc.jpg"
+    },
+    "post_id": "927870153743820_122156732661188514",
+    "native_post": "https://www.facebook.com/permalink.php?story_fbid=pfbid0yfgmW5VxBiHD1qbRU8j6nQYyHSaySkiKvq1gfQd2qgzSw54GmwApoatmPduYHhYFl&id=61585655446351",
+    "languages": [
+      "vi",
+      "en"
+    ]
+  }
+]

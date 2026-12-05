@@ -1,0 +1,13 @@
+{
+  "website": {
+    "articles/hawaexpo-2027-noi-that-viet-nguoi-mua-thuy-si-pefc/": "5ecc1c9914da07d835f245e23f0c8466ea4d822bfbb977783ff1c03fdc5c469a",
+    "en/articles/hawaexpo-2027-noi-that-viet-nguoi-mua-thuy-si-pefc/": "838d6e7cc0572ad3d1d9ef23a101da4a28ef46b085c321972fe70a17144452d1",
+    "images/hawaexpo-2027-noi-that-viet-nguoi-mua-thuy-si-pefc.jpg": "6efeb4311fd6af8c37dffdb6d399059f5814fff1d232b6e225141cb332d6ae31"
+  },
+  "files": {
+    "wipo-5dec-0600-hawa-media/hawaexpo-2027-noi-that-viet-nguoi-mua-thuy-si-pefc/vi.mp4": "640972c477c6c85dba4189792df201ce0804e1c6117f89bbd4d36082a46e2101",
+    "wipo-5dec-0600-hawa-media/hawaexpo-2027-noi-that-viet-nguoi-mua-thuy-si-pefc/en.mp4": "710accb13a91ec44d0183b30b198e026cdd45b82fb19af39502c395f4c9913c9",
+    "wipo-5dec-0600-hawa-media/batch.json": "a4f42a757faee8f8e6d7925a81456c8e07b396301114425d043058ac1e98806b",
+    "scripts/wipo-5dec-0600-hawa-media.py": "626aaa80cedd3e0758adc1c61ff57ac557b8e89ea6dc345c11d6bfabcd09e511"
+  }
+}
