@@ -1,6 +1,102 @@
 {
   "articles": [
     {
+      "slug": "anh-proqure-mua-sam-may-tinh-luong-tu",
+      "status": "published",
+      "date": "2026-12-06",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Anh chọn 11 nhóm thử máy tính lượng tử trước khi mua quy mô lớn",
+        "en": "UK selects 11 teams to test quantum computers before buying at scale"
+      },
+      "summary": {
+        "vi": "Ngày 5/12, Anh công bố khoảng 140 triệu bảng cho giai đoạn đầu của ProQure. Nhiều công nghệ sẽ được thử song song; các lựa chọn vẫn còn phụ thuộc vào hợp đồng cuối cùng.",
+        "en": "On 5 December the UK announced about £140 million for ProQure’s first phase. Several technologies will be tested in parallel, and the selections remain subject to final contracts."
+      },
+      "source": {
+        "name": "UK Government / Innovate UK",
+        "url": "https://www.gov.uk/government/news/britains-quantum-pioneers-backed-to-kickstart-new-era-of-reindustrialisation"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Mua bằng chứng trước khi mua máy",
+            "paragraphs": [
+              "Chính phủ Anh chọn 11 doanh nghiệp đặt cơ sở tại Anh cho giai đoạn 1 của ProQure. Innovate UK triển khai trong chương trình của UK Research and Innovation, phối hợp với Trung tâm Điện toán lượng tử quốc gia và Phòng thí nghiệm Vật lý quốc gia. Công bố nêu các gói còn tùy thuộc việc hoàn tất hợp đồng. Khoảng 140 triệu bảng cho giai đoạn này không phải kế hoạch mua sắm tới 1 tỷ bảng sau năm 2030."
+            ]
+          },
+          {
+            "heading": "Nhiều loại phần cứng, chưa chọn người thắng cuộc",
+            "paragraphs": [
+              "Aegiq nghiên cứu nguyên mẫu quang tử theo mô-đun; ORCA dự định nối hệ quang tử thử nghiệm với hạ tầng tính toán hiệu năng cao. Quantum Motion dùng quy trình silicon công nghiệp để thử bit lượng tử spin. Danh sách còn gồm ion bẫy, nguyên tử trung hòa và siêu dẫn. Máy 108 bit lượng tử Rigetti dự định lắp ở Harwell là cấu hình được đề xuất, không phải kết quả đang vận hành."
+            ]
+          },
+          {
+            "heading": "Nên đo gì?",
+            "paragraphs": [
+              "Đếm số bit vật lý không cho biết máy giải được việc gì. Những câu hỏi đáng theo dõi là tỷ lệ lỗi ở bài toán tương đương, kết quả khi bật sửa lỗi, thời gian chạy và khả năng nhà nghiên cứu bên ngoài tiếp cận hệ thống. Hồ sơ mời thầu lấy trước tháng 7/2028 hoặc ba tháng trước ngày kết thúc, nếu sớm hơn, làm mốc cho phương án thử nghiệm vận hành. Đây không phải ngày bảo đảm máy thương mại xuất xưởng."
+            ]
+          },
+          {
+            "heading": "Bài học cho Việt Nam",
+            "paragraphs": [
+              "Thay vì đặt mục tiêu một con số bit lượng tử, một chương trình thử nghiệm có thể chọn bài toán cụ thể như mô phỏng vật liệu, công bố dữ liệu và cách chấm chung rồi so với máy tính thường. Cam kết của Liên minh Tăng trưởng Lượng tử về danh sách nhu cầu doanh nghiệp vào hè 2027 cũng là một mốc nên theo dõi. Chưa có thông báo nhóm Việt Nam được tham gia hoặc tài trợ."
+            ]
+          },
+          {
+            "heading": "Đọc nguồn gốc",
+            "paragraphs": [
+              "Hồ sơ tuyển chọn Innovate UK: https://apply-for-innovation-funding.service.gov.uk/competition/2439/overview/06423ffe-b763-4cac-b83b-f80208dfe2f2",
+              "Tuyên bố của Liên minh: https://www.gov.uk/government/publications/uk-quantum-growth-alliance-plans-to-accelerate-quantum-adoption/quantum-growth-alliance-statement-of-intent"
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Paying to gather evidence",
+            "paragraphs": [
+              "The UK government selected 11 UK-based companies for ProQure Phase 1. Innovate UK is delivering the programme through UK Research and Innovation, in coordination with the National Quantum Computing Centre and National Physical Laboratory. The announcement says awards remain subject to final contracts. The roughly £140 million first-phase package is separate from the prospective procurement budget of up to £1 billion beyond 2030."
+            ]
+          },
+          {
+            "heading": "Several architectures, no winner yet",
+            "paragraphs": [
+              "Aegiq will work on a modular photonic prototype, while ORCA plans to connect a photonic testbed to high-performance computing infrastructure. Quantum Motion is taking the industrial silicon spin route. Trapped-ion, neutral-atom and superconducting projects are also on the list. Rigetti’s planned 108-qubit system in Harwell is a proposed deliverable, not a demonstrated operating result."
+            ]
+          },
+          {
+            "heading": "What is worth measuring?",
+            "paragraphs": [
+              "Physical qubit counts do not tell users which problems a machine can solve. Relevant measures include error rates on comparable workloads, performance with error correction, run time and external access. The competition asked for a plan for operational testbed access before July 2028 or three months before project completion if earlier. This does not guarantee delivery of a commercial machine on that date."
+            ]
+          },
+          {
+            "heading": "An option for Viet Nam",
+            "paragraphs": [
+              "A pilot could define a specific task such as materials simulation, publish common scoring rules and compare results against conventional computing before choosing a platform. Another milestone is the Quantum Growth Alliance’s plan to identify industry challenge areas by summer 2027. No participation or funding for a Vietnamese team was announced."
+            ]
+          },
+          {
+            "heading": "Primary documents",
+            "paragraphs": [
+              "Innovate UK competition notice: https://apply-for-innovation-funding.service.gov.uk/competition/2439/overview/06423ffe-b763-4cac-b83b-f80208dfe2f2",
+              "Alliance statement: https://www.gov.uk/government/publications/uk-quantum-growth-alliance-plans-to-accelerate-quantum-adoption/quantum-growth-alliance-statement-of-intent"
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/anh-proqure-mua-sam-may-tinh-luong-tu.jpg",
+          "alt": {
+            "vi": "Minh họa phòng thí nghiệm với bàn quang học và máy lạnh lượng tử",
+            "en": "Illustration of a lab with a photonic bench and a quantum refrigerator"
+          },
+          "credit": "Minh họa biên tập / Editorial illustration: VERTI"
+        }
+      ]
+    },
+    {
       "slug": "pin-the-ran-duong-ion-92-phan-tram",
       "status": "published",
       "date": "2026-12-05",

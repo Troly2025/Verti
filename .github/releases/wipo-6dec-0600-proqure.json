@@ -1,0 +1,14 @@
+{
+  "dist_sha256": "d8063dc3c03abbb11560463c5905458cc6f2d6cff3a006c6e493f42e10f38385",
+  "website": {
+    "articles/anh-proqure-mua-sam-may-tinh-luong-tu/": "80504a6c85a0dba0154fbc10be67623aca563adbde5dea6b310bb1a5a120be19",
+    "en/articles/anh-proqure-mua-sam-may-tinh-luong-tu/": "a8570ad604246b0870dc520b33d195264e223a17dfecdd16d404aff650f322b0",
+    "images/anh-proqure-mua-sam-may-tinh-luong-tu.jpg": "06accbe850c122dce811b3f39457f32460a621e5a87744d7c5a2fc393f1e7748"
+  },
+  "files": {
+    "scripts/wipo-6dec-0600-proqure.py": "9281b8ce9ed066ebbf9bd8fe7b372dc3c914295c805577da03ebf2d6792cf07c",
+    "wipo-6dec-0600-proqure/batch.json": "bef82e8f041aac56e97b182384c5eb413af14eaceb4e6b4a3c1e8a7891c6c3d4",
+    "content/articles.json": "1af1104e04dc326d9929aa9378a397c24f3cc2470aaad4cef40f17b4ba4ae5b7",
+    "src/images/anh-proqure-mua-sam-may-tinh-luong-tu.jpg": "06accbe850c122dce811b3f39457f32460a621e5a87744d7c5a2fc393f1e7748"
+  }
+}
