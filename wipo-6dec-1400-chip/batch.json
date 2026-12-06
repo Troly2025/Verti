@@ -1,0 +1,200 @@
+[
+  {
+    "slug": "tsmc-khoi-cong-nha-may-thu-nam-arizona",
+    "status": "published",
+    "date": "2026-12-06",
+    "category": "frontier-tech",
+    "title": {
+      "vi": "TSMC khởi công nhà máy chip thứ năm tại Arizona",
+      "en": "TSMC breaks ground on its fifth Arizona chip fab"
+    },
+    "summary": {
+      "vi": "Mốc mới ở Phoenix là lễ khởi công ngày 4/12 và công bố quy hoạch khu phía nam. Đây chưa phải ngày nhà máy thứ năm bắt đầu sản xuất.",
+      "en": "The new milestone in Phoenix is the 4 December groundbreaking and dedication of the South Campus plan, not the start of production at the fifth fab."
+    },
+    "source": {
+      "name": "TSMC",
+      "url": "https://pr.tsmc.com/english/news/3358"
+    },
+    "body": {
+      "vi": [
+        {
+          "heading": "Điều gì đã xảy ra ở Phoenix?",
+          "paragraphs": [
+            "Ngày 4/12/2026, TSMC tổ chức lễ khởi công nhà máy bán dẫn tiên tiến thứ năm tại Arizona, đồng thời chính thức giới thiệu khu phía nam mở rộng. Đây là dự án bán dẫn của TSMC tại Phoenix, không phải hồ sơ cấp điện hoặc sử dụng đất của trung tâm dữ liệu SpaceX ở Cochise."
+          ]
+        },
+        {
+          "heading": "Con số nào thuộc toàn khu?",
+          "paragraphs": [
+            "Theo TSMC, hai khu Bắc và Nam hợp thành khoảng 2.000 mẫu Anh, tương đương khoảng 809 ha. Công ty nêu các thế hệ 4 nm, 3 nm, 2 nm và A14 cùng đóng gói tiên tiến trong kế hoạch cho toàn cụm. Thông cáo không phân bổ những thế hệ này riêng cho nhà máy thứ năm, không công bố công suất của nhà máy đó và không nêu ngày xuất xưởng."
+          ]
+        },
+        {
+          "heading": "Điều doanh nghiệp nên theo dõi",
+          "paragraphs": [
+            "Lễ khởi công xác nhận một mốc dự án nhưng không cho biết khi nào dây chuyền được lắp, hiệu chỉnh và đủ điều kiện sản xuất. Với nhà cung ứng, các mốc hữu ích hơn để ra quyết định là thông báo mua sắm, điều kiện chứng nhận, lịch lắp thiết bị và dự báo khối lượng đã được xác nhận. Điều này không phải bằng chứng Việt Nam đã có đơn hàng."
+          ]
+        },
+        {
+          "heading": "Nguồn gốc",
+          "paragraphs": [
+            "Thông cáo và bản PDF của doanh nghiệp: https://pr.tsmc.com/english/news/3358"
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "What happened in Phoenix?",
+          "paragraphs": [
+            "On 4 December 2026, TSMC held a groundbreaking ceremony for its fifth advanced semiconductor fab in Arizona and dedicated its expanded South Campus. The milestone concerns TSMC’s chip manufacturing complex in Phoenix, not the separate SpaceX data-centre land or power decisions in Cochise."
+          ]
+        },
+        {
+          "heading": "Which figures cover the whole site?",
+          "paragraphs": [
+            "TSMC puts the combined North and South Campuses at about 2,000 acres. It lists 4 nm, 3 nm, 2 nm and A14 technologies alongside advanced packaging for the wider complex. The release does not assign those nodes to the fifth fab or give its output capacity or production start date."
+          ]
+        },
+        {
+          "heading": "What suppliers should watch next",
+          "paragraphs": [
+            "A groundbreaking is a project milestone. It does not tell suppliers when a line will be installed, qualified or ready to make chips. Procurement notices, qualification criteria, equipment installation and confirmed volume forecasts are better indicators for commercial planning. No order involving Viet Nam was announced here."
+          ]
+        },
+        {
+          "heading": "Primary source",
+          "paragraphs": [
+            "Company announcement and its accompanying PDF: https://pr.tsmc.com/english/news/3358"
+          ]
+        }
+      ]
+    },
+    "images": [
+      {
+        "src": "/images/tsmc-khoi-cong-nha-may-thu-nam-arizona.jpg",
+        "alt": {
+          "vi": "Minh họa công trường nhà máy bán dẫn trong cảnh quan sa mạc, không phải ảnh địa điểm thật",
+          "en": "Illustration of a semiconductor construction site in a desert landscape, not a photograph of the site"
+        },
+        "credit": "Minh họa biên tập / Editorial illustration: VERTI"
+      }
+    ],
+    "sync": {
+      "credit": "Minh họa biên tập / Editorial illustration: VERTI",
+      "source_name": "TSMC",
+      "pages": [
+        "articles/tsmc-khoi-cong-nha-may-thu-nam-arizona/",
+        "en/articles/tsmc-khoi-cong-nha-may-thu-nam-arizona/",
+        "images/tsmc-khoi-cong-nha-may-thu-nam-arizona.jpg"
+      ],
+      "photo": "src/images/tsmc-khoi-cong-nha-may-thu-nam-arizona.jpg",
+      "anchors": [
+        "nhà máy bán dẫn thứ năm"
+      ],
+      "anchor_pairs": []
+    }
+  },
+  {
+    "slug": "nhat-ban-satas-tim-doi-tac-dong-goi-chip",
+    "status": "published",
+    "date": "2026-12-06",
+    "category": "frontier-tech",
+    "title": {
+      "vi": "Nhật Bản tìm đối tác tự động hóa khâu đóng gói và kiểm thử chip",
+      "en": "Japan’s SATAS seeks partners to automate chip packaging and testing"
+    },
+    "summary": {
+      "vi": "Tài liệu NEDO đăng ngày 4/12 nêu rõ các nhóm đối tác SATAS muốn tìm. Dây chuyền thử ở Kameyama chưa vận hành; đây không phải thông báo mời thầu.",
+      "en": "Exhibit material posted by NEDO on 4 December identifies the partners SATAS seeks. Its Kameyama pilot is not yet operating, and the invitation is not a tender."
+    },
+    "source": {
+      "name": "NEDO / SATAS",
+      "url": "https://www.nedo.go.jp/events/IT_100123.html"
+    },
+    "body": {
+      "vi": [
+        {
+          "heading": "Ai đang tìm đối tác?",
+          "paragraphs": [
+            "Hiệp hội nghiên cứu SATAS của Nhật Bản muốn hợp tác với các nhà đóng gói và kiểm thử thuê ngoài, các hãng bán dẫn sản xuất tích hợp, cùng doanh nghiệp và viện nghiên cứu về thiết kế, thiết bị, vật liệu, tự động hóa và điều khiển. NEDO đưa tài liệu lên trang SEMICON Japan ngày 4/12/2026. Tài liệu không công bố thời hạn, điều kiện quốc tịch hay mức tài trợ riêng cho đối tác."
+          ]
+        },
+        {
+          "heading": "Họ muốn thử điều gì?",
+          "paragraphs": [
+            "Dự án muốn nối thiết bị mô-đun qua giao diện chuẩn hóa và tự động hóa khâu di chuyển vật liệu, thay cho các kết nối riêng của từng máy. Hiệp hội chọn cơ sở Sharp tại Kameyama, tỉnh Mie, làm địa điểm dây chuyền thử, hướng tới vận hành trong năm tài khóa 2027. Mốc ứng dụng ban đầu từ 2028 là mục tiêu dự án. Khoản 20 tỷ yên trong tài liệu là tổng ngân sách trước cổng đánh giá, không phải số tiền dành cho đối tác mới."
+          ]
+        },
+        {
+          "heading": "Một bài thử có ích cho doanh nghiệp",
+          "paragraphs": [
+            "Một nhà máy đóng gói ở Việt Nam và một hãng thiết bị ở Thụy Sĩ có thể xem xét đề xuất một phép thử hẹp: theo dõi cùng một lô linh kiện khi chuyển giữa hai máy của hai hãng. Phải thống nhất dữ liệu nào được chia sẻ, ai kiểm định và ai sở hữu kết quả. Đây là gợi ý phân tích, không phải dự án đã có doanh nghiệp hai nước tham gia."
+          ]
+        },
+        {
+          "heading": "Xem trực tiếp và tìm hiểu thêm",
+          "paragraphs": [
+            "Phiên SATAS ngày 9/12, 13:30–15:00 giờ Tokyo (05:30–07:00 Geneva; 11:30–13:00 Việt Nam) tại Tokyo Big Sight, Conference Tower tầng 6. Phiên miễn phí không cần đăng ký riêng; đăng ký triển lãm trước và mang thẻ đã in: https://www.semiconjapan.org/en/about/pricing-and-register",
+            "Chương trình: https://www.semiconjapan.org/en/standard",
+            "Tài liệu tiếng Anh: https://www.nedo.go.jp/content/800076897.pdf",
+            "Đầu mối tổ chức: https://satas-cip.jp/contact/"
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "Who is looking for partners?",
+          "paragraphs": [
+            "Japan’s SATAS research association is seeking outsourced assembly and test providers, integrated device manufacturers, and companies or research institutions in chip design, equipment, materials, automation and control. NEDO posted the exhibit material on 4 December 2026. It specifies no deadline, nationality rules or allocation for incoming partners."
+          ]
+        },
+        {
+          "heading": "What will the pilot test?",
+          "paragraphs": [
+            "The project would connect modular machines through standard interfaces and automate material handling. SATAS selected Sharp’s Kameyama site in Mie for its pilot, targeting operation in fiscal 2027 and initial practical deployment from 2028. The panel’s 20 billion yen is the overall pre-review project budget, not a grant for new partners."
+          ]
+        },
+        {
+          "heading": "One practical test for suppliers",
+          "paragraphs": [
+            "A Vietnamese packaging plant and a Swiss equipment supplier could explore a narrow test: tracking a single lot across two vendors’ machines. They would need to agree on data access, validation and ownership of the results. This is an editorial example, not a reported partnership or eligibility finding."
+          ]
+        },
+        {
+          "heading": "Attend or learn more",
+          "paragraphs": [
+            "The SATAS session takes place on 9 December, 13:30–15:00 Tokyo time (05:30–07:00 Geneva; 11:30–13:00 Viet Nam) at Tokyo Big Sight, Conference Tower level 6. The free session needs no separate booking; register for the expo and bring the printed badge: https://www.semiconjapan.org/en/about/pricing-and-register",
+            "Programme: https://www.semiconjapan.org/en/standard",
+            "English exhibit panel: https://www.nedo.go.jp/content/800076897.pdf",
+            "Secretariat: https://satas-cip.jp/contact/"
+          ]
+        }
+      ]
+    },
+    "images": [
+      {
+        "src": "/images/nhat-ban-satas-tim-doi-tac-dong-goi-chip.jpg",
+        "alt": {
+          "vi": "Minh họa robot chuyển khay linh kiện giữa hai máy trong phòng sạch",
+          "en": "Illustration of a robot moving a component tray between two machines in a cleanroom"
+        },
+        "credit": "Minh họa biên tập / Editorial illustration: VERTI"
+      }
+    ],
+    "sync": {
+      "credit": "Minh họa biên tập / Editorial illustration: VERTI",
+      "source_name": "NEDO / SATAS",
+      "pages": [
+        "articles/nhat-ban-satas-tim-doi-tac-dong-goi-chip/",
+        "en/articles/nhat-ban-satas-tim-doi-tac-dong-goi-chip/",
+        "images/nhat-ban-satas-tim-doi-tac-dong-goi-chip.jpg"
+      ],
+      "photo": "src/images/nhat-ban-satas-tim-doi-tac-dong-goi-chip.jpg",
+      "anchors": [
+        "tự động hóa khâu đóng gói"
+      ],
+      "anchor_pairs": []
+    }
+  }
+]

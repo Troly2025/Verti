@@ -1,0 +1,18 @@
+{
+  "dist_sha256": "f0de06ef9515cd1556ee6bfdf6d5a3573a0454f644fb440054fb32b049373565",
+  "website": {
+    "articles/tsmc-khoi-cong-nha-may-thu-nam-arizona/": "bf00252501d209f94d36605d99a1d2e4c717c91a806a4c8b1f817733455826ca",
+    "en/articles/tsmc-khoi-cong-nha-may-thu-nam-arizona/": "6238d19ef3ff5f8842dd1d284e09c552590e6ccbd140188ddfa736bd512a79d1",
+    "images/tsmc-khoi-cong-nha-may-thu-nam-arizona.jpg": "30df52b06ab78f1e77b7a8f06184500cd7b05473c14aa887bf4e0421594637ba",
+    "articles/nhat-ban-satas-tim-doi-tac-dong-goi-chip/": "356ffc48b0b3060b9b8e09f3df707fa1c561bd8df5d4cd9aaf56c87a587b9efb",
+    "en/articles/nhat-ban-satas-tim-doi-tac-dong-goi-chip/": "41e5fac2d0e41f1bf4c439a8aacd680bd7ba408ad71382bf9ef368cbc7161b53",
+    "images/nhat-ban-satas-tim-doi-tac-dong-goi-chip.jpg": "23c0540d29896a987ff4274914fc02a6a0c417d1e6986df3ff69d6c93f824671"
+  },
+  "files": {
+    "scripts/wipo-6dec-1400-chip.py": "17656b36dca59ccf69aa50f78daee574f90dbefa9e64deb5aba01a405eaa5540",
+    "wipo-6dec-1400-chip/batch.json": "8f7fd0d3b7d81ebabb932fc32dffbd8fab0fea1bae07464b93a4e13b0c7f7e26",
+    "content/articles.json": "d23a5472f1aee38f8f0ae1914af99ceeff2e9fbe48a723b9e545c93f9e9c196d",
+    "src/images/tsmc-khoi-cong-nha-may-thu-nam-arizona.jpg": "30df52b06ab78f1e77b7a8f06184500cd7b05473c14aa887bf4e0421594637ba",
+    "src/images/nhat-ban-satas-tim-doi-tac-dong-goi-chip.jpg": "23c0540d29896a987ff4274914fc02a6a0c417d1e6986df3ff69d6c93f824671"
+  }
+}
