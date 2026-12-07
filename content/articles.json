@@ -1,6 +1,100 @@
 {
   "articles": [
     {
+      "slug": "timotion-mo-nha-may-truyen-dong-dien-vsip-iii",
+      "status": "published",
+      "date": "2026-12-07",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "TiMOTION mở nhà máy truyền động điện tại VSIP III, nhắm sản xuất hàng loạt quý II/2027",
+        "en": "TiMOTION opens an electric motion systems plant in Viet Nam, targeting Q2 2027 production"
+      },
+      "summary": {
+        "vi": "Cơ sở tại TP.HCM có khoảng 33.000 m² sàn. Doanh nghiệp cho biết sẽ sản xuất bộ truyền động tuyến tính, trụ nâng và hệ điều khiển. Khánh thành không đồng nghĩa dây chuyền đã sản xuất hàng loạt.",
+        "en": "The Ho Chi Minh City facility has about 33,000 square metres of floor area. It will make linear actuators, lifting columns and control systems. The opening is not the start of mass production."
+      },
+      "source": {
+        "name": "TiMOTION",
+        "url": "https://www.timotion.com/en/news-and-articles/timotion-vietnam-manufacturing-facility-opening"
+      },
+      "images": [
+        {
+          "src": "/images/timotion-mo-nha-may-truyen-dong-dien-vsip-iii.jpg",
+          "alt": {
+            "vi": "Sơ đồ minh họa một bộ truyền động tuyến tính bằng điện và cụm điều khiển, không phải ảnh nhà máy",
+            "en": "Editorial diagram of an electric linear actuator and controller, not a photograph of the factory"
+          },
+          "credit": "Minh họa biên tập / Editorial illustration: VERTI"
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Nhà máy đã mở, dây chuyền còn phải tăng dần sản lượng",
+            "paragraphs": [
+              "Trong thông cáo công bố ngày 3/12, TiMOTION thông báo mở cơ sở mới tại Khu công nghiệp Việt Nam–Singapore III. Khu đất khoảng 30.000 m². Hãng dự kiến bắt đầu giai đoạn đầu sản xuất hàng loạt vào quý II/2027; chưa nêu ngày vận hành cụ thể hay số sản phẩm mỗi năm."
+            ]
+          },
+          {
+            "heading": "Thiết bị dùng ở đâu?",
+            "paragraphs": [
+              "Bộ truyền động tuyến tính biến chuyển động quay của động cơ thành chuyển động đẩy hoặc kéo. Kết hợp với trụ nâng và hộp điều khiển, công nghệ này có thể phục vụ giường chăm sóc, bàn nâng hạ hoặc thiết bị tự động hóa. Không phải mọi nhóm sản phẩm mà công ty liệt kê đều đã được xác nhận sẽ xuất xưởng tại VSIP III."
+            ]
+          },
+          {
+            "heading": "Con số tăng công suất là dự báo của tập đoàn",
+            "paragraphs": [
+              "Khi tất cả dây chuyền hoàn tất và chạy đủ công suất, TiMOTION kỳ vọng tổng năng lực sản xuất toàn tập đoàn tăng hơn 20%. Đây không phải công suất hiện tại riêng của cơ sở Việt Nam. Công ty giải thích rằng mạng sản xuất tại Đài Loan, Trung Quốc và Việt Nam giúp linh hoạt phân bổ sản lượng theo thị trường."
+            ]
+          },
+          {
+            "heading": "Điều nhà cung ứng nên theo dõi",
+            "paragraphs": [
+              "Mốc có ý nghĩa thương mại tiếp theo là dây chuyền đạt chuẩn hoặc có thông báo tuyển nhà cung cấp. Nếu công ty mua tại chỗ, doanh nghiệp cơ khí và điện tử có thể cần chuẩn bị dữ liệu dung sai, thử độ bền và khả năng truy xuất lô. Thông cáo chưa công bố gói thầu, tỷ lệ linh kiện nội địa hay khách hàng mới."
+            ]
+          },
+          {
+            "heading": "Nguồn gốc",
+            "paragraphs": [
+              "Thông cáo TiMOTION, 3/12/2026: https://www.timotion.com/en/news-and-articles/timotion-vietnam-manufacturing-facility-opening"
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "The plant is open; output will ramp in stages",
+            "paragraphs": [
+              "In a release dated 3 December, TiMOTION announced its new facility at Vietnam–Singapore Industrial Park III. The site covers about 30,000 square metres. The company targets the second quarter of 2027 for the first phase of mass production, without announcing a specific start date or annual unit volumes."
+            ]
+          },
+          {
+            "heading": "What the components do",
+            "paragraphs": [
+              "A linear actuator converts rotary motor motion into a push or pull. Combined with lifting columns and control boxes, these systems can serve care beds, adjustable desks or automation equipment. Not every product category mentioned in the release has been confirmed for production at VSIP III."
+            ]
+          },
+          {
+            "heading": "The capacity increase is a group forecast",
+            "paragraphs": [
+              "After all lines are complete and reach full capacity, TiMOTION expects group-wide capacity to rise by more than 20%. That is not current output at the Viet Nam plant. The company says its network across Taiwan, China and Viet Nam will give it more flexibility to allocate production."
+            ]
+          },
+          {
+            "heading": "What suppliers should look for",
+            "paragraphs": [
+              "Line qualification or a formal call for suppliers would be stronger commercial signals. If the company sources locally, engineering and electronics suppliers may need to demonstrate tolerances, durability and lot traceability. The release does not announce a tender, a local-content target or new customers."
+            ]
+          },
+          {
+            "heading": "Primary source",
+            "paragraphs": [
+              "TiMOTION announcement, 3 December 2026: https://www.timotion.com/en/news-and-articles/timotion-vietnam-manufacturing-facility-opening"
+            ]
+          }
+        ]
+      }
+    },
+    {
       "slug": "tsmc-khoi-cong-nha-may-thu-nam-arizona",
       "status": "published",
       "date": "2026-12-06",
