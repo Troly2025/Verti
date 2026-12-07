@@ -1,0 +1,14 @@
+{
+  "website": {
+    "articles/timotion-mo-nha-may-truyen-dong-dien-vsip-iii/": "2da84031ae0e479b81530854aff31f9f77f65905e1f32e75d8c52a1931cfc3e2",
+    "en/articles/timotion-mo-nha-may-truyen-dong-dien-vsip-iii/": "0998ef504c5b9ecbe644f26b324867abfba68a6e204a10d541e158d5b85b72c2",
+    "images/timotion-mo-nha-may-truyen-dong-dien-vsip-iii.jpg": "30ff14b215f5a1b1ba19762434a4c5c07049fe26f0e6fdb514e2c3ec64b40b8f"
+  },
+  "files": {
+    "wipo-7dec-0600-timotion-media/timotion-mo-nha-may-truyen-dong-dien-vsip-iii/vi.mp4": "8342d89f1f4c392a9035dfc8c7525333974aabd63349eea47a9c8ea3b74e07a3",
+    "wipo-7dec-0600-timotion-media/timotion-mo-nha-may-truyen-dong-dien-vsip-iii/en.mp4": "d701f3511e6b5e77ca942198810b22828ad8199e71572c9b872a8939967179a6",
+    "scripts/wipo-7dec-0600-timotion-media.py": "98acddadbd9a63af564865367b70ea944e7fddad2089a69138e6365ebe87afe7",
+    ".github/workflows/wipo-7dec-0600-timotion-media.yml": "7a52f90935a81e707981538ccfe56a0468d7cca4df45fc5d46ce28c7c0349450",
+    "wipo-7dec-0600-timotion-media/batch.json": "ed48b3f2d30847d41f45de6f21c56ad7d0ca2c24f8eedf14b347090c75543be1"
+  }
+}
