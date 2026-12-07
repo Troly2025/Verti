@@ -1,0 +1,14 @@
+{
+  "dist_sha256": "65438479ff47eb6982a24421f59d105db4d3a2c6cf5f2f610774f0d44aec7d9b",
+  "website": {
+    "articles/timotion-mo-nha-may-truyen-dong-dien-vsip-iii/": "2da84031ae0e479b81530854aff31f9f77f65905e1f32e75d8c52a1931cfc3e2",
+    "en/articles/timotion-mo-nha-may-truyen-dong-dien-vsip-iii/": "0998ef504c5b9ecbe644f26b324867abfba68a6e204a10d541e158d5b85b72c2",
+    "images/timotion-mo-nha-may-truyen-dong-dien-vsip-iii.jpg": "30ff14b215f5a1b1ba19762434a4c5c07049fe26f0e6fdb514e2c3ec64b40b8f"
+  },
+  "files": {
+    "wipo-7dec-0600-timotion/batch.json": "6596009191e79c29db94f2a65a6900a6a9d4ccb65b6623babc344332ab7c6eff",
+    "content/articles.json": "15ded2a745cc08a14707132f1b09c450b328cb1fd90da07659fc612b094c174e",
+    "src/images/timotion-mo-nha-may-truyen-dong-dien-vsip-iii.jpg": "30ff14b215f5a1b1ba19762434a4c5c07049fe26f0e6fdb514e2c3ec64b40b8f",
+    "scripts/wipo-7dec-0600-timotion-social-retry.py": "9f327023c6306f7544bd855b5bf185256594cd368817e451807ae328dd702851"
+  }
+}
