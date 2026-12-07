@@ -1,0 +1,19 @@
+{
+  "dist_sha256": "84beba50894b1bff6452e5f2198b2174e37a709e635de5cf67ac7f80bd4e3484",
+  "website": {
+    "articles/wipo-bac-kinh-co-van-so-huu-tri-tue-cong-nghe-xanh/": "02dc6b7be787f5dff8013f36097dca38a5565221e428b1b4a05561281035b8b4",
+    "en/articles/wipo-bac-kinh-co-van-so-huu-tri-tue-cong-nghe-xanh/": "0bfe64ae9588555eac46d6ca47a4a04d4d7ec21f9ff931abde6f5e5c414e9349",
+    "images/wipo-bac-kinh-co-van-so-huu-tri-tue-cong-nghe-xanh.jpg": "6a7682998a6b44740d4eb377d5b357926476559d67e2f9283ecf7cf30445cf78",
+    "articles/sipearl-axelera-may-chu-ai-chau-au/": "15a48ae7eb8fcf902a6aa8ff48b90fb58456d907a3313e91ad41306bf570fb23",
+    "en/articles/sipearl-axelera-may-chu-ai-chau-au/": "db8311ee8b0393dfbc17199f35fae900d3e623f208973a390327c8d08b3674ee",
+    "images/sipearl-axelera-may-chu-ai-chau-au.jpg": "8acba91b152c9de0d9159c45b53265a8143eedf1c211b90978703b03371bb5d8"
+  },
+  "files": {
+    "wipo-7dec-1400-media/wipo-bac-kinh-co-van-so-huu-tri-tue-cong-nghe-xanh/vi.mp4": "f971e32aad34a62b913515e9ff0a756444e659f4173f1d0dc376665dcd2dbe29",
+    "wipo-7dec-1400-media/wipo-bac-kinh-co-van-so-huu-tri-tue-cong-nghe-xanh/en.mp4": "06e4ec9b244847e129ae174ba55bd292987a3b49393146647f41f98cbad7dbfd",
+    "wipo-7dec-1400-media/sipearl-axelera-may-chu-ai-chau-au/vi.mp4": "a06e975cbb9945bf18e59f7300494d110df4c7cf247fdd691f4c6908846c3975",
+    "wipo-7dec-1400-media/sipearl-axelera-may-chu-ai-chau-au/en.mp4": "250b699bd9009074e506c96028f5d7cde1e48045ef0c1ec18b552b4d11beab11",
+    "scripts/wipo-7dec-1400-media.py": "c7568a1611623025dee5a783d449a757e41276910b73e5a2e6d22f57c7e67e66",
+    "wipo-7dec-1400-media/batch.json": "e7167ba84945550e6b9a863746bc0eca4f0127f835e8eb160e60b826cc451053"
+  }
+}
