@@ -1,0 +1,18 @@
+{
+  "dist_sha256": "892cac554413fbb8e46c695107a8c82e5c23dd74021fe64b6ea1cf6af123d174",
+  "website": {
+    "articles/wipo-emadrid-quan-ly-nhan-hieu-quoc-te/": "60f2859f6504361caf8f1533e734705a46ac3578164bb8a921e68d63fdd34d84",
+    "en/articles/wipo-emadrid-quan-ly-nhan-hieu-quoc-te/": "63aa1f70783bc557ed4d6a7430461a457b4a620304a6c8584d5a0cc7dc330ad2",
+    "images/wipo-emadrid-quan-ly-nhan-hieu-quoc-te.jpg": "3ea02a142d9313d0216bd8a6cd66d64ccb326c80f2085380595ce3cc09df7041",
+    "articles/nsf-x-labs-bay-nhom-thiet-bi-khoa-hoc/": "946592f3bf9be3289f26b0652e50e12252710a6337bcad92c106ea1a752ca363",
+    "en/articles/nsf-x-labs-bay-nhom-thiet-bi-khoa-hoc/": "1bf70e0170594a00e60efe767a0b6c94f07a285c2384adfd68aa5b1d3b6c6052",
+    "images/nsf-x-labs-bay-nhom-thiet-bi-khoa-hoc.jpg": "6f050e719387011fccb819c10ff06d0f2348ff4e7267542e9f51c73d4d6f6b30"
+  },
+  "files": {
+    "content/articles.json": "00b04841f3c8c72cf40fdfd78ca7b16771a799a1a74a546823b4cfea549cdce6",
+    "scripts/wipo-8dec-1400.py": "7046870948e6453848443ded10158ffec12249bfea1d54e5f0050f0a6ea9168b",
+    "wipo-8dec-1400/batch.json": "66bebd78d6fc2d9e6b6d6d95b380e8c2b14b554661e22bb4138ab74f35f767f0",
+    "src/images/wipo-emadrid-quan-ly-nhan-hieu-quoc-te.jpg": "3ea02a142d9313d0216bd8a6cd66d64ccb326c80f2085380595ce3cc09df7041",
+    "src/images/nsf-x-labs-bay-nhom-thiet-bi-khoa-hoc.jpg": "6f050e719387011fccb819c10ff06d0f2348ff4e7267542e9f51c73d4d6f6b30"
+  }
+}
