@@ -1,0 +1,31 @@
+name: Verified eMadrid and NSF bilingual Reels and Stories
+on:
+  push:
+    branches: [main]
+    paths: ['.github/releases/wipo-8dec-1400-media.json']
+permissions:
+  contents: read
+jobs:
+  facebook:
+    if: github.repository == 'Troly2025/Verti' && github.event.before == 'a8b932f8e522ebddd8828b4d322d8a096053f20a' && github.run_attempt == 1
+    concurrency:
+      group: verti-facebook-manual-publication
+      cancel-in-progress: false
+    environment: facebook-production
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 3
+          persist-credentials: false
+      - name: Verify pinned batch
+        run: |
+          test "$(git rev-parse HEAD^)" = a8b932f8e522ebddd8828b4d322d8a096053f20a
+          python3 -I scripts/wipo-8dec-1400-media.py --check
+      - name: Publish validated Reels for existing articles
+        env:
+          FACEBOOK_PAGE_ACCESS_TOKEN: ${{ secrets.FACEBOOK_PAGE_ACCESS_TOKEN }}
+        run: python3 -I scripts/wipo-8dec-1400-media.py
+

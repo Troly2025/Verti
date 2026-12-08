@@ -1,0 +1,19 @@
+{
+  "website": {
+    "articles/wipo-emadrid-quan-ly-nhan-hieu-quoc-te/": "60f2859f6504361caf8f1533e734705a46ac3578164bb8a921e68d63fdd34d84",
+    "en/articles/wipo-emadrid-quan-ly-nhan-hieu-quoc-te/": "63aa1f70783bc557ed4d6a7430461a457b4a620304a6c8584d5a0cc7dc330ad2",
+    "images/wipo-emadrid-quan-ly-nhan-hieu-quoc-te.jpg": "3ea02a142d9313d0216bd8a6cd66d64ccb326c80f2085380595ce3cc09df7041",
+    "articles/nsf-x-labs-bay-nhom-thiet-bi-khoa-hoc/": "946592f3bf9be3289f26b0652e50e12252710a6337bcad92c106ea1a752ca363",
+    "en/articles/nsf-x-labs-bay-nhom-thiet-bi-khoa-hoc/": "1bf70e0170594a00e60efe767a0b6c94f07a285c2384adfd68aa5b1d3b6c6052",
+    "images/nsf-x-labs-bay-nhom-thiet-bi-khoa-hoc.jpg": "6f050e719387011fccb819c10ff06d0f2348ff4e7267542e9f51c73d4d6f6b30"
+  },
+  "files": {
+    "wipo-8dec-1400-media/wipo-emadrid-quan-ly-nhan-hieu-quoc-te/vi.mp4": "32e927203ff748ef26c54daa065d8493db8a832b5a1f0a52479008a979aa2552",
+    "wipo-8dec-1400-media/wipo-emadrid-quan-ly-nhan-hieu-quoc-te/en.mp4": "464fe01d89def9c6189e4f38d25d24c568b4172662701b1e2ab30a299a110fce",
+    "wipo-8dec-1400-media/nsf-x-labs-bay-nhom-thiet-bi-khoa-hoc/vi.mp4": "33756a38a24c263718efd5e194d892971f6a310d678c3217c8c2246c275e5eee",
+    "wipo-8dec-1400-media/nsf-x-labs-bay-nhom-thiet-bi-khoa-hoc/en.mp4": "468e29aab520fbe6f18bc90d40f43e0f418030808c1d7ae28ac71ffff65b87ad",
+    "scripts/wipo-8dec-1400-media.py": "09770a5336f0bc60ec643dc7b48b8331c915200345253a8aec5096cc3f5192ff",
+    ".github/workflows/wipo-8dec-1400-media.yml": "2cf84b1a66ec12d099a45868a526e75c8feaee05644bb717a8db240f7be83d90",
+    "wipo-8dec-1400-media/batch.json": "2c33ea96aa2607ec482e792fcaf819fd6158734cf8591973794d136759a9ef72"
+  }
+}
