@@ -1,0 +1,16 @@
+{
+  "dist_sha256": "0618d2906dc6950ea5f93809f6f6196e363766aece16299097c86f6e011dd747",
+  "website": {
+    "articles/wto-ra-soat-tfa-19-khuyen-nghi/": "630d5c2136a8f095f8d21385874490dd60883f7de9f190d11593956b52c0c936",
+    "en/articles/wto-ra-soat-tfa-19-khuyen-nghi/": "c2e5253a6da24c13cee619b53ac7112c3cb21310c927fa47ccafa95e801dd6f2",
+    "images/wto-ra-soat-tfa-19-khuyen-nghi.jpg": "568afb0f47c288f9ca2e8f7a1c2ce05d35c20517ee2f9822c3505d22d01a49c6",
+    "articles/dnp-dau-tu-de-loi-thuy-tinh-kuki/": "aa1c5aa7393851982c0f6fb53ef670ff28012c8897ae5fe154ef46048a89c0ac",
+    "en/articles/dnp-dau-tu-de-loi-thuy-tinh-kuki/": "d0608b239243f86987ce1514cc57fbd8b3db8837f319a38b400f0cfe42682297",
+    "images/dnp-dau-tu-de-loi-thuy-tinh-kuki.jpg": "a198c403675e080dfef1a5488ce99205e321668bd1ef469d2d8ec16642feb944"
+  },
+  "files": {
+    "content/articles.json": "e459640a6fcb2df541e8e69e2bd4a518be252a18f3f0664aadee19fb48101a26",
+    "src/images/wto-ra-soat-tfa-19-khuyen-nghi.jpg": "568afb0f47c288f9ca2e8f7a1c2ce05d35c20517ee2f9822c3505d22d01a49c6",
+    "src/images/dnp-dau-tu-de-loi-thuy-tinh-kuki.jpg": "a198c403675e080dfef1a5488ce99205e321668bd1ef469d2d8ec16642feb944"
+  }
+}
