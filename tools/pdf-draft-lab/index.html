@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="vi">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>PDF Draft Lab v0.5.2</title>
+<title>PDF Draft Lab v0.5.3</title>
 <style>
 :root{color-scheme:light;--ink:#172437;--muted:#627287;--line:#dce3eb;--blue:#154f9b;--bg:#f3f6fa}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif}header{padding:24px max(18px,calc((100vw - 1200px)/2));background:#162c49;color:#fff}h1,h2,p{margin:0 0 12px}h1{font-size:25px}h2{font-size:17px}main{max-width:1240px;margin:auto;padding:18px;display:grid;gap:14px}.panel{background:white;border:1px solid var(--line);border-radius:12px;padding:16px;min-width:0}.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}label{display:block;font-weight:650;margin-top:10px}input,select,textarea,button{font:inherit}input:not([type=file]),select,textarea{width:100%;padding:9px;border:1px solid #b7c3d1;border-radius:6px;background:white;color:var(--ink)}textarea{resize:vertical;min-height:42px}button{border:0;border-radius:7px;padding:10px 15px;background:var(--blue);color:white;font-weight:650;cursor:pointer}button.secondary{background:#eaf0f8;color:var(--blue)}button:disabled{opacity:.45;cursor:not-allowed}.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.muted,small{color:var(--muted)}.notice{background:#fff7e7;border:1px solid #ecd3a3;padding:12px;border-radius:8px;color:#704b12}#status{overflow-wrap:anywhere}.scroll{overflow:auto;max-height:620px}#preview,#draftPreview{display:block;width:100%;height:auto;background:#fafafa;border:1px solid var(--line)}.item{padding:10px 0;border-top:1px solid var(--line)}.item textarea{margin-top:4px}.item small{display:block}#qr{width:158px;height:158px;image-rendering:pixelated;background:white}#payload{white-space:pre-wrap;overflow-wrap:anywhere;font-family:monospace;background:#f5f7fb;padding:8px;border-radius:6px}.page-title{font-weight:bold;margin:14px 0 4px}#search{margin-bottom:10px}#fields{max-height:640px;overflow:auto}.footer{font-size:12px;color:var(--muted)}.download-link{display:inline-block;padding:10px 15px;border-radius:7px;background:#eaf0f8;color:var(--blue);font-weight:650;text-decoration:none}.download-link[hidden]{display:none}#saveStatus{margin-top:12px;white-space:pre-wrap;overflow-wrap:anywhere}#saveStatus.error{color:#a01d25}.locate{padding:4px 8px;font-size:12px;margin-top:4px}#draftPanel[hidden]{display:none}#draftPanel{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}#draftPanel .scroll{max-height:760px}#matchStatus{display:block;margin-top:6px}.after{display:block;padding:8px;background:#fef0ee;color:#9b1c22;border-radius:5px;margin-top:4px;white-space:pre-wrap}.after[hidden]{display:none}@media(max-width:800px){.cols{grid-template-columns:1fr}header{padding:18px}main{padding:10px}.scroll,#fields{max-height:480px}}
 header{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-content:space-between;gap:16px;box-shadow:0 3px 12px rgba(22,44,73,.14)}header .brand{min-width:0}header h1{margin-bottom:4px}header p{margin:0}header .header-refresh{flex-shrink:0;background:#fff;color:#154f9b;white-space:nowrap;min-height:42px}header .header-refresh:disabled{opacity:.5}@media(max-width:600px){header{padding:10px 12px;gap:8px}header h1{font-size:19px}header p{font-size:11px;line-height:1.35}header .header-refresh{font-size:12px;padding:8px 10px;min-height:38px}}@media(max-width:360px){header p{display:none}}
@@ -12,11 +12,11 @@ header{flex-wrap:wrap;gap:9px}header .brand{flex:1;min-width:130px}header .toolb
 <script src="https://cdn.jsdelivr.net/npm/@pdf-lib/fontkit@1.1.1/dist/fontkit.umd.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js" onerror="this.onerror=null;this.src='https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js'"></script>
 </head>
-<body><header><div class="brand"><h1>PDF Draft Lab v0.5.2</h1><p>Chỉnh sửa ngay trên trang PDF · giữ bố cục gốc</p></div><div class="toolbar"><button id="undo" disabled>↶ Undo</button><button id="redo" disabled>↷ Redo</button><button id="refresh" disabled>↻ Refresh</button><button id="save" class="primary" disabled>Save</button><button id="downloadButton" disabled>Download</button></div></header>
+<body><header><div class="brand"><h1>PDF Draft Lab v0.5.3</h1><p>Chỉnh sửa ngay trên trang PDF · giữ bố cục gốc</p></div><div class="toolbar"><button id="undo" disabled>↶ Undo</button><button id="redo" disabled>↷ Redo</button><button id="refresh" disabled>↻ Refresh</button><button id="save" class="primary" disabled>Save</button><button id="downloadButton" disabled>Download</button></div></header>
 <main>
 <section class="panel"><div class="file-row"><label for="file">Mở PDF</label><input id="file" type="file" accept="application/pdf,.pdf"><span id="fileLabel" class="muted"></span></div><p class="muted" style="margin:8px 0">Bấm vào dòng hoặc ô chữ ngay trên trang để sửa đề xuất. File gốc không thay đổi. Bản lưu chỉ tồn tại trong phiên trình duyệt này cho đến khi tải xuống.</p><div id="status" role="status">Đang chờ PDF.</div></section>
-<section class="panel"><div class="page-tools"><button id="prev" class="secondary" disabled>‹ Trang trước</button><span id="pageLabel">–</span><button id="next" class="secondary" disabled>Trang sau ›</button><span class="spacer"></span><button id="viewSaved" class="secondary" disabled>Xem PDF đã lưu</button></div><div id="mode" class="mode-info">Chọn một PDF có lớp văn bản để bắt đầu.</div><div id="fontInfo" class="mode-info" aria-live="polite">Font gốc: bấm vào một đoạn chữ để kiểm tra.</div><div class="page-scroll" id="pageScroll"><div id="pageStage"><canvas id="preview"></canvas><div id="pageLayer"></div></div></div></section>
-<section class="panel"><div id="saveStatus" role="status" aria-live="polite">Chưa có bản lưu. Save sẽ kiểm tra bố cục từng trang trước khi cho Download.</div><a id="download" hidden></a><details class="qr-options"><summary>QR tham chiếu bản nháp (tùy chọn)</summary><label style="font-weight:400"><input id="includeQr" type="checkbox"> Thêm trang QR tham chiếu riêng</label><label for="value">Số tham chiếu (nhập độc lập)</label><input id="value" placeholder="001234" maxlength="80"><label for="pattern">Mẫu f(n): dùng {n}</label><textarea id="pattern" rows="2" maxlength="500">ITEM-{n}</textarea><small>QR mới có tiền tố DRAFT|, không thay QR gốc.</small><div class="row" style="margin-top:10px"><canvas id="qr" width="158" height="158"></canvas><div style="flex:1;min-width:140px"><small>Nội dung QR</small><div id="payload">–</div></div></div></details><p class="footer" style="margin-top:12px">Bản lưu giữ các trang gốc, dùng font tương đương cho đề xuất chỉnh sửa và có nhãn EDITED DRAFT trên trang. Tên font hiển thị lấy từ lớp text PDF nếu có; với bản scan OCR, tên đó không nhất thiết là font chữ in nhìn thấy. Văn bản gốc vẫn có thể trích xuất. Kiểm tra lại các vùng sửa trước khi sử dụng.</p></section>
+<section class="panel"><div class="page-tools"><button id="prev" class="secondary" disabled>‹ Trang trước</button><span id="pageLabel">–</span><button id="next" class="secondary" disabled>Trang sau ›</button><span class="spacer"></span><button id="viewSaved" class="secondary" disabled>Xem PDF đã lưu</button></div><div id="mode" class="mode-info">Chọn một PDF có lớp văn bản để bắt đầu.</div><div id="fontInfo" class="mode-info" aria-live="polite">Font gốc: bấm vào một đoạn chữ để kiểm tra.</div><details id="fontResources" style="margin-bottom:8px"><summary>Danh sách font trong cấu trúc PDF (trang hiện tại)</summary><pre id="fontInventory" style="white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.5 monospace;margin:8px 0"></pre></details><div class="page-scroll" id="pageScroll"><div id="pageStage"><canvas id="preview"></canvas><div id="pageLayer"></div></div></div></section>
+<section class="panel"><div id="saveStatus" role="status" aria-live="polite">Chưa có bản lưu. Save sẽ kiểm tra bố cục từng trang trước khi cho Download.</div><a id="download" hidden></a><details class="qr-options"><summary>QR tham chiếu bản nháp (tùy chọn)</summary><label style="font-weight:400"><input id="includeQr" type="checkbox"> Thêm trang QR tham chiếu riêng</label><label for="value">Số tham chiếu (nhập độc lập)</label><input id="value" placeholder="001234" maxlength="80"><label for="pattern">Mẫu f(n): dùng {n}</label><textarea id="pattern" rows="2" maxlength="500">ITEM-{n}</textarea><small>QR mới có tiền tố DRAFT|, không thay QR gốc.</small><div class="row" style="margin-top:10px"><canvas id="qr" width="158" height="158"></canvas><div style="flex:1;min-width:140px"><small>Nội dung QR</small><div id="payload">–</div></div></div></details><p class="footer" style="margin-top:12px">Bản lưu giữ các trang gốc, dùng font tương đương cho đề xuất chỉnh sửa và có nhãn EDITED DRAFT trên trang. Tên font được đối chiếu với tài nguyên /BaseFont và /FontName trong PDF. Với bản scan OCR, font lớp text không nhất thiết là font chữ in nhìn thấy. Vùng văn bản được tách theo khoảng cách và vị trí cột. Văn bản gốc vẫn có thể trích xuất. Kiểm tra lại các vùng sửa trước khi sử dụng.</p></section>
 </main>
 <script type="module">
 import * as pdfjs from 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.10.38/pdf.min.mjs';
@@ -25,6 +25,7 @@ pdfjs.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.
 const $=id=>document.getElementById(id);
 let doc=null,source=[],items=[],originalBytes=null,pageNo=1,fileName='document',busy=false,renderTask=null,renderSeq=0,fontBytes=null,outputUrl=null,pageSizes=[],draftDoc=null,viewingSaved=false,activeEditor=null;
 const pageCache=new Map(), edits=new Map(), undoStack=[],redoStack=[];
+let metadataDoc=null;const fontInventoryCache=new Map();
 const setStatus=s=>{$('status').textContent=s};
 const saveStatus=(s,error=false)=>{$('saveStatus').textContent=s;$('saveStatus').classList.toggle('error',error);setStatus(s);};
 function cleanText(t){return String(t).replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/gu,'').replace(/\r?\n/g,' ').replace(/\t/g,' ');}
@@ -73,13 +74,67 @@ function finishEdit(commit){
  if(commit)record(a.cell,value);
  renderLayer();nav();
 }
-function fontDescription(cell){
- const runs=cell.cells?.[0]?.runs||[],entries=new Map();
- for(const run of runs){const n=run.detectedFont||'Chưa đọc được tên font nhúng',size=Number(run.size||cell.size).toFixed(1),key=n+' · '+size+' pt';entries.set(key,{name:n,size});}
- if(!entries.size)return 'Chưa đọc được tên font nhúng.';
- return Array.from(entries.keys()).join(' / ');
+// Read-only inspection of the actual PDF resource dictionaries. Never modify the source.
+function pdfFontName(v){if(!v)return '';try{return String(v.decodeText()).replace(/^\//,'');}catch{return String(v).replace(/^\//,'');}}
+function stripSubset(name){return String(name||'').replace(/^[A-Z]{6}\+/,'');}
+async function inspectPageResources(p){
+ if(fontInventoryCache.has(p))return fontInventoryCache.get(p);
+ const out=[];
+ try{
+   const {PDFDocument,PDFName,PDFDict,PDFArray}=window.PDFLib;
+   if(!metadataDoc)metadataDoc=await PDFDocument.load(originalBytes.slice(),{updateMetadata:false});
+   const context=metadataDoc.context,N=k=>PDFName.of(k),resolve=v=>v===undefined?undefined:context.lookup(v);
+   const get=(d,k)=>d instanceof PDFDict?resolve(d.get(N(k))):undefined;
+   const seen=new Set();
+   function visit(res,prefix,depth){
+     if(!(res instanceof PDFDict)||depth>12||seen.has(res)||out.length>=400)return;
+     seen.add(res);
+     const fonts=get(res,'Font');
+     if(fonts instanceof PDFDict)for(const [key,ref] of fonts.entries()){
+       if(out.length>=400)break;
+       const dict=resolve(ref);if(!(dict instanceof PDFDict))continue;
+       const descs=get(dict,'DescendantFonts'),child=descs instanceof PDFArray&&descs.size()?resolve(descs.get(0)):null;
+       const descriptor=get(child,'FontDescriptor')||get(dict,'FontDescriptor');
+       const base=pdfFontName(get(dict,'BaseFont')),descendant=pdfFontName(get(child,'BaseFont')),descriptorName=pdfFontName(get(descriptor,'FontName'));
+       out.push({resource:prefix+'/'+pdfFontName(key),ref:String(ref),base,descendant,descriptorName,subtype:pdfFontName(get(dict,'Subtype')),embedded:!!(get(descriptor,'FontFile')||get(descriptor,'FontFile2')||get(descriptor,'FontFile3'))});
+     }
+     const forms=get(res,'XObject');
+     if(forms instanceof PDFDict)for(const [key,ref] of forms.entries()){
+       const stream=resolve(ref),dict=stream?.dict;
+       if(pdfFontName(get(dict,'Subtype'))==='Form')visit(get(dict,'Resources'),prefix+'/'+pdfFontName(key),depth+1);
+     }
+   }
+   visit(metadataDoc.getPage(p-1).node.Resources(),'Resources',0);
+ }catch(e){out.error=String(e?.message||e);}
+ fontInventoryCache.set(p,out);return out;
 }
-function inspectFont(cell){$('fontInfo').textContent='Font lớp text PDF · trang '+cell.page+': '+fontDescription(cell)+(cell.cells?.[0]?.runs?.some(r=>!r.detectedFont)?' (một số font chưa xác định)':'');}
+function resolveResourceFont(obj,records){
+ const names=[obj?.name,obj?.systemFontInfo?.baseFontName].filter(n=>typeof n==='string'&&n.trim());
+ const aliases=r=>[r.base,r.descendant,r.descriptorName].filter(Boolean);
+ const exact=records.filter(r=>aliases(r).some(a=>names.includes(a)));
+ const matches=exact.length?exact:records.filter(r=>aliases(r).some(a=>names.some(n=>stripSubset(n)===stripSubset(a))));
+ const distinct=new Set(matches.map(r=>r.descriptorName||r.descendant||r.base).filter(Boolean));
+ return {rendererName:names[0]||'',records:matches,certainty:distinct.size===1?'matched':distinct.size>1?'ambiguous':'unmapped'};
+}
+function showFontInventory(p){
+ const out=fontInventoryCache.get(p)||[];
+ $('fontInventory').textContent=out.error?'Không đọc được tài nguyên PDF: '+out.error:out.length?out.map(r=>[r.resource,'/BaseFont '+(r.base||'—'),r.descendant?'CID /BaseFont '+r.descendant:'',r.descriptorName?'/FontName '+r.descriptorName:'',r.subtype?'Type '+r.subtype:'',r.embedded?'Embedded':'Không thấy FontFile',r.ref].filter(Boolean).join(' | ')).join('\n'):'Không có font khai báo trong tài nguyên của trang.';
+}
+function fontDescription(cell){
+ const runs=cell.cells?.[0]?.runs||[],entries=new Set();
+ for(const run of runs){
+   const f=run.fontMetadata||{},size=Number(run.size||cell.size).toFixed(1);
+   if(f.certainty==='matched'){
+     const r=f.records[0];entries.add((r.descriptorName||r.descendant||r.base)+' · '+size+' pt · '+(r.embedded?'font nhúng':'font không nhúng')+' [PDF '+r.resource+']');
+   }else if(f.certainty==='ambiguous'){
+     entries.add('Chưa xác định duy nhất: '+[...new Set(f.records.map(r=>r.descriptorName||r.descendant||r.base))].join(', ')+' · '+size+' pt');
+   }else{
+     entries.add('Chưa đối chiếu được với /BaseFont'+(f.rendererName?' (PDF.js: '+f.rendererName+')':'')+' · '+size+' pt');
+   }
+ }
+ return entries.size?[...entries].join(' / '):'Chưa đọc được thông tin font.';
+}
+function inspectFont(cell){$('fontInfo').textContent='Font lớp text PDF · trang '+cell.page+': '+fontDescription(cell)+' · Vùng chữ '+cell.column+'.';}
 function openEditor(cell){
  if(busy||viewingSaved)return;
  finishEdit(true);inspectFont(cell);
@@ -123,30 +178,83 @@ async function getPageGeometry(p){
  const page=await doc.getPage(p),v=page.getViewport({scale:1});
  return pageSizes[p-1]={width:v.width,height:v.height,transform:[...v.transform]};
 }
+function splitColumnCells(rows){
+ // Conservative grouping: use original PDF run boundaries and geometric gutters.
+ // Repeated horizontal gaps at nearly the same x on different rows are evidence of a column boundary.
+ const candidates=[];
+ for(const row of rows){
+   for(const c of row.cells||[]){
+     const rs=(c.runs||[]).slice().sort((a,b)=>a.x-b.x);
+     let right=-Infinity,last=null;
+     for(const r of rs){
+       if(last){
+         const size=Math.min(last.size,r.size),gap=r.x-right;
+         if(gap>=Math.max(2.5,size*.26))candidates.push({row:row.line,x:r.x,left:right,mid:(right+r.x)/2,gap,size});
+       }
+       right=Math.max(right,r.x+r.width);last=r;
+     }
+   }
+ }
+ const recurring=new Set();
+ const bins=new Map();
+ for(const c of candidates){const key=Math.round(c.x/2.5);if(!bins.has(key))bins.set(key,[]);bins.get(key).push(c);}
+ for(const c of candidates){
+   const key=Math.round(c.x/2.5),neighbors=[...(bins.get(key-1)||[]),...(bins.get(key)||[]),...(bins.get(key+1)||[])];
+   const matching=neighbors.filter(n=>Math.abs(n.x-c.x)<=Math.max(2.5,c.size*.26)&&Math.abs(n.mid-c.mid)<=Math.max(4,c.size*.55));
+   if(new Set(matching.map(n=>n.row)).size>=3)recurring.add(c);
+ }
+ const out=[];
+ for(const row of rows){
+   let column=0;
+   for(const c of row.cells||[]){
+     const rs=(c.runs||[]).slice().sort((a,b)=>a.x-b.x);
+     const groups=[];let group=[],right=-Infinity,prev=null;
+     function flush(){if(group.length)groups.push(group);group=[];}
+     for(const r of rs){
+       if(prev){
+         const gap=r.x-right,size=Math.min(prev.size,r.size);
+         const known=candidates.find(a=>a.row===row.line&&a.x===r.x&&a.left===right);
+         if(gap>=Math.max(5,size*.9)||(known&&recurring.has(known))){flush();right=-Infinity;}
+       }
+       group.push(r);right=Math.max(right,r.x+r.width);prev=r;
+     }
+     flush();
+     for(const g of groups){
+       const first=g[0],last=g[g.length-1],begin=first.start,end=last.end;
+       const text=row.text.slice(begin,end);
+       if(!text.trim())continue;
+       const x=Math.min(...g.map(r=>r.x)),right=Math.max(...g.map(r=>r.x+r.width)),size=Math.max(...g.map(r=>r.size));
+       const cell={...c,start:begin,end,text,x,right,width:Math.max(1,right-x),y:first.y,size,font:first.font,fontName:first.fontName,family:first.family,runs:g};
+       out.push({...row,id:row.page+':'+row.line+':'+column,page:row.page,column:++column,text,originalText:text,size,cells:[cell],box:{x,y:first.y-size,width:cell.width,height:size*1.25}});
+     }
+   }
+ }
+ return out;
+}
 async function loadPageText(p){
  if(pageCache.has(p))return pageCache.get(p);
  const page=await doc.getPage(p),content=await page.getTextContent(),v=page.getViewport({scale:1});
  await getPageGeometry(p);
- // The operator list populates PDF.js's font objects. This is read-only metadata; a scan's OCR layer may differ from its printed lettering.
- const fontNames=new Map();try{await page.getOperatorList();for(const key of new Set(content.items.map(t=>t.fontName).filter(Boolean))){try{const obj=page.commonObjs.get(key);const name=[obj?.name,obj?.systemFontInfo?.baseFontName,obj?.fallbackName].find(v=>typeof v==='string'&&v.trim());if(name){fontNames.set(key,name.replace(/^[A-Z]{6}\+/,'')+(obj?.name?'':' (fallback)'));}}catch{}}}catch{}
+ const records=await inspectPageResources(p);
+ const fontNames=new Map();
+ try{
+   await page.getOperatorList();
+   for(const key of new Set(content.items.map(t=>t.fontName).filter(Boolean))){
+     try{fontNames.set(key,resolveResourceFont(page.commonObjs.get(key),records));}catch{}
+   }
+ }catch{}
  const raw=content.items.filter(t=>typeof t.str==='string'&&t.str.length&&t.transform).map(t=>{
    const pos=pdfjs.Util.transform(v.transform,t.transform),style=content.styles?.[t.fontName];
-   return {text:t.str,x:pos[4],y:pos[5],size:Math.hypot(pos[2],pos[3])||Math.hypot(pos[0],pos[1]),width:Math.abs(t.width||0),font:t.fontName||'unknown',family:style?.fontFamily||'sans-serif',fontName:style?.fontFamily||'',detectedFont:fontNames.get(t.fontName)||''};
+   return {text:t.str,x:pos[4],y:pos[5],size:Math.hypot(pos[2],pos[3])||Math.hypot(pos[0],pos[1]),width:Math.abs(t.width||0),font:t.fontName||'unknown',family:style?.fontFamily||'sans-serif',fontName:style?.fontFamily||'',fontMetadata:fontNames.get(t.fontName)||null};
  });
- const cells=[];
- for(const row of groupPdfLines(raw,p,1)){
-   for(const [i,c] of (row.cells||[]).entries()){
-     if(!c.text.trim())continue;
-     cells.push({...row,id:p+':'+row.line+':'+i,text:c.text,originalText:c.text,size:c.size,cells:[{...c}],box:{x:c.x,y:c.y-c.size,width:c.width,height:c.size*1.25}});
-   }
- }
+ const cells=splitColumnCells(groupPdfLines(raw,p,1));
  pageCache.set(p,cells);source.push(...cells);return cells;
 }
 async function renderPage(){
  const d=currentDoc();if(!d)return;
  const n=pageNo,seq=++renderSeq;
  if(renderTask){renderTask.cancel();try{await renderTask.promise}catch{}}
- if(!viewingSaved)await loadPageText(n);
+ if(!viewingSaved){await loadPageText(n);showFontInventory(n);}
  const page=await d.getPage(n);if(seq!==renderSeq||d!==currentDoc()||n!==pageNo)return;
  const base=page.getViewport({scale:1}),v=page.getViewport({scale:Math.min(2,1800/Math.max(base.width,base.height))});
  const canvas=$('preview'),stage=$('pageStage');stage.style.display='block';stage.style.aspectRatio=base.width+' / '+base.height;
@@ -177,13 +285,13 @@ $('file').addEventListener('change',async()=>{
  try{
    if(renderTask){renderTask.cancel();try{await renderTask.promise}catch{}renderTask=null;}
    if(doc)await doc.destroy();
-   doc=null;source=[];items=[];pageSizes=[];pageCache.clear();edits.clear();undoStack.length=redoStack.length=0;originalBytes=null;pageNo=1;
-   $('fontInfo').textContent='Font gốc: bấm vào một đoạn chữ để kiểm tra.';fileName=f.name.replace(/\.pdf$/i,'');$('fileLabel').textContent=f.name;$('pageStage').style.display='none';$('pageLayer').replaceChildren();
+   doc=null;source=[];items=[];pageSizes=[];pageCache.clear();fontInventoryCache.clear();metadataDoc=null;edits.clear();undoStack.length=redoStack.length=0;originalBytes=null;pageNo=1;
+   $('fontInfo').textContent='Font gốc: bấm vào một đoạn chữ để kiểm tra.';$('fontInventory').textContent='';fileName=f.name.replace(/\.pdf$/i,'');$('fileLabel').textContent=f.name;$('pageStage').style.display='none';$('pageLayer').replaceChildren();
    originalBytes=new Uint8Array(await f.arrayBuffer());doc=await pdfjs.getDocument({data:originalBytes.slice(),isEvalSupported:false,fontExtraProperties:true}).promise;
    if(doc.numPages>100)throw Error('PDF vượt giới hạn 100 trang.');
    await renderPage();saveStatus('Đã mở PDF '+doc.numPages+' trang. Bấm vào chữ trên trang để sửa đề xuất.');
  }catch(e){
-   if(doc){try{await doc.destroy()}catch{}}doc=null;originalBytes=null;source=[];items=[];pageSizes=[];pageCache.clear();edits.clear();undoStack.length=redoStack.length=0;$('pageStage').style.display='none';saveStatus('Lỗi: '+e.message,true);
+   if(doc){try{await doc.destroy()}catch{}}doc=null;originalBytes=null;source=[];items=[];pageSizes=[];pageCache.clear();fontInventoryCache.clear();metadataDoc=null;edits.clear();undoStack.length=redoStack.length=0;$('pageStage').style.display='none';saveStatus('Lỗi: '+e.message,true);
  }finally{lock(false);}
 });
 function qrObject(){
