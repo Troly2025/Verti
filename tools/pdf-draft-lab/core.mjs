@@ -3,14 +3,17 @@ export function numericCandidates(items) {
   const all = [];
   for (const item of items) {
     for (const m of item.text.matchAll(/[-+]?\d+(?:[.,'’\u00a0 ]\d+)*/gu)) {
-      all.push({id:item.id, page:item.page, size:item.size, value:m[0], start:m.index, end:m.index+m[0].length});
+      const end=m.index+m[0].length;
+      const spans=item.originalText===item.text?(item.spans??[]):[];
+      const sizes=spans.filter(s=>s.start<end&&s.end>m.index).map(s=>s.size);
+      all.push({id:item.id,page:item.page,size:sizes.length?Math.max(...sizes):item.size,value:m[0],start:m.index,end});
     }
   }
   return all;
 }
 export function chooseMain(items) {
   const choices=numericCandidates(items);
-  const sizes=[...new Set(items.filter(x=>x.text.trim()&&x.size>0).map(x=>Math.round(x.size*10)/10))].sort((a,b)=>b-a);
+  const sizes=[...new Set(items.filter(x=>x.text.trim()&&x.size>0).flatMap(x=>(x.fontSizes??[x.size]).map(s=>Math.round(s*10)/10)))].sort((a,b)=>b-a);
   const target=sizes[1];
   const exact=choices.filter(x=>Math.round(x.size*10)/10===target);
   if(exact.length) return {candidate:exact[0], choices, reason:"second-largest-font", ambiguous:exact.length>1};
@@ -49,4 +52,41 @@ export function wrapText(text, maxWidth, measure) {
     if(line)out.push(line.trimEnd());
   }
   return out;
+}
+
+export function groupPdfLines(raw,page,startId=1){
+ const runs=raw.filter(t=>typeof t.text==="string"&&t.text.length&&[t.x,t.y,t.size,t.width].every(Number.isFinite)&&t.size>0).sort((a,b)=>a.y-b.y||a.x-b.x);
+ const rows=[];
+ for(const r of runs){
+   let best=null,dist=Infinity;
+   for(let i=rows.length-1;i>=0;i--){
+     const row=rows[i],d=Math.abs(r.y-row.y);
+     if(r.y-row.y>Math.max(8,r.size, row.size))break;
+     if(d<=Math.max(0.8,Math.min(r.size,row.size)*0.32)&&d<dist){best=row;dist=d;}
+   }
+   if(!best){best={y:r.y,size:r.size,runs:[]};rows.push(best);}
+   best.runs.push(r);
+ }
+ const out=[];
+ for(const row of rows.sort((a,b)=>a.y-b.y)){
+   const rs=row.runs.sort((a,b)=>a.x-b.x);
+   let text="",last=null,endX=-Infinity;
+   const spans=[];
+   for(const r of rs){
+     if(last&&text&&!/\s$/u.test(text)&&!/^\s/u.test(r.text)){
+       const gap=r.x-endX,sz=Math.min(last.size,r.size);
+       if(gap>sz*2.5)text+="\t";
+       else if(gap>Math.max(0.65,sz*0.22))text+=" ";
+     }
+     const begin=text.length;text+=r.text;
+     spans.push({start:begin,end:text.length,size:r.size});
+     endX=Math.max(endX,r.x+Math.max(0,r.width));last=r;
+   }
+   if(!text.trim())continue;
+   const sizes=[...new Set(rs.filter(r=>r.text.trim()).map(r=>Math.round(r.size*10)/10))];
+   const x=Math.min(...rs.map(r=>r.x)),y=Math.min(...rs.map(r=>r.y-r.size));
+   const right=Math.max(...rs.map(r=>r.x+Math.max(r.width,1))),bottom=Math.max(...rs.map(r=>r.y+r.size*0.25));
+   out.push({id:startId+out.length,page,line:out.length+1,text,originalText:text,size:Math.max(...sizes),font:[...new Set(rs.map(r=>r.font))].join(", "),fontSizes:sizes,spans,box:{x,y,width:right-x,height:bottom-y}});
+ }
+ return out;
 }

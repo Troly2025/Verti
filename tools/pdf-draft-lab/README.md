@@ -1,4 +1,4 @@
-# PDF Draft Lab
+# PDF Draft Lab v0.2
 
 A small client-side draft editor for documents you own or are authorised to edit. The original PDF remains unchanged. This is not a tool for modifying issuer documents, payment references, signatures or authentication codes.
 
@@ -15,15 +15,15 @@ Open http://localhost:8000 in a modern browser. Internet access is required to f
 1. Choose a text-based PDF (max 25 MB and 100 pages).
 2. Inspect the original page preview and the candidate number at the second-largest distinct font size. If it is absent or ambiguous, select another candidate or type the numeric value.
 3. Set the QR payload template with {n}. This is literal substitution, not executable code. The resulting payload always starts with DRAFT|.
-4. Edit extracted text blocks, apply the selected number when desired, and download a new searchable PDF draft.
+4. Edit extracted lines (grouped from glyph positions), use the source line location buttons, apply the selected number when desired, and download a new searchable PDF draft. If automatic download is blocked, click the persistent download link. Errors appear next to the save button. QR can be omitted if not needed.
 
-Output reconstructs text in reading order, uses Noto Sans, has visible EDITED DRAFT - NOT ORIGINAL labels on every page, and includes a newly generated internal-reference QR on a separate page. Original appearance, logos, graphics, existing QR, signatures and embedded attachments are not copied. Scans require external OCR. The second-largest font is a heuristic, not a guarantee.
+Output reconstructs text in reading order, uses Helvetica for supported characters or Noto Sans for Unicode, has visible EDITED DRAFT - NOT ORIGINAL labels on every page, and includes a newly generated internal-reference QR on a separate page. Original appearance, logos, graphics, existing QR, signatures and embedded attachments are not copied. Scans require external OCR. The second-largest font is a heuristic, not a guarantee.
 
 ## Tests
 
     node --test core.test.mjs
 
-Tests cover font-size selection, leading zeros, manual-safe template substitution, editing, and line wrapping. Browser integration needs separate testing on representative self-authored PDFs.
+Tests cover font-size selection, leading zeros, manual-safe template substitution, editing, line wrapping, glyph grouping and column gaps. Line grouping is heuristic; rotated text and complex tables may require review. Browser integration needs separate testing on representative self-authored PDFs.
 
 ## Hosting
 
