@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {chooseMain,makePayload,updateSelected,wrapText,groupPdfLines} from './core.mjs';
+import {chooseMain,makePayload,updateSelected,wrapText,groupPdfLines,replaceMainNumber,layoutCells} from './core.mjs';
 const input=[{id:1,page:1,text:'TITLE',size:24},{id:2,page:1,text:'001234',size:18},{id:3,page:1,text:'Other 42',size:10}];
 test('second distinct font size and leading zeros',()=>{const x=chooseMain(input);assert.equal(x.candidate.value,'001234');assert.equal(x.reason,'second-largest-font');});
 test('fallback requires confirmation',()=>{assert.equal(chooseMain([{id:1,page:1,text:'42',size:12}]).ambiguous,true)});
@@ -10,3 +10,6 @@ test('wrap splits overlong text',()=>{const lines=wrapText('123456789',4,s=>s.le
 
 test('position-based grouping joins fragmented glyphs',()=>{const raw=[{text:'H',x:10,y:20,size:10,width:7,font:'a'},{text:'i',x:17,y:20.2,size:10,width:2,font:'a'},{text:'42',x:25,y:20,size:10,width:10,font:'a'},{text:'Next line',x:10,y:36,size:10,width:42,font:'a'}];const r=groupPdfLines(raw,1);assert.equal(r.length,2);assert.equal(r[0].text,'Hi 42');assert.equal(r[1].text,'Next line');});
 test('wide gaps preserve column separation',()=>{const r=groupPdfLines([{text:'A',x:5,y:10,size:10,width:6,font:'a'},{text:'B',x:100,y:10,size:10,width:6,font:'a'}],2,9);assert.equal(r[0].text,'A\tB');assert.equal(r[0].page,2);assert.equal(r[0].id,9);});
+
+test('exact main-number propagation across pages, no partial replacements',()=>{const r=replaceMainNumber([{id:1,page:1,text:'REF 00123'},{id:2,page:2,text:'00123 / 001234 / 00123'},{id:3,page:3,text:'10.00123'}],'00123','00987');assert.equal(r.count,3);assert.equal(r.items[1].text,'00987 / 001234 / 00987');assert.equal(r.items[2].text,'10.00123');});
+test('column positions survive text edits',()=>{const source=groupPdfLines([{text:'A 12',x:10,y:20,size:10,width:20,font:'a'},{text:'B',x:100,y:20,size:10,width:6,font:'a'}],1)[0];const cells=layoutCells({...source,text:'A 99\tUpdated'});assert.equal(cells[0].text,'A 99');assert.equal(cells[1].text,'Updated');assert.equal(cells[1].x,100);});

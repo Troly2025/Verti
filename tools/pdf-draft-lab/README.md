@@ -1,4 +1,4 @@
-# PDF Draft Lab v0.2
+# PDF Draft Lab v0.3
 
 A small client-side draft editor for documents you own or are authorised to edit. The original PDF remains unchanged. This is not a tool for modifying issuer documents, payment references, signatures or authentication codes.
 
@@ -17,7 +17,7 @@ Open http://localhost:8000 in a modern browser. Internet access is required to f
 3. Set the QR payload template with {n}. This is literal substitution, not executable code. The resulting payload always starts with DRAFT|.
 4. Edit extracted lines (grouped from glyph positions), use the source line location buttons, apply the selected number when desired, and download a new searchable PDF draft. If automatic download is blocked, click the persistent download link. Errors appear next to the save button. QR can be omitted if not needed.
 
-Output reconstructs text in reading order, uses Helvetica for supported characters or Noto Sans for Unicode, has visible EDITED DRAFT - NOT ORIGINAL labels on every page, and includes a newly generated internal-reference QR on a separate page. Original appearance, logos, graphics, existing QR, signatures and embedded attachments are not copied. Scans require external OCR. The second-largest font is a heuristic, not a guarantee.
+Output reconstructs text on the original page sizes and approximate line and column positions, with equivalent standard fonts or Noto Sans for Unicode. A prominent EDITED DRAFT - NOT ORIGINAL label and a watermark are added to every page. Original logos, graphics, QR codes, signatures and embedded attachments are not copied. The optional draft QR is on a separate page. Refresh PDF builds and previews the actual new PDF. Save & Download downloads the latest generated draft. Changing the selected number updates exact matching numeric tokens across all pages; larger numbers are not partially replaced. Scans require external OCR. The second-largest font is a heuristic, not a guarantee.
 
 ## Tests
 

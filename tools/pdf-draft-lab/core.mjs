@@ -61,7 +61,7 @@ export function groupPdfLines(raw,page,startId=1){
    let best=null,dist=Infinity;
    for(let i=rows.length-1;i>=0;i--){
      const row=rows[i],d=Math.abs(r.y-row.y);
-     if(r.y-row.y>Math.max(8,r.size, row.size))break;
+     if(r.y-row.y>Math.max(8,r.size,row.size))break;
      if(d<=Math.max(0.8,Math.min(r.size,row.size)*0.32)&&d<dist){best=row;dist=d;}
    }
    if(!best){best={y:r.y,size:r.size,runs:[]};rows.push(best);}
@@ -70,23 +70,56 @@ export function groupPdfLines(raw,page,startId=1){
  const out=[];
  for(const row of rows.sort((a,b)=>a.y-b.y)){
    const rs=row.runs.sort((a,b)=>a.x-b.x);
-   let text="",last=null,endX=-Infinity;
-   const spans=[];
+   let text="",last=null,endX=-Infinity,cell=null;
+   const spans=[],cells=[];
    for(const r of rs){
-     if(last&&text&&!/\s$/u.test(text)&&!/^\s/u.test(r.text)){
-       const gap=r.x-endX,sz=Math.min(last.size,r.size);
-       if(gap>sz*2.5)text+="\t";
-       else if(gap>Math.max(0.65,sz*0.22))text+=" ";
+     const gap=r.x-endX,sz=last?Math.min(last.size,r.size):r.size;
+     const separated=last&&gap>Math.max(6,sz*2.5);
+     if(separated){
+       text+="\t";cell=null;
+     }else if(last&&text&&!/\s$/u.test(text)&&!/^\s/u.test(r.text)&&gap>Math.max(0.65,sz*0.22)){
+       text+=" ";
      }
      const begin=text.length;text+=r.text;
+     const right=r.x+Math.max(0,r.width);
      spans.push({start:begin,end:text.length,size:r.size});
-     endX=Math.max(endX,r.x+Math.max(0,r.width));last=r;
+     if(!cell){cell={start:begin,end:text.length,x:r.x,y:r.y,right,size:r.size,font:r.font,family:r.family??"sans-serif",fontName:r.fontName??"",runs:[]};cells.push(cell);}
+     cell.end=text.length;cell.right=Math.max(cell.right,right);cell.size=Math.max(cell.size,r.size);
+     cell.runs.push({...r,start:begin,end:text.length});
+     endX=Math.max(endX,right);last=r;
    }
    if(!text.trim())continue;
+   for(const c of cells){c.text=text.slice(c.start,c.end);c.width=Math.max(1,c.right-c.x);}
    const sizes=[...new Set(rs.filter(r=>r.text.trim()).map(r=>Math.round(r.size*10)/10))];
    const x=Math.min(...rs.map(r=>r.x)),y=Math.min(...rs.map(r=>r.y-r.size));
    const right=Math.max(...rs.map(r=>r.x+Math.max(r.width,1))),bottom=Math.max(...rs.map(r=>r.y+r.size*0.25));
-   out.push({id:startId+out.length,page,line:out.length+1,text,originalText:text,size:Math.max(...sizes),font:[...new Set(rs.map(r=>r.font))].join(", "),fontSizes:sizes,spans,box:{x,y,width:right-x,height:bottom-y}});
+   out.push({id:startId+out.length,page,line:out.length+1,text,originalText:text,size:Math.max(...sizes),font:[...new Set(rs.map(r=>r.font))].join(", "),fontSizes:sizes,spans,cells,box:{x,y,width:right-x,height:bottom-y}});
  }
  return out;
+}
+
+export function replaceMainNumber(items,oldValue,newValue){
+ const a=String(oldValue),b=String(newValue).trim();
+ const valid=s=>/^[+-]?\d+(?:[.,'’\u00a0 ]\d+)*$/u.test(s)&&s.length<=80;
+ if(!valid(a)||!valid(b))throw Error("Số chính phải là một số hợp lệ.");
+ if(a===b)return {items,count:0};
+ let count=0;
+ const result=items.map(item=>{
+   let text=item.text.replace(/[-+]?\d+(?:[.,'’\u00a0 ]\d+)*/gu,m=>{
+     if(m!==a)return m;count++;return b;
+   });
+   return text===item.text?item:{...item,text};
+ });
+ return {items:result,count};
+}
+
+export function layoutCells(item){
+ const src=item.cells??[];
+ if(!src.length)return [{text:item.text,x:item.box?.x??0,y:(item.box?.y??0)+item.size,width:item.box?.width??1,size:item.size,family:"sans-serif",fontName:""}];
+ const parts=item.text.split("\t");
+ if(parts.length===src.length)return src.map((c,i)=>({...c,text:parts[i],unchanged:parts[i]===c.text}));
+ if(src.length===1)return [{...src[0],text:item.text,unchanged:item.text===src[0].text}];
+ // Preserve the original column anchors where possible. Keep any surplus
+ // edited columns in the final cell rather than silently dropping content.
+ return src.map((c,i)=>({...c,text:i===src.length-1?parts.slice(i).join(" "):(parts[i]??""),unchanged:false}));
 }
