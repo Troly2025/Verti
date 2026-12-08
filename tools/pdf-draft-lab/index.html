@@ -1,22 +1,22 @@
 <!doctype html>
 <html lang="vi">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>PDF Draft Lab v0.5.4</title>
+<title>PDF Draft Lab v0.5.5</title>
 <style>
 :root{color-scheme:light;--ink:#172437;--muted:#627287;--line:#dce3eb;--blue:#154f9b;--bg:#f3f6fa}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif}header{padding:24px max(18px,calc((100vw - 1200px)/2));background:#162c49;color:#fff}h1,h2,p{margin:0 0 12px}h1{font-size:25px}h2{font-size:17px}main{max-width:1240px;margin:auto;padding:18px;display:grid;gap:14px}.panel{background:white;border:1px solid var(--line);border-radius:12px;padding:16px;min-width:0}.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}label{display:block;font-weight:650;margin-top:10px}input,select,textarea,button{font:inherit}input:not([type=file]),select,textarea{width:100%;padding:9px;border:1px solid #b7c3d1;border-radius:6px;background:white;color:var(--ink)}textarea{resize:vertical;min-height:42px}button{border:0;border-radius:7px;padding:10px 15px;background:var(--blue);color:white;font-weight:650;cursor:pointer}button.secondary{background:#eaf0f8;color:var(--blue)}button:disabled{opacity:.45;cursor:not-allowed}.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.muted,small{color:var(--muted)}.notice{background:#fff7e7;border:1px solid #ecd3a3;padding:12px;border-radius:8px;color:#704b12}#status{overflow-wrap:anywhere}.scroll{overflow:auto;max-height:620px}#preview,#draftPreview{display:block;width:100%;height:auto;background:#fafafa;border:1px solid var(--line)}.item{padding:10px 0;border-top:1px solid var(--line)}.item textarea{margin-top:4px}.item small{display:block}#qr{width:158px;height:158px;image-rendering:pixelated;background:white}#payload{white-space:pre-wrap;overflow-wrap:anywhere;font-family:monospace;background:#f5f7fb;padding:8px;border-radius:6px}.page-title{font-weight:bold;margin:14px 0 4px}#search{margin-bottom:10px}#fields{max-height:640px;overflow:auto}.footer{font-size:12px;color:var(--muted)}.download-link{display:inline-block;padding:10px 15px;border-radius:7px;background:#eaf0f8;color:var(--blue);font-weight:650;text-decoration:none}.download-link[hidden]{display:none}#saveStatus{margin-top:12px;white-space:pre-wrap;overflow-wrap:anywhere}#saveStatus.error{color:#a01d25}.locate{padding:4px 8px;font-size:12px;margin-top:4px}#draftPanel[hidden]{display:none}#draftPanel{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}#draftPanel .scroll{max-height:760px}#matchStatus{display:block;margin-top:6px}.after{display:block;padding:8px;background:#fef0ee;color:#9b1c22;border-radius:5px;margin-top:4px;white-space:pre-wrap}.after[hidden]{display:none}@media(max-width:800px){.cols{grid-template-columns:1fr}header{padding:18px}main{padding:10px}.scroll,#fields{max-height:480px}}
 header{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-content:space-between;gap:16px;box-shadow:0 3px 12px rgba(22,44,73,.14)}header .brand{min-width:0}header h1{margin-bottom:4px}header p{margin:0}header .header-refresh{flex-shrink:0;background:#fff;color:#154f9b;white-space:nowrap;min-height:42px}header .header-refresh:disabled{opacity:.5}@media(max-width:600px){header{padding:10px 12px;gap:8px}header h1{font-size:19px}header p{font-size:11px;line-height:1.35}header .header-refresh{font-size:12px;padding:8px 10px;min-height:38px}}@media(max-width:360px){header p{display:none}}
 
 header{flex-wrap:wrap;gap:9px}header .brand{flex:1;min-width:130px}header .toolbar{display:flex;gap:6px;flex-wrap:wrap;align-items:center;justify-content:flex-end}header .toolbar button{background:#fff;color:#154f9b;font-size:13px;padding:8px 11px;min-height:38px;white-space:nowrap}header .toolbar button.primary{background:#246bd1;color:white}header .toolbar button:disabled{opacity:.45}main{max-width:1140px}.page-scroll{overflow:auto;max-height:76vh;background:#dbe2ec;border:1px solid #d1d9e5;padding:12px;border-radius:8px}#pageStage{position:relative;width:min(100%,1000px);margin:0 auto;background:white;display:none;isolation:isolate}#preview{display:block;position:absolute;width:100%;height:100%;border:0;inset:0}#pageLayer{position:absolute;left:0;top:0;transform-origin:0 0;pointer-events:none;overflow:hidden}.hit{position:absolute;display:flex;align-items:center;justify-content:flex-start;overflow:hidden;white-space:nowrap;border:0;border-radius:0;padding:0;pointer-events:auto;cursor:text;font-weight:400;color:transparent;background:transparent;line-height:1.1;box-sizing:border-box;text-align:left}.hit:hover,.hit:focus-visible{outline:1px solid #1654b2;background:rgba(45,109,210,.09);color:transparent}.hit.changed{background:#fff;color:#000}.hit.changed:hover,.hit.changed:focus-visible{outline:1px solid #1654b2;color:#000;background:#fff}.hit span{pointer-events:none;display:block;white-space:nowrap;transform-origin:0 50%}.inline-editor{position:absolute;pointer-events:auto;z-index:10;display:flex;gap:3px;align-items:center;background:#fff;border:1px solid #1654b2;padding:3px;box-shadow:0 2px 9px #0003;border-radius:4px}.inline-editor input{font:16px system-ui!important;min-width:0;flex:1;padding:5px!important;line-height:1.3}.inline-editor button{font:12px system-ui;min-height:28px;padding:4px 7px}.page-tools{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0 0 12px}.page-tools .spacer{flex:1}.mode-info{padding:8px 10px;background:#edf2f9;border-radius:6px;color:#344a63;font-size:13px;margin-bottom:10px}#saveStatus{margin:0}.qr-options{margin-top:12px}.qr-options summary{cursor:pointer;font-weight:650}.panel[hidden],#pageStage[hidden]{display:none}.file-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.file-row label{margin:0}#file{max-width:100%}#mode{white-space:nowrap}@media(max-width:650px){header{padding:10px 12px;gap:8px}header .brand{flex:1 1 100%}header .toolbar{flex:1 1 100%;justify-content:space-between;gap:4px}header .toolbar button{font-size:12px;padding:7px 8px;min-height:35px}.page-scroll{padding:3px;max-height:75vh}.panel{padding:10px}}
-</style>
+.hit.review-change{background:transparent;color:transparent;border-bottom:1px dashed #315d91}.hit.review-change:hover,.hit.review-change:focus-visible{outline:1px solid #315d91;background:transparent;color:transparent}.change-review{margin-top:12px}.change-review[hidden]{display:none}.change-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:10px;align-items:start;padding:9px 0;border-top:1px solid #dce3eb;font-size:13px;overflow-wrap:anywhere}.change-row small{display:block;font-size:11px}.change-row button{font-size:12px;padding:6px 8px}.change-row .new{color:#154f9b}.page-tools label.review-toggle{margin:0;font-weight:400;font-size:13px}@media(max-width:600px){.change-row{grid-template-columns:1fr 1fr}.change-row button{grid-column:1/-1;justify-self:start}}</style>
 <script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@pdf-lib/fontkit@1.1.1/dist/fontkit.umd.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js" onerror="this.onerror=null;this.src='https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js'"></script>
 </head>
-<body><header><div class="brand"><h1>PDF Draft Lab v0.5.4</h1><p>Chỉnh sửa ngay trên trang PDF · giữ bố cục gốc</p></div><div class="toolbar"><button id="undo" disabled>↶ Undo</button><button id="redo" disabled>↷ Redo</button><button id="refresh" disabled>↻ Refresh</button><button id="save" class="primary" disabled>Save</button><button id="downloadButton" disabled>Download</button></div></header>
+<body><header><div class="brand"><h1>PDF Draft Lab v0.5.5</h1><p>Chỉnh sửa ngay trên trang PDF · giữ bố cục gốc</p></div><div class="toolbar"><button id="undo" disabled>↶ Undo</button><button id="redo" disabled>↷ Redo</button><button id="refresh" disabled>↻ Refresh</button><button id="save" class="primary" disabled>Save</button><button id="downloadButton" disabled>Download</button></div></header>
 <main>
 <section class="panel"><div class="file-row"><label for="file">Mở PDF</label><input id="file" type="file" accept="application/pdf,.pdf"><span id="fileLabel" class="muted"></span></div><p class="muted" style="margin:8px 0">Bấm vào dòng hoặc ô chữ ngay trên trang để sửa đề xuất. File gốc không thay đổi. Bản lưu chỉ tồn tại trong phiên trình duyệt này cho đến khi tải xuống.</p><div id="status" role="status">Đang chờ PDF.</div></section>
-<section class="panel"><div class="page-tools"><button id="prev" class="secondary" disabled>‹ Trang trước</button><span id="pageLabel">–</span><button id="next" class="secondary" disabled>Trang sau ›</button><span class="spacer"></span><label for="previewQuality" style="margin:0;font-size:12px">Độ nét xem trước</label><select id="previewQuality" style="width:auto;padding:5px;font-size:13px"><option value="auto">Auto / Retina</option><option value="150">150 DPI</option><option value="300">300 DPI</option></select><button id="viewSaved" class="secondary" disabled>Xem PDF đã lưu</button></div><div id="renderInfo" class="muted" style="font-size:12px;margin-bottom:6px">Độ phân giải xem trước: —</div><div id="mode" class="mode-info">Chọn một PDF có lớp văn bản để bắt đầu.</div><div id="fontInfo" class="mode-info" aria-live="polite">Font gốc: bấm vào một đoạn chữ để kiểm tra.</div><details id="fontResources" style="margin-bottom:8px"><summary>Danh sách font trong cấu trúc PDF (trang hiện tại)</summary><pre id="fontInventory" style="white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.5 monospace;margin:8px 0"></pre></details><div class="page-scroll" id="pageScroll"><div id="pageStage"><canvas id="preview"></canvas><div id="pageLayer"></div></div></div></section>
-<section class="panel"><div id="saveStatus" role="status" aria-live="polite">Chưa có bản lưu. Save sẽ kiểm tra bố cục từng trang trước khi cho Download.</div><a id="download" hidden></a><details class="qr-options"><summary>QR tham chiếu bản nháp (tùy chọn)</summary><label style="font-weight:400"><input id="includeQr" type="checkbox"> Thêm trang QR tham chiếu riêng</label><label for="value">Số tham chiếu (nhập độc lập)</label><input id="value" placeholder="001234" maxlength="80"><label for="pattern">Mẫu f(n): dùng {n}</label><textarea id="pattern" rows="2" maxlength="500">ITEM-{n}</textarea><small>QR mới có tiền tố DRAFT|, không thay QR gốc.</small><div class="row" style="margin-top:10px"><canvas id="qr" width="158" height="158"></canvas><div style="flex:1;min-width:140px"><small>Nội dung QR</small><div id="payload">–</div></div></div></details><p class="footer" style="margin-top:12px">Bản lưu giữ các trang gốc, dùng font tương đương cho đề xuất chỉnh sửa và có nhãn EDITED DRAFT trên trang. Tên font được đối chiếu với tài nguyên /BaseFont và /FontName trong PDF. Với bản scan OCR, font lớp text không nhất thiết là font chữ in nhìn thấy. Vùng văn bản được tách theo khoảng cách và vị trí cột. Văn bản gốc vẫn có thể trích xuất. Kiểm tra lại các vùng sửa trước khi sử dụng.</p></section>
+<section class="panel"><div class="page-tools"><button id="prev" class="secondary" disabled>‹ Trang trước</button><span id="pageLabel">–</span><button id="next" class="secondary" disabled>Trang sau ›</button><span class="spacer"></span><label for="previewQuality" style="margin:0;font-size:12px">Độ nét xem trước</label><select id="previewQuality" style="width:auto;padding:5px;font-size:13px"><option value="auto">Auto / Retina</option><option value="150">150 DPI</option><option value="300">300 DPI</option></select><button id="viewSaved" class="secondary" disabled>Xem PDF đã lưu</button></div><label class="review-toggle" style="font-weight:400;margin:0 0 8px"><input type="checkbox" id="preserveBackdrop" checked> Giữ nền và đường kẻ gốc (xem đề xuất riêng)</label><div id="renderInfo" class="muted" style="font-size:12px;margin-bottom:6px">Độ phân giải xem trước: —</div><div id="mode" class="mode-info">Chọn một PDF có lớp văn bản để bắt đầu.</div><div id="fontInfo" class="mode-info" aria-live="polite">Font gốc: bấm vào một đoạn chữ để kiểm tra.</div><details id="fontResources" style="margin-bottom:8px"><summary>Danh sách font trong cấu trúc PDF (trang hiện tại)</summary><pre id="fontInventory" style="white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.5 monospace;margin:8px 0"></pre></details><div class="page-scroll" id="pageScroll"><div id="pageStage"><canvas id="preview"></canvas><div id="pageLayer"></div></div></div><div class="change-review" id="changeReview" hidden><h2>Đề xuất chỉnh sửa trên trang</h2><p class="muted" style="font-size:12px">Hình trang gốc không bị che phủ. Nội dung đề xuất được ghi riêng.</p><div id="changeRows"></div></div></section>
+<section class="panel"><div id="saveStatus" role="status" aria-live="polite">Chưa có bản lưu. Save sẽ kiểm tra bố cục từng trang trước khi cho Download.</div><a id="download" hidden></a><details class="qr-options"><summary>QR tham chiếu bản nháp (tùy chọn)</summary><label style="font-weight:400"><input id="includeQr" type="checkbox"> Thêm trang QR tham chiếu riêng</label><label for="value">Số tham chiếu (nhập độc lập)</label><input id="value" placeholder="001234" maxlength="80"><label for="pattern">Mẫu f(n): dùng {n}</label><textarea id="pattern" rows="2" maxlength="500">ITEM-{n}</textarea><small>QR mới có tiền tố DRAFT|, không thay QR gốc.</small><div class="row" style="margin-top:10px"><canvas id="qr" width="158" height="158"></canvas><div style="flex:1;min-width:140px"><small>Nội dung QR</small><div id="payload">–</div></div></div></details><p class="footer" style="margin-top:12px">Ở chế độ giữ nền, bản lưu giữ nguyên hình các trang gốc và ghi đề xuất tại trang ghi chú riêng có nhãn EDITED DRAFT. Chế độ xem đề xuất trên trang vẫn dùng lớp chữ và nền trắng. Tên font được đối chiếu với tài nguyên /BaseFont và /FontName trong PDF. Với bản scan OCR, font lớp text không nhất thiết là font chữ in nhìn thấy. Vùng văn bản được tách theo khoảng cách và vị trí cột. Văn bản gốc vẫn có thể trích xuất. Kiểm tra lại các vùng sửa trước khi sử dụng.</p></section>
 </main>
 <script type="module">
 import * as pdfjs from 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.10.38/pdf.min.mjs';
@@ -39,7 +39,7 @@ function nav(){
  $('refresh').disabled=busy||!doc;$('save').disabled=busy||!doc;$('downloadButton').disabled=busy||!outputUrl;
  $('viewSaved').disabled=busy||!draftDoc;$('viewSaved').textContent=viewingSaved?'Quay lại chỉnh sửa':'Xem PDF đã lưu';
  $('mode').textContent=!d?'Chọn một PDF có lớp văn bản để bắt đầu.':viewingSaved?'Đang xem bản PDF đã lưu. Quay lại chỉnh sửa để thay đổi.':'Bấm trực tiếp vào chữ trên trang. Enter hoặc ✓ để cập nhật, Esc để hủy. Save xong vẫn có thể tiếp tục sửa.';
- $('file').disabled=busy;$('previewQuality').disabled=busy;for(const id of ['includeQr','value','pattern'])$(id).disabled=busy;
+ $('file').disabled=busy;$('previewQuality').disabled=busy;$('preserveBackdrop').disabled=busy;for(const el of $('changeRows').querySelectorAll('button'))el.disabled=busy;for(const id of ['includeQr','value','pattern'])$(id).disabled=busy;
  $('pageLayer').style.pointerEvents='none';for(const el of $('pageLayer').querySelectorAll('button,input'))el.disabled=busy;
 }
 function lock(on){busy=on;nav();}
@@ -155,21 +155,39 @@ function updateLayerScale(){
  const g=pageSizes[pageNo-1],stage=$('pageStage');if(!g||viewingSaved||!stage.clientWidth)return;
  const layer=$('pageLayer');layer.style.width=g.width+'px';layer.style.height=g.height+'px';layer.style.transform='scale('+(stage.clientWidth/g.width)+','+(stage.clientHeight/g.height)+')';
 }
+function renderChangeReview(){
+ const panel=$('changeReview'),wrap=$('changeRows');wrap.replaceChildren();
+ const show=!!doc&&!viewingSaved&&$('preserveBackdrop').checked;
+ panel.hidden=!show;
+ if(!show)return;
+ const modified=(pageCache.get(pageNo)||[]).filter(c=>edits.has(c.id));
+ if(!modified.length){const msg=document.createElement('small');msg.textContent='Chưa có đề xuất trên trang này.';wrap.append(msg);return;}
+ for(const cell of modified){
+   const row=document.createElement('div');row.className='change-row';
+   const before=document.createElement('div'),after=document.createElement('div'),button=document.createElement('button');
+   const a=document.createElement('small'),b=document.createElement('small'),av=document.createElement('div'),bv=document.createElement('div');
+   a.textContent='Gốc · dòng '+cell.line;av.textContent=cell.text;
+   b.textContent='Đề xuất';bv.textContent=currentText(cell)||'[deleted]';after.className='new';
+   before.append(a,av);after.append(b,bv);button.type='button';button.className='secondary';button.textContent='Sửa';button.disabled=busy;
+   button.onclick=()=>{if(!busy&&!viewingSaved)openEditor(cell);};row.append(before,after,button);wrap.append(row);
+ }
+}
 function renderLayer(){
  const layer=$('pageLayer');layer.replaceChildren();
- if(!doc||viewingSaved)return;
+ if(!doc||viewingSaved){renderChangeReview();return;}
  const g=pageSizes[pageNo-1];if(!g)return;
+ const review=$('preserveBackdrop').checked;
  for(const cell of pageCache.get(pageNo)||[]){
    const c=cell.cells[0],sz=Math.max(1,c.size),x=Math.max(0,c.x-.8),y=Math.max(0,c.y-sz*.94),w=Math.min(g.width-x,Math.max(3,c.width+1.6)),h=Math.min(g.height-y,Math.max(3,sz*1.24));if(w<=2||h<=2)continue;
    const hit=document.createElement('button');hit.type='button';const changed=edits.has(cell.id);
-   hit.className='hit'+(changed?' changed':'');hit.style.left=x+'px';hit.style.top=y+'px';hit.style.width=w+'px';hit.style.height=h+'px';hit.style.fontSize=sz+'px';hit.style.paddingLeft='.8px';
+   hit.className='hit'+(changed?(review?' review-change':' changed'):'');hit.style.left=x+'px';hit.style.top=y+'px';hit.style.width=w+'px';hit.style.height=h+'px';hit.style.fontSize=sz+'px';hit.style.paddingLeft='.8px';
    const family=(c.family||'').toLowerCase(),name=[c.family,c.fontName,c.font].join(' ').toLowerCase();hit.style.fontFamily=/mono|courier/.test(name)?'monospace':/times|georgia|cambria/.test(name)||(/serif/.test(family)&&!/sans.serif/.test(family))?'serif':'sans-serif';
    hit.style.fontWeight=/bold|demi|semibold|black/.test(name)?'700':'400';hit.style.fontStyle=/italic|oblique/.test(name)?'italic':'normal';
    hit.title='Sửa: '+currentText(cell)+'\nFont lớp text: '+fontDescription(cell);hit.setAttribute('aria-label','Sửa: '+currentText(cell));
    const span=document.createElement('span');span.textContent=currentText(cell)||'[deleted]';hit.append(span);layer.append(hit);hit.onclick=()=>openEditor(cell);
    if(changed&&span.scrollWidth>w-1.6)span.style.transform='scaleX('+Math.max(.05,(w-1.6)/span.scrollWidth)+')';
  }
- updateLayerScale();nav();
+ updateLayerScale();renderChangeReview();nav();
 }
 let resizeTimer=null,lastRenderKey='';
 function previewScale(width,height,cssWidth,dpr,quality){
@@ -392,8 +410,8 @@ async function makeDraft(){
    const ink=rgb(.08,.10,.14),red=rgb(.72,.08,.12),pink=rgb(1,.92,.91);
    const changes=[],originalById=new Map(source.map(x=>[x.id,x])),pages=pdf.getPages();
    for(const item of items){const before=originalById.get(item.id);if(before&&before.text!==item.text)changes.push({before,item});}
-   const font=await getFont(pdf,cleanText([v,payload,...changes.map(x=>x.item.text)].join(' ')));
-   const regions=pages.map(()=>[]);let changed=0,reduced=0;
+   const font=await getFont(pdf,cleanText([v,payload,...changes.flatMap(x=>[x.before.text,x.item.text])].join(' ')));
+   const regions=pages.map(()=>[]);let changed=0,reduced=0;const review=$('preserveBackdrop').checked;
    pdf.setTitle('EDITED DRAFT - '+fileName);pdf.setSubject('Original PDF with visibly marked proposed corrections; not an issuer document');
    function rect(p,b,r,options){const anchor=b.point(r.x,r.y+r.height);p.drawRectangle({...anchor,width:r.width*b.scale,height:r.height*b.scale,rotate:degrees(b.angle),...options});}
    function text(p,b,t,x,y,size,f,color){p.drawText(t,{...b.point(x,y),size:size*b.scale,font:f,color,rotate:degrees(b.angle)});}
@@ -409,7 +427,7 @@ async function makeDraft(){
    for(let index=0;index<pages.length;index++){
      const g=pageSizes[index],p=pages[index],basis=viewportBasis(g.transform);
      const scale=Math.min(.8,800/Math.max(g.width,g.height)),pixels=await pagePixels(doc,index+1,scale);
-     for(const {before,item} of changes.filter(x=>x.item.page===index+1)){
+     if(!review)for(const {before,item} of changes.filter(x=>x.item.page===index+1)){
        const prev=layoutCells(before),next=layoutCells(item);
        for(let i=0;i<prev.length;i++){
          const c=prev[i],newCell=next[i];if(!newCell||newCell.text===c.text)continue;
@@ -425,7 +443,25 @@ async function makeDraft(){
          regions[index].push(r);changed++;
        }
      }
-     const label=chooseLabel(g,pixels,scale);mark(p,g,basis,label);regions[index].push(label);
+     if(!review){const label=chooseLabel(g,pixels,scale);mark(p,g,basis,label);regions[index].push(label);}
+   }
+   if(review){
+     let sheet=null,y=0;const w=595.28,h=841.89,m=40;
+     function addSheet(){
+       sheet=pdf.addPage([w,h]);mark(sheet,{width:w,height:h},viewportBasis([1,0,0,-1,0,h]),{x:w-157,y:5,width:151,height:15});
+       y=h-55;sheet.drawText('PROPOSED CORRECTIONS / REVIEW ONLY',{x:m,y,size:15,font:bold,color:red});y-=27;
+     }
+     function line(t,size=10,f=font){
+       const lines=wrapText(cleanText(t),w-2*m,x=>f.widthOfTextAtSize(x,size));
+       for(const s of lines){if(y<48)addSheet();if(s)sheet.drawText(s,{x:m,y,size,font:f,color:ink});y-=size+5;}
+     }
+     addSheet();line('Original pages are unchanged. Proposed text below has not replaced the source text.',10,normal);y-=12;
+     for(const {before,item} of changes){
+       if(y<110)addSheet();
+       line('Page '+item.page+' / line '+item.line+' / text region '+(item.column||1),11,bold);
+       line('Original: '+before.text);line('Proposed: '+(item.text||'[deleted]'));y-=10;changed++;
+     }
+     if(!changes.length)line('No proposed corrections.',10,normal);
    }
    if(code){
      const w=595.28,h=841.89,p=pdf.addPage([w,h]),m=48;mark(p,{width:w,height:h},viewportBasis([1,0,0,-1,0,h]),{x:w-157,y:5,width:151,height:15});let y=h-75;
@@ -440,12 +476,13 @@ async function makeDraft(){
    const report=await checkLayout(doc,draftDoc,regions);
    const a=$('download');outputUrl=URL.createObjectURL(new Blob([bytes],{type:'application/pdf'}));a.href=outputUrl;a.download=fileName+' - edited draft.pdf';a.hidden=false;
    viewingSaved=false;await renderPage();
-   saveStatus('Đã lưu '+pages.length+' trang gốc, '+changed+' vùng đề xuất. So sánh '+report.checked.toLocaleString()+' pixel ngoài vùng sửa: 0 pixel sai khác đáng kể (ngưỡng 5/255).'+(reduced?' '+reduced+' vùng giảm cỡ chữ để vừa vùng gốc.':'')+' Bạn có thể tiếp tục chỉnh sửa hoặc bấm Download để tải bản đã lưu.');
+   saveStatus('Đã lưu '+pages.length+' trang gốc, '+changed+' vùng đề xuất.'+(review?' Đề xuất được ghi riêng; nền và đường kẻ không bị che.':'')+' So sánh '+report.checked.toLocaleString()+' pixel ngoài vùng sửa: 0 pixel sai khác đáng kể (ngưỡng 5/255).'+(reduced?' '+reduced+' vùng giảm cỡ chữ để vừa vùng gốc.':'')+' Bạn có thể tiếp tục chỉnh sửa hoặc bấm Download để tải bản đã lưu.');
  }catch(e){clearDownload();saveStatus('Không lưu được PDF: '+(e?.message||String(e)),true);try{await renderPage()}catch{}}
  finally{lock(false);}
 }
 
 $('save').onclick=()=>makeDraft();
+$('preserveBackdrop').onchange=()=>{if(busy)return;finishEdit(true);markChanged();renderLayer();};
 for(const id of ['value','pattern'])$(id).oninput=()=>{markChanged();qrPreview();};
 $('includeQr').onchange=()=>{markChanged();qrPreview();};
 qrPreview();nav();
