@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="vi">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>PDF Draft Lab v0.4</title>
+<title>PDF Draft Lab v0.4.1</title>
 <style>
 :root{color-scheme:light;--ink:#172437;--muted:#627287;--line:#dce3eb;--blue:#154f9b;--bg:#f3f6fa}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif}header{padding:24px max(18px,calc((100vw - 1200px)/2));background:#162c49;color:#fff}h1,h2,p{margin:0 0 12px}h1{font-size:25px}h2{font-size:17px}main{max-width:1240px;margin:auto;padding:18px;display:grid;gap:14px}.panel{background:white;border:1px solid var(--line);border-radius:12px;padding:16px;min-width:0}.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}label{display:block;font-weight:650;margin-top:10px}input,select,textarea,button{font:inherit}input:not([type=file]),select,textarea{width:100%;padding:9px;border:1px solid #b7c3d1;border-radius:6px;background:white;color:var(--ink)}textarea{resize:vertical;min-height:42px}button{border:0;border-radius:7px;padding:10px 15px;background:var(--blue);color:white;font-weight:650;cursor:pointer}button.secondary{background:#eaf0f8;color:var(--blue)}button:disabled{opacity:.45;cursor:not-allowed}.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.muted,small{color:var(--muted)}.notice{background:#fff7e7;border:1px solid #ecd3a3;padding:12px;border-radius:8px;color:#704b12}#status{overflow-wrap:anywhere}.scroll{overflow:auto;max-height:620px}#preview,#draftPreview{display:block;width:100%;height:auto;background:#fafafa;border:1px solid var(--line)}.item{padding:10px 0;border-top:1px solid var(--line)}.item textarea{margin-top:4px}.item small{display:block}#qr{width:158px;height:158px;image-rendering:pixelated;background:white}#payload{white-space:pre-wrap;overflow-wrap:anywhere;font-family:monospace;background:#f5f7fb;padding:8px;border-radius:6px}.page-title{font-weight:bold;margin:14px 0 4px}#search{margin-bottom:10px}#fields{max-height:640px;overflow:auto}.footer{font-size:12px;color:var(--muted)}.download-link{display:inline-block;padding:10px 15px;border-radius:7px;background:#eaf0f8;color:var(--blue);font-weight:650;text-decoration:none}.download-link[hidden]{display:none}#saveStatus{margin-top:12px;white-space:pre-wrap;overflow-wrap:anywhere}#saveStatus.error{color:#a01d25}.locate{padding:4px 8px;font-size:12px;margin-top:4px}#draftPanel[hidden]{display:none}#draftPanel{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}#draftPanel .scroll{max-height:760px}#matchStatus{display:block;margin-top:6px}.after{display:block;padding:8px;background:#fef0ee;color:#9b1c22;border-radius:5px;margin-top:4px;white-space:pre-wrap}.after[hidden]{display:none}@media(max-width:800px){.cols{grid-template-columns:1fr}header{padding:18px}main{padding:10px}.scroll,#fields{max-height:480px}}
 header{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-content:space-between;gap:16px;box-shadow:0 3px 12px rgba(22,44,73,.14)}header .brand{min-width:0}header h1{margin-bottom:4px}header p{margin:0}header .header-refresh{flex-shrink:0;background:#fff;color:#154f9b;white-space:nowrap;min-height:42px}header .header-refresh:disabled{opacity:.5}@media(max-width:600px){header{padding:10px 12px;gap:8px}header h1{font-size:19px}header p{font-size:11px;line-height:1.35}header .header-refresh{font-size:12px;padding:8px 10px;min-height:38px}}@media(max-width:360px){header p{display:none}}
@@ -10,7 +10,7 @@ header{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify
 <script src="https://cdn.jsdelivr.net/npm/@pdf-lib/fontkit@1.1.1/dist/fontkit.umd.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js" onerror="this.onerror=null;this.src='https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js'"></script>
 </head>
-<body><header><div class="brand"><h1>PDF Draft Lab v0.4</h1><p>Đọc PDF · chỉnh nội dung · liên kết số và QR · xuất bản nháp PDF</p></div><button id="refresh" class="header-refresh" disabled>↻ Refresh PDF</button></header>
+<body><header><div class="brand"><h1>PDF Draft Lab v0.4.1</h1><p>Đọc PDF · chỉnh nội dung · liên kết số và QR · xuất bản nháp PDF</p></div><button id="refresh" class="header-refresh" disabled>↻ Refresh PDF</button></header>
 <main>
 <section class="panel"><div class="notice">Chỉ sử dụng với tài liệu của bạn hoặc tài liệu được phép chỉnh sửa. Bản xuất là bản nháp mới có nhãn EDITED DRAFT, không thay thế mã thanh toán, mã xác thực hoặc tài liệu gốc.</div>
 <label for="file">1. Chọn PDF có lớp văn bản</label><input id="file" type="file" accept="application/pdf,.pdf"><p class="muted">Xử lý trong trình duyệt; ứng dụng không gửi nội dung PDF lên máy chủ. Thư viện và font được tải từ CDN. Giới hạn 25 MB, 100 trang.</p>
@@ -24,8 +24,8 @@ header{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify
 <small>QR bản nháp luôn có tiền tố DRAFT|. Không chạy mã JavaScript.</small>
 <div class="row" style="margin-top:12px"><canvas id="qr" width="158" height="158"></canvas><div style="flex:1;min-width:140px"><small>Nội dung QR</small><div id="payload">–</div></div></div>
 </section></div>
-<section class="panel"><h2>4. Chỉnh sửa văn bản</h2><p class="muted">Các ký tự được gom theo tọa độ thành từng dòng. Bấm Xem dòng gốc để xác định vị trí. Mỗi dòng có thể chỉnh độc lập. Bản nháp giữ nguyên trang PDF gốc, gồm ảnh, bảng, font nhúng và đồ họa. Những ô sửa được hiển thị bằng khung đỏ. Nội dung gốc vẫn còn trong PDF.</p><input id="search" placeholder="Tìm trong văn bản..." aria-label="Tìm trong văn bản"><div id="fields"><p class="muted">Chưa có văn bản.</p></div></section>
-<section class="panel"><h2>5. Lưu &amp; tải xuống</h2><div class="row"><button id="save" disabled>Save &amp; Download PDF</button><button id="reset" class="secondary" disabled>Khôi phục nội dung trích xuất</button><a id="download" class="download-link" hidden>Tải PDF đã tạo</a></div><label style="font-weight:400"><input id="includeQr" type="checkbox" checked> Thêm QR tham chiếu bản nháp</label><div id="saveStatus" role="status" aria-live="polite">Chưa tạo PDF.</div><div id="draftPanel" hidden><h2>Xem bản PDF nháp đã cập nhật</h2><div class="row"><button id="draftPrev" class="secondary" disabled>Trang trước</button><span id="draftPageLabel">–</span><button id="draftNext" class="secondary" disabled>Trang sau</button></div><div class="scroll"><canvas id="draftPreview"></canvas></div></div><p class="footer" style="margin-top:12px">Bản xuất giữ nguyên lớp nội dung PDF gốc, chỉ thêm khung đề xuất sửa và nhãn bản nháp. Ứng dụng so sánh bố cục từng trang trước khi cho tải. QR tham chiếu riêng là tùy chọn.</p></section>
+<section class="panel"><h2>4. Chỉnh sửa văn bản <span id="textPageTitle"></span></h2><p class="muted">Các ký tự được gom theo tọa độ thành từng dòng. Bấm Xem dòng gốc để xác định vị trí. Mỗi dòng có thể chỉnh độc lập. Bản nháp giữ nguyên trang PDF gốc, gồm ảnh, bảng, font nhúng và đồ họa. Chỉ hiển thị các dòng của trang đang xem. Nội dung đề xuất sử dụng cỡ chữ và họ font tương đương với gốc, nền vàng nhạt không viền. Nội dung gốc vẫn còn trong PDF.</p><div class="row" style="margin:8px 0"><button id="textPrev" class="secondary" disabled>Trang trước</button><span id="textPageInfo" class="muted">–</span><button id="textNext" class="secondary" disabled>Trang sau</button></div><input id="search" placeholder="Tìm trong trang này..." aria-label="Tìm trong trang này"><div id="fields"><p class="muted">Chưa có văn bản.</p></div></section>
+<section class="panel"><h2>5. Lưu &amp; tải xuống</h2><div class="row"><button id="save" disabled>Save &amp; Download PDF</button><button id="reset" class="secondary" disabled>Khôi phục nội dung trích xuất</button><a id="download" class="download-link" hidden>Tải PDF đã tạo</a></div><label style="font-weight:400"><input id="includeQr" type="checkbox" checked> Thêm QR tham chiếu bản nháp</label><div id="saveStatus" role="status" aria-live="polite">Chưa tạo PDF.</div><div id="draftPanel" hidden><h2>Xem bản PDF nháp đã cập nhật</h2><div class="row"><button id="draftPrev" class="secondary" disabled>Trang trước</button><span id="draftPageLabel">–</span><button id="draftNext" class="secondary" disabled>Trang sau</button></div><div class="scroll"><canvas id="draftPreview"></canvas></div></div><p class="footer" style="margin-top:12px">Bản xuất giữ nguyên lớp nội dung PDF gốc, chỉ thêm các vùng đề xuất sửa không viền và nhãn bản nháp. Ứng dụng so sánh bố cục từng trang trước khi cho tải. QR tham chiếu riêng là tùy chọn.</p></section>
 </main>
 <script type="module">
 import * as pdfjs from 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.10.38/pdf.min.mjs';
@@ -39,7 +39,7 @@ const saveStatus=(s,error=false)=>{$('saveStatus').textContent=s;$('saveStatus')
 function clearDownload(){if(outputUrl)URL.revokeObjectURL(outputUrl);outputUrl=null;const a=$('download');a.hidden=true;a.removeAttribute('href');++draftSeq;if(draftTask){draftTask.cancel();draftTask=null;}const old=draftDoc;draftDoc=null;if(old)old.destroy().catch(()=>{});$('draftPanel').hidden=true;}
 function markChanged(){clearDownload();$('saveStatus').textContent='Nội dung đã thay đổi. Bấm Refresh PDF để xem bản mới.';$('saveStatus').classList.remove('error');}
 async function locate(item){pageNo=item.page;highlight=item.box;nav();try{await renderPage();$('preview').scrollIntoView({block:'center',behavior:'smooth'});}catch(e){setStatus(e.message);}}
-function nav(){ $('prev').disabled=!doc||pageNo<=1||busy; $('next').disabled=!doc||pageNo>=doc.numPages||busy;$('pageLabel').textContent=doc? pageNo+' / '+doc.numPages:'–';}
+function nav(){for(const id of ['prev','textPrev'])$(id).disabled=!doc||pageNo<=1||busy;for(const id of ['next','textNext'])$(id).disabled=!doc||pageNo>=doc.numPages||busy;$('pageLabel').textContent=doc?pageNo+' / '+doc.numPages:'–';$('textPageInfo').textContent=doc?'Trang '+pageNo+' / '+doc.numPages:'–';$('textPageTitle').textContent=doc?'— Trang '+pageNo:'';}
 function lock(on){busy=on;$('file').disabled=on;for(const id of ['save','refresh','reset','candidate'])$(id).disabled=on||!items.length;$('apply').disabled=on||!items.length;for(const id of ['oldValue','value','pattern','includeQr','search'])$(id).disabled=on;for(const el of $('fields').querySelectorAll('textarea,button'))el.disabled=on;nav();draftNav();}
 async function renderPage(){
   if(!doc)return;const seq=++renderSeq;
@@ -64,8 +64,9 @@ function refreshCandidates(){
 }
 function renderFields(){
  const wrap=$('fields');wrap.replaceChildren();const search=$('search').value.toLocaleLowerCase();let last=0;
+ const visible=baseItems.filter(item=>item.page===pageNo);nav();
  const derived=new Map(items.map(x=>[x.id,x.text]));
- for(const item of baseItems){
+ for(const item of visible){
    const proposed=derived.get(item.id)??item.text;
    if(search&&!item.text.toLocaleLowerCase().includes(search)&&!proposed.toLocaleLowerCase().includes(search))continue;
    if(item.page!==last){const label=document.createElement('div');label.className='page-title';label.textContent='Trang '+item.page;wrap.append(label);last=item.page;}
@@ -77,7 +78,7 @@ function renderFields(){
    field.addEventListener('input',()=>{item.text=field.value;markChanged();try{syncMainNumber(false);}catch(e){$('matchStatus').textContent=e.message;}});
    div.append(meta,find,field,after);wrap.append(div);
  }
- if(!wrap.childNodes.length)wrap.textContent='Không tìm thấy văn bản.';
+ if(!wrap.childNodes.length)wrap.textContent=doc?'Không tìm thấy văn bản trong trang '+pageNo+'.':'Chưa có văn bản.';
 }
 function updateAfterRows(){
  const map=new Map(items.map(x=>[String(x.id),x.text]));const base=new Map(baseItems.map(x=>[String(x.id),x.text]));
@@ -117,8 +118,13 @@ $('file').addEventListener('change',async()=>{
   }catch(e){if(doc){try{await doc.destroy()}catch{}doc=null;}source=[];baseItems=[];items=[];choices=[];originalBytes=null;$('fields').textContent='Không có văn bản.';$('candidate').replaceChildren(new Option('Chưa có tài liệu','manual'));$('oldValue').value='';$('value').value='';qrPreview();setStatus('Lỗi: '+e.message);}
   finally{lock(false);}
 });
-$('prev').onclick=async()=>{if(pageNo>1){pageNo--;highlight=null;nav();try{await renderPage()}catch(e){setStatus(e.message)}}};
-$('next').onclick=async()=>{if(doc&&pageNo<doc.numPages){pageNo++;highlight=null;nav();try{await renderPage()}catch(e){setStatus(e.message)}}};
+async function goToSourcePage(n){
+ if(!doc||busy||n<1||n>doc.numPages)return;
+ pageNo=n;highlight=null;$('search').value='';$('fields').scrollTop=0;renderFields();nav();
+ try{await renderPage();if(draftDoc&&draftPage!==n){draftPage=n;await renderDraftPage();}}catch(e){setStatus(e.message);}
+}
+$('prev').onclick=$('textPrev').onclick=()=>goToSourcePage(pageNo-1);
+$('next').onclick=$('textNext').onclick=()=>goToSourcePage(pageNo+1);
 function syncMainNumber(redraw=true){
  const a=$('oldValue').value.trim(),b=$('value').value.trim();
  if(!a&&!b){items=baseItems.map(x=>({...x}));$('matchStatus').textContent='Chưa chọn số chính.';}
@@ -161,8 +167,13 @@ async function renderDraftPage(){
  try{await task.promise}catch(e){if(e.name!=='RenderingCancelledException')throw e;}
  if(draftTask===task)draftTask=null;draftNav();
 }
-$('draftPrev').onclick=async()=>{if(draftDoc&&draftPage>1){draftPage--;draftNav();try{await renderDraftPage()}catch(e){saveStatus(e.message,true);}}};
-$('draftNext').onclick=async()=>{if(draftDoc&&draftPage<draftDoc.numPages){draftPage++;draftNav();try{await renderDraftPage()}catch(e){saveStatus(e.message,true);}}};
+async function goToDraftPage(n){
+ if(!draftDoc||busy||n<1||n>draftDoc.numPages)return;
+ if(doc&&n<=doc.numPages){if(n!==pageNo){await goToSourcePage(n);return;}}
+ draftPage=n;draftNav();try{await renderDraftPage();}catch(e){saveStatus(e.message,true);}
+}
+$('draftPrev').onclick=()=>goToDraftPage(draftPage-1);
+$('draftNext').onclick=()=>goToDraftPage(draftPage+1);
 function cleanText(t){return String(t).replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/gu,'').replace(/\r?\n/g,' ').replace(/\t/g,' ');}
 async function pagePixels(document,p,scale){
  const page=await document.getPage(p),v=page.getViewport({scale}),canvas=documentCanvas(v.width,v.height);
@@ -211,7 +222,7 @@ async function makeDraft(download=false){
    const pdf=await PDFDocument.load(originalBytes.slice(),{updateMetadata:false});
    const includeQr=$('includeQr').checked,v=$('value').value.trim();
    let code=null,payload='';if(includeQr){try{({code,payload}=qrObject());}catch(e){throw Error('QR: '+(e?.message||String(e))+'. Bỏ chọn QR nếu không cần.');}}
-   const normal=await pdf.embedFont(StandardFonts.Helvetica),bold=await pdf.embedFont(StandardFonts.HelveticaBold),serif=await pdf.embedFont(StandardFonts.TimesRoman),mono=await pdf.embedFont(StandardFonts.Courier);
+   const normal=await pdf.embedFont(StandardFonts.Helvetica),bold=await pdf.embedFont(StandardFonts.HelveticaBold),serif=await pdf.embedFont(StandardFonts.TimesRoman),mono=await pdf.embedFont(StandardFonts.Courier),italic=await pdf.embedFont(StandardFonts.HelveticaOblique),boldItalic=await pdf.embedFont(StandardFonts.HelveticaBoldOblique),serifBold=await pdf.embedFont(StandardFonts.TimesRomanBold),serifItalic=await pdf.embedFont(StandardFonts.TimesRomanItalic),serifBoldItalic=await pdf.embedFont(StandardFonts.TimesRomanBoldItalic),monoBold=await pdf.embedFont(StandardFonts.CourierBold),monoItalic=await pdf.embedFont(StandardFonts.CourierOblique),monoBoldItalic=await pdf.embedFont(StandardFonts.CourierBoldOblique);
    const ink=rgb(.08,.10,.14),red=rgb(.72,.08,.12),pink=rgb(1,.92,.91);
    const changes=[],originalById=new Map(source.map(x=>[x.id,x])),pages=pdf.getPages();
    for(const item of items){const before=originalById.get(item.id);if(before&&before.text!==item.text)changes.push({before,item});}
@@ -220,7 +231,9 @@ async function makeDraft(download=false){
    pdf.setTitle('EDITED DRAFT - '+fileName);pdf.setSubject('Original PDF with visibly marked proposed corrections; not an issuer document');
    function rect(p,b,r,options){const anchor=b.point(r.x,r.y+r.height);p.drawRectangle({...anchor,width:r.width*b.scale,height:r.height*b.scale,rotate:degrees(b.angle),...options});}
    function text(p,b,t,x,y,size,f,color){p.drawText(t,{...b.point(x,y),size:size*b.scale,font:f,color,rotate:degrees(b.angle)});}
-   function chooseFont(cell,t){const family=(cell.family||'').toLowerCase(),f=family.includes('mono')?mono:family.includes('serif')&&!family.includes('sans')?serif:/bold/i.test(cell.fontName||'')?bold:normal;try{f.encodeText(t);return f;}catch{return font;}}
+   function chooseFont(cell,t){const name=[cell.family,cell.fontName,cell.font].join(' ').toLowerCase(),isBold=/bold|demi|semibold|black/.test(name),isItalic=/italic|oblique/.test(name),isMono=/mono|courier/.test(name),isSerif=/times|georgia|cambria/.test(name)||(/serif/.test(name)&&!/sans.serif/.test(name));
+ const variants=isMono?[mono,monoBold,monoItalic,monoBoldItalic]:isSerif?[serif,serifBold,serifItalic,serifBoldItalic]:[normal,bold,italic,boldItalic];
+ const f=variants[(isBold?1:0)+(isItalic?2:0)];try{f.encodeText(t);return f;}catch{return font;}}
    function mark(p,g,b,r){
      rect(p,b,r,{color:pink,borderColor:red,borderWidth:.6*b.scale});
      const label='EDITED DRAFT - NOT ORIGINAL',size=Math.min(8.8,(r.width-5)/bold.widthOfTextAtSize(label,1),r.height*.65);
@@ -241,8 +254,8 @@ async function makeDraft(download=false){
          const r={x,y:top,width,height},measured=f.widthOfTextAtSize(t,sz),size=Math.min(sz,Math.max(.75,sz*(width-1.6)/Math.max(measured,1)));
          if(f.widthOfTextAtSize(t,size)>width-1.5)throw Error('Văn bản mới quá dài ở trang '+item.page+', dòng '+item.line+'.');
          if(size<sz*.9)reduced++;
-         rect(p,basis,r,{color:pink,borderColor:red,borderWidth:.55*basis.scale});
-         text(p,basis,t,x+.8,Math.min(top+height-1,c.y),size,f,red);
+         rect(p,basis,r,{color:rgb(1,.98,.86)});
+         text(p,basis,t,x+.8,Math.min(top+height-1,c.y),size,f,rgb(0,0,0));
          regions[index].push(r);changed++;
        }
      }
