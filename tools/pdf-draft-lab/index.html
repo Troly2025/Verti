@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="vi">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>PDF Draft Lab v0.5.6</title>
+<title>PDF Draft Lab v0.5.7</title>
 <style>
 :root{color-scheme:light;--ink:#172437;--muted:#627287;--line:#dce3eb;--blue:#154f9b;--bg:#f3f6fa}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif}header{padding:24px max(18px,calc((100vw - 1200px)/2));background:#162c49;color:#fff}h1,h2,p{margin:0 0 12px}h1{font-size:25px}h2{font-size:17px}main{max-width:1240px;margin:auto;padding:18px;display:grid;gap:14px}.panel{background:white;border:1px solid var(--line);border-radius:12px;padding:16px;min-width:0}.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}label{display:block;font-weight:650;margin-top:10px}input,select,textarea,button{font:inherit}input:not([type=file]),select,textarea{width:100%;padding:9px;border:1px solid #b7c3d1;border-radius:6px;background:white;color:var(--ink)}textarea{resize:vertical;min-height:42px}button{border:0;border-radius:7px;padding:10px 15px;background:var(--blue);color:white;font-weight:650;cursor:pointer}button.secondary{background:#eaf0f8;color:var(--blue)}button:disabled{opacity:.45;cursor:not-allowed}.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.muted,small{color:var(--muted)}.notice{background:#fff7e7;border:1px solid #ecd3a3;padding:12px;border-radius:8px;color:#704b12}#status{overflow-wrap:anywhere}.scroll{overflow:auto;max-height:620px}#preview,#draftPreview{display:block;width:100%;height:auto;background:#fafafa;border:1px solid var(--line)}.item{padding:10px 0;border-top:1px solid var(--line)}.item textarea{margin-top:4px}.item small{display:block}#qr{width:158px;height:158px;image-rendering:pixelated;background:white}#payload{white-space:pre-wrap;overflow-wrap:anywhere;font-family:monospace;background:#f5f7fb;padding:8px;border-radius:6px}.page-title{font-weight:bold;margin:14px 0 4px}#search{margin-bottom:10px}#fields{max-height:640px;overflow:auto}.footer{font-size:12px;color:var(--muted)}.download-link{display:inline-block;padding:10px 15px;border-radius:7px;background:#eaf0f8;color:var(--blue);font-weight:650;text-decoration:none}.download-link[hidden]{display:none}#saveStatus{margin-top:12px;white-space:pre-wrap;overflow-wrap:anywhere}#saveStatus.error{color:#a01d25}.locate{padding:4px 8px;font-size:12px;margin-top:4px}#draftPanel[hidden]{display:none}#draftPanel{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}#draftPanel .scroll{max-height:760px}#matchStatus{display:block;margin-top:6px}.after{display:block;padding:8px;background:#fef0ee;color:#9b1c22;border-radius:5px;margin-top:4px;white-space:pre-wrap}.after[hidden]{display:none}@media(max-width:800px){.cols{grid-template-columns:1fr}header{padding:18px}main{padding:10px}.scroll,#fields{max-height:480px}}
 header{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-content:space-between;gap:16px;box-shadow:0 3px 12px rgba(22,44,73,.14)}header .brand{min-width:0}header h1{margin-bottom:4px}header p{margin:0}header .header-refresh{flex-shrink:0;background:#fff;color:#154f9b;white-space:nowrap;min-height:42px}header .header-refresh:disabled{opacity:.5}@media(max-width:600px){header{padding:10px 12px;gap:8px}header h1{font-size:19px}header p{font-size:11px;line-height:1.35}header .header-refresh{font-size:12px;padding:8px 10px;min-height:38px}}@media(max-width:360px){header p{display:none}}
@@ -12,7 +12,7 @@ header{flex-wrap:wrap;gap:9px}header .brand{flex:1;min-width:130px}header .toolb
 <script src="https://cdn.jsdelivr.net/npm/@pdf-lib/fontkit@1.1.1/dist/fontkit.umd.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js" onerror="this.onerror=null;this.src='https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js'"></script>
 </head>
-<body><header><div class="brand"><h1>PDF Draft Lab v0.5.6</h1><p>Chỉnh sửa ngay trên trang PDF · giữ bố cục gốc</p></div><div class="toolbar"><button id="undo" disabled>↶ Undo</button><button id="redo" disabled>↷ Redo</button><button id="refresh" disabled>↻ Refresh</button><button id="save" class="primary" disabled>Save</button><button id="downloadButton" disabled>Download</button></div></header>
+<body><header><div class="brand"><h1>PDF Draft Lab v0.5.7</h1><p>Chỉnh sửa ngay trên trang PDF · giữ bố cục gốc</p></div><div class="toolbar"><button id="undo" disabled>↶ Undo</button><button id="redo" disabled>↷ Redo</button><button id="refresh" disabled>↻ Refresh</button><button id="save" class="primary" disabled>Save</button><button id="downloadButton" disabled>Download</button></div></header>
 <main>
 <section class="panel"><div class="file-row"><label for="file">Mở PDF</label><input id="file" type="file" accept="application/pdf,.pdf"><span id="fileLabel" class="muted"></span></div><p class="muted" style="margin:8px 0">Bấm vào dòng hoặc ô chữ ngay trên trang để sửa đề xuất. File gốc không thay đổi. Bản lưu chỉ tồn tại trong phiên trình duyệt này cho đến khi tải xuống.</p><div id="status" role="status">Đang chờ PDF.</div></section>
 <section class="panel"><div class="page-tools"><button id="prev" class="secondary" disabled>‹ Trang trước</button><span id="pageLabel">–</span><button id="next" class="secondary" disabled>Trang sau ›</button><span class="spacer"></span><label for="previewQuality" style="margin:0;font-size:12px">Độ nét xem trước</label><select id="previewQuality" style="width:auto;padding:5px;font-size:13px"><option value="auto">Auto / Retina</option><option value="150">150 DPI</option><option value="300">300 DPI</option></select><button id="viewSaved" class="secondary" disabled>Xem PDF đã lưu</button></div><label class="review-toggle" style="font-weight:400;margin:0 0 8px"><input type="checkbox" id="preserveBackdrop"> Chỉ xem đề xuất riêng (giữ nguyên trang gốc)</label><div id="renderInfo" class="muted" style="font-size:12px;margin-bottom:6px">Độ phân giải xem trước: —</div><div id="mode" class="mode-info">Chọn một PDF có lớp văn bản để bắt đầu.</div><div id="fontInfo" class="mode-info" aria-live="polite">Font gốc: bấm vào một đoạn chữ để kiểm tra.</div><details id="fontResources" style="margin-bottom:8px"><summary>Danh sách font trong cấu trúc PDF (trang hiện tại)</summary><pre id="fontInventory" style="white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.5 monospace;margin:8px 0"></pre></details><div class="page-scroll" id="pageScroll"><div id="pageStage"><canvas id="preview"></canvas><div id="pageLayer"></div></div></div><div class="change-review" id="changeReview" hidden><h2>Đề xuất chỉnh sửa trên trang</h2><p class="muted" style="font-size:12px">Hình trang gốc không bị che phủ. Nội dung đề xuất được ghi riêng.</p><div id="changeRows"></div></div></section>
@@ -217,51 +217,52 @@ async function getPageGeometry(p){
  return pageSizes[p-1]={width:v.width,height:v.height,transform:[...v.transform]};
 }
 function splitColumnCells(rows){
- // Conservative grouping: use original PDF run boundaries and geometric gutters.
- // Repeated horizontal gaps at nearly the same x on different rows are evidence of a column boundary.
- const candidates=[];
+ // A whitespace-only PDF.js run may span an entire table gutter. Never
+ // let such a run extend the geometric right edge of a text region.
+ const contentRuns=c=>(c.runs||[]).filter(r=>typeof r.text==='string'&&r.text.trim()).slice().sort((a,b)=>a.x-b.x);
+ const candidates=[],byRow=new Map();
  for(const row of rows){
    for(const c of row.cells||[]){
-     const rs=(c.runs||[]).slice().sort((a,b)=>a.x-b.x);
-     let right=-Infinity,last=null;
+     const rs=contentRuns(c);let right=-Infinity,last=null;
      for(const r of rs){
        if(last){
          const size=Math.min(last.size,r.size),gap=r.x-right;
-         if(gap>=Math.max(2.5,size*.26))candidates.push({row:row.line,x:r.x,left:right,mid:(right+r.x)/2,gap,size});
+         if(gap>=Math.max(2.5,size*.26)){
+           const item={row:row.line,x:r.x,left:right,mid:(right+r.x)/2,gap,size};
+           candidates.push(item);
+           if(!byRow.has(row.line))byRow.set(row.line,new Map());
+           byRow.get(row.line).set(r.x,item);
+         }
        }
-       right=Math.max(right,r.x+r.width);last=r;
+       right=Math.max(right,r.x+Math.max(0,r.width));last=r;
      }
    }
  }
- const recurring=new Set();
- const bins=new Map();
+ const recurring=new Set(),bins=new Map();
  for(const c of candidates){const key=Math.round(c.x/2.5);if(!bins.has(key))bins.set(key,[]);bins.get(key).push(c);}
  for(const c of candidates){
-   const key=Math.round(c.x/2.5),neighbors=[...(bins.get(key-1)||[]),...(bins.get(key)||[]),...(bins.get(key+1)||[])];
-   const matching=neighbors.filter(n=>Math.abs(n.x-c.x)<=Math.max(2.5,c.size*.26)&&Math.abs(n.mid-c.mid)<=Math.max(4,c.size*.55));
+   const key=Math.round(c.x/2.5),near=[...(bins.get(key-1)||[]),...(bins.get(key)||[]),...(bins.get(key+1)||[])];
+   const matching=near.filter(n=>Math.abs(n.x-c.x)<=Math.max(2.5,c.size*.26)&&Math.abs(n.mid-c.mid)<=Math.max(4,c.size*.55));
    if(new Set(matching.map(n=>n.row)).size>=3)recurring.add(c);
  }
  const out=[];
  for(const row of rows){
    let column=0;
    for(const c of row.cells||[]){
-     const rs=(c.runs||[]).slice().sort((a,b)=>a.x-b.x);
      const groups=[];let group=[],right=-Infinity,prev=null;
      function flush(){if(group.length)groups.push(group);group=[];}
-     for(const r of rs){
+     for(const r of contentRuns(c)){
        if(prev){
-         const gap=r.x-right,size=Math.min(prev.size,r.size);
-         const known=candidates.find(a=>a.row===row.line&&a.x===r.x&&a.left===right);
+         const gap=r.x-right,size=Math.min(prev.size,r.size),known=byRow.get(row.line)?.get(r.x);
          if(gap>=Math.max(5,size*.9)||(known&&recurring.has(known))){flush();right=-Infinity;}
        }
-       group.push(r);right=Math.max(right,r.x+r.width);prev=r;
+       group.push(r);right=Math.max(right,r.x+Math.max(0,r.width));prev=r;
      }
      flush();
      for(const g of groups){
-       const first=g[0],last=g[g.length-1],begin=first.start,end=last.end;
-       const text=row.text.slice(begin,end);
-       if(!text.trim())continue;
-       const x=Math.min(...g.map(r=>r.x)),right=Math.max(...g.map(r=>r.x+r.width)),size=Math.max(...g.map(r=>r.size));
+       const first=g[0],last=g[g.length-1],begin=first.start,end=last.end,text=row.text.slice(begin,end).trim();
+       if(!text)continue;
+       const x=Math.min(...g.map(r=>r.x)),right=Math.max(...g.map(r=>r.x+Math.max(0,r.width))),size=Math.max(...g.map(r=>r.size));
        const cell={...c,start:begin,end,text,x,right,width:Math.max(1,right-x),y:first.y,size,font:first.font,fontName:first.fontName,family:first.family,runs:g};
        out.push({...row,id:row.page+':'+row.line+':'+column,page:row.page,column:++column,text,originalText:text,size,cells:[cell],box:{x,y:first.y-size,width:cell.width,height:size*1.25}});
      }
