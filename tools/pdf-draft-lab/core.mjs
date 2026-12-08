@@ -98,19 +98,38 @@ export function groupPdfLines(raw,page,startId=1){
  return out;
 }
 
+export function exactNumberPositions(text,value){
+ const s=String(text),v=String(value).trim();
+ if(!/^[+-]?\d+(?:[.,'’\u00a0 ]\d+)*$/u.test(v)||v.length>80)return [];
+ const out=[];let pos=0;
+ while((pos=s.indexOf(v,pos))!==-1){
+   const end=pos+v.length,prev=s.slice(Math.max(0,pos-2),pos),next=s.slice(end,end+2);
+   if(!/\d$/u.test(prev)&&!/\d[.,'’\u00a0]$/u.test(prev)&&!/[+-]$/u.test(prev)&&!/^\d/u.test(next)&&!/^[.,'’\u00a0]\d/u.test(next))out.push(pos);
+   pos=end;
+ }
+ return out;
+}
+
 export function replaceMainNumber(items,oldValue,newValue){
- const a=String(oldValue),b=String(newValue).trim();
+ const a=String(oldValue).trim(),b=String(newValue).trim();
  const valid=s=>/^[+-]?\d+(?:[.,'’\u00a0 ]\d+)*$/u.test(s)&&s.length<=80;
- if(!valid(a)||!valid(b))throw Error("Số chính phải là một số hợp lệ.");
- if(a===b)return {items,count:0};
+ if(!valid(a)||!valid(b))throw Error("Số cũ và số mới phải là số hợp lệ.");
  let count=0;
  const result=items.map(item=>{
-   let text=item.text.replace(/[-+]?\d+(?:[.,'’\u00a0 ]\d+)*/gu,m=>{
-     if(m!==a)return m;count++;return b;
-   });
-   return text===item.text?item:{...item,text};
+   const matches=exactNumberPositions(item.text,a);count+=matches.length;
+   if(!matches.length||a===b)return {...item};
+   let out="",last=0;
+   for(const i of matches){out+=item.text.slice(last,i)+b;last=i+a.length}
+   return {...item,text:out+item.text.slice(last)};
  });
  return {items:result,count};
+}
+
+export function viewportBasis(matrix){
+ const [a,b,c,d,e,f]=matrix,det=a*d-b*c;
+ if(!Number.isFinite(det)||Math.abs(det)<1e-8)throw Error("Invalid viewport");
+ const scale=Math.hypot(d/det,-b/det),angle=Math.atan2(-b/det,d/det)*180/Math.PI;
+ return {scale,angle,point:(x,y)=>({x:(d*(x-e)-c*(y-f))/det,y:(-b*(x-e)+a*(y-f))/det})};
 }
 
 export function layoutCells(item){
