@@ -1,0 +1,14 @@
+{
+  "dist_sha256": "33c148084e4d6bf72fd4e53db26709f97a7a0b3102d9b13f4d11b703df7dc1cc",
+  "website": {
+    "articles/samsung-100-doanh-nghiep-viet/": "59ff3298b6861298d3055d9cf738ca865d8e94e4911f43febaaabbe2a703b21a",
+    "en/articles/samsung-100-doanh-nghiep-viet/": "c605314d5e277f4382e6c645bb727e3327e7f8ff3d7f27e3c8226c521b0ee4ff",
+    "images/samsung-100-doanh-nghiep-viet.jpg": "1222a928c8c99a690216e8be6beed043f3855970e0937f569ffeb7e65ccf36b6"
+  },
+  "files": {
+    "content/articles.json": "8f11a4e32b1dc7f14c13665cb348c4cffb31c1f781f8b3c383159826796c62d9",
+    "scripts/wipo-9dec-one.py": "fa10e0253e2abb1cd804663b71788c8faba23c4ed362768e4a5bdcf0b456f647",
+    "wipo-9dec-one/batch.json": "9ee0f127b7e92a66b91f104b0d5f15d52c4e664c9341c3cbc35fac94c57b9e04",
+    "src/images/samsung-100-doanh-nghiep-viet.jpg": "1222a928c8c99a690216e8be6beed043f3855970e0937f569ffeb7e65ccf36b6"
+  }
+}
