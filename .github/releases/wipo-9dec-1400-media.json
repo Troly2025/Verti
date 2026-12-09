@@ -1,0 +1,18 @@
+{
+  "website": {
+    "articles/nvidia-ai-tac-tu-4-den-36/": "8474eef731d87ce5aaf566d61307e6d3a073615e25966a3bd51b09b78fc3a88a",
+    "en/articles/nvidia-ai-tac-tu-4-den-36/": "9e4be0a14448a0a3217de95c0707658f732092233f812e99b675f934100b6352",
+    "images/nvidia-ai-tac-tu-4-den-36.jpg": "26da6aff1a6877848b148195b91b11776d001af1b65343751d22f01051e3477c",
+    "articles/swisstrade-5-trieu-franc-xuat-khau/": "c1917c16bdbce0d3d16cf9b8adc1989d2fb1ed9b66ff5351d2c0bb34c3d088d4",
+    "en/articles/swisstrade-5-trieu-franc-xuat-khau/": "b496cb8f9a1894b7df9e2525079a9ad80c0130cd2cfd1afa94af2470f07fdc17",
+    "images/swisstrade-5-trieu-franc-xuat-khau.jpg": "0bbdb4ce19d376437925df3c405560aa46285f304b285dc887140ed2dc8a941e"
+  },
+  "files": {
+    "scripts/wipo-9dec-1400-media.py": "36de5a26aed63ee2a9125e3194e4afcfdddf6a1647871a78b842129e145c2c71",
+    "wipo-9dec-1400-media/batch.json": "444cf50bf8bc9f5152898c77c83dfa3286d2d2990be79959918c0e404e3fa88a",
+    "wipo-9dec-1400-media/nvidia-ai-tac-tu-4-den-36/vi.mp4": "6f15b519b2277c556f9d50fef4c28fe3d95ec400c74b8dc5c4bdb65d50a613ad",
+    "wipo-9dec-1400-media/nvidia-ai-tac-tu-4-den-36/en.mp4": "682e9ccb7de0045b9ac66b54752342b614b0d9216a1f8ea5baef70a89d779104",
+    "wipo-9dec-1400-media/swisstrade-5-trieu-franc-xuat-khau/vi.mp4": "45d3536f477ffbf72b3f58ec472f50e4fd6bd8e9fbb6fc268eb40dc80c7dcad8",
+    "wipo-9dec-1400-media/swisstrade-5-trieu-franc-xuat-khau/en.mp4": "6ca6f33f54ad416b532419d733d85c3fff5eca0952b6561122ead0c733df941d"
+  }
+}
