@@ -1,0 +1,18 @@
+{
+  "website": {
+    "articles/wipo-epct-5-0-nop-don-quoc-te-11-buoc/": "377767673eff38d647a0ed5d392c04a500b58b8d44f138190e46c3761e386537",
+    "en/articles/wipo-epct-5-0-nop-don-quoc-te-11-buoc/": "14b5cd3ab629b03fd0a049482483c92008fba3e5da424afff672c905b29d19bc",
+    "images/wipo-epct-5-0-nop-don-quoc-te-11-buoc.jpg": "ee3f0b8b0b821dd87066a3ed684bb126034fa493734d430f84a6ec170d83a4f2",
+    "articles/epfl-matinvent-ai-thiet-ke-vat-lieu/": "1d49335fcc512a778022fb074ec06601b74b6b9c1bd3da61f85ccc0dc8a662d6",
+    "en/articles/epfl-matinvent-ai-thiet-ke-vat-lieu/": "eb3a37368b3022c7bcffe70f6e456aa6dc507bc7b6a05c43e5697925d7d31a58",
+    "images/epfl-matinvent-ai-thiet-ke-vat-lieu.jpg": "a6e8ba3252513f6cf6c73ee892f218c18f051369ee35eee1272ea7d7844f34c0"
+  },
+  "files": {
+    "scripts/wipo-9dec-0600-media.py": "2ca0b23a4e70afd6a1a4624b2a37eac4b7543a4d83f5a02ae5917d416d21d475",
+    "wipo-9dec-0600-media/batch.json": "93932b3094912bf94af66fde56afca189cab50adff5f12a1ba0073e999a3b54a",
+    "wipo-9dec-0600-media/epfl-matinvent-ai-thiet-ke-vat-lieu/en.mp4": "b86291c8e3f5013f66cb032cfb42187ed290fd1df17262081dcb7d82256f07e7",
+    "wipo-9dec-0600-media/epfl-matinvent-ai-thiet-ke-vat-lieu/vi.mp4": "b97e8ae0ac3d4550a589345f4341206870c4640ab3ec8612dc4d1196feeca7f3",
+    "wipo-9dec-0600-media/wipo-epct-5-0-nop-don-quoc-te-11-buoc/en.mp4": "db18c8f9b899168b0fe7e7635ec1c7e8f4c433575bb72914a627058011fba2cd",
+    "wipo-9dec-0600-media/wipo-epct-5-0-nop-don-quoc-te-11-buoc/vi.mp4": "cb3e6755fce7ddb8d62b5df5e943fc0db85999350b0d86b5de5292835589751d"
+  }
+}
