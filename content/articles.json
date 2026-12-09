@@ -1,6 +1,158 @@
 {
   "articles": [
     {
+      "slug": "wipo-epct-5-0-nop-don-quoc-te-11-buoc",
+      "status": "published",
+      "date": "2026-12-09",
+      "category": "wipo-news",
+      "title": {
+        "vi": "WIPO ra ePCT 5.0: nộp đơn sáng chế quốc tế qua 11 bước",
+        "en": "WIPO rolls out ePCT 5.0 with an 11-step filing guide"
+      },
+      "summary": {
+        "vi": "WIPO phát hành ePCT 5.0 ngày 8/12. Giao diện hướng dẫn 11 bước, cho lưu và xem trước bản nháp; trạng thái mới làm rõ khi hồ sơ còn chờ kiểm tra an ninh quốc gia.",
+        "en": "Released on 8 December, ePCT 5.0 guides applicants through 11 steps with saved drafts and previews. A new status makes pending national security checks visible."
+      },
+      "source": {
+        "name": "WIPO",
+        "url": "https://www.wipo.int/en/web/pct-system/w/news/2026/epct-5.0-makes-filing-and-managing-pct-applications-easier"
+      },
+      "images": [
+        {
+          "src": "/images/wipo-epct-5-0-nop-don-quoc-te-11-buoc.jpg",
+          "alt": {
+            "vi": "Đồ họa giải thích của Verti",
+            "en": "Verti explanatory graphic"
+          },
+          "credit": "Đồ họa giải thích / Explanatory graphic: Verti"
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Trước khi nộp",
+            "paragraphs": [
+              "Có thể xử lý từng phần, quay lại bước trước, lưu bản nháp và xem trước để phát hiện vấn đề. Bản nháp chưa phải đơn đã nộp: nên kiểm tra thông báo và biên nhận của cơ quan có thẩm quyền sau khi gửi."
+            ]
+          },
+          {
+            "heading": "Trong quá trình quản lý",
+            "paragraphs": [
+              "Workbench cho phép dùng đồng thời nhiều bộ lọc theo cột và đưa các thao tác quyền truy cập, danh mục và lưu trữ ra nút riêng. Công cụ chuyển đổi nội dung đơn hỗ trợ thêm tiếng Nhật bên cạnh tiếng Anh và Pháp; công bố không nói đã hỗ trợ tiếng Việt."
+            ]
+          },
+          {
+            "heading": "Hồ sơ chờ kiểm tra an ninh",
+            "paragraphs": [
+              "Trạng thái Pending Security Clearance áp dụng khi cơ quan nhận đơn cần thực hiện kiểm tra theo quy định quốc gia. Người đã có quyền vẫn xem được dữ liệu và tài liệu, nhưng chưa thể yêu cầu quyền mới cho tới khi cơ quan nhận đơn xác nhận hoàn tất thủ tục này. Đây không phải thông báo từ chối."
+            ]
+          },
+          {
+            "heading": "Tránh tắt nhầm thông báo",
+            "paragraphs": [
+              "Nếu đã nhận thông báo chính thức từ một cơ quan sở hữu trí tuệ, người dùng có thể tắt email báo trước trùng lặp của Văn phòng quốc tế. Lựa chọn áp dụng với mọi đơn gắn với email đó, nên cần kiểm tra luồng thông báo trước khi tắt. Bản cập nhật không tự thay đổi hạn nộp hay quy định bảo mật của từng nước."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Before filing",
+            "paragraphs": [
+              "The wizard lets applicants return to earlier sections, save a draft and preview it. A saved draft is not a filing; retain the confirmation and receiving Office receipt after submission."
+            ]
+          },
+          {
+            "heading": "After filing",
+            "paragraphs": [
+              "The Workbench combines column filters and puts access, portfolio and archiving controls on separate buttons. Japanese joins English and French in the application-body converter; the release does not announce Vietnamese support."
+            ]
+          },
+          {
+            "heading": "Pending Security Clearance",
+            "paragraphs": [
+              "The new status applies where a receiving Office must perform national security checks. Existing authorized users can still see the case; new access rights cannot be requested until the Office grants clearance. The status is not a refusal."
+            ]
+          },
+          {
+            "heading": "Check what will stop arriving",
+            "paragraphs": [
+              "Where an IP office sends its own official notices, a recipient can turn off duplicate advance messages from the International Bureau. The choice applies to all cases linked to the email address. The release does not change filing deadlines or national security rules."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "epfl-matinvent-ai-thiet-ke-vat-lieu",
+      "status": "published",
+      "date": "2026-12-09",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "EPFL thử dùng AI để tìm vật liệu mới với ít phép tính hơn",
+        "en": "EPFL tests an AI shortcut in the search for new materials"
+      },
+      "summary": {
+        "vi": "Ở cùng mức 250 phép đánh giá, mô hình MatInvent tìm được 43 cấu trúc tinh thể ứng viên gần vùng cấm mục tiêu, so với 11 của MatterGen. Đây là kết quả tính toán, chưa phải vật liệu đã chế tạo.",
+        "en": "With the same budget of 250 property calculations, MatInvent found 43 candidate crystal structures near a target band gap, versus 11 for MatterGen. These are computational results, not materials made in a lab."
+      },
+      "source": {
+        "name": "EPFL",
+        "url": "https://actu.epfl.ch/news/ai-designs-new-materials-with-fewer-calculations/"
+      },
+      "images": [
+        {
+          "src": "/images/epfl-matinvent-ai-thiet-ke-vat-lieu.jpg",
+          "alt": {
+            "vi": "Đồ họa giải thích của Verti",
+            "en": "Verti explanatory graphic"
+          },
+          "credit": "Đồ họa giải thích / Explanatory graphic: Verti"
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Tìm từ tính chất mong muốn",
+            "paragraphs": [
+              "Nhóm của Philippe Schwaller tại EPFL ghép mô hình khuếch tán để đề xuất cấu trúc tinh thể với học tăng cường để điều chỉnh đề xuất theo điểm đánh giá. Bộ nhớ giữ lại phương án tốt và hạn chế lặp cấu trúc tương tự."
+            ]
+          },
+          {
+            "heading": "Đọc đúng so sánh 43 và 11",
+            "paragraphs": [
+              "Hai mô hình cùng có 250 lượt tính trong một phép thử vùng cấm gần 3 eV. Những con số này là số ứng viên bền, mới và không trùng theo tiêu chí tính toán của bài báo. Không thể suy ra mô hình luôn tốt hơn gần bốn lần: phép thử nam châm không đất hiếm cho 14 so với 11 trong 200 lượt tính."
+            ]
+          },
+          {
+            "heading": "Bước tiếp theo là phòng thí nghiệm",
+            "paragraphs": [
+              "Đối với vật liệu điện tử và năng lượng, phương pháp có thể tiết kiệm công sàng lọc khi dữ liệu gán nhãn khan hiếm. Muốn biết ứng viên dùng được không, vẫn cần tổng hợp mẫu và đo tính chất. EPFL đưa tin 7/12; bài nghiên cứu gốc công bố 26/11: https://doi.org/10.1038/s42256-026-01334-5"
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Start with a target property",
+            "paragraphs": [
+              "Philippe Schwaller’s EPFL group combines a diffusion model proposing crystal structures with reinforcement learning that uses feedback from evaluations. It retains useful structures and discourages repeated suggestions."
+            ]
+          },
+          {
+            "heading": "What 43 versus 11 measures",
+            "paragraphs": [
+              "Both systems had a budget of 250 calculations on a test for a band gap near 3 eV. The counts refer to computationally stable, unique and novel candidates by the study criteria. They are not a general speedup: a separate rare-earth-free magnet test yielded 14 versus 11 with 200 calculations."
+            ]
+          },
+          {
+            "heading": "The next test is in the lab",
+            "paragraphs": [
+              "This approach could help screen electronics and energy materials when labelled data are scarce, but candidates still need synthesis and measurement. EPFL reported the study on 7 December; the original paper was published on 26 November: https://doi.org/10.1038/s42256-026-01334-5"
+            ]
+          }
+        ]
+      }
+    },
+    {
       "slug": "wipo-emadrid-quan-ly-nhan-hieu-quoc-te",
       "status": "published",
       "date": "2026-12-08",
