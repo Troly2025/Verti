@@ -1,0 +1,227 @@
+[
+  {
+    "slug": "nvidia-ai-tac-tu-4-den-36",
+    "status": "published",
+    "date": "2026-12-09",
+    "category": "wipo-news",
+    "title": {
+      "vi": "Từ 4% lên 36%: AI tác tử chiếm phần lớn hơn trong hồ sơ GenAI của Nvidia",
+      "en": "From 4% to 36%: AI agents take a larger share of Nvidia’s GenAI patent portfolio"
+    },
+    "summary": {
+      "vi": "Phân tích ngày 8/12 của WIPO ước tính tỷ trọng AI tác tử trong danh mục sáng chế AI tạo sinh của Nvidia tăng từ khoảng 4% trước năm 2024 lên khoảng 36% trong giai đoạn 2024–2025. Đây không phải thị phần AI toàn cầu.",
+      "en": "WIPO’s 8 December analysis estimates that agentic AI rose from about 4% to about 36% of Nvidia’s generative-AI patent portfolio, comparing the period before 2024 with 2024–2025. It is not a global market share."
+    },
+    "source": {
+      "name": "WIPO Patent Perspectives",
+      "url": "https://www.wipo.int/en/web/patent-analytics/w/blog/2026/what-patent-portfolios-reveal-about-ai-s-next-competitive-frontier"
+    },
+    "references": [
+      {
+        "label": {
+          "vi": "Báo cáo nền và phương pháp",
+          "en": "Underlying report and methodology"
+        },
+        "url": "https://www.wipo.int/web-publications/spark-patent-trends-update-in-genai/en/index.html"
+      }
+    ],
+    "images": [
+      {
+        "src": "/images/nvidia-ai-tac-tu-4-den-36.jpg",
+        "alt": {
+          "vi": "Từ 4% lên 36%: AI tác tử chiếm phần lớn hơn trong hồ sơ GenAI của Nvidia — đồ họa minh họa",
+          "en": "From 4% to 36%: AI agents take a larger share of Nvidia’s GenAI patent portfolio — editorial illustration"
+        },
+        "credit": "Đồ họa minh họa / Editorial illustration: Verti"
+      }
+    ],
+    "body": {
+      "vi": [
+        {
+          "heading": "Hai tỷ lệ đang so sánh điều gì?",
+          "paragraphs": [
+            "Mẫu số là danh mục sáng chế GenAI của chính Nvidia trong bộ dữ liệu WIPO, không phải toàn bộ sáng chế của hãng. WIPO phân loại AI tác tử dựa trên dấu hiệu trong tiêu đề và tóm tắt hồ sơ. Các tỷ lệ được làm tròn và mô tả cơ cấu hồ sơ, không phải số bằng đã cấp.",
+            "Bài phân tích đưa ra một đối chiếu: ở Google, tỷ trọng ước tính cũng tăng, từ khoảng 28% lên 40%. Không dùng các tỷ lệ này để xếp hạng số sáng chế tuyệt đối giữa hai công ty."
+          ]
+        },
+        {
+          "heading": "Từ mô hình đến hệ thống thực hiện tác vụ",
+          "paragraphs": [
+            "AI tác tử ở đây chỉ các hệ thống có thể lập kế hoạch hoặc thực hiện nhiều bước, chẳng hạn dùng công cụ để hoàn thành một tác vụ. Thay đổi trong danh mục là tín hiệu về hướng bảo hộ, không chứng minh sản phẩm đã thương mại hóa, đạt hiệu quả hay hoạt động tự chủ trong mọi tình huống."
+          ]
+        },
+        {
+          "heading": "Cách dùng dữ liệu",
+          "paragraphs": [
+            "Nhóm R&D có thể dùng hướng dịch chuyển này để chọn nhóm hồ sơ cần đọc kỹ. Để hiểu phạm vi bảo hộ, vẫn phải xem yêu cầu bảo hộ, tình trạng pháp lý và lãnh thổ của từng họ sáng chế. Bài ngày 8/12 phân tích cơ cấu; không phải một lần công bố mới báo cáo SPARK."
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "What is being compared?",
+          "paragraphs": [
+            "The denominator is Nvidia’s own GenAI patent portfolio in WIPO’s dataset, not all of Nvidia’s patents. The analysis identifies agentic AI from signals in titles and abstracts. The rounded estimates describe portfolio composition, not grants.",
+            "The article offers a comparison: Google’s estimated share also grew, from about 28% to 40%. These percentages do not rank the companies by absolute patent counts."
+          ]
+        },
+        {
+          "heading": "From models to systems that carry out tasks",
+          "paragraphs": [
+            "Agentic AI here describes systems that can plan or carry out multiple steps, for example by calling tools to complete a task. A portfolio shift is a signal of what companies seek to protect, not evidence of market adoption, effectiveness or general autonomy."
+          ]
+        },
+        {
+          "heading": "How to use the figures",
+          "paragraphs": [
+            "R&D teams can use the shift to identify which patent families merit closer reading. To understand protection, check claims, legal status and jurisdictions for each family. The 8 December blog analyses composition; it is not a fresh release of the SPARK totals."
+          ]
+        }
+      ]
+    },
+    "sync": {
+      "credit": "Đồ họa minh họa / Editorial illustration: Verti",
+      "source_name": "WIPO Patent Perspectives",
+      "anchors": [
+        "nvidia",
+        "36%",
+        "4%"
+      ],
+      "anchor_pairs": [
+        [
+          "nvidia",
+          "36%",
+          "4%"
+        ]
+      ],
+      "pages": [
+        "articles/nvidia-ai-tac-tu-4-den-36/",
+        "en/articles/nvidia-ai-tac-tu-4-den-36/",
+        "images/nvidia-ai-tac-tu-4-den-36.jpg"
+      ],
+      "photo": "src/images/nvidia-ai-tac-tu-4-den-36.jpg"
+    }
+  },
+  {
+    "slug": "swisstrade-5-trieu-franc-xuat-khau",
+    "status": "published",
+    "date": "2026-12-09",
+    "category": "cooperation",
+    "title": {
+      "vi": "SwissTrade+: 5 triệu CHF hỗ trợ năng lực xuất khẩu của Việt Nam",
+      "en": "SwissTrade+: CHF 5 million to strengthen Vietnam’s export capacity"
+    },
+    "summary": {
+      "vi": "Việt Nam và Thụy Sĩ khởi động giai đoạn II tại Hà Nội ngày 8/12. Dự án hỗ trợ chính sách và dịch vụ thương mại, không phải khoản tài trợ 5 triệu CHF chia trực tiếp cho doanh nghiệp.",
+      "en": "Vietnam and Switzerland launched the second phase in Hanoi on 8 December. The project supports trade policy and business services; its CHF 5 million budget is not a cash grant for individual firms."
+    },
+    "source": {
+      "name": "Bộ Công Thương",
+      "url": "https://moit.gov.vn/media/video/swisstrade-tiep-suc-doanh-nghiep-viet-khai-thac-co-hoi-tu-vefta.html"
+    },
+    "references": [
+      {
+        "label": {
+          "vi": "SECO: Ngân sách và cách triển khai",
+          "en": "SECO: Budget and delivery"
+        },
+        "url": "https://www.seco-cooperation.admin.ch/dam/en/sd-web/n7lLEipNHtCT/seco-factsheet-swisstrade-vietnam.pdf"
+      },
+      {
+        "label": {
+          "vi": "EFTA: Trạng thái hiệp định",
+          "en": "EFTA: Agreement status"
+        },
+        "url": "https://www.efta.int/trade-relations/free-trade-network/viet-nam"
+      }
+    ],
+    "images": [
+      {
+        "src": "/images/swisstrade-5-trieu-franc-xuat-khau.jpg",
+        "alt": {
+          "vi": "SwissTrade+: 5 triệu CHF hỗ trợ năng lực xuất khẩu của Việt Nam — đồ họa minh họa",
+          "en": "SwissTrade+: CHF 5 million to strengthen Vietnam’s export capacity — editorial illustration"
+        },
+        "credit": "Đồ họa minh họa / Editorial illustration: Verti"
+      }
+    ],
+    "body": {
+      "vi": [
+        {
+          "heading": "Ai triển khai?",
+          "paragraphs": [
+            "Bộ Công Thương, Đại sứ quán Thụy Sĩ tại Việt Nam và Trung tâm Thương mại Quốc tế (ITC) tổ chức lễ khởi động. SECO xác nhận ngân sách 5 triệu CHF; ITC thực hiện cùng Bộ Công Thương. Giai đoạn triển khai công bố là 2026–2030."
+          ]
+        },
+        {
+          "heading": "Doanh nghiệp Việt Nam có thể được hỗ trợ gì?",
+          "paragraphs": [
+            "Một trọng tâm là giúp các tổ chức hỗ trợ doanh nghiệp cung cấp dịch vụ thương mại tốt hơn. Đối với một nhà xuất khẩu, giá trị thực tế có thể nằm ở việc hiểu cách chứng minh xuất xứ và chuẩn bị hồ sơ theo tiêu chuẩn của thị trường đích. Đây là hướng sử dụng dịch vụ, không phải xác nhận doanh nghiệp đã được chọn hay quy trình xuất xứ đã thay đổi."
+          ]
+        },
+        {
+          "heading": "Doanh nghiệp Thụy Sĩ được gì?",
+          "paragraphs": [
+            "Hồ sơ rõ và nhà cung ứng được chuẩn bị tốt có thể giúp bên mua đánh giá nguồn hàng thuận lợi hơn. Thông báo không nêu người mua, đơn hàng, gói thầu hay đối tác đã chọn."
+          ]
+        },
+        {
+          "heading": "Theo dõi gì tiếp theo?",
+          "paragraphs": [
+            "Mốc hữu ích là tên các tổ chức tham gia, tiêu chí chọn ngành hoặc doanh nghiệp và thông báo đăng ký nếu có. Chưa thấy đợt mở đơn cho doanh nghiệp. Hiệp định EFTA–Việt Nam đã ký nhưng EFTA vẫn ghi chưa có hiệu lực; lễ khởi động không làm thuế ưu đãi tự động áp dụng."
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "Who delivers it?",
+          "paragraphs": [
+            "Vietnam’s Ministry of Industry and Trade, the Swiss Embassy in Vietnam and the International Trade Centre (ITC) held the launch. SECO confirms a CHF 5 million budget. ITC implements the project with the ministry. The announced implementation period is 2026–2030."
+          ]
+        },
+        {
+          "heading": "What could Vietnamese firms get?",
+          "paragraphs": [
+            "One priority is helping business support organisations improve trade services. For an exporter, that could mean learning how to substantiate origin and prepare records for the destination market. This is an example of how services may help, not a change to origin procedures or confirmation that any company has been selected."
+          ]
+        },
+        {
+          "heading": "What could Swiss firms gain?",
+          "paragraphs": [
+            "Clearer records and better-prepared suppliers may make it easier for buyers to assess sourcing options. The launch announcement names no buyer, order, tender or selected commercial partner."
+          ]
+        },
+        {
+          "heading": "What comes next?",
+          "paragraphs": [
+            "Watch for the participating support organisations, eligibility criteria and any public intake notice. No firm-level application window was verified. The EFTA–Vietnam agreement has been signed but EFTA still lists entry into force as pending; the launch does not activate preferential tariffs."
+          ]
+        }
+      ]
+    },
+    "sync": {
+      "credit": "Đồ họa minh họa / Editorial illustration: Verti",
+      "source_name": "Bộ Công Thương",
+      "anchors": [
+        "swisstrade",
+        "5 triệu"
+      ],
+      "anchor_pairs": [
+        [
+          "swisstrade",
+          "5 triệu"
+        ],
+        [
+          "swisstrade",
+          "CHF 5 million"
+        ]
+      ],
+      "pages": [
+        "articles/swisstrade-5-trieu-franc-xuat-khau/",
+        "en/articles/swisstrade-5-trieu-franc-xuat-khau/",
+        "images/swisstrade-5-trieu-franc-xuat-khau.jpg"
+      ],
+      "photo": "src/images/swisstrade-5-trieu-franc-xuat-khau.jpg"
+    }
+  }
+]
