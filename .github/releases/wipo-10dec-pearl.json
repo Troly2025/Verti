@@ -1,0 +1,14 @@
+{
+  "dist_sha256": "8e5d4dda6e033653d62a2cd80df738df8126a63a41863b9554530fc8ac238b4b",
+  "website": {
+    "articles/wipo-pearl-them-hon-7000-thuat-ngu/": "b392e373c5ceb78d9183ddcdd198cc0febb7985244d1c96ebd02928bfa464776",
+    "en/articles/wipo-pearl-them-hon-7000-thuat-ngu/": "4ac4a9eaf2a7595b22d2738023abf308d61e23ea28bdff647d2166ef748837da",
+    "images/wipo-pearl-them-hon-7000-thuat-ngu.jpg": "dbad1cb2b37e02ff53c9df3ae0c8440570c102bba2a604d3e0f2dc198b4340bb"
+  },
+  "files": {
+    "content/articles.json": "9987ae60debe47a50e44e90882f1891af6ea6bcebb125eb6433cc39c877c9a72",
+    "scripts/wipo-10dec-pearl.py": "d200d56193ebda0e320f0c2b381ae03d09a1ed0576cb009e88bf8a5cf260f47f",
+    "wipo-10dec-pearl/batch.json": "b11f779890ae24a7cf756f049bb32bb26911ebab12c503a1a9172396478ee46d",
+    "src/images/wipo-pearl-them-hon-7000-thuat-ngu.jpg": "dbad1cb2b37e02ff53c9df3ae0c8440570c102bba2a604d3e0f2dc198b4340bb"
+  }
+}

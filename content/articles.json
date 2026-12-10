@@ -1,6 +1,92 @@
 {
   "articles": [
     {
+      "slug": "wipo-pearl-them-hon-7000-thuat-ngu",
+      "status": "published",
+      "date": "2026-12-10",
+      "category": "wipo-news",
+      "title": {
+        "vi": "WIPO Pearl thêm hơn 7.000 thuật ngữ sáng chế, gồm 365 thuật ngữ về AI đa phương thức",
+        "en": "WIPO Pearl adds 7,000-plus patent terms, including 365 for multimodal AI"
+      },
+      "summary": {
+        "vi": "Bản cập nhật ngày 9/12 nâng kho thuật ngữ khoa học, kỹ thuật và pháp lý của WIPO lên hơn 292.000 mục trong 10 ngôn ngữ. Bộ từ về AI được phát triển cùng Cơ quan Dịch thuật của Chính phủ Canada.",
+        "en": "The 9 December release brings WIPO’s pool of scientific, technical and legal terms to over 292,000 across 10 languages. The AI terminology was developed with the Canadian government’s Translation Bureau."
+      },
+      "source": {
+        "name": "WIPO Pearl",
+        "url": "https://www.wipo.int/en/web/wipo-pearl/w/news/2026/7-000-patent-related-terms-added-to-wipo-pearl-terminology-database"
+      },
+      "references": [
+        {
+          "label": {
+            "vi": "Bộ thuật ngữ AI đa phương thức và cách tìm",
+            "en": "Multimodal AI terminology and how to find it"
+          },
+          "url": "https://www.wipo.int/en/web/wipo-pearl/w/news/2026/wipo-pearl-adds-multimodal-ai-terminology-developed-with-the-government-of-canada"
+        },
+        {
+          "label": {
+            "vi": "Tra cứu WIPO Pearl",
+            "en": "Search WIPO Pearl"
+          },
+          "url": "https://wipopearl.wipo.int/"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/wipo-pearl-them-hon-7000-thuat-ngu.jpg",
+          "alt": {
+            "vi": "Đồ họa biên tập với hơn 7.000 thuật ngữ mới và 365 thuật ngữ AI",
+            "en": "Editorial graphic: more than 7,000 new terms and 365 AI terms"
+          },
+          "credit": "Đồ họa minh họa / Editorial illustration: Verti"
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "7.000 thuật ngữ không phải 7.000 hồ sơ sáng chế",
+            "paragraphs": [
+              "WIPO thông báo ngày 9/12/2026 rằng đợt cập nhật thêm hơn 7.000 thuật ngữ. Sau cập nhật, WIPO Pearl có hơn 292.000 thuật ngữ trong 10 ngôn ngữ. WIPO cho biết khoảng 32.000 khái niệm đã có liên kết sang các khái niệm khác trong công cụ bản đồ khái niệm; một khái niệm có thể có nhiều thuật ngữ."
+            ]
+          },
+          {
+            "heading": "365 thuật ngữ về AI đa phương thức",
+            "paragraphs": [
+              "WIPO và đơn vị chuẩn hóa thuật ngữ của Cơ quan Dịch thuật thuộc Chính phủ Canada xây dựng hơn 50 hồ sơ thuật ngữ, tương ứng 365 thuật ngữ. Riêng bộ này có tiếng Anh, Pháp, Bồ Đào Nha và Tây Ban Nha. Không nên đọc con số 10 ngôn ngữ của toàn kho thành 10 ngôn ngữ cho bộ AI mới."
+            ]
+          },
+          {
+            "heading": "Cách áp dụng khi tra cứu sáng chế",
+            "paragraphs": [
+              "Trong Linguistic Search, vào Search options, chọn Show a collection rồi chọn Multimodal AI. Có thể đối chiếu thuật ngữ rồi mở PATENTSCOPE để tìm hồ sơ có từ tương ứng. Người dùng Việt Nam có thể dùng bảng thuật ngữ này làm điểm xuất phát khi chọn từ khóa quốc tế; khi đánh giá phạm vi bảo hộ vẫn phải đọc yêu cầu bảo hộ và kiểm tra tình trạng pháp lý của từng hồ sơ."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Terms are not patent applications",
+            "paragraphs": [
+              "WIPO said on 9 December 2026 that the release added more than 7,000 terms. WIPO Pearl now contains more than 292,000 terms across 10 languages. About 32,000 concepts are linked to other concepts in the Concept Map Search, and a concept can have multiple terms."
+            ]
+          },
+          {
+            "heading": "365 multimodal AI terms",
+            "paragraphs": [
+              "WIPO and the terminology standardization division of Canada’s Translation Bureau produced more than 50 terminology records covering 365 terms. This AI collection is available in English, French, Portuguese and Spanish. The database as a whole, not the new AI collection, spans 10 languages."
+            ]
+          },
+          {
+            "heading": "Putting the vocabulary to work",
+            "paragraphs": [
+              "In Linguistic Search, open Search options, choose Show a collection, and select Multimodal AI. Cross-check terms and use the PATENTSCOPE connection to search for relevant filings. This gives teams in Viet Nam a starting point for international search terms; it does not replace reviewing claims and legal status."
+            ]
+          }
+        ]
+      }
+    },
+    {
       "slug": "staubli-tim-nguon-cung-noi-dia-bac-ninh",
       "status": "published",
       "date": "2026-12-10",
