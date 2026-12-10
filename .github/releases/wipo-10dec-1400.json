@@ -1,0 +1,21 @@
+{
+  "files": {
+    "content/articles.json": "b0cc20298b364c4b622d1cb49290b275ab5f25785dd4dd6a4e89eaa5f6ff5c09",
+    "wipo-10dec-1400/batch.json": "44b9b4a04813934f3eee429107c23ddfc6071cf1d56fb426abe08fd431592d82",
+    "scripts/wipo-10dec-1400.py": "9259be944b0b549757d6ae5df2f70d187eef1171b6bd0472d389474b565b42fe",
+    "src/images/cbam-eu-na-uy-iceland-nguong-50-tan.jpg": "98f7ef84ff956deae5fba11bc4393c1b4f65ab8dd5ea3ee5f2ac32c7a15796ac",
+    "src/images/wto-phu-nu-kinh-doanh-so-tu-doi-che.jpg": "7c1dea011163568f351c31c9f56537b88c9753766b96180435fabec334504f85",
+    "src/images/vasi-linh-kien-tu-dong-hoa-thi-truong-thuy-si.jpg": "5632eab16d356323ff9c92aef8761c2278004b8bf5674e84d8f2d61f79a1b584"
+  },
+  "pages": [
+    "articles/cbam-eu-na-uy-iceland-nguong-50-tan/",
+    "en/articles/cbam-eu-na-uy-iceland-nguong-50-tan/",
+    "images/cbam-eu-na-uy-iceland-nguong-50-tan.jpg",
+    "articles/wto-phu-nu-kinh-doanh-so-tu-doi-che/",
+    "en/articles/wto-phu-nu-kinh-doanh-so-tu-doi-che/",
+    "images/wto-phu-nu-kinh-doanh-so-tu-doi-che.jpg",
+    "articles/vasi-linh-kien-tu-dong-hoa-thi-truong-thuy-si/",
+    "en/articles/vasi-linh-kien-tu-dong-hoa-thi-truong-thuy-si/",
+    "images/vasi-linh-kien-tu-dong-hoa-thi-truong-thuy-si.jpg"
+  ]
+}

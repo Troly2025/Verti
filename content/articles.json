@@ -1,6 +1,276 @@
 {
   "articles": [
     {
+      "slug": "cbam-eu-na-uy-iceland-nguong-50-tan",
+      "status": "published",
+      "date": "2026-12-10",
+      "category": "wto-news",
+      "title": {
+        "vi": "30 tấn thép vào EU, 25 tấn vào Na Uy: vượt ngưỡng CBAM không?",
+        "en": "30 tonnes into the EU, 25 into Norway: one CBAM threshold?"
+      },
+      "summary": {
+        "vi": "Từ 1/1/2027, cùng một nhà nhập khẩu cộng lượng hàng thuộc diện áp dụng qua EU, Na Uy và Iceland khi tính ngưỡng 50 tấn mỗi năm.",
+        "en": "From 1 January 2027, the same importer counts covered goods across the EU, Norway and Iceland toward a single annual 50-tonne threshold."
+      },
+      "source": {
+        "name": "Ủy ban châu Âu / European Commission",
+        "url": "https://taxation-customs.ec.europa.eu/news/norway-and-iceland-sign-agreement-join-cbam-common-central-platform-procurement-arrangement-2026-12-10_en"
+      },
+      "references": [
+        {
+          "url": "https://taxation-customs.ec.europa.eu/document/download/8d8c0277-4fcb-4148-a919-7e0ed5a18b68_en?filename=Notice+CBAM+implementation+following+EEA+agreement.pdf",
+          "label": {
+            "vi": "Thông báo áp dụng CBAM trong EEA / Commission implementation notice",
+            "en": "Thông báo áp dụng CBAM trong EEA / Commission implementation notice"
+          }
+        },
+        {
+          "url": "https://www.seco.admin.ch/en/carbon-border-adjustment-mechanism-eu-cbam",
+          "label": {
+            "vi": "SECO: hàng xuất xứ Thụy Sĩ / Swiss-origin goods",
+            "en": "SECO: hàng xuất xứ Thụy Sĩ / Swiss-origin goods"
+          }
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "30 cộng 25 là 55, không phải hai hạn mức",
+            "paragraphs": [
+              "Giả sử cùng một nhà nhập khẩu trong năm 2027 nhập riêng 30 tấn thép thuộc diện CBAM vào EU và 25 tấn vào Na Uy từ ngoài vùng CBAM chung. Khi tính ngưỡng, tổng là 55 tấn. Đây là ví dụ giả định, không phải kết luận cho một lô hàng cụ thể."
+            ]
+          },
+          {
+            "heading": "Ngày áp dụng khác ngày mở nền tảng",
+            "paragraphs": [
+              "Ủy ban châu Âu thông báo ngày 10/12 rằng ba bên đã ký thỏa thuận về nền tảng chứng chỉ ngày 7/12. Na Uy và Iceland áp dụng đầy đủ từ 1/1/2027; nền tảng được lên lịch mở ngày 1/2/2027. Thỏa thuận không phải một sắc thuế mới."
+            ]
+          },
+          {
+            "heading": "Không đếm hai lần cùng một lô",
+            "paragraphs": [
+              "Ngưỡng tính theo khối lượng áp dụng cho sắt thép, nhôm, xi măng và phân bón thuộc diện điều chỉnh, không áp dụng cho điện và hydro. Hàng đã được thông quan và chịu CBAM trong vùng chung có thể không phải tính lại khi di chuyển nội vùng nếu có chứng từ phù hợp."
+            ]
+          },
+          {
+            "heading": "Điểm doanh nghiệp Việt cần hỏi đối tác",
+            "paragraphs": [
+              "Hỏi ai đứng tên nhập khẩu, mã CN nào áp dụng, tổng lượng hàng năm của nhà nhập khẩu và họ cần dữ liệu phát thải gì. Hàng có xuất xứ Thụy Sĩ được xét theo quy tắc xuất xứ không ưu đãi riêng; chuyển tải qua Thụy Sĩ không biến hàng Việt Nam thành hàng có xuất xứ Thụy Sĩ."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Thirty plus twenty-five counts as fifty-five",
+            "paragraphs": [
+              "Suppose one importer separately brings 30 tonnes of covered steel into the EU and 25 into Norway from outside the common CBAM area during 2027. Its combined total is 55 tonnes. This is a hypothetical example, not a ruling for a shipment."
+            ]
+          },
+          {
+            "heading": "Two different dates",
+            "paragraphs": [
+              "The European Commission announced on 10 December that the parties signed the common certificate-platform arrangement on 7 December. Full application in Norway and Iceland starts on 1 January 2027; the platform is scheduled to open on 1 February. The signing is not a new tax."
+            ]
+          },
+          {
+            "heading": "Do not double count one consignment",
+            "paragraphs": [
+              "The mass threshold covers relevant iron and steel, aluminium, cement and fertiliser goods, not electricity or hydrogen. Qualifying movements within the common area after release and application of CBAM can be exempt with the required evidence."
+            ]
+          },
+          {
+            "heading": "What Vietnamese exporters can check",
+            "paragraphs": [
+              "Ask who is the importer, which CN code applies, the importer’s combined annual tonnage and what emissions data it needs. Swiss-origin goods have a separate treatment under non-preferential origin rules. Merely transiting Switzerland does not make Vietnamese-origin goods Swiss."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/cbam-eu-na-uy-iceland-nguong-50-tan.jpg",
+          "alt": {
+            "vi": "Sơ đồ ví dụ CBAM",
+            "en": "An illustrative CBAM calculation"
+          },
+          "credit": "Đồ họa biên tập VERTI, không phải ảnh sự kiện / VERTI editorial graphic, not event footage."
+        }
+      ]
+    },
+    {
+      "slug": "wto-phu-nu-kinh-doanh-so-tu-doi-che",
+      "status": "published",
+      "date": "2026-12-10",
+      "category": "wto-news",
+      "title": {
+        "vi": "Từ đồi chè đến đơn hàng online: doanh nghiệp nữ có thể học gì?",
+        "en": "From tea hills to online orders: lessons for women-led exporters"
+      },
+      "summary": {
+        "vi": "WTO giới thiệu bộ tra cứu 215 chính sách, sáng kiến từ 19 bên đóng góp. Một câu chuyện riêng ở Thái Nguyên cho thấy bán hàng số có thể bắt đầu từ đâu.",
+        "en": "The WTO unveiled a searchable stocktake of 215 initiatives and policies from 19 contributors. A separate example from Thai Nguyen shows one way into digital trade."
+      },
+      "source": {
+        "name": "WTO",
+        "url": "https://www.wto.org/english/news_e/news26_e/women_07dec26_580_e.htm"
+      },
+      "references": [
+        {
+          "url": "https://www.shetrades.com/story/how-one-womans-tea-travelled-from-viet-nam-to-four-continents/",
+          "label": {
+            "vi": "ITC: Hà Thái Tea",
+            "en": "ITC: Hà Thái Tea"
+          }
+        },
+        {
+          "url": "https://learn.shetrades.com/course/index.php?categoryid=323&lang=vi",
+          "label": {
+            "vi": "SheTrades: khóa tiếng Việt",
+            "en": "SheTrades: khóa tiếng Việt"
+          }
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Kho tra cứu mới, không phải gói tài trợ",
+            "paragraphs": [
+              "Ngày 7/12, WTO giới thiệu bộ tổng hợp 215 chính sách và sáng kiến về phụ nữ và số hóa thương mại từ 19 bên đóng góp. Kho dùng để tìm và so sánh cách hỗ trợ, không phải đơn xin tài trợ hay danh sách chương trình đang nhận hồ sơ."
+            ]
+          },
+          {
+            "heading": "Một kinh nghiệm có trước",
+            "paragraphs": [
+              "Năm 2025, Trung tâm Thương mại Quốc tế giới thiệu trường hợp Nguyễn Thị Hiền và Hà Thái Tea ở Thái Nguyên. Khi khách không thể tới tận nơi trong đại dịch, doanh nghiệp thử bán trực tiếp qua mạng và cho khách thấy sản phẩm đến từ đâu. Đây là trường hợp riêng do ITC ghi nhận, không phải kết quả của kho WTO mới."
+            ]
+          },
+          {
+            "heading": "Việc có thể thử ngay",
+            "paragraphs": [
+              "Danh mục SheTrades có các khóa tiếng Việt về tính giá, hợp đồng và chứng từ xuất khẩu. Người bán có thể bắt đầu bằng một bảng giá cho cùng quy cách, khối lượng và điều kiện giao hàng, kèm dữ liệu truy xuất khách có thể kiểm tra. Danh mục không công bố ngày khai giảng cụ thể."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "A stocktake, not a grant call",
+            "paragraphs": [
+              "On 7 December the WTO introduced a searchable collection of 215 policies and initiatives on women and trade digitalization from 19 contributors. It is a reference for comparing approaches, not a grant application or proof that a listed programme is open."
+            ]
+          },
+          {
+            "heading": "An earlier business example",
+            "paragraphs": [
+              "In 2025 the International Trade Centre profiled Nguyen Thi Hien and Ha Thai Tea in Thai Nguyen. When buyers could not visit during the pandemic, the company tried direct online sales and let buyers see where the product came from. This separate case is not an outcome of the new WTO stocktake."
+            ]
+          },
+          {
+            "heading": "A practical next step",
+            "paragraphs": [
+              "The SheTrades catalogue includes Vietnamese courses on pricing, contracts and export documents. A supplier can start with one comparable price sheet for the same specifications, volumes and delivery terms, backed by origin records customers can check. The catalogue does not give a confirmed course start date."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/wto-phu-nu-kinh-doanh-so-tu-doi-che.jpg",
+          "alt": {
+            "vi": "Đồ họa 215 sáng kiến từ 19 bên",
+            "en": "Illustration of 215 entries from 19 contributors"
+          },
+          "credit": "Đồ họa biên tập VERTI, không phải ảnh sự kiện / VERTI editorial graphic, not event footage."
+        }
+      ]
+    },
+    {
+      "slug": "vasi-linh-kien-tu-dong-hoa-thi-truong-thuy-si",
+      "status": "published",
+      "date": "2026-12-10",
+      "category": "cooperation",
+      "title": {
+        "vi": "VASI xúc tiến linh kiện và tự động hóa ở Thụy Sĩ: đã tới đâu?",
+        "en": "Vietnamese suppliers look to Switzerland: what has VASI confirmed?"
+      },
+      "summary": {
+        "vi": "Hiệp hội cho biết đang xúc tiến tại Thụy Sĩ và Đức, và dự kiến mời doanh nghiệp Thụy Sĩ thăm nhà máy hội viên. Chưa có người mua hay đơn hàng được công bố.",
+        "en": "Vietnam’s supporting-industry association says it is promoting components and automation in Switzerland and Germany. No named buyers or orders have been announced."
+      },
+      "source": {
+        "name": "Cục Đầu tư nước ngoài / Foreign Investment Agency",
+        "url": "https://via.gov.vn/tin-tuc/t25506/fta-viet-nam--efta-co-hoi-de-doanh-nghiep-viet-tiep-can-cong-nghe-cao"
+      },
+      "references": [
+        {
+          "url": "https://www.efta.int/trade-relations/free-trade-network/viet-nam",
+          "label": {
+            "vi": "EFTA: Viet Nam",
+            "en": "EFTA: Viet Nam"
+          }
+        },
+        {
+          "url": "https://www.bazg.admin.ch/en/abolition-industrial-tariffs-january-2024",
+          "label": {
+            "vi": "Swiss customs: Industrial tariff abolition",
+            "en": "Swiss customs: Industrial tariff abolition"
+          }
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Tín hiệu xúc tiến, chưa phải đơn hàng",
+            "paragraphs": [
+              "Trong bài đăng ngày 10/12 trên Cục Đầu tư nước ngoài, đại diện VASI cho biết hiệp hội có đoàn xúc tiến linh kiện kim loại và tự động hóa ở Thụy Sĩ và Đức, dự kiến kết nối qua mạng lưới doanh nghiệp Thụy Sĩ tại Singapore và mời các doanh nghiệp Thụy Sĩ thăm nhà máy hội viên. Không có tên người mua, lịch, đầu mối đăng ký công khai hay hợp đồng đã xác nhận."
+            ]
+          },
+          {
+            "heading": "Doanh nghiệp Việt có thể chuẩn bị gì",
+            "paragraphs": [
+              "Với linh kiện cơ khí hoặc tự động hóa, bộ hồ sơ tiếng Anh nêu rõ vật liệu, dung sai, năng lực đo kiểm, công suất và truy xuất lô sẽ giúp đối tác đánh giá trước khi quyết định thăm nhà máy. Đây là gợi ý biên tập, không phải yêu cầu đã xác nhận của một người mua."
+            ]
+          },
+          {
+            "heading": "Điều đáng theo dõi ở phía Thụy Sĩ",
+            "paragraphs": [
+              "Nếu có lịch thăm hoặc yêu cầu chào giá công khai, đó mới là bước tiến cụ thể. EFTA vẫn liệt kê hiệp định với Việt Nam ở trạng thái chờ hiệu lực. Việc Thụy Sĩ bỏ thuế công nghiệp từ 2024 là chính sách riêng, không chứng minh một mặt hàng hoặc lô hàng cụ thể đủ điều kiện ưu đãi."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "A lead, not an order",
+            "paragraphs": [
+              "In an interview published by Viet Nam’s Foreign Investment Agency on 10 December, VASI said it had a delegation promoting metal components and automation in Switzerland and Germany. It plans to work through Swiss business networks in Singapore and invite Swiss firms to member factories. No named buyer, date, public sign-up or verified contract was announced."
+            ]
+          },
+          {
+            "heading": "What Vietnamese suppliers can prepare",
+            "paragraphs": [
+              "A short English capability file with materials, tolerances, measurement capability, capacity and lot traceability can help a buyer assess a potential factory visit. This is a practical suggestion, not a requirement from an identified buyer."
+            ]
+          },
+          {
+            "heading": "What to watch in Switzerland",
+            "paragraphs": [
+              "A dated invitation or a public request for quotations would be a tangible next step. EFTA still lists entry into force as pending. Switzerland’s separate repeal of industrial tariffs in 2024 does not establish the treatment of a particular shipment."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/vasi-linh-kien-tu-dong-hoa-thi-truong-thuy-si.jpg",
+          "alt": {
+            "vi": "Đồ họa tuyến xúc tiến linh kiện",
+            "en": "Illustration of supplier outreach"
+          },
+          "credit": "Đồ họa biên tập VERTI, không phải ảnh sự kiện / VERTI editorial graphic, not event footage."
+        }
+      ]
+    },
+    {
       "slug": "ho-tro-thuong-mai-viet-nam-2769-ty-usd",
       "status": "published",
       "date": "2026-12-10",
