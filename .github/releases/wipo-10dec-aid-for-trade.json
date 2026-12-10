@@ -1,0 +1,14 @@
+{
+  "dist_sha256": "17b33d24b8dae2fd81433e9a978caaba71245e3b2e7012d7b294eac5a1b49855",
+  "website": {
+    "articles/ho-tro-thuong-mai-viet-nam-2769-ty-usd/": "be2b724f91ddf5c657e9a3f2ef846c42254d2e967dcdfe324bcd9f03d7ab8935",
+    "en/articles/ho-tro-thuong-mai-viet-nam-2769-ty-usd/": "50b0fd08b48259b2757d2cea47370d10c644ef0e7a7de3223bb4fa66326bdf2c",
+    "images/ho-tro-thuong-mai-viet-nam-2769-ty-usd.jpg": "c44284546b4cdb8733f0f80012560aee35cc69c60efe57af2cd378d493154ba8"
+  },
+  "files": {
+    "content/articles.json": "ae98a51c8829813ee8d743bb0272b95e86bbb1429343f1f9d0d7843adf0ef9e7",
+    "wipo-10dec-aid-for-trade/batch.json": "2e01a976f1ddd22738294a06b7decf11af6ad76593e30331eb663f1027094ba1",
+    "src/images/ho-tro-thuong-mai-viet-nam-2769-ty-usd.jpg": "c44284546b4cdb8733f0f80012560aee35cc69c60efe57af2cd378d493154ba8",
+    "scripts/wipo-10dec-aid-for-trade.py": "f638182e5ace9a08757f443f903887982f61dea46ef8c79200f153f1768fb362"
+  }
+}
