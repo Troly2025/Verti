@@ -1,6 +1,115 @@
 {
   "articles": [
     {
+      "slug": "staubli-tim-nguon-cung-noi-dia-bac-ninh",
+      "status": "published",
+      "date": "2026-12-10",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Stäubli tuyển kỹ sư phát triển nhà cung ứng Việt Nam tại Bắc Ninh",
+        "en": "Stäubli is hiring to develop Vietnamese suppliers in Bắc Ninh"
+      },
+      "summary": {
+        "vi": "Tập đoàn công nghiệp Thụy Sĩ tuyển kỹ sư mua hàng tại Khu công nghiệp Thuận Thành I. Một trong các nhiệm vụ là tìm và đánh giá nhà sản xuất Việt Nam để thay thế linh kiện trước đây phải nhập khẩu. Đây là tín hiệu sớm, chưa phải mời thầu.",
+        "en": "The Swiss industrial group is recruiting a procurement engineer at Thuận Thành I Industrial Park. One duty is to identify and qualify Vietnamese manufacturers for components previously sourced abroad. It is an early sourcing signal, not a tender."
+      },
+      "source": {
+        "name": "Stäubli",
+        "url": "https://www.staubli.com/global/en/careers/job-details.job-744000164179089.html"
+      },
+      "references": [
+        {
+          "label": {
+            "vi": "Danh sách tuyển dụng và ngày đăng",
+            "en": "Careers list and posting date"
+          },
+          "url": "https://www.staubli.com/ch/fr/carriere/liste-des-postes.html"
+        },
+        {
+          "label": {
+            "vi": "Vị trí kỹ sư chất lượng nhà cung ứng",
+            "en": "Supplier Quality Engineer posting"
+          },
+          "url": "https://www.staubli.com/global/fr/carriere/detail-du-poste.job-744000164178939.html"
+        },
+        {
+          "label": {
+            "vi": "Thông tin trụ sở tập đoàn",
+            "en": "Group headquarters"
+          },
+          "url": "https://www.staubli.com/global/en/about-us/our-business-units.html"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/staubli-tim-nguon-cung-noi-dia-bac-ninh.jpg",
+          "alt": {
+            "vi": "Minh họa mặt cắt chi tiết cơ khí và thước đo, không phải ảnh nhà máy",
+            "en": "Illustration of a machined part and a measuring gauge, not a factory photograph"
+          },
+          "credit": "Minh họa biên tập / Editorial illustration: Verti"
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Điều Stäubli đã công bố",
+            "paragraphs": [
+              "Danh sách tuyển dụng chính thức của Stäubli ghi ngày 29/11/2026 cho vị trí kỹ sư mua hàng tại NX-05, lô CN4-1, Khu công nghiệp Thuận Thành I, Bắc Ninh. Cùng địa điểm, hãng đăng tuyển kỹ sư chất lượng nhà cung ứng. Stäubli đặt trụ sở tại Pfäffikon, bang Schwyz, Thụy Sĩ.",
+              "Mô tả công việc nói đến việc tìm và đánh giá nhà sản xuất trong nước để nội địa hóa linh kiện trước đây mua từ nước ngoài. Bộ phận mua hàng sẽ phối hợp với kỹ thuật sản xuất, chất lượng và kế hoạch để đánh giá năng lực và theo dõi hiệu suất."
+            ]
+          },
+          {
+            "heading": "Nhà cung ứng Việt Nam có thể chuẩn bị gì?",
+            "paragraphs": [
+              "Doanh nghiệp cơ khí và linh kiện có thể chuẩn bị hồ sơ năng lực bằng tiếng Anh: công đoạn tự thực hiện, dải dung sai có thể chứng minh, năng lực đo kiểm, truy xuất theo lô, công suất và thời gian giao. Đây là gợi ý chuẩn bị, không phải bộ tiêu chí do Stäubli công bố.",
+              "Mốc đáng theo dõi tiếp theo là khi hãng công bố nhóm hàng, quy trình đánh giá hoặc kênh tiếp nhận hồ sơ nhà cung ứng. Cổng tuyển dụng hiện nhận hồ sơ việc làm, không phải kênh đăng ký làm nhà cung ứng."
+            ]
+          },
+          {
+            "heading": "Ý nghĩa với doanh nghiệp Thụy Sĩ",
+            "paragraphs": [
+              "Trường hợp này cho thấy một tập đoàn Thụy Sĩ đang xây dựng năng lực tìm nguồn cung tại Việt Nam. Chưa thấy cơ hội bán hàng riêng cho một doanh nghiệp Thụy Sĩ khác, cũng chưa có bằng chứng hàng mua tại Việt Nam sẽ được xuất sang Thụy Sĩ."
+            ]
+          },
+          {
+            "heading": "Trạng thái: tín hiệu sớm",
+            "paragraphs": [
+              "Các tin tuyển dụng xác nhận nhiệm vụ phát triển nhà cung ứng. Chúng không xác nhận đơn hàng, danh sách linh kiện, ngân sách, thời hạn nộp hồ sơ, công suất hay việc dây chuyền đã sản xuất. Kiểm tra nguồn ngày 10/12/2026."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What Stäubli disclosed",
+            "paragraphs": [
+              "Stäubli’s careers list dates the procurement-engineer posting to 29 November 2026. The position is based at NX-05, Plot CN4-1, Thuận Thành I Industrial Park, Bắc Ninh. A supplier-quality engineer role is listed at the same location. Stäubli is headquartered in Pfäffikon, in the Swiss canton of Schwyz.",
+              "The procurement role includes finding and qualifying local manufacturers to replace previously imported components. The description also calls for coordination with manufacturing engineering, quality and planning."
+            ]
+          },
+          {
+            "heading": "How Vietnamese suppliers can prepare",
+            "paragraphs": [
+              "Engineering and component manufacturers can prepare an English capability profile with in-house processes, demonstrated tolerances, inspection capacity, batch traceability, available capacity and lead times. This is practical preparation, not Stäubli’s published qualification checklist.",
+              "Watch for a component list, a supplier-qualification process or a formal intake channel. The careers site is for job applications, not supplier registration."
+            ]
+          },
+          {
+            "heading": "What it means for Swiss companies",
+            "paragraphs": [
+              "The posting shows a Swiss group building local sourcing capacity in Viet Nam. It does not establish a selling opportunity for another Swiss business or prove any components will be shipped to Switzerland."
+            ]
+          },
+          {
+            "heading": "Status: early signal",
+            "paragraphs": [
+              "The recruitment notices confirm a supplier-development function. They do not establish orders, component specifications, budgets, an application deadline, production capacity or operating status. Sources checked on 10 December 2026."
+            ]
+          }
+        ]
+      }
+    },
+    {
       "slug": "nvidia-ai-tac-tu-4-den-36",
       "status": "published",
       "date": "2026-12-09",
