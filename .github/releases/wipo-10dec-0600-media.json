@@ -1,0 +1,13 @@
+{
+  "website": {
+    "articles/staubli-tim-nguon-cung-noi-dia-bac-ninh/": "79c33027868e799a06bd60f939ee8bb5c895340dbbdfeca8e2573628505a61b7",
+    "en/articles/staubli-tim-nguon-cung-noi-dia-bac-ninh/": "c7dad286c26773d0750f59e9da3011aa90d6f1b43519b2e722823b3e6af19d1c",
+    "images/staubli-tim-nguon-cung-noi-dia-bac-ninh.jpg": "d2fb35ae45bbd69c524e7ff61d3f5f3f40ff4ebd8d9800eacaabe0a80a8d664e"
+  },
+  "files": {
+    "scripts/wipo-10dec-0600-media.py": "dc847217f7c48e19130f44a80861ffe742ddfbf8b573869194c68a1b52f1262e",
+    "wipo-10dec-0600-media/batch.json": "357d1834c011b89c9dc44d1bc14d2a633feda961065c28cfac1cd080f66c157d",
+    "wipo-10dec-0600-media/staubli-tim-nguon-cung-noi-dia-bac-ninh/vi.mp4": "b69dcae2f1ff8fc618dc686b73e3f90da70d2603767c57c24275741947ba149d",
+    "wipo-10dec-0600-media/staubli-tim-nguon-cung-noi-dia-bac-ninh/en.mp4": "df7023a9ff6dc6f385fd1df284cd08842a05ff3085900c7a58259180bdc7c0a2"
+  }
+}
