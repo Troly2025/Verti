@@ -1,0 +1,13 @@
+{
+  "website": {
+    "articles/chip-microled-tu-lap-75-giay/": "5b1321493d1bc360b1542c895073abf0e097b0882c16510968b0d7f977542f9d",
+    "en/articles/chip-microled-tu-lap-75-giay/": "54eddb00133dd95dd744e72ea476ba7de55904529626b12da62780832be5e61c",
+    "images/chip-microled-tu-lap-75-giay.jpg": "b51685fff70a085c8f04e6d841bd09951fe12b43692f1318dd683b2624986b5b"
+  },
+  "files": {
+    "scripts/wipo-10dec-microled-media.py": "ad794e7160ab95558e1c1a1073d8cd5014c909eb904499c1f35bb727d97a6ab1",
+    "wipo-10dec-microled-media/batch.json": "0b902fdeb08acc376e25c26f165d1e0e43aca9c430045fc87085b81e625dc314",
+    "wipo-10dec-microled-media/chip-microled-tu-lap-75-giay/vi.mp4": "eaf27fc0058d95042b401352b51682547ccf171ff2ce32f0aceefa3c0d9cc32a",
+    "wipo-10dec-microled-media/chip-microled-tu-lap-75-giay/en.mp4": "6c9899e8c225026a75641ea40ccebdd3451eb1fdbad33b603db2063277129818"
+  }
+}
