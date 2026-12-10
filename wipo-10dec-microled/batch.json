@@ -1,0 +1,106 @@
+[
+  {
+    "slug": "chip-microled-tu-lap-75-giay",
+    "status": "published",
+    "date": "2026-12-10",
+    "category": "frontier-tech",
+    "title": {
+      "vi": "Chip microLED 18 micromét tự tìm chỗ trong 75 giây",
+      "en": "18-micrometre microLEDs find their spots in 75 seconds"
+    },
+    "summary": {
+      "vi": "Thay vì đặt từng chip một, nhóm nghiên cứu dùng dòng chất lỏng để đưa hàng nghìn chip đến các vị trí lắp. Tỷ lệ lắp đạt 99,92% ở mốc 75 giây trong thử nghiệm, chưa phải tỷ lệ thành phẩm.",
+      "en": "Instead of placing chips one at a time, researchers used a liquid to bring thousands to their landing sites. Assembly yield reached 99.92% at 75 seconds in the lab, not on a production line."
+    },
+    "source": {
+      "name": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11402-w"
+    },
+    "references": [],
+    "images": [
+      {
+        "src": "/images/chip-microled-tu-lap-75-giay.jpg",
+        "alt": {
+          "vi": "Minh họa bằng đồ họa: chip microLED di chuyển trên mảng điểm tiếp nhận",
+          "en": "Editorial illustration: microLED chiplets flowing over an array of landing sites"
+        },
+        "credit": "Đồ họa minh họa cơ chế / Mechanism illustration: Verti"
+      }
+    ],
+    "body": {
+      "vi": [
+        {
+          "heading": "Chip nhỏ tự căn vị trí",
+          "paragraphs": [
+            "Trong nghiên cứu công bố trên Nature ngày 9/12/2026, các chip LED gali nitrua có kích thước 18 × 18 × 2 micromét được đưa qua một mảng điểm tiếp nhận bằng chất lỏng. Sức căng bề mặt của vật liệu hàn lỏng giữ và căn chip, đồng thời tạo kết nối điện. Không phải từng chip được điều khiển riêng."
+          ]
+        },
+        {
+          "heading": "Ít ôxy hơn, mối hàn có thêm thời gian",
+          "paragraphs": [
+            "Khi chip và điểm tiếp nhận thu nhỏ, ôxy hóa có thể làm bề mặt mối hàn mất khả năng bám nhanh hơn. Nhóm điều chỉnh độ axit và giảm ôxy hòa tan trong dung dịch để kéo dài thời gian bề mặt hàn còn hoạt động, trong khi dòng chất lỏng đưa nhiều chip tới mảng cùng lúc."
+          ]
+        },
+        {
+          "heading": "99,92% đo điều gì?",
+          "paragraphs": [
+            "Ở mốc 60 giây, bố trí tốt nhất đạt tối đa 99,77% trên mảng 12.700 vị trí. Tác giả báo cáo tỷ lệ lắp 99,92% ở 75 giây và tốc độ trên 12.000 chip/phút cho công đoạn lắp trong điều kiện thử nghiệm. Đây không phải số lượng màn hình làm được mỗi phút hay tỷ lệ màn hình đạt kiểm định."
+          ]
+        },
+        {
+          "heading": "Từ mẫu phát sáng đến dây chuyền",
+          "paragraphs": [
+            "Nhóm đã trình diễn một mô-đun màn hình điều khiển theo hàng với điện cực trên trong suốt. Câu hỏi khi mở rộng là tỷ lệ khuyết tật trên diện tích lớn hơn, khả năng sửa điểm lỗi và độ bền. Lợi thế của việc lắp đồng thời chỉ chuyển thành lợi thế sản xuất nếu các công đoạn đó cũng đáp ứng yêu cầu."
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "Tiny chips align themselves",
+          "paragraphs": [
+            "The Nature study, published on 9 December 2026, moves 18 × 18 × 2 micrometre gallium nitride LEDs in a liquid over an array of landing sites. Surface tension in molten solder captures and aligns the chips and creates electrical connections, without controlling each chip individually."
+          ]
+        },
+        {
+          "heading": "Less oxygen buys more time",
+          "paragraphs": [
+            "As the chips and landing sites shrink, oxidation can quickly impair solder wetting. The researchers tuned the acidity and reduced dissolved oxygen to help keep the solder active while the liquid carried many chips to the array in parallel."
+          ]
+        },
+        {
+          "heading": "What does 99.92% measure?",
+          "paragraphs": [
+            "At 60 seconds the best run reached 99.77% on a 12,700-site array. The authors report 99.92% at 75 seconds and assembly rates of more than 12,000 chiplets per minute under test conditions. Neither figure is a rate of completed displays or a finished-product yield."
+          ]
+        },
+        {
+          "heading": "From a working prototype to a production line",
+          "paragraphs": [
+            "The researchers demonstrated a line-addressable display unit with a transparent top electrode. Scaling will require evidence on defects across larger areas, repair and durability. Faster parallel assembly is only one part of the manufacturing challenge."
+          ]
+        }
+      ]
+    },
+    "sync": {
+      "photo": "src/images/chip-microled-tu-lap-75-giay.jpg",
+      "pages": [
+        "articles/chip-microled-tu-lap-75-giay/",
+        "en/articles/chip-microled-tu-lap-75-giay/",
+        "images/chip-microled-tu-lap-75-giay.jpg"
+      ],
+      "credit": "Đồ họa minh họa cơ chế / Mechanism illustration: Verti",
+      "source_name": "Nature",
+      "anchors": [
+        "chip microLED",
+        "99,92%"
+      ],
+      "anchor_pairs": [
+        [
+          "microLED",
+          "75 giây",
+          "99,92%"
+        ]
+      ]
+    }
+  }
+]
