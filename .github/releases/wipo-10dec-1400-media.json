@@ -1,0 +1,23 @@
+{
+  "files": {
+    "wipo-10dec-1400-media/cbam-eu-na-uy-iceland-nguong-50-tan/vi.mp4": "e16afac1b61ae2df74e73b03116b34ad83ed96fc1fe9e7f4841f100a0be4152a",
+    "wipo-10dec-1400-media/cbam-eu-na-uy-iceland-nguong-50-tan/en.mp4": "6d7a5f72f911cf92dd1224c932369001240302a848e5cf1f7250ea3dd32bd0fb",
+    "wipo-10dec-1400-media/wto-phu-nu-kinh-doanh-so-tu-doi-che/vi.mp4": "8f5202308aa54486439158cb877e524f602d851c1588eece3704729def20becb",
+    "wipo-10dec-1400-media/wto-phu-nu-kinh-doanh-so-tu-doi-che/en.mp4": "7450c603b1cab51a0d0f575e0ec0c8a43ac34f8f00143a1b8a8866cbbc8137d5",
+    "wipo-10dec-1400-media/vasi-linh-kien-tu-dong-hoa-thi-truong-thuy-si/vi.mp4": "cdf35394346f29adb17f6ce28012978ed2612a165ab9ede20d0b124999bbc23c",
+    "wipo-10dec-1400-media/vasi-linh-kien-tu-dong-hoa-thi-truong-thuy-si/en.mp4": "e51dd97766ba63e2cb0f026cc40fac08ec2ea3f371b51cc8bc1ffbc0abb5ab40",
+    "wipo-10dec-1400-media/batch.json": "d28c1c869494bada7dbc905b83d5a2a8ca272f984e58ed16bff8cb38af57220e",
+    "scripts/wipo-10dec-1400-media.py": "2342a69c053e3431550d30e076bbe60f2f38eec667836277282ec8966859c58d"
+  },
+  "website": {
+    "articles/cbam-eu-na-uy-iceland-nguong-50-tan/": "d2a8dae77345580040b9f9df77b1a7ccc7976182950ab49b3ea0e4ced31b7574",
+    "en/articles/cbam-eu-na-uy-iceland-nguong-50-tan/": "7837d1f3633dc53bd896c04ad20b84759e4b30b9bbac991b14800fd51e959ea1",
+    "images/cbam-eu-na-uy-iceland-nguong-50-tan.jpg": "98f7ef84ff956deae5fba11bc4393c1b4f65ab8dd5ea3ee5f2ac32c7a15796ac",
+    "articles/wto-phu-nu-kinh-doanh-so-tu-doi-che/": "d87d1f3d68cefc7e80674c5e4cc2ebe846da5dda063397c5509bee6675f7a41c",
+    "en/articles/wto-phu-nu-kinh-doanh-so-tu-doi-che/": "56eda442ec7d4e9f16d91c95ea20767416eb2b2c4c4332de1dacc45781543ba9",
+    "images/wto-phu-nu-kinh-doanh-so-tu-doi-che.jpg": "7c1dea011163568f351c31c9f56537b88c9753766b96180435fabec334504f85",
+    "articles/vasi-linh-kien-tu-dong-hoa-thi-truong-thuy-si/": "a2d6a77a1bab9a52300afdbf2513159ce1bc5fdcc5a67908bf7d2fc294d3515c",
+    "en/articles/vasi-linh-kien-tu-dong-hoa-thi-truong-thuy-si/": "a5f1ac07ab35dcf256fa739ddf6f548a2771b7274de8e0b6d5dcd8d276ae2ef3",
+    "images/vasi-linh-kien-tu-dong-hoa-thi-truong-thuy-si.jpg": "5632eab16d356323ff9c92aef8761c2278004b8bf5674e84d8f2d61f79a1b584"
+  }
+}
