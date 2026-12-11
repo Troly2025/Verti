@@ -1,0 +1,282 @@
+[
+  {
+    "slug": "wto-ra-soat-eu-truy-xuat-eudr-cbam",
+    "status": "published",
+    "date": "2026-12-11",
+    "category": "wto-news",
+    "title": {
+      "vi": "Tại WTO, thành viên đề nghị EU xem xét công nhận hệ thống truy xuất quốc gia",
+      "en": "At the WTO, members ask the EU to consider national traceability systems"
+    },
+    "summary": {
+      "vi": "Phiên rà soát chính sách thương mại EU kết thúc ngày 10/12 tại Geneva. Kết luận của Chủ tọa ghi nhận các đề nghị về truy xuất nguồn gốc và biện pháp carbon của đối tác, nhưng không công bố quyết định công nhận.",
+      "en": "The EU’s trade policy review in Geneva closed on 10 December. The chair recorded requests on traceability and trading partners’ carbon measures, but announced no recognition decision."
+    },
+    "source": {
+      "name": "wto.org",
+      "url": "https://www.wto.org/english/news_e/news_docs/EU_Concluding_Remarks.pdf"
+    },
+    "references": [
+      {
+        "url": "https://www.eeas.europa.eu/delegations/world-trade-organization-wto/16th-trade-policy-review-european-union-day-two-10-december-2026_en",
+        "label": {
+          "vi": "Phát biểu của EU tại phiên bế mạc",
+          "en": "EU statement on the second day"
+        }
+      }
+    ],
+    "images": [
+      {
+        "src": "/images/wto-ra-soat-eu-truy-xuat-eudr-cbam.jpg",
+        "alt": {
+          "vi": "Sơ đồ phân biệt đề nghị và quyết định trong rà soát WTO",
+          "en": "Diagram distinguishing a request from a decision in the WTO review"
+        },
+        "credit": "Minh họa biên tập / Editorial illustration: Verti"
+      }
+    ],
+    "body": {
+      "vi": [
+        {
+          "heading": "Hai đề nghị, hai cơ chế",
+          "paragraphs": [
+            "Ở đoạn 14, Chủ tọa ghi nhận một số thành viên đề nghị EU xem xét công nhận hệ thống truy xuất và chứng nhận quốc gia trong khuôn khổ Quy định chống phá rừng (EUDR). Riêng về Cơ chế điều chỉnh biên giới carbon (CBAM), có ý kiến đề nghị EU tính đến các biện pháp của nước thứ ba. Đề nghị trong cơ chế này không tự động áp dụng sang cơ chế kia."
+          ]
+        },
+        {
+          "heading": "EU đã nói gì?",
+          "paragraphs": [
+            "Đại sứ EU María Martin-Prat trình bày quan điểm của EU về các biện pháp môi trường và nêu cam kết trao đổi với đối tác. Kết luận của Chủ tọa và phát biểu của EU không công bố việc công nhận một hệ thống của Việt Nam. Cam kết tiếp tục đàm phán về hạn ngạch thuế quan thép là nội dung khác, không phải nhượng bộ về CBAM."
+          ]
+        },
+        {
+          "heading": "Điểm cần theo dõi",
+          "paragraphs": [
+            "Cơ chế rà soát minh bạch hóa chính sách, không thay văn bản có hiệu lực. Doanh nghiệp cần tiếp tục chuẩn bị hồ sơ theo quy định hiện hành; mốc đáng theo dõi là trả lời bằng văn bản của EU và bất kỳ hướng dẫn hay quyết định chính thức nào nêu rõ phạm vi công nhận."
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "Two requests under different rules",
+          "paragraphs": [
+            "In paragraph 14, the chair recorded requests that the EU consider recognising national traceability and certification systems under its Deforestation Regulation (EUDR). Under the separate Carbon Border Adjustment Mechanism (CBAM), members asked it to take account of third-country measures. A request under one rule does not carry over to the other."
+          ]
+        },
+        {
+          "heading": "What did the EU say?",
+          "paragraphs": [
+            "EU Ambassador María Martin-Prat set out the bloc’s position on environmental measures and its engagement with trading partners. Neither her statement nor the chair’s remarks announce recognition of a Vietnamese system. Continued talks on steel tariff-rate quotas are a separate matter, not a CBAM concession."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "A trade policy review makes policies more transparent; it does not amend the rules. Exporters should keep preparing evidence under current requirements. Written EU replies and any subsequent formal guidance spelling out the scope of recognition are the milestones to watch."
+          ]
+        }
+      ]
+    },
+    "sync": {
+      "pages": [
+        "articles/wto-ra-soat-eu-truy-xuat-eudr-cbam/",
+        "en/articles/wto-ra-soat-eu-truy-xuat-eudr-cbam/",
+        "images/wto-ra-soat-eu-truy-xuat-eudr-cbam.jpg"
+      ],
+      "photo": "src/images/wto-ra-soat-eu-truy-xuat-eudr-cbam.jpg",
+      "credit": "Minh họa biên tập / Editorial illustration: Verti",
+      "source_name": "wto.org",
+      "anchor_pairs": [
+        [
+          "eudr",
+          "cbam",
+          "10 december"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "aixtron-renesas-don-hang-thiet-bi-gan",
+    "status": "published",
+    "date": "2026-12-11",
+    "category": "frontier-tech",
+    "title": {
+      "vi": "Renesas đặt thêm thiết bị GaN: cuộc đua AI cần cả chip nguồn",
+      "en": "Renesas orders more GaN equipment as AI raises demand for power chips"
+    },
+    "summary": {
+      "vi": "AIXTRON cho biết Renesas đặt bổ sung nhiều hệ thống chế tạo bán dẫn gallium nitride (GaN), gồm cụm G10-GaN đầu tiên của khách hàng. Đây là đơn hàng thiết bị, chưa phải số liệu sản lượng.",
+      "en": "AIXTRON says Renesas placed a repeat order for gallium nitride (GaN) manufacturing systems, including its first G10-GaN cluster. The equipment order does not establish production volumes."
+    },
+    "source": {
+      "name": "AIXTRON",
+      "url": "https://aixtron.com/en/press/press-releases/AIXTRON%20supports%20Renesas%E2%80%99%20GaN%20expansion%20with%20G10-GaN%20cluster%20to%20address%20growing%20AI%20data%20center%20demand_n8088099"
+    },
+    "references": [],
+    "images": [
+      {
+        "src": "/images/aixtron-renesas-don-hang-thiet-bi-gan.jpg",
+        "alt": {
+          "vi": "Sơ đồ thiết bị GaN và chuỗi chuyển đổi điện của trung tâm dữ liệu",
+          "en": "Diagram of GaN equipment and power conversion in a data centre"
+        },
+        "credit": "Minh họa biên tập / Editorial illustration: Verti"
+      }
+    ],
+    "body": {
+      "vi": [
+        {
+          "heading": "Mắt xích cấp điện",
+          "paragraphs": [
+            "Bên cạnh chip xử lý và bộ nhớ, trung tâm dữ liệu cần linh kiện chuyển đổi điện ở nhiều tầng. GaN là một vật liệu bán dẫn dùng trong linh kiện nguồn, trong đó tốc độ chuyển mạch có thể giúp giảm kích thước một số bộ chuyển đổi. Đây không phải đơn hàng chip xử lý AI."
+          ]
+        },
+        {
+          "heading": "Từ đơn hàng sang sản xuất",
+          "paragraphs": [
+            "Công bố ngày 8/12 của AIXTRON nói đơn hàng nối tiếp các hệ thống G5+C đã giao trước đó. G10-GaN là tên hệ thống chế tạo vật liệu bán dẫn, không phải tên một linh kiện nguồn bán ra thị trường. Thông cáo không nêu giá trị hợp đồng hay số linh kiện đạt chuẩn."
+          ]
+        },
+        {
+          "heading": "Mốc cần theo dõi",
+          "paragraphs": [
+            "Lắp đặt, chuyển quy trình sang thiết bị mới, xác nhận chất lượng và giao hàng thương mại là các bước khác nhau. Với nhà cung ứng, số liệu về năng suất và sản lượng đạt chuẩn sẽ có giá trị hơn một dự báo chung về nhu cầu trung tâm dữ liệu."
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "The power supply chain",
+          "paragraphs": [
+            "Data centres need several stages of power conversion alongside processors and memory. GaN is a semiconductor material used in power devices, where fast switching can make some converters smaller. This is not an order for AI processors."
+          ]
+        },
+        {
+          "heading": "An order is not output",
+          "paragraphs": [
+            "AIXTRON said on 8 December that the order follows earlier G5+C deliveries. G10-GaN is the name of production equipment, not a power device sold to end users. The announcement gives neither contract value nor yield."
+          ]
+        },
+        {
+          "heading": "What to watch",
+          "paragraphs": [
+            "Installation, transfer of existing processes, product qualification and volume shipments are distinct milestones. For suppliers, measured throughput and qualified output will be more useful than general forecasts about data-centre demand."
+          ]
+        }
+      ]
+    },
+    "sync": {
+      "pages": [
+        "articles/aixtron-renesas-don-hang-thiet-bi-gan/",
+        "en/articles/aixtron-renesas-don-hang-thiet-bi-gan/",
+        "images/aixtron-renesas-don-hang-thiet-bi-gan.jpg"
+      ],
+      "photo": "src/images/aixtron-renesas-don-hang-thiet-bi-gan.jpg",
+      "credit": "Minh họa biên tập / Editorial illustration: Verti",
+      "source_name": "AIXTRON",
+      "anchor_pairs": [
+        [
+          "aixtron",
+          "renesas",
+          "g10 gan"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "wipo-uruguay-ke-hoach-so-huu-cong-nghiep",
+    "status": "published",
+    "date": "2026-12-11",
+    "category": "wipo-news",
+    "title": {
+      "vi": "Uruguay đưa đào tạo soạn đơn sáng chế vào kế hoạch sở hữu công nghiệp",
+      "en": "Uruguay puts patent drafting training on its industrial property agenda"
+    },
+    "summary": {
+      "vi": "Tại Montevideo, WIPO và Uruguay ký ghi nhớ về đào tạo soạn đơn sáng chế. Đây là một bước triển khai năng lực trong kế hoạch quốc gia; chưa phải một đợt tuyển học viên hay chương trình đã công bố ngân sách.",
+      "en": "WIPO and Uruguay signed a memorandum on patent drafting training in Montevideo. It supports the national plan but is not an announced intake or a funded call."
+    },
+    "source": {
+      "name": "WIPO",
+      "url": "https://www.wipo.int/es/web/director-general/w/daren-tang/news/2026/wipo-reaffirms-support-for-uruguay-s-industrial-property-plan"
+    },
+    "references": [
+      {
+        "url": "https://www.gub.uy/presidencia/comunicacion/noticias/ministerio-industria-presento-plan-nacional-propiedad-industrial",
+        "label": {
+          "vi": "Chính phủ Uruguay giới thiệu kế hoạch",
+          "en": "Uruguay’s announcement of the plan"
+        }
+      }
+    ],
+    "images": [
+      {
+        "src": "/images/wipo-uruguay-ke-hoach-so-huu-cong-nghiep.jpg",
+        "alt": {
+          "vi": "Minh họa lộ trình từ nghiên cứu đến soạn đơn sáng chế ở Uruguay",
+          "en": "Illustration of the path from research to patent drafting in Uruguay"
+        },
+        "credit": "Minh họa biên tập / Editorial illustration: Verti"
+      }
+    ],
+    "body": {
+      "vi": [
+        {
+          "heading": "Năng lực nào được ưu tiên?",
+          "paragraphs": [
+            "Chính phủ Uruguay cho biết kế hoạch được giới thiệu ngày 30/11. Văn kiện hướng tới cải thiện tiếp cận thông tin công nghệ và ứng dụng sở hữu công nghiệp để nâng giá trị sản phẩm, hỗ trợ chuyển giao công nghệ và thương mại hóa kết quả nghiên cứu."
+          ]
+        },
+        {
+          "heading": "Các văn kiện không giống nhau",
+          "paragraphs": [
+            "WIPO xác nhận Tổng giám đốc Daren Tang và Bộ trưởng Fernanda Cardona ký một biên bản ghi nhớ về đào tạo soạn đơn sáng chế. Hai thư ý định khác hướng tới tái hòa nhập xã hội thông qua kinh tế tuần hoàn và đào tạo sở hữu trí tuệ cho cán bộ ngoại giao, nhà đàm phán thương mại."
+          ]
+        },
+        {
+          "heading": "Theo dõi cách thực hiện",
+          "paragraphs": [
+            "Bản công bố ngày 9/12 của WIPO không nêu lịch khóa học, ngân sách hay số học viên. Điều đáng theo dõi là đơn vị tổ chức, nhóm người học và cách đánh giá chất lượng hồ sơ, thay vì suy từ việc ký ghi nhớ sang hiệu quả đào tạo."
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "What capacity does the plan target?",
+          "paragraphs": [
+            "Uruguay says it presented the plan on 30 November. It aims to improve access to technological information and use industrial property to help differentiate products, transfer technology and commercialise research."
+          ]
+        },
+        {
+          "heading": "The instruments serve different purposes",
+          "paragraphs": [
+            "WIPO confirms that Director General Daren Tang and Minister Fernanda Cardona signed a memorandum on patent drafting training. Two other letters of intent concern social reintegration through the circular economy and IP training for diplomats and trade negotiators."
+          ]
+        },
+        {
+          "heading": "Watch how it is implemented",
+          "paragraphs": [
+            "WIPO’s 9 December announcement gives no training schedule, budget or intake numbers. Look for the provider, the intended trainees and how the programme assesses the quality of drafted applications before drawing conclusions about results."
+          ]
+        }
+      ]
+    },
+    "sync": {
+      "pages": [
+        "articles/wipo-uruguay-ke-hoach-so-huu-cong-nghiep/",
+        "en/articles/wipo-uruguay-ke-hoach-so-huu-cong-nghiep/",
+        "images/wipo-uruguay-ke-hoach-so-huu-cong-nghiep.jpg"
+      ],
+      "photo": "src/images/wipo-uruguay-ke-hoach-so-huu-cong-nghiep.jpg",
+      "credit": "Minh họa biên tập / Editorial illustration: Verti",
+      "source_name": "WIPO",
+      "anchor_pairs": [
+        [
+          "uruguay",
+          "patent drafting",
+          "fernanda cardona"
+        ]
+      ]
+    }
+  }
+]

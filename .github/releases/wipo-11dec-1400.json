@@ -1,0 +1,21 @@
+{
+  "files": {
+    "content/articles.json": "91bb44d81345f96966b52c71c9b243a45bedd5cf3eaa1265baf3a0a1c5f2cce8",
+    "wipo-11dec-1400/batch.json": "c579c632f6878b5f7b3e66552fd2cefc869ca43584bb0358ebe8f723ab03321e",
+    "scripts/wipo-11dec-1400.py": "96e1f6564462b1e42a24056ded196f0c30e2479709af085261709ffaa4ffe448",
+    "src/images/wto-ra-soat-eu-truy-xuat-eudr-cbam.jpg": "5d92a9b44ead867e1f018e01b162087d987314b6cc8da80de3f26b463c3561e0",
+    "src/images/aixtron-renesas-don-hang-thiet-bi-gan.jpg": "8ef018bfe1807a35ee8def7d3153c171076a29d91f3c5dc2af61838868cc624c",
+    "src/images/wipo-uruguay-ke-hoach-so-huu-cong-nghiep.jpg": "6fbb56db8e8c9b9eb77cc09d4299cac48714d9218d47581f56c49894fdd737cb"
+  },
+  "pages": [
+    "articles/wto-ra-soat-eu-truy-xuat-eudr-cbam/",
+    "en/articles/wto-ra-soat-eu-truy-xuat-eudr-cbam/",
+    "images/wto-ra-soat-eu-truy-xuat-eudr-cbam.jpg",
+    "articles/aixtron-renesas-don-hang-thiet-bi-gan/",
+    "en/articles/aixtron-renesas-don-hang-thiet-bi-gan/",
+    "images/aixtron-renesas-don-hang-thiet-bi-gan.jpg",
+    "articles/wipo-uruguay-ke-hoach-so-huu-cong-nghiep/",
+    "en/articles/wipo-uruguay-ke-hoach-so-huu-cong-nghiep/",
+    "images/wipo-uruguay-ke-hoach-so-huu-cong-nghiep.jpg"
+  ]
+}
