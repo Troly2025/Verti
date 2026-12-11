@@ -1,0 +1,18 @@
+{
+  "files": {
+    "wipo-11dec-0600-media/eu-50-trieu-euro-cong-cu-chip-luong-tu/vi.mp4": "e5617d1f740acb603ccf4b9b4cd5d45fe82b9b61fded39761443b068b651f987",
+    "wipo-11dec-0600-media/eu-50-trieu-euro-cong-cu-chip-luong-tu/en.mp4": "97edb522c88fee1af59e47be63ac2f87ac958824bc0c70eab40d5734ae9f07ee",
+    "wipo-11dec-0600-media/laser-trumpf-dong-goi-chip-quang/vi.mp4": "556e00c9f88904ec34466830f5d427abdcfda13b671b3d7c55430ed772a59654",
+    "wipo-11dec-0600-media/laser-trumpf-dong-goi-chip-quang/en.mp4": "9da2358cfda6bc7d7f520f394e14ea68afbafa6115643688bc3eb01886ff8bef",
+    "wipo-11dec-0600-media/batch.json": "3d5d7b52398105be5e40752e1192c1d8b4b1236e69868690714ce1117035f3b7",
+    "scripts/wipo-11dec-0600-media.py": "7934212e42b4e29f1a8d5f8684f02b5799eb4abd9385b1da41c1186c0670bf32"
+  },
+  "website": {
+    "articles/eu-50-trieu-euro-cong-cu-chip-luong-tu/": "2e42b10d878c909f8530d2c93741075781fa59f65ff8ecd6c2bfd3c8864bdc99",
+    "en/articles/eu-50-trieu-euro-cong-cu-chip-luong-tu/": "c8bc68bf01821633ab0d93e5ddb81fcb9bc96c6b4cb7b661c89bc7b62edc74c7",
+    "images/eu-50-trieu-euro-cong-cu-chip-luong-tu.jpg": "55f0afa2a952b07540e4eb4c17a062c490aec2be1432680344faab9114d1bc6c",
+    "articles/laser-trumpf-dong-goi-chip-quang/": "fc1c0169c35f06c35005e117afb659d4794f477143ac49fb3697a94a63b5ad7c",
+    "en/articles/laser-trumpf-dong-goi-chip-quang/": "aa92efe7bd09f349e8e3e191b3fde5ddb31c52ffa73091e9d771dab4c4c597e8",
+    "images/laser-trumpf-dong-goi-chip-quang.jpg": "4a8bd199d488a5779b1854a4e6ff2905ff0fe9b9baaa781e6bd3548a53a21490"
+  }
+}
