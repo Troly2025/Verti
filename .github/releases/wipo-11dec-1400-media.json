@@ -1,0 +1,23 @@
+{
+  "files": {
+    "wipo-11dec-1400-media/wto-ra-soat-eu-truy-xuat-eudr-cbam/vi.mp4": "55db6c307ab8003bf59cf5210a0eb9af4645d1971f7b716a6c40a6d685af5937",
+    "wipo-11dec-1400-media/wto-ra-soat-eu-truy-xuat-eudr-cbam/en.mp4": "10e8fb18516560d95b26091636fbee68cf0841b0a26c25285d4567dd369d4ee1",
+    "wipo-11dec-1400-media/aixtron-renesas-don-hang-thiet-bi-gan/vi.mp4": "3dbf311cd5dc7242b90be27a9fc1efe32b4385a13052056226eefe4c71fc974e",
+    "wipo-11dec-1400-media/aixtron-renesas-don-hang-thiet-bi-gan/en.mp4": "f5c9347c477c4215e5be543999fa677647d2660097afcddba2b52cb832f72c89",
+    "wipo-11dec-1400-media/wipo-uruguay-ke-hoach-so-huu-cong-nghiep/vi.mp4": "99617ffc4062a3239123168937f4c3d6fb50134f76684420698fd26252fb1665",
+    "wipo-11dec-1400-media/wipo-uruguay-ke-hoach-so-huu-cong-nghiep/en.mp4": "5688ae75368b2d58de3647eedbdfd5b273d4e39de7723375591c16934e094972",
+    "wipo-11dec-1400-media/batch.json": "40d5290dd778c19d9c8527a9d1af24b1246a70642787b261e975f7971d194c3f",
+    "scripts/wipo-11dec-1400-media.py": "03e3740ffd2be3d9638450d57970491ae8a2c882fe2c926409c50f36ec51a143"
+  },
+  "website": {
+    "articles/wto-ra-soat-eu-truy-xuat-eudr-cbam/": "4a56d3c2f2a15a687285baff8ff5e0c286017bbf2b3d902f1f0b5b68f0beaf12",
+    "en/articles/wto-ra-soat-eu-truy-xuat-eudr-cbam/": "b16605e3a08b0afebcfc4053f82bf28fa013bb6b6e38df9e7c3f75f6884d040f",
+    "images/wto-ra-soat-eu-truy-xuat-eudr-cbam.jpg": "5d92a9b44ead867e1f018e01b162087d987314b6cc8da80de3f26b463c3561e0",
+    "articles/aixtron-renesas-don-hang-thiet-bi-gan/": "9e3a8bb80743e6f7536d09479a78388c86975541da9e230d3f56123ddb20e2ca",
+    "en/articles/aixtron-renesas-don-hang-thiet-bi-gan/": "77da2b33c209b373084755e3a15f0130129e8e2de11db4a0e89b72ade4001a82",
+    "images/aixtron-renesas-don-hang-thiet-bi-gan.jpg": "8ef018bfe1807a35ee8def7d3153c171076a29d91f3c5dc2af61838868cc624c",
+    "articles/wipo-uruguay-ke-hoach-so-huu-cong-nghiep/": "1cd9f8e1fe512fee9adb2ac91de3ebe0be8e0cf901af0b84c0bbc966fe2a0546",
+    "en/articles/wipo-uruguay-ke-hoach-so-huu-cong-nghiep/": "d465c3c3c39e6bfb2685d46e1caf1d52dc21fe12ada1a1c0991254c8ae8f3499",
+    "images/wipo-uruguay-ke-hoach-so-huu-cong-nghiep.jpg": "6fbb56db8e8c9b9eb77cc09d4299cac48714d9218d47581f56c49894fdd737cb"
+  }
+}
