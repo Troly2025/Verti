@@ -1,0 +1,17 @@
+{
+  "files": {
+    "content/articles.json": "cd23a0cd7b53623aec24105e6d738495fdedc8dab5355c30b3e14ec87e202f1e",
+    "wipo-11dec-0600/batch.json": "d282b90a8c8602605883711eda965f01f809610c9789ac1cc87b6db0b5395989",
+    "scripts/wipo-11dec-0600.py": "99b76f9e17ac1cf4d601232f75f6ecf7b274dbabf9fcd51710622c63c0f18fb5",
+    "src/images/eu-50-trieu-euro-cong-cu-chip-luong-tu.jpg": "55f0afa2a952b07540e4eb4c17a062c490aec2be1432680344faab9114d1bc6c",
+    "src/images/laser-trumpf-dong-goi-chip-quang.jpg": "4a8bd199d488a5779b1854a4e6ff2905ff0fe9b9baaa781e6bd3548a53a21490"
+  },
+  "pages": [
+    "articles/eu-50-trieu-euro-cong-cu-chip-luong-tu/",
+    "en/articles/eu-50-trieu-euro-cong-cu-chip-luong-tu/",
+    "images/eu-50-trieu-euro-cong-cu-chip-luong-tu.jpg",
+    "articles/laser-trumpf-dong-goi-chip-quang/",
+    "en/articles/laser-trumpf-dong-goi-chip-quang/",
+    "images/laser-trumpf-dong-goi-chip-quang.jpg"
+  ]
+}

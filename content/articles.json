@@ -1,6 +1,163 @@
 {
   "articles": [
     {
+      "slug": "eu-50-trieu-euro-cong-cu-chip-luong-tu",
+      "status": "published",
+      "date": "2026-12-11",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "50 triệu euro cho hai mắt xích làm chip lượng tử",
+        "en": "€50 million proposed for two building blocks of quantum chips"
+      },
+      "summary": {
+        "vi": "Chips Joint Undertaking mở hai đợt gọi hồ sơ: 20 triệu euro dự kiến cho công cụ thiết kế và 30 triệu euro cho công nghệ nền tảng, như điện tử nhiệt độ cực thấp và đóng gói chip.",
+        "en": "Chips Joint Undertaking opened two calls, with indicative EU budgets of €20 million for design tools and €30 million for enabling technologies such as cryogenic electronics and packaging."
+      },
+      "source": {
+        "name": "Chips Joint Undertaking",
+        "url": "https://www.chips-ju.europa.eu/Call-Details/?id=bb6ea881-d170-f111-ab0c-000d3ab7cf66"
+      },
+      "references": [
+        {
+          "url": "https://www.chips-ju.europa.eu/Call-Details/?id=bd6ea881-d170-f111-ab0c-000d3ab7cf66",
+          "label": {
+            "vi": "Hồ sơ công nghệ nền tảng",
+            "en": "Enabling technologies call"
+          }
+        },
+        {
+          "url": "https://www.chips-ju.europa.eu/EventsDetails/?id=95a081c7-d6f3-f111-84eb-e4fb1ef9ad95",
+          "label": {
+            "vi": "Buổi giới thiệu ngày 16/12",
+            "en": "Information session on 16 December"
+          }
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/eu-50-trieu-euro-cong-cu-chip-luong-tu.jpg",
+          "alt": {
+            "vi": "Minh họa phân tách ngân sách dự kiến 20 và 30 triệu euro",
+            "en": "Editorial graphic showing the indicative €20 million and €30 million budgets"
+          },
+          "credit": "Minh họa biên tập / Editorial illustration: Verti"
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Một bộ công cụ chung cho thiết kế",
+            "paragraphs": [
+              "Chương trình thứ nhất muốn tập hợp các công cụ thiết kế lượng tử đã được kiểm chứng vào một nền tảng đám mây. Mục tiêu là giúp các nhóm thiết kế, mô phỏng và phối hợp dễ hơn, thay vì mỗi nhóm phải phát triển lại công cụ từ đầu."
+            ]
+          },
+          {
+            "heading": "Một phần ngân sách cho những gì nằm quanh chip",
+            "paragraphs": [
+              "Chương trình thứ hai hướng tới điện tử nhiệt độ cực thấp, đóng gói và các bộ phận hỗ trợ có thể dùng cho nhiều nền tảng. Chips JU phân biệt công nghệ hỗ trợ với việc sản xuất chip lượng tử hay bit lượng tử. Họ cũng yêu cầu doanh nghiệp giữ vai trò trung tâm trong phát triển công nghệ."
+            ]
+          },
+          {
+            "heading": "Mốc cần theo dõi",
+            "paragraphs": [
+              "Cả hai đợt mở ngày 1/12/2026 và đóng ngày 31/3/2027, nộp hồ sơ đầy đủ trong một vòng. Buổi giới thiệu trực tuyến ngày 16/12 sẽ giải thích phạm vi và điều kiện. 50 triệu euro là tổng ngân sách EU dự kiến, không phải số tiền đã cấp. Nhóm quan tâm cần đọc điều kiện liên danh và đồng tài trợ quốc gia trước khi chuẩn bị hồ sơ."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "A shared toolkit for design",
+            "paragraphs": [
+              "The first call aims to bring validated quantum design tools together in a cloud platform. The idea is to help teams design, simulate and work together rather than rebuild the same tools from scratch."
+            ]
+          },
+          {
+            "heading": "Funding for what goes around the chip",
+            "paragraphs": [
+              "The second call covers cryogenic electronics, packaging and other enabling components that can serve different platforms. Chips JU distinguishes these supporting technologies from the manufacture of quantum chips or qubits. It also expects industry to lead the development effort."
+            ]
+          },
+          {
+            "heading": "Dates to watch",
+            "paragraphs": [
+              "Both calls opened on 1 December 2026 and close on 31 March 2027, with full proposals due in a single stage. An online session on 16 December will cover scope and eligibility. The €50 million is an indicative EU budget, not an award; prospective applicants should check consortium and national co-funding rules."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "laser-trumpf-dong-goi-chip-quang",
+      "status": "published",
+      "date": "2026-12-11",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Hàn thủy tinh bằng laser để đưa sợi quang sát chip",
+        "en": "Laser-welded glass could bring optical fibres closer to chips"
+      },
+      "summary": {
+        "vi": "Tại SEMICON Japan, TRUMPF giới thiệu chuỗi gia công thủy tinh tự động cho quang học đồng đóng gói. Hãng báo cáo độ nhám bề mặt giảm hơn 90% trong phép thử đánh bóng.",
+        "en": "At SEMICON Japan, TRUMPF introduced an automated glass-processing chain for co-packaged optics. It reports a reduction of more than 90% in surface roughness in a polishing test."
+      },
+      "source": {
+        "name": "TRUMPF",
+        "url": "https://www.trumpf.com/en_GB/newsroom/global-press-releases/press-release-detail-page/release/faster-data-transmission-in-ai-data-centers-trumpf-enables-mass-production-of-co-packaged-optics-10527/"
+      },
+      "references": [],
+      "images": [
+        {
+          "src": "/images/laser-trumpf-dong-goi-chip-quang.jpg",
+          "alt": {
+            "vi": "Sơ đồ minh họa ghép sợi quang với chip, không phải ảnh thiết bị TRUMPF",
+            "en": "Editorial diagram of fibre-to-chip coupling, not a photograph of TRUMPF equipment"
+          },
+          "credit": "Minh họa biên tập / Editorial illustration: Verti"
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Vì sao phải đưa sợi quang đến sát chip?",
+            "paragraphs": [
+              "Quang học đồng đóng gói đưa kết nối quang đến gần chip xử lý để truyền dữ liệu. Khi lắp nhiều linh kiện nhỏ, sai lệch vị trí giữa sợi quang và bộ phận ghép nối có thể làm tăng tổn hao. Việc phải chỉnh từng bộ phận sau gia công là một điểm nghẽn nếu sản xuất với số lượng lớn."
+            ]
+          },
+          {
+            "heading": "Hàn trực tiếp, không cần keo ở mối nối",
+            "paragraphs": [
+              "TRUMPF cho biết dây chuyền kết hợp tạo hình, cắt, hàn và đánh bóng thủy tinh. Laser xung cực ngắn cho phép hàn thủy tinh trực tiếp với thủy tinh. Ở công đoạn khác, laser CO₂ làm nhẵn bề mặt."
+            ]
+          },
+          {
+            "heading": "Giảm độ nhám không đồng nghĩa tăng tốc 90%",
+            "paragraphs": [
+              "Con số hơn 90% là mức giảm độ nhám bề mặt hãng đo trong phép thử đánh bóng. Thông cáo ngày 10/12 không công bố tỷ lệ lắp ráp đạt chuẩn, năng suất dây chuyền, đơn hàng hoặc mức tăng tốc truyền dữ liệu. Đó là những thông số cần theo dõi trước khi kết luận quy trình đã sẵn sàng sản xuất hàng loạt."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Why bring the fibre closer to the chip?",
+            "paragraphs": [
+              "Co-packaged optics moves optical connections closer to the processor. When many tiny components are assembled, a misalignment between the fibre and the coupling component can increase optical loss. Adjusting each component after fabrication can become a bottleneck at volume."
+            ]
+          },
+          {
+            "heading": "Welding glass without glue at the joint",
+            "paragraphs": [
+              "TRUMPF says its process combines structuring, cutting, welding and polishing. An ultrashort-pulse laser welds glass directly to glass. A separate polishing step uses a CO₂ laser to smooth the glass surface."
+            ]
+          },
+          {
+            "heading": "A smoother surface is not a 90% speed gain",
+            "paragraphs": [
+              "The more-than-90% figure refers to the reduction in surface roughness in the company’s polishing test. Its 10 December announcement does not report assembly yield, line throughput, customer orders or a measured gain in transmission speed. Those are the figures to watch for evidence of production readiness."
+            ]
+          }
+        ]
+      }
+    },
+    {
       "slug": "cbam-eu-na-uy-iceland-nguong-50-tan",
       "status": "published",
       "date": "2026-12-10",
