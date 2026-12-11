@@ -1,0 +1,23 @@
+{
+  "files": {
+    "wipo-11dec-1400-followup-media/wipo-indonesia-cam-nang-xet-xu-sang-che/vi.mp4": "fa710564d154fda25ae2187444909b897fe85101209e4cf93ce73c61cd50b9cb",
+    "wipo-11dec-1400-followup-media/wipo-indonesia-cam-nang-xet-xu-sang-che/en.mp4": "8737b56185ca7c1a60e78abe53eb312e41093976a094f928fd9e784a5afaac22",
+    "wipo-11dec-1400-followup-media/psiquantum-globalfoundries-gia-han-chip-quang-luong-tu/vi.mp4": "be79db2945e822229fd49d16a77b2e9526fc6384431b2ab9fd73cb9b091ae13d",
+    "wipo-11dec-1400-followup-media/psiquantum-globalfoundries-gia-han-chip-quang-luong-tu/en.mp4": "664f6238f2a92893a6f438e6aa2443366346ecc01441521f085ba0be7fbf7d00",
+    "wipo-11dec-1400-followup-media/phycoder-robot-giam-gio-gpu-huan-luyen/vi.mp4": "25a48862f2c94857d53c2f7306855d2d51dd2021b286130557b443e5811e5b0c",
+    "wipo-11dec-1400-followup-media/phycoder-robot-giam-gio-gpu-huan-luyen/en.mp4": "040a906bf054d7f7f6d05039a0de481861c2606c6d657fd35592bc910e7772ac",
+    "wipo-11dec-1400-followup-media/batch.json": "732960f804bd85f534be222743c7702e5fa57848cc26b97330b3d9f5594dc690",
+    "scripts/wipo-11dec-1400-followup-media.py": "d9fb0f72b6b044bfc9300acbd365f857a6011b68dad4149ad8719ac2c6f2914c"
+  },
+  "website": {
+    "articles/wipo-indonesia-cam-nang-xet-xu-sang-che/": "339f5985795c465d4c4131e3dade5d180517859af3a5debcbe3187ad31328637",
+    "en/articles/wipo-indonesia-cam-nang-xet-xu-sang-che/": "1658f610827b5afe2c23dae9e20b35d15ba1e18984ac0bb2ce1794aa26517a1e",
+    "images/wipo-indonesia-cam-nang-xet-xu-sang-che.jpg": "957d1b18a77bc64be7525c7b8658f066e55bba20ed5f083e8c7524b12305a261",
+    "articles/psiquantum-globalfoundries-gia-han-chip-quang-luong-tu/": "b2b108197aeddafab2514006b8835fa3369e63e495a7663d177bae54891ceb57",
+    "en/articles/psiquantum-globalfoundries-gia-han-chip-quang-luong-tu/": "02fd94be276efcfdf731397bc390a64ee3e60577ea4cb8e9a95400cb0978a0e3",
+    "images/psiquantum-globalfoundries-gia-han-chip-quang-luong-tu.jpg": "78dc7af9892053f1a6a5c78aeff2fd075040ffeafea880895f0a765739332910",
+    "articles/phycoder-robot-giam-gio-gpu-huan-luyen/": "05e7e3f97d813334fa918987b86d886c81d4218af22a00b0adf944e03c7c5f8a",
+    "en/articles/phycoder-robot-giam-gio-gpu-huan-luyen/": "1185544b7a086cbfb0c436a8392e74b02c8d955658a1654278ef19b3276dfb24",
+    "images/phycoder-robot-giam-gio-gpu-huan-luyen.jpg": "83064db1bf59e287078fdddb3866a1c359083a173373b80ea06eb4946d3b4705"
+  }
+}
