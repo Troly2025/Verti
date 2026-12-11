@@ -1,0 +1,274 @@
+[
+  {
+    "slug": "wipo-indonesia-cam-nang-xet-xu-sang-che",
+    "status": "published",
+    "date": "2026-12-11",
+    "category": "publications",
+    "title": {
+      "vi": "Indonesia ra mắt cẩm nang xét xử tranh chấp sáng chế",
+      "en": "Indonesia launches a practical benchbook on patent adjudication"
+    },
+    "summary": {
+      "vi": "Ra mắt ngày 8/12 tại Jakarta, tài liệu do Tòa án Tối cao Indonesia hợp tác với WIPO và Tòa Liên bang Australia thực hiện. Cẩm nang là tài liệu tham khảo, không đặt ra quy định mới.",
+      "en": "Launched in Jakarta on 8 December, the benchbook is a collaboration between Indonesia’s Supreme Court, WIPO and the Federal Court of Australia. It is guidance, not a new law."
+    },
+    "source": {
+      "name": "WIPO",
+      "url": "https://www.wipo.int/edocs/pubdocs/en/wipo-pub-1081-5-en-ip-adjudication-in-indonesia.pdf"
+    },
+    "references": [
+      {
+        "url": "https://marinews.mahkamahagung.go.id/berita/ma-luncurkan-buku-ajudikasi-perkara-paten-di-indonesia-0b8t",
+        "label": {
+          "vi": "Tòa án Tối cao Indonesia xác nhận ngày ra mắt",
+          "en": "Supreme Court of Indonesia confirms the launch date"
+        }
+      }
+    ],
+    "images": [
+      {
+        "src": "/images/wipo-indonesia-cam-nang-xet-xu-sang-che.jpg",
+        "alt": {
+          "vi": "Sơ đồ quy trình xem xét tranh chấp sáng chế",
+          "en": "Illustrated review steps for patent disputes"
+        },
+        "credit": "Minh họa biên tập / Editorial illustration: Verti"
+      }
+    ],
+    "body": {
+      "vi": [
+        {
+          "heading": "Nhất quán về cách lập luận, không phải giống nhau về phán quyết",
+          "paragraphs": [
+            "Cẩm nang đưa ra khung tham khảo để thẩm phán giải thích phạm vi yêu cầu bảo hộ, đánh giá chứng cứ kỹ thuật và ý kiến chuyên gia, cân nhắc hiệu lực bằng sáng chế và các biện pháp xử lý. Mỗi vụ vẫn phụ thuộc vào tình tiết và chứng cứ của chính vụ đó."
+          ]
+        },
+        {
+          "heading": "Phân biệt vai trò của các cấp xét xử",
+          "paragraphs": [
+            "Tài liệu mô tả thủ tục tại năm tòa thương mại hiện có: Trung Jakarta, Semarang, Surabaya, Medan và Makassar. Việc ra mắt sách không thành lập tòa mới. Các chương cũng phân biệt biện pháp tạm thời, giải quyết tại tòa thương mại và thủ tục giám đốc thẩm theo pháp luật Indonesia."
+          ]
+        },
+        {
+          "heading": "Bước tiếp theo",
+          "paragraphs": [
+            "Tòa án Tối cao cho biết đang chuẩn bị mô-đun đào tạo và hội thảo, chưa nêu lịch công khai. Ngày 8/12 là ngày ra mắt tại Jakarta; danh mục WIPO chỉ xác nhận năm xuất bản của bản tải. Đây không phải hướng dẫn tố tụng cho vụ việc ở Việt Nam."
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "Consistency in reasoning, not identical outcomes",
+          "paragraphs": [
+            "The benchbook provides a common reference for construing claims, weighing technical evidence and expert opinions, and considering validity and remedies. Each case still turns on its own facts and evidence."
+          ]
+        },
+        {
+          "heading": "Different stages and courts",
+          "paragraphs": [
+            "It describes procedure at five existing commercial courts: Central Jakarta, Semarang, Surabaya, Medan and Makassar. The publication creates no new court. It also distinguishes provisional measures, commercial court proceedings and cassation under Indonesian law."
+          ]
+        },
+        {
+          "heading": "What comes next",
+          "paragraphs": [
+            "The Supreme Court says training modules and workshops are being prepared without announcing dates. The 8 December date refers to the Jakarta launch; WIPO’s catalogue gives the publication year for the download. The manual is not a procedural guide for Viet Nam."
+          ]
+        }
+      ]
+    },
+    "sync": {
+      "pages": [
+        "articles/wipo-indonesia-cam-nang-xet-xu-sang-che/",
+        "en/articles/wipo-indonesia-cam-nang-xet-xu-sang-che/",
+        "images/wipo-indonesia-cam-nang-xet-xu-sang-che.jpg"
+      ],
+      "photo": "src/images/wipo-indonesia-cam-nang-xet-xu-sang-che.jpg",
+      "credit": "Minh họa biên tập / Editorial illustration: Verti",
+      "source_name": "WIPO",
+      "anchor_pairs": [
+        [
+          "indonesia",
+          "patent adjudication",
+          "benchbook"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "psiquantum-globalfoundries-gia-han-chip-quang-luong-tu",
+    "status": "published",
+    "date": "2026-12-11",
+    "category": "cooperation",
+    "title": {
+      "vi": "PsiQuantum và GlobalFoundries gia hạn ba năm hợp tác chip quang",
+      "en": "PsiQuantum and GlobalFoundries extend their photonic-chip partnership for three years"
+    },
+    "summary": {
+      "vi": "Công bố ngày 9/12 mở rộng hợp tác chế tạo quang tử silicon. Khoảng 360 triệu USD là tổng đầu tư PsiQuantum dự kiến tới cuối 2029, không phải tiền đã chi hay giá trị hợp đồng đã công bố.",
+      "en": "The 9 December announcement expands silicon-photonics manufacturing work. About $360 million is PsiQuantum’s expected investment by the end of 2029, not past spending or a disclosed contract value."
+    },
+    "source": {
+      "name": "GlobalFoundries",
+      "url": "https://gf.com/news-and-events/news/psiquantum-and-globalfoundries-expand-silicon-photonics-partnership-to-advance-utility-scale-quantum-computing/"
+    },
+    "references": [],
+    "images": [
+      {
+        "src": "/images/psiquantum-globalfoundries-gia-han-chip-quang-luong-tu.jpg",
+        "alt": {
+          "vi": "Sơ đồ từ chip quang tử silicon đến hệ thống thử nghiệm",
+          "en": "Diagram from silicon photonics to intermediate test systems"
+        },
+        "credit": "Minh họa biên tập / Editorial illustration: Verti"
+      }
+    ],
+    "body": {
+      "vi": [
+        {
+          "heading": "Hai bên chia vai thế nào?",
+          "paragraphs": [
+            "PsiQuantum phát triển hệ thống tính toán lượng tử dùng photon. GlobalFoundries hỗ trợ phát triển quy trình và sản xuất chip tích hợp quang tử và điện tử tại bang New York. Thỏa thuận kéo dài và mở rộng quan hệ công nghệ hiện có, không phải chỉ một đơn đặt mua linh kiện."
+          ]
+        },
+        {
+          "heading": "Chip cho các bước thử trung gian",
+          "paragraphs": [
+            "Thông cáo mô tả linh kiện phục vụ các hệ thống thử nghiệm tại Milpitas và Chicago. Việc chế tạo chip và tích hợp các mô-đun là các bước kiểm chứng riêng; chúng chưa xác nhận một máy tính lượng tử chịu lỗi hoàn chỉnh đã hoạt động."
+          ]
+        },
+        {
+          "heading": "Bài học từ cách chia công việc",
+          "paragraphs": [
+            "Một chương trình có thể đặt lộ trình thiết kế, quy trình chế tạo và thử hệ thống trong cùng quan hệ đối tác. Bằng chứng đáng theo dõi tiếp là số liệu trên mô-đun và kết quả thử hệ thống, thay vì chỉ nhìn tổng vốn dự kiến."
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "How the partners divide the work",
+          "paragraphs": [
+            "PsiQuantum develops photonic quantum computing systems. GlobalFoundries supports process development and manufacture of integrated photonic and electronic chips in New York. The agreement extends an existing manufacturing partnership rather than reporting a one-off component purchase."
+          ]
+        },
+        {
+          "heading": "Chips for intermediate tests",
+          "paragraphs": [
+            "The release describes components for intermediate test systems in Milpitas and Chicago. Fabricating chips and integrating modules are distinct milestones. Neither establishes that a complete fault-tolerant computer is operational."
+          ]
+        },
+        {
+          "heading": "What this model shows",
+          "paragraphs": [
+            "A partnership can bring design, process engineering and system tests into one programme. Module data and system-level tests will be stronger indicators of progress than the investment estimate alone."
+          ]
+        }
+      ]
+    },
+    "sync": {
+      "pages": [
+        "articles/psiquantum-globalfoundries-gia-han-chip-quang-luong-tu/",
+        "en/articles/psiquantum-globalfoundries-gia-han-chip-quang-luong-tu/",
+        "images/psiquantum-globalfoundries-gia-han-chip-quang-luong-tu.jpg"
+      ],
+      "photo": "src/images/psiquantum-globalfoundries-gia-han-chip-quang-luong-tu.jpg",
+      "credit": "Minh họa biên tập / Editorial illustration: Verti",
+      "source_name": "GlobalFoundries",
+      "anchor_pairs": [
+        [
+          "psiquantum",
+          "globalfoundries",
+          "360 million"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "phycoder-robot-giam-gio-gpu-huan-luyen",
+    "status": "published",
+    "date": "2026-12-11",
+    "category": "future-research",
+    "title": {
+      "vi": "Huấn luyện robot: giữ ít lịch sử hơn có tiết kiệm GPU?",
+      "en": "Robot training: can keeping less history cut GPU hours?"
+    },
+    "summary": {
+      "vi": "Bản thảo Phycoder báo cáo khoảng 3.100 giờ GPU H100 và tỷ lệ thành công 75,0% trên LIBERO. Đây là so sánh do nhóm nghiên cứu thực hiện, chưa phải số liệu năng suất ngoài nhà máy.",
+      "en": "The Phycoder preprint reports about 3,100 H100 GPU-hours and 75.0% success on LIBERO. These are authors’ benchmark figures, not factory performance."
+    },
+    "source": {
+      "name": "arXiv",
+      "url": "https://arxiv.org/html/2612.15470v1"
+    },
+    "references": [],
+    "images": [
+      {
+        "src": "/images/phycoder-robot-giam-gio-gpu-huan-luyen.jpg",
+        "alt": {
+          "vi": "Đồ họa so sánh số giờ GPU và tỷ lệ thành công của hai kết quả benchmark",
+          "en": "Graphic comparing GPU hours and benchmark success rates"
+        },
+        "credit": "Minh họa biên tập / Editorial illustration: Verti"
+      }
+    ],
+    "body": {
+      "vi": [
+        {
+          "heading": "Bỏ bớt thông tin không cần ở mỗi bước",
+          "paragraphs": [
+            "Nhóm nghiên cứu dùng tín hiệu thưởng trong mô phỏng. Thay vì mang theo một chuỗi tương tác cứ dài thêm, hệ thống điều khiển sử dụng quan sát hiện tại. Bản thảo kết hợp thay đổi này với các điều chỉnh khác trong quy trình, nên không thể quy toàn bộ mức tiết kiệm cho một yếu tố."
+          ]
+        },
+        {
+          "heading": "Chi phí khác, kết quả chuẩn gần nhau",
+          "paragraphs": [
+            "Số liệu tác giả nêu cho Phycoder là khoảng 3.100 giờ GPU H100 và 75,0% thành công; mốc so sánh PEAR là 33.000 giờ và 74,4%. Đây không phải cam kết chi phí áp dụng cho robot khác. Chênh lệch tỷ lệ thành công trên bộ thử cũng nhỏ hơn nhiều so với chênh lệch số giờ tính toán."
+          ]
+        },
+        {
+          "heading": "Điều cần tái lập",
+          "paragraphs": [
+            "Bản thảo nộp ngày 9/12. Bước kiểm chứng hữu ích là so các phương pháp trong cùng điều kiện tính toán và lặp lại phép thử trên robot thật. Một vài trình diễn không đủ suy ra tỷ lệ thành công trên dây chuyền."
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "Keeping less information at each step",
+          "paragraphs": [
+            "The system learns from rewards in simulation. The controller uses current observations instead of an ever-growing interaction transcript. The authors also change other aspects of the training pipeline, so the savings cannot be attributed to a single adjustment."
+          ]
+        },
+        {
+          "heading": "Different compute costs, similar benchmark scores",
+          "paragraphs": [
+            "The authors report about 3,100 H100 GPU-hours and 75.0% success for Phycoder, versus 33,000 hours and 74.4% for PEAR. Those figures are not a cost promise for other robots. The benchmark success rates are much closer than the reported compute budgets."
+          ]
+        },
+        {
+          "heading": "What to reproduce",
+          "paragraphs": [
+            "The preprint was submitted on 9 December. Useful next tests would compare methods at matched compute and repeat trials on physical robots. Selected demos do not establish a production-line success rate."
+          ]
+        }
+      ]
+    },
+    "sync": {
+      "pages": [
+        "articles/phycoder-robot-giam-gio-gpu-huan-luyen/",
+        "en/articles/phycoder-robot-giam-gio-gpu-huan-luyen/",
+        "images/phycoder-robot-giam-gio-gpu-huan-luyen.jpg"
+      ],
+      "photo": "src/images/phycoder-robot-giam-gio-gpu-huan-luyen.jpg",
+      "credit": "Minh họa biên tập / Editorial illustration: Verti",
+      "source_name": "arXiv",
+      "anchor_pairs": [
+        [
+          "phycoder",
+          "libero",
+          "3100"
+        ]
+      ]
+    }
+  }
+]

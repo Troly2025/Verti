@@ -1,0 +1,21 @@
+{
+  "files": {
+    "content/articles.json": "92f1ff4346d2ec5850d5331587ad2a9c63da3d404db7bb687cfe2490eb13d880",
+    "wipo-11dec-1400-followup/batch.json": "6642f0b4b1cf4d3d78ba96d2126022108833a164cdd3aec045b657cae6f7af07",
+    "scripts/wipo-11dec-1400-followup.py": "87172976331529503ba63060304a16c99f883c221aa6ce22eb54ec7f12f43f98",
+    "src/images/wipo-indonesia-cam-nang-xet-xu-sang-che.jpg": "957d1b18a77bc64be7525c7b8658f066e55bba20ed5f083e8c7524b12305a261",
+    "src/images/psiquantum-globalfoundries-gia-han-chip-quang-luong-tu.jpg": "78dc7af9892053f1a6a5c78aeff2fd075040ffeafea880895f0a765739332910",
+    "src/images/phycoder-robot-giam-gio-gpu-huan-luyen.jpg": "83064db1bf59e287078fdddb3866a1c359083a173373b80ea06eb4946d3b4705"
+  },
+  "pages": [
+    "articles/wipo-indonesia-cam-nang-xet-xu-sang-che/",
+    "en/articles/wipo-indonesia-cam-nang-xet-xu-sang-che/",
+    "images/wipo-indonesia-cam-nang-xet-xu-sang-che.jpg",
+    "articles/psiquantum-globalfoundries-gia-han-chip-quang-luong-tu/",
+    "en/articles/psiquantum-globalfoundries-gia-han-chip-quang-luong-tu/",
+    "images/psiquantum-globalfoundries-gia-han-chip-quang-luong-tu.jpg",
+    "articles/phycoder-robot-giam-gio-gpu-huan-luyen/",
+    "en/articles/phycoder-robot-giam-gio-gpu-huan-luyen/",
+    "images/phycoder-robot-giam-gio-gpu-huan-luyen.jpg"
+  ]
+}
