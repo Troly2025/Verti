@@ -1,0 +1,13 @@
+{
+  "files": {
+    "content/articles.json": "c545063fd642d5c51c1031d1e9ed82e10b44710eccda5880fe134b8d3a3df170",
+    "wipo-11dec-0600-policy/batch.json": "d9856bb30234c28c4310c603bceb147b8b2c6eab7b5b193879a8fbafb28c52b2",
+    "scripts/wipo-11dec-0600-policy.py": "59ba5916b1367fef7259f04339781f68c1cddfc31ff0959ca88814765f578c09",
+    "src/images/wipo-kieu-dang-hologram-thuc-te-ao-phvar.jpg": "67b6c69f2306fdb357acd04c70fc1f59545f3350ed9ec37d79f7c2ba30aaedbd"
+  },
+  "pages": [
+    "articles/wipo-kieu-dang-hologram-thuc-te-ao-phvar/",
+    "en/articles/wipo-kieu-dang-hologram-thuc-te-ao-phvar/",
+    "images/wipo-kieu-dang-hologram-thuc-te-ao-phvar.jpg"
+  ]
+}
