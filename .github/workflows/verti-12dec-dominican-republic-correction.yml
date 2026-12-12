@@ -1,0 +1,85 @@
+name: Verti: correct Dominican Republic article
+on:
+  push:
+    branches: [main]
+    paths: ['.github/releases/verti-12dec-dominican-republic-correction.json']
+permissions:
+  contents: read
+jobs:
+  website:
+    outputs:
+      proof: ${{ steps.proof.outputs.pages }}
+    if: github.repository == 'Troly2025/Verti' && github.run_attempt == 1
+    concurrency:
+      group: verti-cloudflare-production-worker
+      cancel-in-progress: false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Validate site and exact static bundle
+        run: |
+          test "$(git diff --name-only HEAD~1 HEAD)" = ".github/releases/verti-12dec-dominican-republic-correction.json"
+          test "$(git hash-object content/articles.json)" = 603393e0f62b9b44ca27a28d3955f226e3ffc7a2
+          npm test
+          bash scripts/test-worker-release.sh
+          npm run build
+          grep -Fq 'Cộng hòa Dominicana' dist/articles/wipo-dominica-so-huu-tri-tue-phan-mem-thue-ngoai/index.html
+          grep -Fq 'Dominican Republic' dist/en/articles/wipo-dominica-so-huu-tri-tue-phan-mem-thue-ngoai/index.html
+          for f in dist/index.html dist/en/index.html; do
+            grep -Fq 'id="contact"' "$f"
+            test "$(grep -Fo '+41 76543 5869' "$f" | wc -l)" -eq 2
+            test "$(grep -Fo '+84 91 78910 56' "$f" | wc -l)" -eq 2
+          done
+          npm ci --ignore-scripts --no-fund --no-audit
+      - name: Record hashes for the tested output files
+        id: proof
+        run: |
+          python3 - <<'PYPROOF'
+          import hashlib,json,os
+          from pathlib import Path
+          m=json.loads(Path('.github/releases/verti-12dec-dominican-republic-correction.json').read_text())
+          out={}
+          for rel in m['pages']:
+              path=Path('dist')/rel/('index.html' if rel.endswith('/') else '')
+              data=path.read_bytes()
+              assert (len(data)>3000 and b'verti.ch' in data) if rel.endswith('/') else (rel.endswith('.svg') and b'<svg' in data and b'VERTI.CH' in data)
+              out[rel]=hashlib.sha256(data).hexdigest()
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f:
+              f.write('pages='+json.dumps(out,separators=(',',':'))+'\n')
+          PYPROOF
+      - name: Stage verified pages
+        id: stage
+        env:
+          CLOUDFLARE_ACCOUNT_ID: d29afda5c9fd5a4bb66ffdab0e1d5ab1
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          VERTI_OPERATION: stage
+          WRANGLER_SEND_METRICS: 'false'
+        run: bash scripts/worker-release.sh
+      - name: Promote only that stage
+        env:
+          CLOUDFLARE_ACCOUNT_ID: d29afda5c9fd5a4bb66ffdab0e1d5ab1
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          VERTI_OPERATION: promote
+          VERTI_VERSION_ID: ${{ steps.stage.outputs.version_id }}
+          VERTI_EXPECTED_ACTIVE_VERSION: ${{ steps.stage.outputs.previous_version }}
+          WRANGLER_SEND_METRICS: 'false'
+        run: |
+          ready=0
+          for delay in 5 10 20; do
+            sleep "$delay"
+            if ./node_modules/.bin/wrangler versions view "$VERTI_VERSION_ID" --name steep-meadow-46e1 --json >/dev/null 2>&1; then
+              ready=1
+              break
+            fi
+          done
+          test "$ready" = 1
+          bash scripts/worker-release.sh
