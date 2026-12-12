@@ -1,0 +1,164 @@
+[
+  {
+    "slug": "rut-nuoc-phong-phan-ung-co2-methanol",
+    "status": "published",
+    "date": "2026-12-12",
+    "category": "frontier-tech",
+    "title": {
+      "vi": "Vì sao rút nước khỏi phản ứng có thể tạo thêm methanol?",
+      "en": "Why can removing water help a reactor make more methanol?"
+    },
+    "summary": {
+      "vi": "Một nghiên cứu ngày 11/12/2026 dùng màng chọn lọc để đưa nước ra ngay khi phản ứng tạo methanol từ CO₂ diễn ra. Đây là kết quả có điều kiện của hệ thử, không phải hiệu suất của nhà máy.",
+      "en": "A study published on 11 December 2026 used a selective membrane to remove water while CO₂ was being converted into methanol. Its result is specific to the test system, not a plant-wide efficiency figure."
+    },
+    "source": {
+      "name": "Nature Communications",
+      "url": "https://www.nature.com/articles/s41467-026-80449-0"
+    },
+    "references": [],
+    "images": [
+      {
+        "src": "/images/rut-nuoc-phong-phan-ung-co2-methanol.svg",
+        "alt": {
+          "vi": "Đồ họa Verti: Vì sao rút nước khỏi phản ứng có thể tạo thêm methanol?",
+          "en": "Verti graphic: Why can removing water help a reactor make more methanol?"
+        },
+        "credit": "Đồ họa biên tập / Editorial graphic: Verti"
+      }
+    ],
+    "body": {
+      "vi": [
+        {
+          "heading": "Nước cũng là một sản phẩm",
+          "paragraphs": [
+            "Khi CO₂ phản ứng với hydro tạo methanol, nước đồng thời được tạo ra. Đưa bớt một sản phẩm ra khỏi vùng phản ứng có thể làm cân bằng thuận hơn cho chiều tạo sản phẩm. Màng đưa bước tách vào ngay trong thiết bị thay vì chờ đến cuối."
+          ]
+        },
+        {
+          "heading": "219 so với 126 đo gì?",
+          "paragraphs": [
+            "Bài báo ghi tốc độ tạo methanol theo khối lượng xúc tác đạt tới 219 g trên mỗi kg xúc tác mỗi giờ, so với 126 ở thiết bị tầng cố định đối chứng. Hai con số đo tốc độ tạo sản phẩm trong các hệ được so sánh, không phải phần trăm chuyển hóa hay mức tiết kiệm năng lượng."
+          ]
+        },
+        {
+          "heading": "Trước khi nói tới sản xuất",
+          "paragraphs": [
+            "Cần dữ liệu về tuổi thọ màng, tách sản phẩm, tiêu hao toàn hệ thống và chi phí vận hành dài ngày ở quy mô lớn. Dấu chân carbon còn phụ thuộc nguồn hydro, điện và CO₂. Vì vậy nghiên cứu cho thấy cách tăng năng suất phản ứng, không tự chứng minh methanol tạo ra có phát thải thấp."
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "Water is a product too",
+          "paragraphs": [
+            "When CO₂ reacts with hydrogen to make methanol, it also forms water. Removing some of a product from the reaction zone can shift equilibrium towards forming more product. The membrane puts a separation step inside the reactor rather than waiting until the end."
+          ]
+        },
+        {
+          "heading": "What do 219 and 126 measure?",
+          "paragraphs": [
+            "The paper reports a methanol production rate of up to 219 grams per kilogram of catalyst per hour, versus 126 in the packed-bed comparison. These figures are production rates for the systems compared, not conversion percentages or energy-savings figures."
+          ]
+        },
+        {
+          "heading": "What scale-up must answer",
+          "paragraphs": [
+            "Membrane life, product separation, plant-wide energy use and long-run costs all need evidence at larger scale. The carbon footprint also depends on hydrogen, electricity and CO₂ supply. A faster reaction does not, by itself, establish low-emission methanol."
+          ]
+        }
+      ]
+    },
+    "sync": {
+      "credit": "Đồ họa biên tập / Editorial graphic: Verti",
+      "source_name": "Nature Communications",
+      "pages": [
+        "articles/rut-nuoc-phong-phan-ung-co2-methanol/",
+        "en/articles/rut-nuoc-phong-phan-ung-co2-methanol/",
+        "images/rut-nuoc-phong-phan-ung-co2-methanol.svg"
+      ],
+      "photo": "wipo-12dec-0600-social/rut-nuoc-phong-phan-ung-co2-methanol.b64"
+    }
+  },
+  {
+    "slug": "wipo-dominica-so-huu-tri-tue-phan-mem-thue-ngoai",
+    "status": "published",
+    "date": "2026-12-12",
+    "category": "wipo-news",
+    "title": {
+      "vi": "Thuê ngoài viết phần mềm: doanh nghiệp nắm quyền gì khi nhận mã?",
+      "en": "When a company outsources software, what rights come with the code?"
+    },
+    "summary": {
+      "vi": "Một chương trình của WIPO hỗ trợ 25 doanh nghiệp Cộng hòa Dominica rà tài sản vô hình và điều khoản sở hữu. Bài học lâu dài: nhận tệp không đồng nghĩa đã có quyền khai thác theo mọi cách mình cần.",
+      "en": "A WIPO clinic helped 25 Dominican enterprises review intangible assets and ownership provisions. The lasting lesson: receiving a file does not necessarily grant every right the business needs to use it."
+    },
+    "source": {
+      "name": "WIPO",
+      "url": "https://www.wipo.int/es/web/business/w/from-ip-strategy-to-business-growth-wipo-supports-dominican-enterprises-through-the-ip-management-clinic"
+    },
+    "references": [],
+    "images": [
+      {
+        "src": "/images/wipo-dominica-so-huu-tri-tue-phan-mem-thue-ngoai.svg",
+        "alt": {
+          "vi": "Đồ họa Verti: Thuê ngoài viết phần mềm: doanh nghiệp nắm quyền gì khi nhận mã?",
+          "en": "Verti graphic: When a company outsources software, what rights come with the code?"
+        },
+        "credit": "Đồ họa biên tập / Editorial graphic: Verti"
+      }
+    ],
+    "body": {
+      "vi": [
+        {
+          "heading": "Bắt đầu bằng việc tách ba câu hỏi",
+          "paragraphs": [
+            "Ai tạo phần mềm hoặc thiết kế? Ai có quyền đối với từng phần? Hợp đồng cho doanh nghiệp được dùng, sửa, chuyển giao hay cấp phép lại đến đâu? Mã đặt làm mới, thư viện bên thứ ba và tài sản có sẵn của nhà thầu không nhất thiết cùng chế độ quyền."
+          ]
+        },
+        {
+          "heading": "Một ví dụ về cách hỗ trợ",
+          "paragraphs": [
+            "WIPO công bố ngày 11/12 rằng 25 doanh nghiệp được chọn từ 74 hồ sơ; chương trình kết hợp năm buổi trực tuyến với tư vấn riêng. Một số doanh nghiệp báo đã làm rõ điều khoản sở hữu, bảo mật và hợp đồng với cộng tác viên. Đó là bước thay đổi được báo cáo, không phải số liệu chứng minh doanh thu tăng."
+          ]
+        },
+        {
+          "heading": "Kiểm tra trước khi cần gọi vốn",
+          "paragraphs": [
+            "Lập danh mục phần việc và điều khoản cho từng nhà cung cấp; giữ hợp đồng, bản ghi giấy phép thư viện và cam kết bàn giao. Luật áp dụng và điều khoản cụ thể mới quyết định quyền; kinh nghiệm từ Dominica không thay thế tư vấn cho hợp đồng ở Việt Nam."
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "Separate three questions",
+          "paragraphs": [
+            "Who created the software or design? Who owns rights in each component? Does the contract allow use, modification, transfer or sublicensing? Newly commissioned code, third-party libraries and a contractor’s pre-existing assets need not follow the same rules."
+          ]
+        },
+        {
+          "heading": "One example of practical support",
+          "paragraphs": [
+            "WIPO reported on 11 December that 25 businesses were selected from 74 applicants; the clinic combined five online workshops with individual mentoring. Participants reported clarifying ownership and confidentiality terms and formalizing agreements with collaborators. These are reported early changes, not evidence of increased revenue."
+          ]
+        },
+        {
+          "heading": "Check before you need to raise capital",
+          "paragraphs": [
+            "Keep a component and supplier inventory, signed agreements, library licences and handover commitments. Applicable law and the actual contract determine rights; the Dominican example does not replace advice on a Vietnamese contract."
+          ]
+        }
+      ]
+    },
+    "sync": {
+      "credit": "Đồ họa biên tập / Editorial graphic: Verti",
+      "source_name": "WIPO",
+      "pages": [
+        "articles/wipo-dominica-so-huu-tri-tue-phan-mem-thue-ngoai/",
+        "en/articles/wipo-dominica-so-huu-tri-tue-phan-mem-thue-ngoai/",
+        "images/wipo-dominica-so-huu-tri-tue-phan-mem-thue-ngoai.svg"
+      ],
+      "photo": "wipo-12dec-0600-social/wipo-dominica-so-huu-tri-tue-phan-mem-thue-ngoai.b64"
+    }
+  }
+]

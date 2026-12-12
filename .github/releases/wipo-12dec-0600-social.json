@@ -1,0 +1,24 @@
+{
+  "files": {
+    "wipo-12dec-0600-social/rut-nuoc-phong-phan-ung-co2-methanol.b64": "7dd665c975214cfb9b03282435cd47a8c530513bdf0bb62e406f0e41494e5ff6",
+    "wipo-12dec-0600-social/wipo-dominica-so-huu-tri-tue-phan-mem-thue-ngoai.b64": "7aefa5f2e9e903dd3b1e92573de46060699ecbd91001298c1095e564d53cb35e",
+    "wipo-12dec-0600-social/batch.json": "ff5c1f617fbed4670ae995021da4ce18d5af220bdbcf07ba7fafce32c8f97790",
+    "scripts/wipo-12dec-0600-social.py": "83ce30755a29a12dc02b7d47f74161a653f0cb50fe286b37205d72dedc03f2e0"
+  },
+  "pages": [
+    "articles/rut-nuoc-phong-phan-ung-co2-methanol/",
+    "en/articles/rut-nuoc-phong-phan-ung-co2-methanol/",
+    "images/rut-nuoc-phong-phan-ung-co2-methanol.svg",
+    "articles/wipo-dominica-so-huu-tri-tue-phan-mem-thue-ngoai/",
+    "en/articles/wipo-dominica-so-huu-tri-tue-phan-mem-thue-ngoai/",
+    "images/wipo-dominica-so-huu-tri-tue-phan-mem-thue-ngoai.svg"
+  ],
+  "proof": {
+    "articles/rut-nuoc-phong-phan-ung-co2-methanol/": "fb8199142dbc760d8668c397fefca9ce5a701521d2403283b6da9627659b170a",
+    "en/articles/rut-nuoc-phong-phan-ung-co2-methanol/": "c02f9ad38364581cdc22a09bc5c9939d876bb18fd5b7b98a1fa1c30c04cb1ac8",
+    "images/rut-nuoc-phong-phan-ung-co2-methanol.svg": "a1bcf2efcb7c10a723b5e3121dd60a8009059a0953f773044ad0fecad24803d3",
+    "articles/wipo-dominica-so-huu-tri-tue-phan-mem-thue-ngoai/": "1eab322b05d3fa6a526cacc226342e162ffebb37e53c3e3ec4384b12b0f4d2ba",
+    "en/articles/wipo-dominica-so-huu-tri-tue-phan-mem-thue-ngoai/": "bee6bfee1030ad512705e46af2060b896e41f6bffba4a38bd560c7c131191626",
+    "images/wipo-dominica-so-huu-tri-tue-phan-mem-thue-ngoai.svg": "e7e5df825028cdd10a33b2e37ccaae296beca65843a888b15ccd89183c884f20"
+  }
+}
