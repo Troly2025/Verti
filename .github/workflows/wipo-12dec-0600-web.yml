@@ -2,14 +2,14 @@ name: Verti 12 December morning website release
 on:
   push:
     branches: [main]
-    paths: ['.github/releases/wipo-12dec-0600.json']
+    paths: ['.github/releases/wipo-12dec-0600-verified.json']
 permissions:
   contents: read
 jobs:
   website:
     outputs:
       proof: ${{ steps.proof.outputs.pages }}
-    if: github.repository == 'Troly2025/Verti' && github.event.before == '5a9552aaf5956c0ca17275c7caa3eed4e48b5dd8' && github.run_attempt == 1
+    if: github.repository == 'Troly2025/Verti' && github.event.before == '8651ac661a0d08773e99fceed581b2d884f21353' && github.run_attempt == 1
     concurrency:
       group: verti-cloudflare-production-worker
       cancel-in-progress: false
@@ -27,7 +27,7 @@ jobs:
           package-manager-cache: false
       - name: Validate site and exact static bundle
         run: |
-          test "$(git rev-parse HEAD~1)" = 5a9552aaf5956c0ca17275c7caa3eed4e48b5dd8
+          test "$(git rev-parse HEAD~1)" = 8651ac661a0d08773e99fceed581b2d884f21353
           printf "%s  %s\n" "d19ffa72e869c7d050015ad33c9eb8e75c53948295b6e841935f6e511a580209" "content/articles.json" | sha256sum -c -
           npm test
           bash scripts/test-worker-release.sh
@@ -44,12 +44,12 @@ jobs:
           python3 - <<'PYPROOF'
           import hashlib,json,os
           from pathlib import Path
-          m=json.loads(Path('.github/releases/wipo-12dec-0600.json').read_text())
+          m=json.loads(Path('.github/releases/wipo-12dec-0600-verified.json').read_text())
           out={}
           for rel in m['pages']:
               path=Path('dist')/rel/('index.html' if rel.endswith('/') else '')
               data=path.read_bytes()
-              assert len(data)>3000 and (not rel.endswith('/') or b'verti.ch' in data)
+              assert (len(data)>3000 and b'verti.ch' in data) if rel.endswith('/') else (rel.endswith('.svg') and b'<svg' in data and b'VERTI.CH' in data)
               out[rel]=hashlib.sha256(data).hexdigest()
           with open(os.environ['GITHUB_OUTPUT'],'a') as f:
               f.write('pages='+json.dumps(out,separators=(',',':'))+'\n')
