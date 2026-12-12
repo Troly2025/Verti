@@ -1,8 +1,8 @@
-name: Verti: correct Dominican Republic article
+name: 'Verti - correct Dominican Republic article'
 on:
   push:
     branches: [main]
-    paths: ['.github/releases/verti-12dec-dominican-republic-correction.json']
+    paths: ['.github/releases/verti-12dec-dominican-republic-verified.json']
 permissions:
   contents: read
 jobs:
@@ -27,7 +27,7 @@ jobs:
           package-manager-cache: false
       - name: Validate site and exact static bundle
         run: |
-          test "$(git diff --name-only HEAD~1 HEAD)" = ".github/releases/verti-12dec-dominican-republic-correction.json"
+          test "$(git diff --name-only HEAD~1 HEAD)" = ".github/releases/verti-12dec-dominican-republic-verified.json"
           test "$(git hash-object content/articles.json)" = 603393e0f62b9b44ca27a28d3955f226e3ffc7a2
           npm test
           bash scripts/test-worker-release.sh
@@ -46,7 +46,7 @@ jobs:
           python3 - <<'PYPROOF'
           import hashlib,json,os
           from pathlib import Path
-          m=json.loads(Path('.github/releases/verti-12dec-dominican-republic-correction.json').read_text())
+          m=json.loads(Path('.github/releases/verti-12dec-dominican-republic-verified.json').read_text())
           out={}
           for rel in m['pages']:
               path=Path('dist')/rel/('index.html' if rel.endswith('/') else '')
