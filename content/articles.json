@@ -1,6 +1,92 @@
 {
   "articles": [
     {
+      "slug": "luoi-dien-du-phat-van-nghen-truyen-tai",
+      "status": "published",
+      "date": "2026-12-12",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Vì sao có điện mà lưới vẫn không đưa được tới nơi cần?",
+        "en": "Why can a grid have enough power and still struggle to deliver it?"
+      },
+      "summary": {
+        "vi": "Một đường dây có thể chạm giới hạn dù nhà máy vẫn còn công suất phát. Thử nghiệm mô phỏng của Google DeepMind cho thấy AI có thể giúp tìm cách phân bố lại dòng công suất, nhưng chưa chứng minh hiệu quả trên lưới đang vận hành.",
+        "en": "A line can reach its limit even when generators have room to spare. Google DeepMind’s simulations suggest AI can help find ways to redistribute power, but do not demonstrate the effect on a live grid."
+      },
+      "source": {
+        "name": "Google DeepMind · CANOS-PST and CANOS-Switch",
+        "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+      },
+      "references": [
+        {
+          "url": "https://arxiv.org/abs/2612.08029",
+          "label": {
+            "vi": "Bản thảo CANOS-PST",
+            "en": "CANOS-PST preprint"
+          }
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.11860",
+          "label": {
+            "vi": "Bản thảo CANOS-Switch",
+            "en": "CANOS-Switch preprint"
+          }
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/luoi-dien-du-phat-van-nghen-truyen-tai.svg",
+          "alt": {
+            "vi": "Sơ đồ minh họa hai đường truyền giữa nguồn và nơi dùng điện, một đường chạm giới hạn.",
+            "en": "Illustration of two routes between generation and demand, one at its limit."
+          },
+          "credit": "Đồ họa nguyên bản Verti / Original Verti illustration"
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Có nguồn phát, nhưng đường truyền có giới hạn",
+            "paragraphs": [
+              "Giữa một cụm điện gió và thành phố có thể có nhiều đường dây. Dòng điện phân bố trên mạng theo các đặc tính vật lý. Nếu một tuyến đã chạm giới hạn, tăng công suất phát ở đầu nguồn vẫn có thể làm tuyến đó quá tải. Khi ấy đơn vị điều độ có thể phải giảm phát tại một nơi, dù nơi khác đang cần điện."
+            ]
+          },
+          {
+            "heading": "AI tìm phương án nào?",
+            "paragraphs": [
+              "Google DeepMind thử hai cách: điều chỉnh máy biến áp dịch pha để thay đổi cách công suất chia giữa các nhánh, và thay đổi trạng thái đóng hoặc mở của một số đường dây để đổi cấu hình lưới. Mô hình tìm phương án; bài toán dòng công suất dùng để đánh giá phương án đó."
+            ]
+          },
+          {
+            "heading": "Đọc đúng hai con số",
+            "paragraphs": [
+              "Nhóm nghiên cứu báo cáo tổng mức quá tải giảm 31% với phương án máy biến áp và 21% với phương án đóng cắt, trên hai cấu hình mô phỏng riêng. Không cộng hai con số, cũng không hiểu đó là mức tăng điện năng truyền tải. Trước khi đưa vào điều độ, cần thử trên mô hình lưới cụ thể và kiểm tra các giới hạn an toàn khi thiết bị gặp sự cố."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Generation and delivery have different limits",
+            "paragraphs": [
+              "Several transmission lines can connect a wind farm and a city. Power divides through the network according to its electrical properties. If one route is already at its limit, generating more nearby can overload it. Grid operators may then need to curtail generation in one place even while power is needed elsewhere."
+            ]
+          },
+          {
+            "heading": "What does the AI look for?",
+            "paragraphs": [
+              "Google DeepMind tested two approaches: adjusting phase-shifting transformers to change how power divides among paths, and changing which lines are connected. The models propose adjustments, and power-flow calculations evaluate them."
+            ]
+          },
+          {
+            "heading": "How to read the two results",
+            "paragraphs": [
+              "The researchers report reductions in aggregate overload of 31% for transformer adjustments and 21% for line switching in separate simulated setups. Do not add the figures or interpret them as more electricity delivered. Operating a live grid would require testing against its own network model and checking safety limits when equipment fails."
+            ]
+          }
+        ]
+      }
+    },
+    {
       "slug": "wto-chi-so-thuong-mai-hang-hoa-103-2",
       "status": "published",
       "date": "2026-12-12",
@@ -5781,8 +5867,8 @@
           {
             "heading": "Lịch học và điều kiện nên kiểm tra",
             "paragraphs": [
-              "Hạn đăng ký là 15/01/2027. Giai đoạn nhập môn trực tuyến từ 13/04 đến 12/06; thực hành tại trụ sở WIPO ở Geneva từ 21–25/06; cố vấn trực tuyến từ 27/07 đến 29/10. Học viên hoàn thành các giai đoạn và đạt đánh giá cuối khóa được cấp chứng chỉ WIPO. Buổi giới thiệu dự kiến 15:30 ngày 15/12/2026, giờ Geneva.",
-              "Thông báo mới nêu bằng cử nhân luật hoặc khoa học, công nghệ, hoặc ít nhất một năm kinh nghiệm chuyên môn/nghiên cứu về soạn đơn hay xử lý đơn sáng chế. Yêu cầu thêm tiếng Anh nói và viết, kiến thức sáng chế tương đương khóa DL-301. Trang đăng ký mô tả điều kiện học vấn khác với bản tin, nên người chưa có bằng cử nhân và chưa đủ một năm kinh nghiệm cần xác nhận với ban tổ chức trước khi dựa vào điều kiện nhẹ hơn."
+              "Hạn đăng ký là 15/01/2027. Giai đoạn nhập môn trực tuyến từ 13/04 đến 12/06; thực hành tại trụ sở WIPO ở Geneva từ 21–25/06; cố vấn trực tuyến từ 27/07 đến 29/10. Học viên hoàn thành các giai đoạn và đạt đánh giá cuối khóa được cấp chứng chỉ WIPO. Buổi giới thiệu qua Zoom diễn ra thứ Ba, 15/12/2026, lúc 15:30 giờ Geneva, tức 21:30 giờ Việt Nam. Link đăng ký ở mục Nguồn. Đăng ký buổi giới thiệu và nộp hồ sơ khóa học là hai việc riêng.",
+              "Thông báo của Học viện WIPO và cổng đăng ký đều yêu cầu bằng cử nhân luật hoặc khoa học và công nghệ, hoặc ít nhất một năm kinh nghiệm làm việc hoặc nghiên cứu về soạn đơn hay xử lý đơn sáng chế. Ứng viên cũng cần tiếng Anh nói và viết, cùng kiến thức sở hữu trí tuệ và sáng chế tương đương khóa DL-301."
             ]
           },
           {
@@ -5790,6 +5876,12 @@
             "paragraphs": [
               "Trang đăng ký ghi mức chuẩn 1.200 USD cho chuyên gia và người không phải sinh viên ở nhóm nước phát triển; mức 600 USD dành cho nhóm nước đang phát triển và nền kinh tế chuyển đổi, 400 USD cho nhóm nước kém phát triển nhất. Có số lượng học bổng hạn chế; người nộp hồ sơ cần kiểm tra nhóm phí áp dụng cho mình, không mặc nhiên coi đã được miễn hoặc cấp hỗ trợ. Học phí không bao gồm đi lại, đưa đón và lưu trú cho tuần học ở Geneva.",
               "Với nhóm nghiên cứu hoặc trường đại học có ý định nộp đơn, giá trị thực tế có thể nằm ở việc luyện chuyển một nguyên mẫu thành bản mô tả đủ rõ và bộ yêu cầu bảo hộ phù hợp. Chứng chỉ không thay thế yêu cầu hành nghề ở từng nước."
+            ]
+          },
+          {
+            "heading": "Tự học trước khi quyết định nộp hồ sơ",
+            "paragraphs": [
+              "Cẩm nang soạn đơn của WIPO, ấn bản 2 bằng tiếng Anh, được đọc miễn phí ở mục Nguồn; đây là tài liệu riêng, không phải khóa học miễn phí."
             ]
           }
         ],
@@ -5803,8 +5895,8 @@
           {
             "heading": "Dates and eligibility to check",
             "paragraphs": [
-              "Applications close on 15 January 2027. Online fundamentals run from 13 April to 12 June, followed by a Geneva workshop on 21–25 June and online mentoring from 27 July to 29 October. Participants who complete the programme and pass the final assessment receive a WIPO certificate. An information session is scheduled for 15 December 2026 at 15:30 Geneva time.",
-              "The new announcement specifies a bachelor’s degree in law or science and technology, or at least one year of professional or research experience in patent drafting or prosecution. It also calls for spoken and written English and patent knowledge equivalent to the WIPO DL-301 course. The application portal describes the educational route differently, so candidates with neither a bachelor’s degree nor the required experience should confirm eligibility before relying on the lower threshold."
+              "Applications close on 15 January 2027. Online fundamentals run from 13 April to 12 June, followed by a Geneva workshop on 21–25 June and online mentoring from 27 July to 29 October. Participants who complete the programme and pass the final assessment receive a WIPO certificate. The Zoom information session is on Tuesday 15 December 2026 at 15:30 Geneva time (21:30 in Viet Nam). Use the link in the Sources section. Signing up for the session does not submit a course application.",
+              "The WIPO Academy announcement and the application portal both specify a bachelor’s degree in law or in science and technology, or at least one year of professional or research experience in patent drafting or prosecution. Applicants also need written and spoken English and knowledge of intellectual property and patents equivalent to WIPO’s DL-301 course."
             ]
           },
           {
@@ -5813,9 +5905,38 @@
               "The course portal lists a standard USD 1,200 fee for professionals and non-students in developed countries, USD 600 for candidates in developing countries and economies in transition, and USD 400 for least-developed countries. Scholarships are limited; confirm the fee category before relying on a discount or funding. Travel, transport and lodging for the Geneva workshop are not included.",
               "For a research or university team considering an application, practical value may come from learning to turn a prototype into a clear disclosure and well-framed claims. The certificate does not substitute for a jurisdiction’s professional accreditation requirements."
             ]
+          },
+          {
+            "heading": "Read the manual before deciding whether to apply",
+            "paragraphs": [
+              "WIPO’s second-edition English manual is free to read via the Sources section, separately from the paid training course."
+            ]
           }
         ]
-      }
+      },
+      "references": [
+        {
+          "url": "https://wipo-int.zoom.us/webinar/register/WN_LbILAauZQvu-3_MvmzZgIw",
+          "label": {
+            "vi": "Đăng ký Zoom: buổi giới thiệu 15/12, 21:30 giờ Việt Nam",
+            "en": "Register on Zoom: 15 December, 15:30 Geneva time"
+          }
+        },
+        {
+          "url": "https://welc.wipo.int/watc/training/IPDTP/en",
+          "label": {
+            "vi": "Cổng nộp hồ sơ khóa học, hạn 15/01/2027",
+            "en": "Course application portal, closes 15 January 2027"
+          }
+        },
+        {
+          "url": "https://www.wipo.int/publications/en/details.jsp?id=4706&plang=EN",
+          "label": {
+            "vi": "Cẩm nang miễn phí của WIPO, tiếng Anh, ấn bản 2",
+            "en": "Free WIPO Patent Drafting Manual, English, second edition"
+          }
+        }
+      ]
     },
     {
       "slug": "hydro-nuoc-bien-xuc-tac-9000-gio",
