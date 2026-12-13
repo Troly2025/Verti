@@ -1,6 +1,257 @@
 {
   "articles": [
     {
+      "slug": "o-nho-mos2-tinh-ngay-trong-bo-nho",
+      "status": "published",
+      "date": "2026-12-13",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Vì sao tính ngay trong bộ nhớ có thể bớt tốn điện?",
+        "en": "Why computing where data lives could save energy"
+      },
+      "summary": {
+        "vi": "Một ô nhớ thử nghiệm chuyển trạng thái trong 20 nano giây. Kết quả cho thấy một hướng giảm việc chuyển dữ liệu, chưa phải mức tiết kiệm điện của cả hệ thống.",
+        "en": "A prototype memory cell switches in 20 nanoseconds. It points to a way of moving less data, not a measured reduction in whole-system power."
+      },
+      "source": {
+        "name": "Nature Communications · Hong et al., 12/12/2026",
+        "url": "https://www.nature.com/articles/s41467-026-79879-7_reference.pdf"
+      },
+      "images": [
+        {
+          "src": "/images/o-nho-mos2-tinh-ngay-trong-bo-nho.svg",
+          "alt": {
+            "vi": "Vì sao tính ngay trong bộ nhớ có thể bớt tốn điện? — sơ đồ Verti",
+            "en": "Why computing where data lives could save energy — Verti diagram"
+          },
+          "credit": "Verti · Sơ đồ minh họa / Original explanatory diagram"
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Năng lượng cũng tốn ở đường đi của dữ liệu",
+            "paragraphs": [
+              "Một phép nhân có thể phải lấy trọng số từ bộ nhớ, đưa sang bộ tính toán rồi ghi kết quả trở lại. Nếu các ô nhớ lưu trọng số và giúp thực hiện một phần phép tính tại chỗ, dữ liệu không cần đi lại nhiều như trước. Đây là nguyên lý, không phải mọi hệ thống đều tiết kiệm như nhau."
+            ]
+          },
+          {
+            "heading": "Ô nhớ nào đã được chế tạo?",
+            "paragraphs": [
+              "Nhóm dùng transistor molybdenum disulfide (MoS₂) điều khiển một phần tử nhớ điện trở. Các tác giả báo cáo chuyển trạng thái 20 nano giây, hơn 100.000 chu kỳ và năng lượng ghi 0,27 picojoule mỗi bit. Họ chế tạo ma trận 10 × 10 và đánh giá cách phối hợp phần cứng với phần mềm để xử lý lỗi ô nhớ."
+            ]
+          },
+          {
+            "heading": "Cần đo gì trước khi gọi là chip tiết kiệm điện?",
+            "paragraphs": [
+              "Hệ thống hoàn chỉnh còn có mạch điều khiển, đọc tín hiệu và xử lý dữ liệu ngoài ma trận. Chỉ số năng lượng ghi của một ô không bao gồm các khâu đó. Cần kiểm tra ma trận lớn hơn, độ đồng đều và điện năng cho cùng một tác vụ trước khi so với bộ xử lý khác."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Moving data also takes energy",
+            "paragraphs": [
+              "A multiply can require fetching a weight from memory, sending it to a processor, and writing a result back. If the memory array stores the weights and performs part of the calculation where they sit, less data needs to move. Actual energy savings depend on the system."
+            ]
+          },
+          {
+            "heading": "What did the team build?",
+            "paragraphs": [
+              "The researchers used a molybdenum disulfide (MoS₂) transistor to drive a resistive memory element. They report 20-nanosecond switching, more than 100,000 cycles and 0.27 picojoules of programming energy per bit. They fabricated a 10 × 10 array and evaluated a hardware–software approach to handling faulty cells."
+            ]
+          },
+          {
+            "heading": "What is missing from the energy claim?",
+            "paragraphs": [
+              "A complete system still needs control, sensing and processing outside the array. A cell’s programming energy does not cover those costs. Larger arrays, cell-to-cell variation and whole-system energy for the same task are the next comparisons."
+            ]
+          }
+        ]
+      },
+      "references": [
+        {
+          "url": "https://doi.org/10.1038/s41467-026-79879-7",
+          "label": {
+            "vi": "Bài nghiên cứu và dữ liệu bổ sung",
+            "en": "Paper and supplementary data"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "robot-hoc-tu-gang-tay-gas",
+      "status": "published",
+      "date": "2026-12-13",
+      "category": "future-research",
+      "title": {
+        "vi": "Vì sao robot học từ người đeo găng?",
+        "en": "Why teach a robot with a glove?"
+      },
+      "summary": {
+        "vi": "Ghi thao tác tay người có thể thu được nhiều mẫu hơn trong cùng công sức. Một nghiên cứu thử suy ra lệnh điều khiển robot từ những mẫu đó.",
+        "en": "Recording human hand motions can yield more examples for a comparable collection effort. A study tests how to infer robot commands from that data."
+      },
+      "source": {
+        "name": "GAS preprint · arXiv, 10/12/2026",
+        "url": "https://arxiv.org/html/2612.17334v1"
+      },
+      "images": [
+        {
+          "src": "/images/robot-hoc-tu-gang-tay-gas.svg",
+          "alt": {
+            "vi": "Vì sao robot học từ người đeo găng? — sơ đồ Verti",
+            "en": "Why teach a robot with a glove? — Verti diagram"
+          },
+          "credit": "Verti · Sơ đồ minh họa / Original explanatory diagram"
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Thấy tay di chuyển chưa phải biết phải ra lệnh gì",
+            "paragraphs": [
+              "Găng tay ghi chuyển động của bàn tay người. Robot có hình dạng, khớp và giới hạn khác, nên không thể mặc định chép nguyên tư thế là đủ. Nhóm nghiên cứu thử suy ra những lệnh robot có thể dùng để tái hiện thao tác, thay vì coi chuyển động đo được là lệnh điều khiển."
+            ]
+          },
+          {
+            "heading": "Hai cách so cho hai câu trả lời",
+            "paragraphs": [
+              "Với công sức thu mẫu tương đương, bộ dữ liệu găng tay có nhiều lượt hơn. Trong năm tác vụ phòng thí nghiệm, tỷ lệ thành công trung bình là 86% với dữ liệu găng tay có gán lệnh, so với 55% khi huấn luyện bằng dữ liệu điều khiển robot từ xa. Nhưng trong phép thử riêng cân bằng số lượt làm mẫu, điều khiển từ xa tốt hơn ở cả bốn tác vụ được so."
+            ]
+          },
+          {
+            "heading": "Khi nào cách thu mẫu này đáng thử?",
+            "paragraphs": [
+              "Câu hỏi thực tế là nên trả bao nhiêu công để có đủ mẫu dùng được. Kết quả gợi ý cách thu nhiều mẫu thao tác tay, nhưng chưa chứng minh robot làm việc ổn định với vật mới hoặc ngoài phòng thí nghiệm."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Seeing a hand move does not tell you what command to send",
+            "paragraphs": [
+              "A glove records the motion of a human hand. A robot has different joints, geometry and limits. The study tests a method for inferring commands a robot could use, rather than treating recorded human poses as robot actions."
+            ]
+          },
+          {
+            "heading": "Two ways to compare, two answers",
+            "paragraphs": [
+              "At comparable collection effort, the glove datasets had more examples. Across five lab tasks, average success was 86% for policies trained on glove data with inferred actions, versus 55% for teleoperation data. In a separate test with the same number of episodes, teleoperation did better on all four tasks compared."
+            ]
+          },
+          {
+            "heading": "When might it be worth trying?",
+            "paragraphs": [
+              "The practical question is how much work it takes to collect enough useful examples. This points to a way of collecting more hand demonstrations, but it does not establish reliability with unfamiliar objects or outside the lab."
+            ]
+          }
+        ]
+      },
+      "references": [
+        {
+          "url": "https://arxiv.org/html/2403.12945v2#S3",
+          "label": {
+            "vi": "DROID: bộ dữ liệu robot độc lập, không phải thí nghiệm GAS",
+            "en": "DROID: separate robot dataset, not the GAS experiment"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "sic-dong-nai-cong-doan-tam-nen",
+      "status": "published",
+      "date": "2026-12-13",
+      "category": "cooperation",
+      "title": {
+        "vi": "Đồng Nai làm công đoạn nào của tấm nền SiC?",
+        "en": "Where does Dong Nai fit in the SiC wafer chain?"
+      },
+      "summary": {
+        "vi": "Sơ đồ của Coherent đặt gia công tấm nền, làm sạch và kiểm tra tại Đồng Nai. Các bước nuôi tinh thể, tạo lớp epitaxy và đóng gói chip không phải cùng một việc.",
+        "en": "Coherent lists wafer processing, cleaning and inspection in Dong Nai. Growing a crystal, adding an epitaxial layer and packaging a chip are different steps."
+      },
+      "source": {
+        "name": "Coherent · Silicon Carbide Materials, p. 5",
+        "url": "https://www.coherent.com/resources/file/view/key/sic-materials/#page=5"
+      },
+      "images": [
+        {
+          "src": "/images/sic-dong-nai-cong-doan-tam-nen.svg",
+          "alt": {
+            "vi": "Đồng Nai làm công đoạn nào của tấm nền SiC? — sơ đồ Verti",
+            "en": "Where does Dong Nai fit in the SiC wafer chain? — Verti diagram"
+          },
+          "credit": "Verti · Sơ đồ minh họa / Original explanatory diagram"
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Từ khối tinh thể đến tấm nền",
+            "paragraphs": [
+              "Theo sơ đồ của Coherent, cơ sở Đồng Nai tham gia gia công tấm nền silicon carbide, làm sạch và kiểm tra. Hãng bố trí nuôi tinh thể và tạo lớp epitaxy ở Mỹ trong sơ đồ này. Từ backend ở đây chỉ phần sau của quy trình làm tấm nền, không phải đóng gói chip thành phẩm."
+            ]
+          },
+          {
+            "heading": "Hồ sơ cho biết gì về nhà máy?",
+            "paragraphs": [
+              "Chứng nhận hệ thống quản lý chất lượng ở Nhơn Trạch ghi phạm vi sản xuất tấm SiC. Nguồn địa phương ghi nhận một mẫu sản xuất tại chỗ và thỏa thuận đào tạo nhân lực. Các nguồn này không xác định đường kính 200 mm ở Đồng Nai, sản lượng thương mại hoặc việc khách hàng đã chấp nhận tấm nền."
+            ]
+          },
+          {
+            "heading": "Kiểm tra trước khi cắt khác kiểm tra tấm đã làm",
+            "paragraphs": [
+              "Ở Renens, Thụy Sĩ, Scientific Visual giới thiệu thiết bị dò khuyết tật trong khối SiC trước khi cắt. Đó là ví dụ ở công đoạn khác với kiểm tra tấm đã gia công. Không có bằng chứng hãng tham gia nhà máy Đồng Nai hoặc dự án CUMI tại Ấn Độ."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "From crystal to substrate",
+            "paragraphs": [
+              "Coherent’s process map places wafer processing, cleaning and inspection in Dong Nai. It places crystal growth and epitaxy in the United States. Backend here refers to the later steps in making the substrate, not packaging a finished chip."
+            ]
+          },
+          {
+            "heading": "What can the public records tell us?",
+            "paragraphs": [
+              "The Nhon Trach quality-management certificate covers SiC wafer manufacturing. A provincial report describes a locally made sample and a workforce agreement. Neither establishes local 200 mm production, commercial volumes or customer qualification."
+            ]
+          },
+          {
+            "heading": "Inspecting before slicing is not inspecting a finished wafer",
+            "paragraphs": [
+              "Scientific Visual in Renens, Switzerland, offers a scanner to find defects in bulk SiC before slicing. It illustrates a different step from inspecting a finished substrate. We found no evidence that the firm supplies the Dong Nai operation or the CUMI project in India."
+            ]
+          }
+        ]
+      },
+      "references": [
+        {
+          "url": "https://www.coherent.com/resources/file/view/key/iso-9001-2015-certificate-dong-nai",
+          "label": {
+            "vi": "Phạm vi chứng nhận tại Nhơn Trạch",
+            "en": "Nhon Trach certification scope"
+          }
+        },
+        {
+          "url": "https://old.baodongnai.com.vn/english/business/202610/us-semiconductor-firm-partners-with-dong-nai-to-train-workforce-b07226a/",
+          "label": {
+            "vi": "Báo Đồng Nai: mẫu và hợp tác đào tạo",
+            "en": "Dong Nai report on local sample and training"
+          }
+        },
+        {
+          "url": "https://scientificvisual.ch/sic/",
+          "label": {
+            "vi": "Ví dụ thiết bị kiểm tra trước khi cắt",
+            "en": "Example of inspection before slicing"
+          }
+        }
+      ]
+    },
+    {
       "slug": "kieu-dang-cong-bo-san-pham-truoc-khi-nop-don",
       "status": "published",
       "date": "2026-12-13",
