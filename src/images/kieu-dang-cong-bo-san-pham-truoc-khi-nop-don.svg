@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title">
+<title id="title">Product disclosure and publication of a design application are different steps</title>
+<rect width="1200" height="630" fill="#111e28"/>
+<text x="65" y="80" font-family="sans-serif" font-size="25" font-weight="700" fill="#84dac9">VERTI.CH  |  VERTI.VN</text>
+<text x="65" y="150" font-family="sans-serif" font-size="48" font-weight="700" fill="#fff">Một kiểu dáng, hai mốc công bố</text>
+<text x="65" y="193" font-family="sans-serif" font-size="29" fill="#a9c3d0">One design, two different clocks</text>
+<path d="M205 326H997" stroke="#7c9ba8" stroke-width="6" stroke-linecap="round"/>
+<circle cx="210" cy="326" r="29" fill="#ffbd78"/><circle cx="600" cy="326" r="29" fill="#84dac9"/><circle cx="990" cy="326" r="29" fill="#91b7eb"/>
+<g font-family="sans-serif" text-anchor="middle" fill="#fff" font-size="30" font-weight="700">
+<text x="210" y="424">Đăng ảnh sản phẩm</text><text x="600" y="424">Nộp đơn</text><text x="990" y="424">Công bố đơn</text>
+</g>
+<g font-family="sans-serif" text-anchor="middle" fill="#afc5d0" font-size="24">
+<text x="210" y="464">Post a product photo</text><text x="600" y="464">File the application</text><text x="990" y="464">Office publishes the application</text>
+</g>
+<text x="65" y="561" font-family="sans-serif" font-size="22" fill="#a9c3d0">Sơ đồ minh họa · Không biểu thị thời hạn / Diagram not to scale</text>
+</svg>

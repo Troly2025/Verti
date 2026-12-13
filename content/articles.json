@@ -1,6 +1,120 @@
 {
   "articles": [
     {
+      "slug": "kieu-dang-cong-bo-san-pham-truoc-khi-nop-don",
+      "status": "published",
+      "date": "2026-12-13",
+      "category": "wipo-news",
+      "title": {
+        "vi": "Đăng ảnh sản phẩm trước khi nộp đơn kiểu dáng: có mất tính mới?",
+        "en": "Can a product teaser cost you design protection?"
+      },
+      "summary": {
+        "vi": "Đăng ảnh sản phẩm trước khi nộp đơn và đề nghị hoãn công bố đơn sau khi nộp là hai việc khác nhau. Tham vấn mới của Thụy Sĩ về Hiệp ước Riyadh cho thấy vì sao cần kiểm tra quy định từng thị trường.",
+        "en": "Posting a product photo before filing and asking the office to publish an application later are two different things. Switzerland’s consultation on the Riyadh treaty shows why the market matters."
+      },
+      "source": {
+        "name": "Công báo Việt Nam · Văn bản hợp nhất Luật Sở hữu trí tuệ, Điều 65 / Viet Nam Official Gazette · consolidated IP Law, Article 65",
+        "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/10/6/470657-1791273236_v1_1791273883_signed.pdf#page=47"
+      },
+      "images": [
+        {
+          "src": "/images/kieu-dang-cong-bo-san-pham-truoc-khi-nop-don.svg",
+          "alt": {
+            "vi": "Sơ đồ hai mốc: công bố sản phẩm trước khi nộp đơn và công bố đơn sau khi nộp",
+            "en": "Two timelines: product disclosure before filing and publication of an application after filing"
+          },
+          "credit": "Verti · Sơ đồ minh họa / Original explanatory diagram"
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Trước khi nộp: bức ảnh có thể là một lần bộc lộ",
+            "paragraphs": [
+              "Hãy hình dung một xưởng đưa ảnh chiếc đèn mới lên mạng rồi mới chuẩn bị đơn kiểu dáng. Điều 65 của Luật Sở hữu trí tuệ Việt Nam có ngoại lệ có điều kiện: nếu người có quyền đăng ký công bố kiểu dáng, hoặc bên khác công bố thông tin có nguồn từ người đó, việc bộc lộ không làm mất tính mới nếu nộp đơn trong sáu tháng. Ngoại lệ này không bảo đảm được cấp văn bằng và không áp dụng mặc nhiên ở nước khác."
+            ]
+          },
+          {
+            "heading": "Sau khi nộp: có thể đề nghị công bố đơn muộn hơn",
+            "paragraphs": [
+              "Theo Điều 110, khi nộp đơn kiểu dáng nội địa tại Việt Nam, người nộp có thể yêu cầu lùi thời điểm công bố đơn, tối đa bảy tháng kể từ ngày nộp. Đây là mốc dành cho việc cơ quan đăng ký công bố đơn. Nó không xóa ảnh đã đưa lên mạng, không kéo dài ngoại lệ sáu tháng và không thay quy định riêng khi nộp qua Hệ thống La Hay."
+            ]
+          },
+          {
+            "heading": "Thụy Sĩ đang tham vấn, chưa phê chuẩn",
+            "paragraphs": [
+              "Ngày 11/12, Hội đồng Liên bang Thụy Sĩ mở tham vấn về Hiệp ước Luật kiểu dáng công nghiệp Riyadh đến 25/03/2027. Báo cáo tham vấn đề xuất bảo lưu về ngoại lệ bộc lộ và thủ tục khôi phục quyền ưu tiên; đó chưa phải thay đổi luật có hiệu lực hay văn kiện phê chuẩn. Danh sách thông báo của WIPO ghi nhận bốn văn kiện tại thời điểm kiểm tra; hiệp ước cần 15 văn kiện đủ điều kiện và thêm ba tháng để có hiệu lực. Nếu dự định bán ở nhiều thị trường, nên kiểm tra quy định trước khi đưa ảnh sản phẩm ra công chúng."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Before filing: the photo can count as a disclosure",
+            "paragraphs": [
+              "Imagine a studio posting a photo of a new lamp while its design application is still being prepared. Article 65 of Viet Nam’s Intellectual Property Law provides a conditional exception: a disclosure by the person entitled to file, or by someone who obtained the information from them, does not destroy novelty if the application is filed within six months. That does not guarantee registration or mean the same exception applies abroad."
+            ]
+          },
+          {
+            "heading": "After filing: the office can publish the application later",
+            "paragraphs": [
+              "Under Article 110, applicants filing a domestic Vietnamese design application can request deferred publication at filing, for up to seven months from the filing date. This is about when the office publishes the application. It does not undo a teaser already posted, extend the six-month exception or replace the separate Hague System rules."
+            ]
+          },
+          {
+            "heading": "Switzerland is consulting, not ratifying",
+            "paragraphs": [
+              "On 11 December the Swiss Federal Council opened a consultation on the Riyadh Design Law Treaty that runs until 25 March 2027. The consultation report proposes reservations about the disclosure grace period and the procedure for restoring priority. Neither is an effective change to the law or an instrument of ratification. WIPO listed four instruments at the time of writing. Entry into force requires 15 eligible deposits and a further three months. If several markets matter, check their rules before sharing the product photo publicly."
+            ]
+          }
+        ]
+      },
+      "references": [
+        {
+          "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/10/6/470657-1791273236_v1_1791273883_signed.pdf#page=70",
+          "label": {
+            "vi": "Luật Sở hữu trí tuệ Việt Nam, Điều 110",
+            "en": "Viet Nam Intellectual Property Law, Article 110"
+          }
+        },
+        {
+          "url": "https://www.admin.ch/en/newnsb/JkuS4NMRCCdJ",
+          "label": {
+            "vi": "Thông báo tham vấn của Hội đồng Liên bang Thụy Sĩ",
+            "en": "Swiss Federal Council consultation notice"
+          }
+        },
+        {
+          "url": "https://fedlex.data.admin.ch/eli/dl/proj/2026/75/cons_1",
+          "label": {
+            "vi": "Hồ sơ tham vấn trên Fedlex",
+            "en": "Consultation dossier on Fedlex"
+          }
+        },
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/593847",
+          "label": {
+            "vi": "Văn bản Hiệp ước Riyadh",
+            "en": "Riyadh Design Law Treaty text"
+          }
+        },
+        {
+          "url": "https://www.wipo.int/wipolex/en/treaties/ShowResults?search_what=N&treaty_id=19852",
+          "label": {
+            "vi": "Thông báo lưu chiểu của WIPO",
+            "en": "WIPO depositary notifications"
+          }
+        },
+        {
+          "url": "https://www.wipo.int/en/web/hague-system/w/news/2025/hague-system-viet-nam-modifies-declarations-and-introduces-variant-design-indication",
+          "label": {
+            "vi": "WIPO: Tuyên bố của Việt Nam trong Hệ thống La Hay",
+            "en": "WIPO: Viet Nam’s declarations under the Hague System"
+          }
+        }
+      ]
+    },
+    {
       "slug": "india-cumi-infineon-silicon-carbide-200mm",
       "status": "published",
       "date": "2026-12-13",
