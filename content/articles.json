@@ -1,6 +1,395 @@
 {
   "articles": [
     {
+      "slug": "dune-neutrino-1300-km",
+      "status": "published",
+      "date": "2026-12-14",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Chùm neutrino đi 1.300 km xuyên đá: vì sao không cần đường hầm?",
+        "en": "Neutrinos through 1,300 kilometres of rock: why no tunnel?"
+      },
+      "summary": {
+        "vi": "Fermilab ở Illinois và Phòng thí nghiệm Sanford ở Nam Dakota đang chuẩn bị hai đầu của thí nghiệm DUNE. Phần công trình ngầm là chỗ đặt thiết bị, không phải đường hầm cho chùm hạt.",
+        "en": "Fermilab in Illinois and Sanford Underground Research Facility in South Dakota are preparing the two ends of DUNE. The underground construction houses equipment; it is not a tunnel for the beam."
+      },
+      "source": {
+        "name": "Fermilab · DUNE at LBNF",
+        "url": "https://lbnf-dune.fnal.gov/how-it-works/introduction/"
+      },
+      "images": [
+        {
+          "src": "/images/dune-neutrino-1300-km.svg",
+          "alt": {
+            "vi": "Chùm neutrino đi 1.300 km xuyên đá: vì sao không cần đường hầm? (sơ đồ minh họa Verti)",
+            "en": "Neutrinos through 1,300 kilometres of rock: why no tunnel? (Verti illustration)"
+          },
+          "credit": "Verti · Sơ đồ minh họa / Original explanatory illustration"
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Điều gì đi xuyên lòng đất?",
+            "paragraphs": [
+              "DUNE là thí nghiệm do một hợp tác quốc tế thực hiện tại Mỹ. Fermilab sẽ tạo một chùm neutrino tại Illinois và hướng về máy dò ở Phòng thí nghiệm Nghiên cứu Ngầm Sanford, Nam Dakota, cách khoảng 1.300 km. Hai nơi không cần nối với nhau bằng hầm. Neutrino tương tác rất yếu với vật chất, nên phần lớn đi xuyên đá mà không va chạm.",
+              "Đá vẫn có vai trò: đặt máy dò ở sâu dưới lòng đất giúp giảm tín hiệu nhiễu do tia vũ trụ. Đó là lý do cần công trình ngầm cho máy dò, dù không cần đào theo đường đi của chùm hạt."
+            ]
+          },
+          {
+            "heading": "Tại sao phải đo ở cả hai đầu?",
+            "paragraphs": [
+              "Máy dò gần tại Fermilab sẽ đo chùm hạt trước khi nó đi xa. Ở đầu kia, máy dò chứa argon lỏng ghi lại dấu vết của những tương tác hiếm hoi. So sánh hai phép đo cho phép nhóm nghiên cứu tìm hiểu sự thay đổi giữa các loại neutrino khi chúng lan truyền, gọi là dao động neutrino.",
+              "DUNE được thiết kế để nghiên cứu thứ tự khối lượng của neutrino và kiểm tra liệu neutrino và phản neutrino có dao động khác nhau hay không. Đây là các câu hỏi thí nghiệm sẽ thử trả lời, không phải kết quả đã thu được từ chùm hạt trên toàn tuyến."
+            ]
+          },
+          {
+            "heading": "Cảnh nguyên mẫu không phải máy dò đang hoạt động ở Mỹ",
+            "paragraphs": [
+              "CERN dùng ProtoDUNE để thử công nghệ máy dò argon lỏng. Cảnh thử nghiệm ở CERN trong video là nguyên mẫu, còn ảnh công trường tại Sanford là tư liệu về nơi xây dựng máy dò xa trong dự án DUNE."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What travels through the rock?",
+            "paragraphs": [
+              "DUNE is an international experiment based in the United States. Fermilab will produce a neutrino beam in Illinois and aim it at detectors at Sanford Underground Research Facility in South Dakota, around 1,300 kilometres away. There is no need for a tunnel between the sites. Neutrinos interact so weakly with matter that most pass through rock without interacting.",
+              "The rock does serve a purpose: placing a detector deep underground helps reduce background from cosmic rays. That calls for underground detector facilities, not excavation along the beam’s route."
+            ]
+          },
+          {
+            "heading": "Why measure at both ends?",
+            "paragraphs": [
+              "A near detector at Fermilab will measure the beam before it travels far. At the other end, detectors containing liquid argon will register the rare traces left by neutrino interactions. Comparing the measurements will help researchers study how neutrinos change type as they travel, a process known as neutrino oscillation.",
+              "DUNE is designed to investigate the ordering of neutrino masses and test whether neutrinos and antineutrinos oscillate differently. These are aims of the experiment, not results from a beam already running between the two sites."
+            ]
+          },
+          {
+            "heading": "The prototype is not the operating US detector",
+            "paragraphs": [
+              "CERN used ProtoDUNE to test liquid-argon detector technology. The footage from CERN in the video shows that prototype; the Sanford construction photo is archival material from the site of DUNE’s far detectors."
+            ]
+          }
+        ]
+      },
+      "references": [
+        {
+          "url": "https://home.cern/construction-begins-on-massive-underground-neutrino-experiment-designed-to-unlock-the-secrets-of-the-universe/",
+          "label": {
+            "vi": "CERN và các máy dò argon lỏng",
+            "en": "CERN on the liquid-argon detectors"
+          }
+        },
+        {
+          "url": "https://videos.cern.ch/record/2299830",
+          "label": {
+            "vi": "Tư liệu cảnh thử argon lỏng trên ProtoDUNE · CERN",
+            "en": "ProtoDUNE liquid-argon filling footage · CERN"
+          }
+        },
+        {
+          "url": "https://www.youtube.com/shorts/wAEnlNd5II0",
+          "label": {
+            "vi": "YouTube Shorts · Bản Việt",
+            "en": "YouTube Shorts · Vietnamese edition"
+          }
+        },
+        {
+          "url": "https://www.youtube.com/shorts/WN5CVx2StJc",
+          "label": {
+            "vi": "YouTube Shorts · Bản Anh",
+            "en": "YouTube Shorts · English edition"
+          }
+        },
+        {
+          "url": "https://www.facebook.com/reel/3014192192276502/",
+          "label": {
+            "vi": "Facebook Reels · Bản Việt",
+            "en": "Facebook Reels · Vietnamese edition"
+          }
+        },
+        {
+          "url": "https://www.facebook.com/reel/2252129219013841/",
+          "label": {
+            "vi": "Facebook Reels · Bản Anh",
+            "en": "Facebook Reels · English edition"
+          }
+        },
+        {
+          "url": "https://www.tiktok.com/@genevo47/video/7718938685181365526",
+          "label": {
+            "vi": "TikTok · Bản Việt",
+            "en": "TikTok · Vietnamese edition"
+          }
+        },
+        {
+          "url": "https://www.tiktok.com/@genevo47/video/7718938747655441686",
+          "label": {
+            "vi": "TikTok · Bản Anh",
+            "en": "TikTok · English edition"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "patentscope-ukraine-tai-ban-cong-bo-goc",
+      "status": "published",
+      "date": "2026-12-14",
+      "category": "wipo-news",
+      "title": {
+        "vi": "Tìm hồ sơ sáng chế Ukraine trên PATENTSCOPE: mở bản PDF gốc ở đâu?",
+        "en": "Finding Ukrainian patent records on PATENTSCOPE: where is the original PDF?"
+      },
+      "summary": {
+        "vi": "WIPO tại Genève đã đưa gần 340.000 hồ sơ của Cơ quan Sở hữu trí tuệ Ukraine lên PATENTSCOPE. Từ kết quả tìm kiếm, có thể mở sổ đăng ký Ukraine để đọc bản công bố.",
+        "en": "Geneva-based WIPO added nearly 340,000 records from Ukraine’s intellectual property office to PATENTSCOPE. A search result can take readers to Ukraine’s register to view the original publication."
+      },
+      "source": {
+        "name": "WIPO · 9/11/2026",
+        "url": "https://www.wipo.int/en/web/patentscope/w/news/2026/ukraine-patent-collection-now-available-in-patentscope"
+      },
+      "images": [
+        {
+          "src": "/images/patentscope-ukraine-tai-ban-cong-bo-goc.svg",
+          "alt": {
+            "vi": "Tìm hồ sơ sáng chế Ukraine trên PATENTSCOPE: mở bản PDF gốc ở đâu? (sơ đồ minh họa Verti)",
+            "en": "Finding Ukrainian patent records on PATENTSCOPE: where is the original PDF? (Verti illustration)"
+          },
+          "credit": "Verti · Sơ đồ minh họa / Original explanatory illustration"
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Con số 340.000 thực sự có nghĩa gì?",
+            "paragraphs": [
+              "Ngày 9/11/2026, Tổ chức Sở hữu trí tuệ thế giới (WIPO) thông báo đã đưa gần 340.000 hồ sơ do Cơ quan Sở hữu trí tuệ Ukraine cung cấp vào PATENTSCOPE. Đây là số hồ sơ được đưa vào cơ sở tra cứu, không phải số bằng mới cấp, số nhà sáng chế Ukraine hay số quyền còn hiệu lực.",
+              "Theo WIPO, đợt tích hợp này nâng tổng số bộ sưu tập quốc gia và khu vực trên PATENTSCOPE lên 85 vào thời điểm thông báo. Hệ thống còn có các đơn quốc tế đã công bố theo Hiệp ước Hợp tác sáng chế (PCT)."
+            ]
+          },
+          {
+            "heading": "Ba bước tới bản PDF gốc",
+            "paragraphs": [
+              "Mở một kết quả thuộc bộ sưu tập Ukraine trên PATENTSCOPE. Vào thẻ National Biblio. Data (dữ liệu thư mục quốc gia). Tại mục Office, bấm biểu tượng liên kết để sang sổ đăng ký của cơ quan Ukraine.",
+              "Theo hướng dẫn của WIPO, người tra cứu có thể mở bản công bố PDF và xem thêm thông tin về hồ sơ tại đó. Sơ đồ trong video minh họa đường đi; không phải ảnh chụp giao diện đang chạy."
+            ]
+          },
+          {
+            "heading": "Bản công bố không cho biết mọi thứ",
+            "paragraphs": [
+              "PATENTSCOPE giúp tìm thấy hồ sơ. Bản PDF cho biết nội dung đã được công bố. Nếu cần biết một quyền còn hiệu lực hay không, hãy kiểm tra trạng thái và các ghi nhận tiếp theo trong sổ đăng ký có thẩm quyền, thay vì chỉ dựa vào việc tìm thấy PDF."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What does the number mean?",
+            "paragraphs": [
+              "On 9 November 2026, the World Intellectual Property Organization (WIPO) announced that it had added nearly 340,000 records from Ukraine’s intellectual property office to PATENTSCOPE. That is the number of records added to the search database, not a count of newly granted patents, Ukrainian inventors or rights currently in force.",
+              "At the time of the announcement, WIPO said the addition brought PATENTSCOPE to 85 national and regional collections, alongside published international applications under the Patent Cooperation Treaty (PCT)."
+            ]
+          },
+          {
+            "heading": "Three steps to the original PDF",
+            "paragraphs": [
+              "Open a result from the Ukrainian collection in PATENTSCOPE. Choose the National Biblio. Data tab. Under Office, follow the link icon to Ukraine’s patent register.",
+              "WIPO says that the original publication PDF and further record information can be found there. The step diagram in the video illustrates that route; it is not a screen recording of the live interface."
+            ]
+          },
+          {
+            "heading": "The original publication does not tell you everything",
+            "paragraphs": [
+              "PATENTSCOPE helps you locate a record. The original PDF shows what was published. To establish whether a right remains in force, check its status and subsequent entries in the relevant official register rather than relying on the mere presence of a PDF."
+            ]
+          }
+        ]
+      },
+      "references": [
+        {
+          "url": "https://www.youtube.com/shorts/BkNydYYxUGI",
+          "label": {
+            "vi": "YouTube Shorts · Bản Việt",
+            "en": "YouTube Shorts · Vietnamese edition"
+          }
+        },
+        {
+          "url": "https://www.youtube.com/shorts/LM3rB-9WAnA",
+          "label": {
+            "vi": "YouTube Shorts · Bản Anh",
+            "en": "YouTube Shorts · English edition"
+          }
+        },
+        {
+          "url": "https://www.facebook.com/reel/1470502868002719/",
+          "label": {
+            "vi": "Facebook Reels · Bản Việt",
+            "en": "Facebook Reels · Vietnamese edition"
+          }
+        },
+        {
+          "url": "https://www.facebook.com/reel/2252984848921328/",
+          "label": {
+            "vi": "Facebook Reels · Bản Anh",
+            "en": "Facebook Reels · English edition"
+          }
+        },
+        {
+          "url": "https://www.tiktok.com/@genevo47/video/7718938799765523734",
+          "label": {
+            "vi": "TikTok · Bản Việt",
+            "en": "TikTok · Vietnamese edition"
+          }
+        },
+        {
+          "url": "https://www.tiktok.com/@genevo47/video/7718938840114793750",
+          "label": {
+            "vi": "TikTok · Bản Anh",
+            "en": "TikTok · English edition"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "connect-chile-nghe-si-cern-alma",
+      "status": "published",
+      "date": "2026-12-14",
+      "category": "cooperation",
+      "title": {
+        "vi": "Connect Chile: từ dấu vết sóng âm vũ trụ đến phim của Dominique Koch",
+        "en": "Connect Chile: from ancient cosmic sound waves to a film by Dominique Koch"
+      },
+      "summary": {
+        "vi": "Arts at CERN và Pro Helvetia chọn hai nghệ sĩ cho đợt lưu trú kết nối Genève với các đài quan sát tại Atacama. Nghiên cứu của Dominique Koch trong chương trình góp phần hình thành phim The Sound Horizon.",
+        "en": "Arts at CERN and Pro Helvetia selected two artists for a residency linking Geneva with observatories in the Atacama. Dominique Koch’s research during the residency helped shape the film The Sound Horizon."
+      },
+      "source": {
+        "name": "Arts at CERN · Connect Chile selection, 11/10/2023",
+        "url": "https://arts.cern/cern-and-pro-helvetia-announce-selected-artists-for-the-connect-chile-residency/"
+      },
+      "images": [
+        {
+          "src": "/images/connect-chile-nghe-si-cern-alma.svg",
+          "alt": {
+            "vi": "Connect Chile: từ dấu vết sóng âm vũ trụ đến phim của Dominique Koch (sơ đồ minh họa Verti)",
+            "en": "Connect Chile: from ancient cosmic sound waves to a film by Dominique Koch (Verti illustration)"
+          },
+          "credit": "Verti · Sơ đồ minh họa / Original explanatory illustration"
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Ai đi đâu để làm gì?",
+            "paragraphs": [
+              "Ngày 11/10/2023, Arts at CERN và Hội đồng Nghệ thuật Thụy Sĩ Pro Helvetia công bố chọn nghệ sĩ Dominique Koch (Thụy Sĩ) và Marcela Moraga (Chile) cho Connect Chile. Chương trình thiết kế ba tuần tại CERN ở Genève rồi ba tuần tại các cơ sở của Đài Thiên văn Nam châu Âu (ESO) và mạng kính thiên văn ALMA ở sa mạc Atacama, miền bắc Chile.",
+              "Koch phát triển bộ phim thử nghiệm The Sound Horizon một phần từ nghiên cứu trong thời gian lưu trú. Chương trình công chiếu tại CERN Science Gateway ghi ngày 20/11/2026. Đây là một bài nhìn lại, không phải thông báo mở đợt tuyển mới."
+            ]
+          },
+          {
+            "heading": "«Tiếng vọng» không phải bản ghi âm",
+            "paragraphs": [
+              "Trong vũ trụ sơ khai, sóng áp suất lan trong plasma nóng gồm vật chất và bức xạ liên kết chặt. Khi vật chất và bức xạ tách ra, dấu vết của những sóng ấy còn lại trong cách vật chất phân bố.",
+              "Các nhà vũ trụ học dùng khảo sát thiên hà để tìm dấu vết thống kê đó: ở một khoảng cách đặc trưng, các cặp thiên hà xuất hiện hơi nhiều hơn dự kiến. Hiện tượng gọi là dao động âm học baryon (BAO), không phải tín hiệu âm thanh được thu bằng micro hay một phép đo của ALMA trong cảnh quay."
+            ]
+          },
+          {
+            "heading": "Từ phép đo đến ngôn ngữ điện ảnh",
+            "paragraphs": [
+              "Phim dùng những vết tích vũ trụ làm điểm xuất phát cho một tác phẩm nghệ thuật, không phải tài liệu chứng minh phép đo. Video Verti sử dụng tư liệu thật về các ăng-ten ALMA để giới thiệu địa điểm lưu trú, không dùng hình ảnh đó như cảnh có mặt nghệ sĩ hay trích đoạn phim."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Who went where, and why?",
+            "paragraphs": [
+              "On 11 October 2023, Arts at CERN and the Swiss Arts Council Pro Helvetia named Dominique Koch of Switzerland and Marcela Moraga of Chile as the artists selected for Connect Chile. The programme paired three weeks at CERN in Geneva with three weeks at facilities of the European Southern Observatory (ESO) and ALMA in northern Chile’s Atacama Desert.",
+              "Koch developed the experimental film The Sound Horizon partly from research during the residency. CERN’s programme lists its premiere at CERN Science Gateway on 20 November 2026. This is a retrospective, not an open call."
+            ]
+          },
+          {
+            "heading": "An echo, not a recording",
+            "paragraphs": [
+              "Pressure waves travelled through the hot early-universe plasma, when matter and radiation were tightly coupled. As matter and radiation decoupled, an imprint of those waves remained in the distribution of matter.",
+              "Cosmologists look for that statistical imprint in galaxy surveys: an excess of galaxy pairs at a characteristic separation. Known as baryon acoustic oscillations (BAO), it is not a microphone recording or a measurement made by the ALMA antennas shown."
+            ]
+          },
+          {
+            "heading": "From a measurement to the language of film",
+            "paragraphs": [
+              "The experimental film takes the cosmic imprint as a point of departure rather than offering evidence for the measurement. Verti’s video uses real ALMA archive footage to show the setting, not as footage of the artists or an excerpt from the film."
+            ]
+          }
+        ]
+      },
+      "references": [
+        {
+          "url": "https://arts.cern/commission/the-sound-horizon/",
+          "label": {
+            "vi": "The Sound Horizon · hồ sơ tác phẩm của Arts at CERN",
+            "en": "The Sound Horizon · Arts at CERN commission"
+          }
+        },
+        {
+          "url": "https://arts.cern/event/the-hybrid-nexus-cern-art-and-science-summit-2026-19-and-20-november/",
+          "label": {
+            "vi": "Lịch công chiếu tại CERN Science Gateway",
+            "en": "Premiere programme at CERN Science Gateway"
+          }
+        },
+        {
+          "url": "https://www.desi.lbl.gov/the-desi-science-mission/",
+          "label": {
+            "vi": "DESI giải thích cách đo dao động âm học baryon",
+            "en": "DESI on measuring baryon acoustic oscillations"
+          }
+        },
+        {
+          "url": "https://www.youtube.com/shorts/jd5zlgxEiqI",
+          "label": {
+            "vi": "YouTube Shorts · Bản Việt",
+            "en": "YouTube Shorts · Vietnamese edition"
+          }
+        },
+        {
+          "url": "https://www.youtube.com/shorts/5e-4YVa4BRQ",
+          "label": {
+            "vi": "YouTube Shorts · Bản Anh",
+            "en": "YouTube Shorts · English edition"
+          }
+        },
+        {
+          "url": "https://www.facebook.com/reel/1528261885886978/",
+          "label": {
+            "vi": "Facebook Reels · Bản Việt",
+            "en": "Facebook Reels · Vietnamese edition"
+          }
+        },
+        {
+          "url": "https://www.facebook.com/reel/1536750891736561/",
+          "label": {
+            "vi": "Facebook Reels · Bản Anh",
+            "en": "Facebook Reels · English edition"
+          }
+        },
+        {
+          "url": "https://www.tiktok.com/@genevo47/video/7718938469313088790",
+          "label": {
+            "vi": "TikTok · Bản Việt",
+            "en": "TikTok · Vietnamese edition"
+          }
+        },
+        {
+          "url": "https://www.tiktok.com/@genevo47/video/7718938576410496278",
+          "label": {
+            "vi": "TikTok · Bản Anh",
+            "en": "TikTok · English edition"
+          }
+        }
+      ]
+    },
+    {
       "slug": "o-nho-mos2-tinh-ngay-trong-bo-nho",
       "status": "published",
       "date": "2026-12-13",
