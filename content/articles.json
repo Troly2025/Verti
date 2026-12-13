@@ -1,6 +1,97 @@
 {
   "articles": [
     {
+      "slug": "india-cumi-infineon-silicon-carbide-200mm",
+      "status": "published",
+      "date": "2026-12-13",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Vì sao thỏa thuận làm đế chip ở Ấn Độ có cả bên mua?",
+        "en": "Why India’s new chip-wafer deal comes with a buyer"
+      },
+      "summary": {
+        "vi": "Carborundum Universal muốn xây nhà máy đế bán dẫn silicon carbide ở Ấn Độ. Infineon sẽ chuyển giao bí quyết và mua tấm đạt chuẩn nếu dự án đáp ứng các điều kiện. Thiết kế của thương vụ đáng chú ý hơn cả con số 141 triệu USD.",
+        "en": "Carborundum Universal proposes a silicon carbide wafer plant in India. Infineon would share know-how and buy qualifying wafers if the project meets its conditions. The structure of the deal matters as much as the proposed $141 million investment."
+      },
+      "source": {
+        "name": "Infineon · Joint announcement, 10 December 2026",
+        "url": "https://www.infineon.com/press-release/2026/infpr202612-040"
+      },
+      "references": [
+        {
+          "url": "https://www.cumi-murugappa.com/wp-content/uploads/2026/12/reg_30_sd.pdf",
+          "label": {
+            "vi": "Hồ sơ CUMI công bố với sở giao dịch, trang 1–4",
+            "en": "CUMI exchange disclosure, pages 1–4"
+          }
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/india-cumi-infineon-silicon-carbide-200mm.svg",
+          "alt": {
+            "vi": "Sơ đồ Verti: nhà sản xuất Ấn Độ nhận bí quyết và bán tấm SiC đạt chuẩn cho Infineon.",
+            "en": "Verti diagram showing know-how going to the Indian manufacturer and qualified SiC wafers going to Infineon."
+          },
+          "credit": "Đồ họa nguyên bản Verti / Original Verti illustration"
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Tấm đế không phải con chip",
+            "paragraphs": [
+              "Tấm silicon carbide (SiC) đường kính 200 mm là nền vật liệu để chế tạo linh kiện bán dẫn công suất. Công dụng của những linh kiện đó là điều khiển và chuyển đổi điện năng, chẳng hạn trong bộ biến tần xe điện và trạm sạc. Làm được tấm đế không có nghĩa là đã chế tạo được linh kiện hoàn chỉnh."
+            ]
+          },
+          {
+            "heading": "Một đối tác, hai vai trò",
+            "paragraphs": [
+              "Carborundum Universal (CUMI) dự kiến xây dựng, sở hữu và vận hành nhà máy. Infineon cung cấp bí quyết nuôi tinh thể và cấp phép công nghệ tách tấm Cold Split. Cùng lúc, Infineon ký thỏa thuận mua dài hạn đối với tấm đạt chuẩn. Hồ sơ công bố ngày 10/12 nêu phí cấp phép 7 triệu euro trả theo đợt khi có phê duyệt tài trợ và tiền bản quyền tính theo doanh số bán cho bên thứ ba."
+            ]
+          },
+          {
+            "heading": "Có hợp đồng nhưng chưa có nhà máy hoạt động",
+            "paragraphs": [
+              "Khoản khoảng 141 triệu USD là vốn đầu tư dự kiến, không phải khoản tài trợ đã được duyệt. Việc thực hiện các thỏa thuận còn phụ thuộc vào phê duyệt tài trợ của chương trình bán dẫn Ấn Độ và các điều kiện khác. Chưa có ngày bắt đầu sản xuất đã xác nhận. Và thỏa thuận mua dài hạn không bảo đảm rằng mọi tấm sản xuất ra đều được mua: sản phẩm phải đạt chuẩn."
+            ]
+          },
+          {
+            "heading": "Điều đáng học cho doanh nghiệp Việt Nam",
+            "paragraphs": [
+              "Khi thương lượng nhận chuyển giao, ba câu hỏi nên đi cùng nhau: bên nhận được làm chủ công đoạn nào, ai xác nhận sản phẩm đạt chuẩn, và ai sẽ mua nếu đạt? Một khách hàng tham gia từ đầu có thể giúp cụ thể hóa yêu cầu chất lượng, nhưng không thay thế vốn, kỹ sư hay công đoạn thẩm định. Đây là một mô hình để đối chiếu, không phải thông báo có dự án hay đơn hàng cho Việt Nam."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "A substrate is not a chip",
+            "paragraphs": [
+              "A 200 mm silicon carbide (SiC) wafer is the material base for making power semiconductor devices. Those devices control and convert electricity in equipment such as electric-vehicle inverters and charging stations. Producing the substrate is not the same as making the finished device."
+            ]
+          },
+          {
+            "heading": "One partner plays two roles",
+            "paragraphs": [
+              "Carborundum Universal (CUMI) plans to build, own and operate the facility. Infineon is to contribute crystal-growth know-how and license its Cold Split wafer separation technology. It has also signed a long-term agreement to buy qualifying wafers. CUMI’s 10 December filing specifies a €7 million licence fee payable in instalments on funding approval and a royalty linked to third-party sales."
+            ]
+          },
+          {
+            "heading": "Signed agreements are not a working factory",
+            "paragraphs": [
+              "The roughly $141 million figure is proposed investment, not approved public funding. Implementation depends on funding approval through India’s semiconductor programme and other conditions. No confirmed production start date was disclosed. A purchase agreement for qualified wafers is also not a commitment to take every wafer the facility produces."
+            ]
+          },
+          {
+            "heading": "What Vietnamese manufacturers can take from it",
+            "paragraphs": [
+              "Three questions belong together in a technology-transfer negotiation: which process will the local producer learn to run, who will qualify the product, and who will buy it if it qualifies? An early customer can help turn quality requirements into measurable targets, but it cannot replace capital, engineers or qualification. This is a model to study, not evidence of an order or project in Viet Nam."
+            ]
+          }
+        ]
+      }
+    },
+    {
       "slug": "luoi-dien-du-phat-van-nghen-truyen-tai",
       "status": "published",
       "date": "2026-12-12",
