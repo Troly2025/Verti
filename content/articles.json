@@ -1,6 +1,146 @@
 {
   "articles": [
     {
+      "slug": "nuoc-lam-mat-trung-tam-du-lieu-ai",
+      "status": "published",
+      "date": "2026-12-14",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Vì sao trung tâm dữ liệu AI phải tính cả nguồn nước?",
+        "en": "Why does an AI data centre have to plan for water?"
+      },
+      "summary": {
+        "vi": "Ngày 11/12, Quỹ Khoa học Quốc gia Hoa Kỳ công bố hơn 31 triệu USD cho sáu dự án an ninh nước và năng lượng, tập trung vào lưu vực sông Colorado. Hai nhóm nghiên cứu có bài toán cụ thể cho trung tâm dữ liệu và bán dẫn.",
+        "en": "On 11 December, the U.S. National Science Foundation announced more than $31 million for six energy and water security projects focused on the Colorado River Basin. Two teams are addressing challenges relevant to data centres and semiconductor manufacturing."
+      },
+      "source": {
+        "name": "U.S. National Science Foundation",
+        "url": "https://www.nsf.gov/geo/updates/nsf-invests-projects-secure-american-energy-infrastructure"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Tính nhiệt trước khi tính nước",
+            "paragraphs": [
+              "Máy chủ biến phần lớn điện năng chúng dùng thành nhiệt. Đưa nhiệt ra khỏi máy chủ mới là nửa đầu: cơ sở còn phải thải nhiệt ra môi trường. Nếu dùng tháp giải nhiệt, một phần nước bay hơi để mang nhiệt đi. Một vòng tuần hoàn kín bên trong không có nghĩa toàn bộ hệ thống không tiêu thụ nước: điều đó còn tùy thiết bị thải nhiệt ở cuối vòng."
+            ]
+          },
+          {
+            "heading": "Hai nhóm đang thử gì?",
+            "paragraphs": [
+              "Trong chương trình của Quỹ Khoa học Quốc gia Hoa Kỳ, Utah State University sẽ thử cách xử lý nước đưa lên cùng dầu khí, rồi thiết kế phương án tái sử dụng cho lưu trữ năng lượng và làm mát. University of Arizona nghiên cứu thu hồi tài nguyên và sử dụng nước hiệu quả hơn, với trung tâm dữ liệu và bán dẫn trong nhóm ngành hướng đến. Khoản hơn 31 triệu USD là tổng cho sáu dự án, không phải ngân sách riêng cho làm mát AI."
+            ]
+          },
+          {
+            "heading": "Ba con số cần hỏi ở mỗi địa điểm",
+            "paragraphs": [
+              "Với một dự án ở Việt Nam, nên hỏi: cơ sở rút bao nhiêu nước, tiêu thụ bao nhiêu do bay hơi, và phần còn lại được trả về ở chất lượng nào? So sánh theo mùa khô và theo mỗi đơn vị điện dành cho thiết bị CNTT. Làm mát khô có thể giảm nước tại chỗ, nhưng phải kiểm tra điện và hiệu suất ngày nóng trước khi chọn. Các khoản tài trợ Hoa Kỳ mới là nghiên cứu, chưa chứng minh một phương án đã vận hành thương mại."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Heat comes before water",
+            "paragraphs": [
+              "Servers turn most of the electricity they use into heat. Getting heat away from the servers is only half the job: the facility then has to reject it outdoors. In a cooling tower some water evaporates and carries heat away. A closed loop inside the facility does not settle total water use; that also depends on how heat is rejected at the end."
+            ]
+          },
+          {
+            "heading": "What two teams will test",
+            "paragraphs": [
+              "Under the National Science Foundation initiative, Utah State University will test treatment of water brought to the surface alongside oil and gas, then design possible uses in energy storage and cooling. The University of Arizona will develop resource recovery and water efficiency approaches with data centres and semiconductor manufacturing among the industries in scope. The more than $31 million covers six projects; it is not a dedicated AI cooling budget."
+            ]
+          },
+          {
+            "heading": "Three numbers to ask for at each site",
+            "paragraphs": [
+              "For a project in Viet Nam, ask how much water it withdraws, how much evaporates or is otherwise consumed, and what quality it returns to the watershed. Compare dry-season as well as annual figures and relate them to the energy used by IT equipment. Dry cooling can lower on-site water consumption, but compare electricity use and performance in hot weather. The new awards fund research; they do not establish that a design is in commercial operation."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/nuoc-lam-mat-trung-tam-du-lieu-ai.svg",
+          "alt": {
+            "vi": "Sơ đồ minh họa của Verti",
+            "en": "Original Verti editorial diagram"
+          },
+          "credit": "Đồ họa minh họa gốc / Original editorial graphic: VERTI"
+        }
+      ]
+    },
+    {
+      "slug": "lam-berkeley-tu-mo-phong-den-wafer",
+      "status": "published",
+      "date": "2026-12-14",
+      "category": "cooperation",
+      "title": {
+        "vi": "Từ mô phỏng đến tấm wafer: Lam và Berkeley đào tạo kỹ sư chip thế nào?",
+        "en": "From simulation to wafer: how Lam and Berkeley are training chip engineers"
+      },
+      "summary": {
+        "vi": "Lam Research và Trường Kỹ thuật UC Berkeley ký biên bản ghi nhớ ngày 8/12 tại California, công bố ngày 10/12. Khuôn khổ năm năm dự kiến huy động hơn 25 triệu USD bằng tiền và hiện vật cho nghiên cứu và đào tạo.",
+        "en": "Lam Research and UC Berkeley Engineering signed a memorandum on 8 December in California and announced it on 10 December. The five-year framework is expected to bring together more than $25 million in cash and in-kind support for research and training."
+      },
+      "source": {
+        "name": "UC Berkeley Engineering",
+        "url": "https://engineering.berkeley.edu/news/2026/12/lam-berkeley-engineering-support-semiconductor-innovation-and-future-workforce/"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Một mô hình, hai nơi học",
+            "paragraphs": [
+              "Berkeley cho biết quan hệ hợp tác trước đây đã đưa thiết bị Lam vào Phòng thí nghiệm Chế tạo nano Marvell và cho hàng trăm sinh viên tiếp cận phần mềm mô phỏng chế tạo. Khuôn khổ mới mở rộng hợp tác về nghiên cứu bán dẫn và phát triển kỹ sư. Số tiền công bố gồm cả đóng góp hiện vật; không phải khoản tiền đã giải ngân."
+            ]
+          },
+          {
+            "heading": "Mô phỏng không tạo ra wafer",
+            "paragraphs": [
+              "Trong phần mềm, sinh viên có thể thay đổi giả định ở công đoạn lắng đọng hay khắc để xem hình học thay đổi ra sao trước khi dùng thiết bị thật. Bước tiếp theo là đo trên mẫu thật: độ dày lớp vật liệu, kích thước và độ đồng đều. Sai lệch đo được giúp kỹ sư biết giả định nào cần sửa. Giá trị của mô hình là cho phép thử nhanh; giá trị của phòng lab là kiểm tra điều gì thực sự xảy ra."
+            ]
+          },
+          {
+            "heading": "Bài học cho chương trình ở Việt Nam",
+            "paragraphs": [
+              "Một khóa học có thể bắt đầu bằng bài tập mô phỏng, rồi dành thời gian máy thật cho mẫu kiểm chứng và buộc nhóm giải thích chênh lệch giữa dự báo và phép đo. Khi đánh giá hợp tác, hãy hỏi sinh viên có giờ sử dụng thiết bị, dữ liệu đo và người hướng dẫn hay chỉ có quyền dùng phần mềm. Thông báo Berkeley không xác nhận học bổng, suất tham gia hay tài trợ riêng cho Việt Nam."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Two places to learn",
+            "paragraphs": [
+              "Berkeley says the earlier partnership brought Lam equipment into the Marvell Nanofabrication Laboratory and gave hundreds of students access to virtual fabrication software. The new framework expands collaboration in semiconductor research and engineering training. The announced total includes in-kind support and is not a record of cash already spent."
+            ]
+          },
+          {
+            "heading": "A simulation does not make a wafer",
+            "paragraphs": [
+              "In software, students can change assumptions in a deposition or etch step and see what the model predicts for the device geometry before using real equipment. The next step is to measure a physical sample for film thickness, dimensions and uniformity. A mismatch tells engineers which assumptions to revisit. The model allows faster experiments; the lab tests what actually happens."
+            ]
+          },
+          {
+            "heading": "A lesson for programmes in Viet Nam",
+            "paragraphs": [
+              "A course could start with virtual exercises, reserve tool time for validation samples and ask teams to explain why predictions differ from measurements. When evaluating a partnership, check whether students get tool access, metrology data and supervision, or software licences alone. Berkeley did not announce a scholarship, place or funding allocation for Viet Nam."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/lam-berkeley-tu-mo-phong-den-wafer.svg",
+          "alt": {
+            "vi": "Sơ đồ minh họa của Verti",
+            "en": "Original Verti editorial diagram"
+          },
+          "credit": "Đồ họa minh họa gốc / Original editorial graphic: VERTI"
+        }
+      ]
+    },
+    {
       "slug": "dune-neutrino-1300-km",
       "status": "published",
       "date": "2026-12-14",
