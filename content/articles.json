@@ -1,6 +1,88 @@
 {
   "articles": [
     {
+      "slug": "pin-chat-dien-phan-cung-len-khi-va-dap",
+      "status": "published",
+      "date": "2026-12-14T13:00:00Z",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Chất điện phân có thể cứng lên khi pin bị va đập không?",
+        "en": "Can an electrolyte stiffen when a battery is struck?"
+      },
+      "summary": {
+        "vi": "Nhóm nghiên cứu tại Đại học Khoa học và Công nghệ Trung Quốc ở Hợp Phì, Đại học Công nghệ Sydney và các đối tác thử một chất điện phân có thể đặc lên trong chốc lát khi chịu va đập. Pin dạng túi và pin dạng đồng xu trả lời hai câu hỏi khác nhau: mẫu chịu va đập ra sao, và mẫu sạc xả được bao lâu.",
+        "en": "Researchers at the University of Science and Technology of China in Hefei, the University of Technology Sydney and partner institutions tested an electrolyte that briefly thickens under impact. Their pouch cells and coin cells answered different questions: how the material responds to a blow and how long it cycles under a defined lab protocol."
+      },
+      "source": {
+        "name": "Nature Communications · Liu và cộng sự (13/12/2026)",
+        "url": "https://doi.org/10.1038/s41467-026-80963-1"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Điểm yếu nằm giữa hai điện cực",
+            "paragraphs": [
+              "Trong một pin lithium-ion, màng ngăn giữ hai điện cực không chạm nhau nhưng vẫn cho ion đi qua. Khi pin bị biến dạng mạnh, màng ngăn có thể hỏng, làm tăng nguy cơ chập bên trong. Thiết kế của nhóm tìm cách giảm tải cơ học lên màng ngay tại thời điểm va đập, thay vì biến chất điện phân thành chất rắn thường trực."
+            ]
+          },
+          {
+            "heading": "Đặc lên khi cần, rồi trở lại trạng thái ban đầu",
+            "paragraphs": [
+              "Nhóm phân tán các hạt silica rỗng, có lỗ xốp và bề mặt được biến đổi, trong chất điện phân lỏng. Trong điều kiện bình thường, ion vẫn di chuyển qua môi trường lỏng. Khi mẫu chịu lực đột ngột, tương tác và ma sát giữa các hạt làm hỗn hợp kháng biến dạng mạnh hơn và tiêu tán một phần năng lượng. Khi lực qua đi, độ nhớt giảm trở lại. Đó là đáp ứng thuận nghịch, không phải pin đông cứng."
+            ]
+          },
+          {
+            "heading": "Hai phép thử, hai loại pin",
+            "paragraphs": [
+              "Trong phép thử cơ học, nhóm so sánh các pin dạng túi và ghi nhận mẫu thử có mức sụt điện áp và tăng nhiệt thấp hơn các mẫu đối chứng trong điều kiện báo cáo. Con số hơn 5.000 chu kỳ ở tốc độ 5C đến từ một phép thử sạc xả riêng trên pin dạng đồng xu. Không thể ghép hai phép thử thành kết luận rằng một pin bị va đập đã chạy hơn 5.000 chu kỳ."
+            ]
+          },
+          {
+            "heading": "Vì sao còn xa bộ pin thương mại?",
+            "paragraphs": [
+              "Kết quả là bằng chứng ở cấp mẫu phòng thí nghiệm. Muốn dùng trên xe hoặc hệ lưu trữ, nhà sản xuất còn phải kiểm tra độ ổn định sau lão hóa, cách mẫu phản ứng ở các nhiệt độ và mức sạc khác nhau, cùng khả năng sản xuất đồng nhất. Với các phòng thử nghiệm Việt Nam, câu hỏi hữu ích là có thể tái lập kết quả trên các loại cell đang dùng hay không; bài báo không ghi nhận cơ sở nào ở Việt Nam đã áp dụng."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "A fragile boundary between the two electrodes",
+            "paragraphs": [
+              "In a lithium-ion cell, a separator keeps the two electrodes apart while allowing ions to pass. Severe deformation can compromise that separator and create an internal short. The researchers sought to reduce the mechanical load on it at the moment of impact without making the electrolyte permanently solid."
+            ]
+          },
+          {
+            "heading": "Thicker under stress, liquid-like again afterwards",
+            "paragraphs": [
+              "The team dispersed hollow, porous silica particles with modified surfaces in a liquid electrolyte. Under normal conditions, ions can still move through the liquid. When a sudden load is applied, interactions and friction among the particles make the mixture resist deformation more strongly and dissipate part of the energy. The viscosity falls again after the load is removed. The cell is not freezing solid."
+            ]
+          },
+          {
+            "heading": "Two different procedures and two different cell formats",
+            "paragraphs": [
+              "In a mechanical comparison using pouch cells, the authors reported less voltage drop and heating for their sample under the conditions tested. The figure of more than 5,000 cycles at a 5C rate was reported in a separate charging and discharging experiment on a coin cell. It does not mean that an impacted pouch cell went on to complete 5,000 cycles."
+            ]
+          },
+          {
+            "heading": "What a commercial pack would still have to prove",
+            "paragraphs": [
+              "These are laboratory results. Vehicle and storage applications would need ageing studies, repeatable performance at different temperatures and states of charge, and evidence of manufacturing consistency. For Vietnamese test laboratories, a useful question is whether the response can be replicated on relevant cell formats. The paper does not report adoption in Viet Nam."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/pin-chat-dien-phan-cung-len-khi-va-dap.svg",
+          "alt": {
+            "vi": "Sơ đồ hai trạng thái của chất điện phân đáp ứng lực",
+            "en": "Diagram of two states of an impact-responsive electrolyte"
+          },
+          "credit": "Verti · Sơ đồ nguyên lý / Original explanatory diagram, not experimental footage"
+        }
+      ]
+    },
+    {
       "slug": "nuoc-lam-mat-trung-tam-du-lieu-ai",
       "status": "published",
       "date": "2026-12-14",
