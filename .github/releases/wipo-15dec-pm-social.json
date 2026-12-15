@@ -1,0 +1,41 @@
+{
+  "pages": [
+    "articles/cern-hoc-sinh-do-chum-hat/",
+    "en/articles/cern-hoc-sinh-do-chum-hat/",
+    "articles/nhiet-thua-may-chu-geneve/",
+    "en/articles/nhiet-thua-may-chu-geneve/",
+    "articles/na-uy-ho-tro-quy-stdf-thuong-mai-an-toan/",
+    "en/articles/na-uy-ho-tro-quy-stdf-thuong-mai-an-toan/",
+    "articles/da-nang-ket-noi-doanh-nghiep-ma/",
+    "en/articles/da-nang-ket-noi-doanh-nghiep-ma/",
+    "articles/new-mexico-trung-tam-ung-dung-luong-tu/",
+    "en/articles/new-mexico-trung-tam-ung-dung-luong-tu/",
+    "articles/aalto-thuc-tap-nghien-cuu-he-2027/",
+    "en/articles/aalto-thuc-tap-nghien-cuu-he-2027/"
+  ],
+  "proof": {
+    "articles/cern-hoc-sinh-do-chum-hat/": "04772e490be474c83e7338d480748a379a1b7c1926ef5f23235735c51b3e76d8",
+    "en/articles/cern-hoc-sinh-do-chum-hat/": "05d93848c008e3a80fc4abdd0b85e2a2bd7c81ec80dbb2b5fcb0dd10732a53d7",
+    "articles/nhiet-thua-may-chu-geneve/": "f9138b01ba6f0cf8aac66cc7a1f27a4cdc423a17bdf209d19ce09daf97d8cd0b",
+    "en/articles/nhiet-thua-may-chu-geneve/": "4b1c4882a0d6ee21aa8ad6b6d043f1137319fbf20638a280da1479bd8a7acd58",
+    "articles/na-uy-ho-tro-quy-stdf-thuong-mai-an-toan/": "64b7e0ca04dded27b0f408db349e1496761855c0e3e8a09862c9f9d8976fd25d",
+    "en/articles/na-uy-ho-tro-quy-stdf-thuong-mai-an-toan/": "108f5b3b56b952e080046cc274f393c752842d2ab2c5c339b0527f59f58e27b0",
+    "articles/da-nang-ket-noi-doanh-nghiep-ma/": "ff8c5c4a3bc7d37ce8bf786c4f4686bdd88e029a48a92f41b4de7900805437ad",
+    "en/articles/da-nang-ket-noi-doanh-nghiep-ma/": "90524b375b207c860d77b912aff9f3e5efcb0cdd9046e1a7a6ef200e1860b161",
+    "articles/new-mexico-trung-tam-ung-dung-luong-tu/": "c9ae40c2c4d1adb9d20dda0e4f42d7de8c28265225a5109f48b51c0c6c1918f9",
+    "en/articles/new-mexico-trung-tam-ung-dung-luong-tu/": "a3f2cbe9d694c89880cabe7c9afe37e877369be7351deac6c40e90880a3482be",
+    "articles/aalto-thuc-tap-nghien-cuu-he-2027/": "e7f2352af329cf45af62151b7b31d3d4fc467e4f314af9c8a061da667e7fe3f9",
+    "en/articles/aalto-thuc-tap-nghien-cuu-he-2027/": "b319431d642ba710e10043505b243dfaf62d047fce61c31da9ffb1d6f038983f"
+  },
+  "files": {
+    "scripts/wipo-15dec-pm-social.py": "09205474440708327db931cd989a2930cf180ab0d04b7b594f5873f989dc59a1",
+    ".github/workflows/wipo-15dec-pm-social.yml": "c1f9df17fb40747fcc2878071bc165b864a6f829baf364f2c8bdcc569fff634a",
+    "wipo-15dec-pm-social/aalto-thuc-tap-nghien-cuu-he-2027.jpg.b64": "1a215e10ed48018a89ed4cbcaf96e9223a7624df662920c46adc90796451d1c8",
+    "wipo-15dec-pm-social/batch.json": "9aadd41b38f41ef2c5de3c41ef2d73c257c45de5f256fb8e28f0730953ead4c8",
+    "wipo-15dec-pm-social/cern-hoc-sinh-do-chum-hat.jpg.b64": "eabbbd425333862ed53130760946a44e5ccb79fa197a584d4ff831901e34fcec",
+    "wipo-15dec-pm-social/da-nang-ket-noi-doanh-nghiep-ma.jpg.b64": "06eb9709dbaaee159970b72077c95157d7ffdef94a9bea759bada262d5f9d606",
+    "wipo-15dec-pm-social/na-uy-ho-tro-quy-stdf-thuong-mai-an-toan.jpg.b64": "1e57ff5c5bb68bf3b2ab28d4b916a484f7494cfeb0e600fb27bf5b1f7b9791e4",
+    "wipo-15dec-pm-social/new-mexico-trung-tam-ung-dung-luong-tu.jpg.b64": "460f5e73a8b8f3f4e4ad8376fce7961a75787664ab6afd53b140ee79878317ee",
+    "wipo-15dec-pm-social/nhiet-thua-may-chu-geneve.jpg.b64": "6bd749c971f559790729bdd3af8a991b202b01f88c2fcd810aa0026ef7082b8b"
+  }
+}

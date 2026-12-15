@@ -1,0 +1,556 @@
+[
+  {
+    "slug": "cern-hoc-sinh-do-chum-hat",
+    "status": "published",
+    "date": "2026-12-15",
+    "category": "future-research",
+    "title": {
+      "vi": "Học sinh nhận diện hạt trong máy gia tốc CERN thế nào?",
+      "en": "How can students identify particles in a CERN beam?"
+    },
+    "summary": {
+      "vi": "Một đề xuất của học sinh Pakistan đã dẫn tới phép đo thành phần chùm hạt tại CERN. Cuộc thi Beamline for Schools 2027 đang nhận đề xuất mới; đây là cách một đội ở Việt Nam có thể bắt đầu.",
+      "en": "A Pakistani school team proposed measuring what was in a CERN beam. With Beamline for Schools 2027 open for proposals, a team in Viet Nam can start by defining a question it can actually measure."
+    },
+    "source": {
+      "name": "CERN · Beamline for Schools 2027",
+      "url": "https://beamlineforschools.cern/registration-2027/"
+    },
+    "body": {
+      "vi": [
+        {
+          "heading": "Từ câu hỏi của học sinh tới bài báo",
+          "paragraphs": [
+            "Năm 2023, đội Particular Perspective của Pakistan đề xuất đo thành phần chùm hạt T10 ở khu East Area của CERN, tại Genève. Nhóm nghiên cứu sau đó mở rộng các phép đo; bài báo năm 2025 mô tả nhiều cách xác định các thành phần trong chùm. Đây là trường hợp một câu hỏi của học sinh dẫn tới nghiên cứu tiếp nối, không phải kết quả đương nhiên của mọi đề xuất."
+          ]
+        },
+        {
+          "heading": "Máy dò phân biệt hạt bằng cách nào?",
+          "paragraphs": [
+            "Trong một môi trường như khí, ánh sáng truyền chậm hơn trong chân không. Một hạt mang điện có thể phát ánh sáng Cherenkov khi đi nhanh hơn ánh sáng trong chính môi trường đó. Ở cùng động lượng, các hạt có khối lượng khác nhau chuyển động với tốc độ khác nhau. Các nhà nghiên cứu thay đổi ngưỡng của bộ dò để xem khi nào tín hiệu xuất hiện và dùng kết quả để ước lượng tỷ phần hạt. Không hạt nào ở đây vượt tốc độ ánh sáng trong chân không."
+          ]
+        },
+        {
+          "heading": "Năm 2027 phải thiết kế cho thiết bị nào?",
+          "paragraphs": [
+            "Ở CERN, cuộc thi dùng máy gia tốc electron CLEAR thay cho Proton Synchrotron. DESY và ELSA thuộc Đại học Bonn tiếp tục dùng cơ sở riêng. Không nên sao chép nguyên đề xuất T10 cho CLEAR: đội nên đọc danh mục chùm hạt và thiết bị hiện có, nêu biến cần thay đổi, phép đo và dấu hiệu nào sẽ xác nhận hoặc bác bỏ dự đoán."
+          ]
+        },
+        {
+          "heading": "Giáo viên ở Việt Nam có thể bắt đầu ở đâu?",
+          "paragraphs": [
+            "Lập đội ít nhất năm học sinh cùng người hướng dẫn; đọc điều khoản về độ tuổi và đồng ý của phụ huynh trước khi điền dữ liệu. Đề xuất chính nộp dưới dạng PDF, giới hạn danh nghĩa 1.000 từ; video là tùy chọn. Hạn nộp 23:59 ngày 12/3/2027 giờ Genève, tức 05:59 sáng 13/3 ở Việt Nam. Biểu mẫu chính thức nằm ở mục nguồn.",
+            "CERN có buổi trực tuyến về máy gia tốc và vật lý thiên văn ngày 18/12/2026, 17:00–18:00 Genève (23:00 đến nửa đêm ở Việt Nam): https://indico.cern.ch/event/1739948/. Nghiên cứu T10: https://doi.org/10.1016/j.nimb.2025.165907. Điều khoản: https://beamlineforschools.cern/terms-and-conditions/."
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "From a school question to a journal paper",
+          "paragraphs": [
+            "In 2023 the Pakistani team Particular Perspective proposed characterising the T10 secondary beam at CERN’s East Area in Geneva. Researchers expanded the measurements and published several methods for identifying the beam components in 2025. The paper shows what one student idea led to, not what every proposal is expected to deliver."
+          ]
+        },
+        {
+          "heading": "How can a detector tell particles apart?",
+          "paragraphs": [
+            "Light travels more slowly in a gas than in vacuum. A charged particle can emit Cherenkov light if it moves faster than light does in that gas. At the same momentum, particles with different masses move at different speeds. Changing the detector threshold can reveal which species contribute to the signal and help estimate their share of the beam. No particle exceeds the speed of light in vacuum."
+          ]
+        },
+        {
+          "heading": "Design for the 2027 facilities",
+          "paragraphs": [
+            "CERN will use its CLEAR electron accelerator for the 2027 competition instead of the Proton Synchrotron. DESY and ELSA at the University of Bonn will keep using their own facilities. The old T10 design is inspiration, not a blueprint. Check available beams and detectors, identify one variable to change, and say what evidence would support or refute a prediction."
+          ]
+        },
+        {
+          "heading": "How a team in Viet Nam can start",
+          "paragraphs": [
+            "Form a team of at least five students with a coach. Check the age and parental-consent rules before entering participants’ details. Submit the written proposal as a PDF, with a nominal limit of 1,000 words; a video is optional. The deadline is 23:59 Geneva time on 12 March 2027, or 05:59 in Viet Nam on 13 March. The official application is linked under Source.",
+            "CERN lists an online accelerator and astrophysics session for 18 December 2026, 17:00–18:00 Geneva time (23:00 to midnight in Viet Nam): https://indico.cern.ch/event/1739948/. T10 paper: https://doi.org/10.1016/j.nimb.2025.165907. Terms: https://beamlineforschools.cern/terms-and-conditions/."
+          ]
+        }
+      ]
+    },
+    "images": [
+      {
+        "src": "/images/cern-hoc-sinh-do-chum-hat-verti.svg",
+        "alt": {
+          "vi": "Chùm hạt / Beam đến Bộ dò / Detector. Sơ đồ Verti.",
+          "en": "Chùm hạt / Beam to Bộ dò / Detector. Verti diagram."
+        },
+        "credit": "Verti"
+      }
+    ],
+    "facebookPost": null,
+    "facebookReel": null,
+    "sync": {
+      "pages": [
+        "articles/cern-hoc-sinh-do-chum-hat/",
+        "en/articles/cern-hoc-sinh-do-chum-hat/"
+      ],
+      "photo": "wipo-15dec-pm-social/cern-hoc-sinh-do-chum-hat.jpg.b64",
+      "credit": "Đồ họa / Illustration: Verti",
+      "source_name": "cern"
+    },
+    "references": [
+      {
+        "label": {
+          "vi": "Nộp hồ sơ chính thức",
+          "en": "Official application"
+        },
+        "url": "https://beamlineforschools.cern/registration-2027/"
+      }
+    ]
+  },
+  {
+    "slug": "nhiet-thua-may-chu-geneve",
+    "status": "published",
+    "date": "2026-12-15",
+    "category": "future-research",
+    "title": {
+      "vi": "Máy chủ tỏa nhiệt: nơi nào dùng được phần nhiệt ấy?",
+      "en": "Servers give off heat. Who can use it?"
+    },
+    "summary": {
+      "vi": "Tại Genève, Infomaniak và SIG đưa nhiệt thải từ trung tâm dữ liệu D4 vào mạng nhiệt. Ở Việt Nam, một nhà máy Arcadyan thu nhiệt từ máy làm lạnh để phục vụ khử ẩm. Hai trường hợp cho thấy phải tìm đúng nơi cần nhiệt trước khi đầu tư.",
+      "en": "Infomaniak and SIG recover heat from a Geneva data centre for a district network. In Viet Nam, Arcadyan uses chiller heat to help control factory humidity. Both examples start with finding a nearby use for the heat."
+    },
+    "source": {
+      "name": "SIG, Infomaniak và bang Genève · 28/01/2025",
+      "url": "https://ww2.sig-ge.ch/sites/default/files/2025-01/20250127_cp_nouveau_data_center_infomaniak.pdf"
+    },
+    "body": {
+      "vi": [
+        {
+          "heading": "Đường đi của nhiệt ở Genève",
+          "paragraphs": [
+            "Infomaniak, Services Industriels de Genève (SIG) và bang Genève giới thiệu D4 tại Plan-les-Ouates vào tháng 1/2025. Điện vận hành máy chủ cuối cùng phần lớn thành nhiệt. Thiết bị thu nhiệt đưa năng lượng ấy sang nước, rồi hệ thống nâng nhiệt độ phù hợp với mạng nhiệt của bang. Đây là tái sử dụng năng lượng đã tiêu thụ, không phải tạo ra điện mới."
+          ]
+        },
+        {
+          "heading": "Đọc đúng con số 6.000",
+          "paragraphs": [
+            "Theo thông cáo, công suất nhiệt dự kiến khi hệ thống chạy đầy tải là 1,7 MW, tương đương khoảng 14,9 GWh nếu duy trì mức ấy cả năm. Con số khoảng 6.000 là nhu cầu nhiệt tương đương theo chuẩn nhà Minergie-A. Nó không phải số hộ hiện kết nối hoặc mức cấp nhiệt thực tế từng ngày. Nhiệt hữu ích còn phụ thuộc nhu cầu, thời điểm và năng lượng bổ sung để nâng nhiệt độ."
+          ]
+        },
+        {
+          "heading": "Ví dụ ở Việt Nam: dùng nhiệt ngay tại nhà máy",
+          "paragraphs": [
+            "Arcadyan cho biết trung tâm sản xuất ở Việt Nam đã dùng hệ thống thu nhiệt thải từ thiết bị làm lạnh từ năm 2022. Nước nóng thu được giúp hệ thống điều hòa kiểm soát độ ẩm cho sản xuất. Đây là một ứng dụng trong nhà máy, không phải dự án trung tâm dữ liệu hay một thỏa thuận với Infomaniak. Nguồn: https://csr.arcadyan.com/en-us/environmental-sustainability/energy-resources-management/."
+          ]
+        },
+        {
+          "heading": "Ba câu hỏi trước khi sao chép",
+          "paragraphs": [
+            "Đầu nhận cách bao xa? Cần nước ở nhiệt độ nào? Nhu cầu ấy có trùng giờ với nguồn nhiệt thải không? Nếu một cơ sở gần đó cần nước ấm cho khử ẩm hoặc cho quy trình, hãy đo dòng nhiệt, điện bổ sung của bơm nhiệt, tổn thất đường ống và số giờ dùng được. Không nên tính phần nhiệt không ai dùng thành tiết kiệm thực tế."
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "Where Geneva’s server heat goes",
+          "paragraphs": [
+            "Swiss cloud provider Infomaniak, local utility Services Industriels de Genève (SIG) and the canton unveiled D4 in Plan-les-Ouates in January 2025. Most electricity used by servers ends up as heat. A recovery system transfers that energy to water and raises its temperature for the district heat network. The system reuses energy already spent on computing; it does not generate new electricity."
+          ]
+        },
+        {
+          "heading": "What the 6,000-home figure means",
+          "paragraphs": [
+            "The partners projected about 1.7 MW of heat at full load. Keeping that output up all year would amount to roughly 14.9 GWh. The figure of about 6,000 homes compares that heat with the needs of Minergie-A homes. It is not a count of connected customers or a measurement of daily deliveries. Demand, temperature and the extra energy needed to raise it determine how much heat is useful."
+          ]
+        },
+        {
+          "heading": "A factory in Viet Nam already had a nearby use",
+          "paragraphs": [
+            "Arcadyan reports that its Viet Nam manufacturing centre has recovered chiller heat since 2022. The recovered heat supplies hot water to support humidity control in the factory. It is an industrial example, not a Viet Nam data centre project or a partnership with Infomaniak. Source: https://csr.arcadyan.com/en-us/environmental-sustainability/energy-resources-management/."
+          ]
+        },
+        {
+          "heading": "Three questions before copying the model",
+          "paragraphs": [
+            "How far away is the customer or process that needs the heat? What temperature does it need? Do the hours of heat production match the hours of demand? Measure usable heat, heat-pump electricity, pipe losses and hours of use before turning nominal capacity into a savings claim."
+          ]
+        }
+      ]
+    },
+    "images": [
+      {
+        "src": "/images/nhiet-thua-may-chu-geneve-verti.svg",
+        "alt": {
+          "vi": "Máy chủ / Servers đến Nước nóng / Hot water. Sơ đồ Verti.",
+          "en": "Máy chủ / Servers to Nước nóng / Hot water. Verti diagram."
+        },
+        "credit": "Verti"
+      }
+    ],
+    "facebookPost": null,
+    "facebookReel": null,
+    "sync": {
+      "pages": [
+        "articles/nhiet-thua-may-chu-geneve/",
+        "en/articles/nhiet-thua-may-chu-geneve/"
+      ],
+      "photo": "wipo-15dec-pm-social/nhiet-thua-may-chu-geneve.jpg.b64",
+      "credit": "Đồ họa / Illustration: Verti",
+      "source_name": "sig, infomaniak và bang genève"
+    }
+  },
+  {
+    "slug": "na-uy-ho-tro-quy-stdf-thuong-mai-an-toan",
+    "status": "published",
+    "date": "2026-12-15",
+    "category": "wto-news",
+    "title": {
+      "vi": "Na Uy cam kết 20 triệu NOK cho năng lực an toàn nông sản",
+      "en": "Norway commits NOK 20 million to help countries meet food trade standards"
+    },
+    "summary": {
+      "vi": "Khoản cam kết cho Quỹ Phát triển Tiêu chuẩn và Thương mại giai đoạn 2026–2030 tập trung vào năng lực an toàn thực phẩm, sức khỏe động vật và thực vật. Không có khoản riêng cho Việt Nam trong thông báo.",
+      "en": "The 2026–2030 commitment supports food safety, animal health and plant health capacity. The announcement does not earmark funding for Viet Nam."
+    },
+    "source": {
+      "name": "WTO · 14/12/2026",
+      "url": "https://www.wto.org/english/news_e/news26_e/pres_14dec26_585_e.htm"
+    },
+    "body": {
+      "vi": [
+        {
+          "heading": "Ai tài trợ và cho ai?",
+          "paragraphs": [
+            "Ngày 14/12/2026 tại Genève, Tổ chức Thương mại Thế giới (WTO) công bố Na Uy cam kết 20 triệu kroner, khoảng 1,7 triệu franc Thụy Sĩ, qua Cơ quan Hợp tác Phát triển Na Uy (Norad) cho Quỹ Phát triển Tiêu chuẩn và Thương mại (STDF). Đây là cam kết giai đoạn 2026–2030 cho quỹ đặt tại WTO, không phải khoản cấp riêng cho một doanh nghiệp hoặc cho Việt Nam."
+          ]
+        },
+        {
+          "heading": "Vì sao có khách mua vẫn chưa chắc xuất được hàng?",
+          "paragraphs": [
+            "Nhà nhập khẩu cần bằng chứng lô hàng đáp ứng yêu cầu của thị trường, chẳng hạn hồ sơ kiểm dịch phù hợp. Nâng năng lực vệ sinh và kiểm dịch động, thực vật (SPS) giúp người sản xuất nhỏ đáp ứng và chứng minh tuân thủ. Quỹ hỗ trợ các nước đang phát triển, với trọng tâm theo chiến lược dành cho các nước kém phát triển và thu nhập thấp."
+          ]
+        },
+        {
+          "heading": "Hồ sơ bắt đầu từ nút thắt cụ thể",
+          "paragraphs": [
+            "Hiệp hội ngành hàng hoặc cơ quan có thẩm quyền có thể ghi nhận vướng mắc SPS, chi phí hoặc lô hàng bị ảnh hưởng, xác định đơn vị phối hợp và kiểm danh sách nước thụ hưởng OECD DAC cùng quy định của quỹ. Quỹ có hai hướng: chuẩn bị dự án hoặc triển khai dự án. Hạn kỳ chung quỹ đang nêu là 1/3/2027, xem xét vào tháng 6/2027: https://standardsfacility.org/project/apply. Đây không phải kỳ tài trợ riêng của Na Uy và không bảo đảm phê duyệt. (Trích nguồn wto.org)"
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "Who is contributing?",
+          "paragraphs": [
+            "On 14 December 2026 in Geneva, the World Trade Organization (WTO) announced a NOK 20 million commitment, about CHF 1.7 million, from Norway through the Norwegian Agency for Development Cooperation (Norad). The 2026–2030 funds go to the WTO-hosted Standards and Trade Development Facility (STDF), not to a named company or to Viet Nam specifically."
+          ]
+        },
+        {
+          "heading": "Why does shipment evidence matter?",
+          "paragraphs": [
+            "Finding a buyer is not enough. Exporters also need evidence that a shipment meets the destination’s requirements. The STDF helps developing countries implement sanitary and phytosanitary (SPS) measures. Its current strategy emphasises least-developed and low-income countries and smaller producers."
+          ]
+        },
+        {
+          "heading": "Where can prospective applicants start?",
+          "paragraphs": [
+            "An industry association or competent authority can document a clearly defined SPS obstacle, gather partners and check the STDF’s current rules and the OECD Development Assistance Committee list of beneficiaries. Separate tracks cover project preparation and implementation. The next general deadline listed by the facility is 1 March 2027, with review in June: https://standardsfacility.org/project/apply. It is not a Norway-specific allocation or a guarantee of funding."
+          ]
+        }
+      ]
+    },
+    "images": [
+      {
+        "src": "/images/na-uy-ho-tro-quy-stdf-thuong-mai-an-toan-verti.svg",
+        "alt": {
+          "vi": "Nông sản / Produce đến Tiêu chuẩn / Standards. Sơ đồ Verti.",
+          "en": "Nông sản / Produce to Tiêu chuẩn / Standards. Verti diagram."
+        },
+        "credit": "Verti"
+      }
+    ],
+    "facebookPost": null,
+    "facebookReel": null,
+    "sync": {
+      "pages": [
+        "articles/na-uy-ho-tro-quy-stdf-thuong-mai-an-toan/",
+        "en/articles/na-uy-ho-tro-quy-stdf-thuong-mai-an-toan/"
+      ],
+      "photo": "wipo-15dec-pm-social/na-uy-ho-tro-quy-stdf-thuong-mai-an-toan.jpg.b64",
+      "credit": "Đồ họa / Illustration: Verti",
+      "source_name": "wto.org"
+    },
+    "references": [
+      {
+        "label": {
+          "vi": "Kỳ hồ sơ chung của STDF",
+          "en": "STDF general application round"
+        },
+        "url": "https://standardsfacility.org/project/apply"
+      }
+    ]
+  },
+  {
+    "slug": "da-nang-ket-noi-doanh-nghiep-ma",
+    "status": "published",
+    "date": "2026-12-15",
+    "category": "cooperation",
+    "title": {
+      "vi": "Đà Nẵng kết nối doanh nghiệp tìm vốn: ký hợp tác khác gì chốt thương vụ?",
+      "en": "Da Nang is connecting firms with partners. What would turn that into a deal?"
+    },
+    "summary": {
+      "vi": "Hiệp hội Mua bán và Sáp nhập Doanh nghiệp Việt Nam ký hợp tác với các tổ chức địa phương tại Đà Nẵng. Đại diện Swiss EP tham gia thảo luận về vốn; chưa có thương vụ hay gói tài trợ nào được công bố.",
+      "en": "Vietnam’s M&A association signed cooperation agreements with local support groups. Swiss EP joined a discussion on capital strategy, but the organiser announced no new deal or funding package."
+    },
+    "source": {
+      "name": "VMAA · tổng kết diễn đàn 15/12/2026",
+      "url": "https://vmaa.org.vn/tin-tuc/dien-dan-ma-mien-trung-2026-khoi-thong-nguon-luc/"
+    },
+    "body": {
+      "vi": [
+        {
+          "heading": "Ai ký và ký ở đâu?",
+          "paragraphs": [
+            "Ngày 13/12/2026 tại khách sạn The Nalod, Đà Nẵng, Hiệp hội Mua bán và Sáp nhập Doanh nghiệp Việt Nam (VMAA) tổ chức Diễn đàn M&A Miền Trung. Theo bản tổng kết ngày 15/12, diễn đàn có hơn 300 đại biểu. VMAA ký hợp tác với Trung tâm Hỗ trợ và Xúc tiến đầu tư thành phố, Hội Doanh nhân trẻ Đà Nẵng và Câu lạc bộ Doanh nhân Khởi sự và Hỗ trợ doanh nghiệp để phối hợp xúc tiến và chia sẻ thông tin."
+          ]
+        },
+        {
+          "heading": "Mối liên hệ với Thụy Sĩ",
+          "paragraphs": [
+            "Ông Nguyễn Văn Chương, Giám đốc Chương trình Khởi nghiệp Thụy Sĩ (Swiss EP) tại Việt Nam và Phó Chủ tịch Hội Doanh nhân trẻ Đà Nẵng, dự phiên về M&A và chiến lược vốn. Swiss EP được Cục Kinh tế Liên bang Thụy Sĩ tài trợ, do Swisscontact và J.E. Austin triển khai. Ban tổ chức không nêu Swiss EP là bên ký hay cam kết cấp vốn: https://www.seco-cooperation.admin.ch/en/10-years-entrepreneurship-program."
+          ]
+        },
+        {
+          "heading": "Từ gặp đối tác tới giao dịch",
+          "paragraphs": [
+            "Một xưởng cơ khí muốn tìm thị trường mới không nhất thiết phải bán cổ phần. Có thể cần hợp đồng phân phối, giấy phép dùng công nghệ, hoặc khoản đầu tư thiểu số. Chuẩn bị hồ sơ tài chính, chất lượng, năng lực và quyền sở hữu công nghệ giúp đội quản lý nói rõ mình cần gì từ đối tác. Đây là ví dụ, không phải giao dịch được nêu tại diễn đàn."
+          ]
+        },
+        {
+          "heading": "Bằng chứng nào sẽ là bước tiến?",
+          "paragraphs": [
+            "Lịch làm việc tiếp theo, chương trình hỗ trợ có tiêu chí rõ hoặc dự án được các bên xác nhận sẽ có ý nghĩa hơn bản ký kết chung. Hiện chưa có bên mua Thụy Sĩ, bên nhận vốn hay giá trị giao dịch được nêu."
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "Who signed, and where?",
+          "paragraphs": [
+            "On 13 December 2026 the Vietnam Mergers and Acquisitions Association (VMAA) held its Central Viet Nam M&A Forum at The Nalod in Da Nang. Its 15 December recap reported more than 300 attendees. The association signed agreements with the city investment promotion and support centre, the local Young Businesspeople Association and a local entrepreneur support club to coordinate investment promotion and share information."
+          ]
+        },
+        {
+          "heading": "Where does Switzerland fit?",
+          "paragraphs": [
+            "Nguyễn Văn Chương, Vietnam director of the Swiss Entrepreneurship Program and vice-chair of the Da Nang Young Businesspeople Association, joined a panel on M&A and capital strategy. Switzerland’s State Secretariat for Economic Affairs supports the programme, which Swisscontact and J.E. Austin implement. The recap does not list the programme as a signatory or name a funding commitment: https://www.seco-cooperation.admin.ch/en/10-years-entrepreneurship-program."
+          ]
+        },
+        {
+          "heading": "What can introductions do?",
+          "paragraphs": [
+            "A precision engineering firm looking for a new market may need a distribution agreement, a licence or minority investment rather than a sale. Clear financial, quality and ownership records make it easier to identify the right arrangement. This is a practical example, not a transaction reported at the forum."
+          ]
+        },
+        {
+          "heading": "What should companies watch for?",
+          "paragraphs": [
+            "Follow-up meetings, a support programme with published criteria or a project confirmed by the parties would be concrete next steps. The recap names no Swiss buyer, funding recipient or transaction value."
+          ]
+        }
+      ]
+    },
+    "images": [
+      {
+        "src": "/images/da-nang-ket-noi-doanh-nghiep-ma-verti.svg",
+        "alt": {
+          "vi": "Kết nối / Introductions đến Thương vụ / Deals. Sơ đồ Verti.",
+          "en": "Kết nối / Introductions to Thương vụ / Deals. Verti diagram."
+        },
+        "credit": "Verti"
+      }
+    ],
+    "facebookPost": null,
+    "facebookReel": null,
+    "sync": {
+      "pages": [
+        "articles/da-nang-ket-noi-doanh-nghiep-ma/",
+        "en/articles/da-nang-ket-noi-doanh-nghiep-ma/"
+      ],
+      "photo": "wipo-15dec-pm-social/da-nang-ket-noi-doanh-nghiep-ma.jpg.b64",
+      "credit": "Đồ họa / Illustration: Verti",
+      "source_name": "vmaa"
+    }
+  },
+  {
+    "slug": "new-mexico-trung-tam-ung-dung-luong-tu",
+    "status": "published",
+    "date": "2026-12-15",
+    "category": "future-research",
+    "title": {
+      "vi": "Có 50 qubit logic rồi mới tìm bài toán hay ngược lại?",
+      "en": "Do you buy 50 logical qubits first, or choose the problem first?"
+    },
+    "summary": {
+      "vi": "New Mexico, Microsoft và Đại học New Mexico công bố kế hoạch xây trung tâm ứng dụng lượng tử ở Albuquerque. Phần mềm, thiết bị và bài toán ứng dụng là ba việc riêng; mốc qubit là mục tiêu.",
+      "en": "New Mexico, Microsoft and the University of New Mexico announced plans for an applications centre in Albuquerque. Software, hardware and use cases are separate workstreams, and the qubit counts are targets."
+    },
+    "source": {
+      "name": "Văn phòng Thống đốc New Mexico · 14/12/2026",
+      "url": "https://www.governor.state.nm.us/newsroom/governor-microsoft-unm-announce-strategic-quantum-collaboration-2284"
+    },
+    "body": {
+      "vi": [
+        {
+          "heading": "Ai làm gì?",
+          "paragraphs": [
+            "Ngày 14/12/2026, bang New Mexico, Microsoft và Đại học New Mexico thông báo kế hoạch mở trung tâm ứng dụng lượng tử tại Albuquerque, đặt mục tiêu vào tháng 5/2027. Bang nêu vốn đầu tư 42,5 triệu USD. Microsoft phụ trách phần mềm trong hợp tác; việc lựa chọn thiết bị dự kiến qua một quy trình cạnh tranh riêng."
+          ]
+        },
+        {
+          "heading": "Qubit logic dùng để làm gì?",
+          "paragraphs": [
+            "Qubit vật lý có thể mất trạng thái vì nhiễu. Một qubit logic dùng nhiều qubit vật lý và thao tác sửa lỗi để giữ thông tin đáng tin cậy hơn. Số qubit logic đi cùng tỷ lệ lỗi và độ dài mạch mới cho biết máy có thể chạy phép tính nào. Hai hệ có cùng số qubit logic không nhất thiết làm được cùng một việc."
+          ]
+        },
+        {
+          "heading": "Điều gì chưa xảy ra?",
+          "paragraphs": [
+            "Mục tiêu là tiếp cận 50 qubit logic và hơn 100 vào năm 2028, không phải số thiết bị đã nhận. Chưa có bằng chứng về lợi thế so với máy cổ điển trong công bố này. Nguồn Đại học New Mexico: https://news.unm.edu/news/state-announces-unm-microsoft-collaboration-to-advance-quantum-computing-in-new-mexico."
+          ]
+        },
+        {
+          "heading": "Bài học để thiết kế hợp tác",
+          "paragraphs": [
+            "Chọn trước một bài toán, một đối chứng cổ điển và chỉ số có thể kiểm lại. Một trung tâm có thể chuẩn bị dữ liệu, mô phỏng và đào tạo dù chưa có máy. Tách chuẩn phần mềm và hợp đồng phần cứng giúp kiểm tra mỗi giai đoạn thay vì lấy chỉ một con số qubit làm đích."
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "What was announced?",
+          "paragraphs": [
+            "On 14 December 2026, the state of New Mexico, Microsoft and the University of New Mexico announced plans for a quantum applications centre in Albuquerque, targeting May 2027. The state cited an investment of $42.5 million. Microsoft is the software partner; hardware selection is expected to take place through a separate competition."
+          ]
+        },
+        {
+          "heading": "What does a logical qubit buy?",
+          "paragraphs": [
+            "Physical qubits are vulnerable to errors. A logical qubit encodes information across physical qubits and uses error correction to preserve it more reliably. Counts matter alongside error rates and the circuit depth a system can sustain. Identical counts do not mean identical capabilities."
+          ]
+        },
+        {
+          "heading": "What is still a target?",
+          "paragraphs": [
+            "Access to 50 logical qubits and more than 100 by 2028 are aspirations, not hardware already delivered or evidence of an advantage over classical computers. University source: https://news.unm.edu/news/state-announces-unm-microsoft-collaboration-to-advance-quantum-computing-in-new-mexico."
+          ]
+        },
+        {
+          "heading": "A practical collaboration lesson",
+          "paragraphs": [
+            "Define an application, a classical benchmark and a meaningful metric before selecting machines. Researchers can prepare datasets, simulations and training while procurement is underway. Keeping software and hardware decisions separate makes each milestone easier to check."
+          ]
+        }
+      ]
+    },
+    "images": [
+      {
+        "src": "/images/new-mexico-trung-tam-ung-dung-luong-tu-verti.svg",
+        "alt": {
+          "vi": "Qubit vật lý đến Qubit logic. Sơ đồ Verti.",
+          "en": "Qubit vật lý to Qubit logic. Verti diagram."
+        },
+        "credit": "Verti"
+      }
+    ],
+    "facebookPost": null,
+    "facebookReel": null,
+    "sync": {
+      "pages": [
+        "articles/new-mexico-trung-tam-ung-dung-luong-tu/",
+        "en/articles/new-mexico-trung-tam-ung-dung-luong-tu/"
+      ],
+      "photo": "wipo-15dec-pm-social/new-mexico-trung-tam-ung-dung-luong-tu.jpg.b64",
+      "credit": "Đồ họa / Illustration: Verti",
+      "source_name": "văn phòng thống đốc new mexico"
+    }
+  },
+  {
+    "slug": "aalto-thuc-tap-nghien-cuu-he-2027",
+    "status": "published",
+    "date": "2026-12-15",
+    "category": "cooperation",
+    "title": {
+      "vi": "Chọn đề tài thực tập nghiên cứu Aalto trước khi mở đơn thế nào?",
+      "en": "How to pick an Aalto summer research project before applications open"
+    },
+    "summary": {
+      "vi": "Aalto công bố hơn 45 vị trí nghiên cứu hè có trả lương tại Phần Lan. Ứng viên quốc tế có thể đọc mô tả đề tài ngay, nhưng cổng hồ sơ đến tháng 1 mới mở.",
+      "en": "Aalto listed more than 45 paid summer research positions in Finland. International applicants can match their skills to the projects now, before the application window opens in January."
+    },
+    "source": {
+      "name": "Aalto University · AScI International Summer Research Programme",
+      "url": "https://www.aalto.fi/en/aalto-university-science-institute-asci/aalto-university-science-institute-international-summer-research-programme"
+    },
+    "body": {
+      "vi": [
+        {
+          "heading": "Ai tuyển, làm việc ở đâu?",
+          "paragraphs": [
+            "Viện Khoa học Aalto (AScI), thuộc Đại học Aalto, công bố hơn 45 vị trí trợ lý nghiên cứu hè 2027. Công việc kéo dài khoảng 12 tuần, làm trực tiếp ở Espoo, Phần Lan. Chương trình hướng tới sinh viên cử nhân và cao học quốc tế; một số ứng viên tiến sĩ có thể được xem xét trong trường hợp đặc biệt."
+          ]
+        },
+        {
+          "heading": "Chọn theo kỹ năng thay vì tên phòng lab",
+          "paragraphs": [
+            "Ở mỗi mô tả, hãy tìm việc phải làm, công cụ hoặc phương pháp cần biết và sản phẩm dự kiến. Dùng một kết quả có thể kiểm tra từ môn học hoặc dự án của mình để chứng minh đã có nền tảng. Đọc điều kiện của đúng vị trí; không phải đề tài nào cũng đòi cùng bằng cấp hoặc phần mềm."
+          ]
+        },
+        {
+          "heading": "Mốc nộp và mức lương",
+          "paragraphs": [
+            "Theo Aalto, đơn mở ngày 7/1/2027, hạn 23:59 ngày 31/1 giờ Phần Lan (04:59 ngày 1/2 tại Việt Nam). Lương từ khoảng 2.000 EUR/tháng tùy tiến độ học tập. Hãy đi theo mục How to apply trên trang nguồn; danh sách vị trí không phải thư mời và chưa có thông tin về một suất riêng cho Việt Nam."
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "Who is hiring?",
+          "paragraphs": [
+            "Aalto Science Institute (AScI), part of Aalto University, has listed more than 45 summer research assistant positions for 2027. They are about 12 weeks long and carried out onsite in Espoo, Finland. International undergraduates and master’s students are the main audience; doctoral students can be considered in exceptional cases."
+          ]
+        },
+        {
+          "heading": "Pick a project by the work you would do",
+          "paragraphs": [
+            "For each listing, identify the actual task, the tools or methods it uses and the expected output. Find one result from your own coursework or research you can point to as evidence of a match. Check each project’s requirements rather than assuming that all positions ask for the same degree or software."
+          ]
+        },
+        {
+          "heading": "When to apply and what the salary covers",
+          "paragraphs": [
+            "Applications open on 7 January 2027 and close at 23:59 Finnish time on 31 January (04:59 in Viet Nam on 1 February). Pay starts at around EUR 2,000 a month and depends on study progress. Follow How to apply on the Aalto programme page. These are advertised roles, not guaranteed offers or a Viet Nam-specific quota."
+          ]
+        }
+      ]
+    },
+    "images": [
+      {
+        "src": "/images/aalto-thuc-tap-nghien-cuu-he-2027-verti.svg",
+        "alt": {
+          "vi": "Đề tài / Project đến Kỹ năng / Skills. Sơ đồ Verti.",
+          "en": "Đề tài / Project to Kỹ năng / Skills. Verti diagram."
+        },
+        "credit": "Verti"
+      }
+    ],
+    "facebookPost": null,
+    "facebookReel": null,
+    "sync": {
+      "pages": [
+        "articles/aalto-thuc-tap-nghien-cuu-he-2027/",
+        "en/articles/aalto-thuc-tap-nghien-cuu-he-2027/"
+      ],
+      "photo": "wipo-15dec-pm-social/aalto-thuc-tap-nghien-cuu-he-2027.jpg.b64",
+      "credit": "Đồ họa / Illustration: Verti",
+      "source_name": "aalto university"
+    }
+  }
+]
