@@ -1,6 +1,236 @@
 {
   "articles": [
     {
+      "slug": "opensauce-robot-truyen-ky-nang",
+      "status": "published",
+      "date": "2026-12-15",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Robot có thể truyền “bí quyết” gắp đồ cho nhau không?",
+        "en": "Can one robot pass its grasping know-how to another?"
+      },
+      "summary": {
+        "vi": "Các nhà nghiên cứu tại Viện Tự động hóa thuộc Viện Hàn lâm Khoa học Trung Quốc, Đại học Thanh Hoa ở Bắc Kinh và các đối tác quốc tế thử chuyển kỹ năng từ hệ robot ARX LIFT3 sang AgileX NERO. Bí quyết được lưu thành hướng dẫn và mã mẫu để phần mềm chỉnh lại cho robot đích, thay vì sao chép nguyên động tác. Bản thảo ngày 10/12 chưa qua phản biện khoa học.",
+        "en": "Researchers from the Institute of Automation at the Chinese Academy of Sciences, Tsinghua University in Beijing and international partners tested transferring skills from an ARX LIFT3 robot to an AgileX NERO. They saved the know-how as instructions and reference code, then adapted it to the target robot instead of copying its movements. The 10 December preprint has not been peer reviewed."
+      },
+      "source": {
+        "name": "Li et al. · OpenSauce technical preprint, arXiv:2612.17072 (10/12/2026)",
+        "url": "https://arxiv.org/html/2612.17072v1"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Chuyển quy trình, không chuyển nguyên động tác",
+            "paragraphs": [
+              "Một robot có thể gắp được chiếc cốc nhờ biết phải nhìn từ đâu, đưa kẹp qua hướng nào và kiểm tra thế nào trước khi nhấc. Sang robot khác, góc camera, tầm với và bộ kẹp có thể đổi. Phát lại nguyên tọa độ cũ dễ thất bại; quy trình xử lý có thể vẫn hữu ích.",
+              "Nhóm OpenSauce lưu những quy tắc thao tác, lỗi đã gặp và đoạn mã tham khảo thành gói kỹ năng. Khi nhận gói, một tác nhân lập trình vẫn phải đọc cấu hình máy, camera và giao diện điều khiển của môi trường mới, rồi viết và thử mã đã điều chỉnh. Robot không tự học lẫn nhau bằng cách đứng cạnh quan sát."
+            ]
+          },
+          {
+            "heading": "30,0% và 94,4% so sánh điều gì?",
+            "paragraphs": [
+              "Trong Bảng 2, chuyển kỹ năng giữa hai hệ robot thật nâng tỷ lệ thành công trung bình từ 30,0% khi cùng tác nhân lập trình bắt đầu từ đầu lên 94,4% khi có bộ kỹ năng. Bốn nhóm gồm gắp-đặt, đẩy rồi gắp, rót nước và đẩy vật hình chữ T. Các nhóm được tính trọng số bằng nhau, không phải 94,4% của mọi lần chạy trong nhà máy.",
+              "Thí nghiệm robot thật chỉ dùng một hệ đích với một cánh tay mỗi lần. Bản thảo chưa qua phản biện, chưa chứng minh độ tin cậy trên dây chuyền công nghiệp, với mọi bộ kẹp hay trong điều kiện sản xuất thay ca."
+            ]
+          },
+          {
+            "heading": "Một câu hỏi thiết thực cho nhóm tự động hóa Việt Nam",
+            "paragraphs": [
+              "Nếu đổi robot hoặc bộ kẹp, kỹ thuật viên có thể tách phần quy trình dùng lại được khỏi phần dành riêng cho thiết bị không? Có thể kiểm chứng trên một công đoạn nhỏ: ghi cách tìm phôi, điều kiện xác nhận gắp thành công và quy tắc xử lý lỗi; sau đó so thời gian tích hợp và lỗi lặp lại với phương án viết từ đầu, dưới cùng điều kiện kiểm thử. Đây là gợi ý thực nghiệm, không phải kết quả tại một nhà máy Việt Nam."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Transfer the procedure, not the motion",
+            "paragraphs": [
+              "A robot that picks up a cup has to know where to look, how to approach and how to check its grip before lifting. On another robot, the camera position, reach and gripper may all differ. Replaying the old coordinates may fail, even when the underlying procedure is still useful.",
+              "OpenSauce packages task rules, lessons from failures and reference code as reusable skills. A coding agent still has to inspect the target robot’s configuration, cameras and control interface, then write and test adapted code. It is not a case of one robot learning simply by watching another."
+            ]
+          },
+          {
+            "heading": "What do 30.0% and 94.4% measure?",
+            "paragraphs": [
+              "In Table 2, real-to-real transfer increased mean test success from 30.0% when the same coding agent started from scratch to 94.4% with a skill package. Four equally weighted groups covered pick-and-place, push-then-grasp, pouring water and pushing a T-shaped object. The figure is not a success rate across factory operations.",
+              "The real-robot tests used a single target platform and one arm per experiment. The study is a preprint, not peer-reviewed evidence of reliability on a production line, with arbitrary grippers or across shifts."
+            ]
+          },
+          {
+            "heading": "What a Vietnamese automation team could test",
+            "paragraphs": [
+              "When changing a robot or gripper, engineers can separate general task rules from machine-specific settings. A small pilot can document how to locate a part, confirm the grip and recover from failure, then compare integration time and repeated failures with a build-from-scratch baseline under the same conditions. This is a proposed test, not a result from a Vietnamese factory."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/opensauce-robot-truyen-ky-nang.svg",
+          "alt": {
+            "vi": "Sơ đồ nguyên lý của Verti, không phải ảnh thí nghiệm",
+            "en": "Verti schematic, not an experimental image"
+          },
+          "credit": "Verti · Sơ đồ nguyên lý / Original explanatory illustration"
+        }
+      ]
+    },
+    {
+      "slug": "imec-day-dan-cong-chip-18-nanomet",
+      "status": "published",
+      "date": "2026-12-15",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Vì sao dây dẫn cong có thể giúp chip bớt đi vòng?",
+        "en": "Why could curved wiring give a chip a shorter route?"
+      },
+      "summary": {
+        "vi": "Ngày 14/12, imec tại Leuven (Bỉ), Samsung Electronics và ASML công bố đã in mẫu dây kim loại cong với bước dây 18 nanômét bằng một lần chiếu quang khắc tia cực tím bước sóng cực ngắn với khẩu độ số cao. Mẫu dây kiểm thử riêng ở cùng bước dây cũng đạt phép thử điện. Đây là kết quả trên mẫu thử, không phải tên tiến trình chip hay bằng chứng sản xuất hàng loạt.",
+        "en": "On 14 December, imec in Leuven, Belgium, Samsung Electronics and ASML reported printing curved metal patterns at an 18-nanometre pitch in a single exposure using high-numerical-aperture extreme ultraviolet lithography. Separate line test structures at the same pitch also passed electrical tests. This is a test-structure result, not a chip node or proof of mass production."
+      },
+      "source": {
+        "name": "imec · Samsung Electronics · ASML, 14/12/2026",
+        "url": "https://www.imec-int.com/en/press/samsung-imec-and-asml-demonstrate-high-na-euv-single-patterning-curvilinear-metal-layouts"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Tại sao dây lại phải đi vòng?",
+            "paragraphs": [
+              "Dây kim loại trong chip đưa tín hiệu giữa các linh kiện. Khi lớp dây rất mảnh buộc phải đi theo những tuyến thẳng, nối hai tuyến liền kề có thể đòi thêm một lớp kim loại và các lỗ nối dọc. Tín hiệu khi đó đi vòng, vừa chiếm chỗ vừa có thể tăng độ trễ. Dây được phép uốn trong cùng lớp có thể mở thêm tuyến nối ngắn hơn.",
+              "Nhóm nghiên cứu dùng quang khắc cực tím bước sóng cực ngắn (EUV) với khẩu độ số 0,55 để tạo mẫu cong ở lớp kim loại đầu tiên. Bước dây 18 nanômét là khoảng cách từ tâm đường này đến tâm đường bên cạnh, không phải bề rộng dây hay kích thước transistor."
+            ]
+          },
+          {
+            "heading": "Phải phân biệt ba kết quả",
+            "paragraphs": [
+              "Nhóm in được bố trí cong trong một lần chiếu. Ở phép thử điện riêng, các cấu trúc dây bước 18 nanômét dùng ruthenium không cho thấy đứt hoặc chập trong bộ thử được báo cáo. Không thể lấy kết quả đó để nói toàn bộ bố trí cong đã được kiểm bằng điện hay mọi chip sau này đều đạt.",
+              "Trong phần nghiên cứu thiết kế riêng, phương án cong giải phóng thêm 11% tài nguyên đi dây ở lớp kim loại kế tiếp. Mô hình cấp khối cũng cho thấy số lỗ nối giảm 13% ở dải lớp được khảo sát. Đây là số liệu thiết kế theo bố trí cụ thể, không phải mức cải thiện bảo đảm cho sản phẩm. Công bố gắn với bài 21-1 tại Hội nghị Quốc tế về Linh kiện Điện tử."
+            ]
+          },
+          {
+            "heading": "Điều có ích cho kỹ sư thiết kế Việt Nam",
+            "paragraphs": [
+              "Chiến lược bán dẫn Việt Nam theo Quyết định 1018/QĐ-TTg đặt phát triển thiết kế bên cạnh chế tạo, đóng gói và kiểm thử. Bài học thực hành là phải so sánh phương án đi dây bằng bộ quy tắc chế tạo thực tế, đo độ trễ và tính đến độ tin cậy của lỗ nối. Kết quả này không cho thấy Việt Nam có sẵn máy EUV, quyền dùng quy trình hoặc một dự án sản xuất cụ thể."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Why would an interconnect take a detour?",
+            "paragraphs": [
+              "Metal wires carry signals between devices in a chip. If a dense layer is limited to straight tracks, connecting neighbouring tracks may take another metal layer and extra vertical connections called vias. The detour consumes routing space and can add delay. A wire that can curve within the same layer can open a more direct path.",
+              "The team used extreme ultraviolet (EUV) lithography with a numerical aperture of 0.55 to pattern curved features in the first metal layer. The 18-nanometre pitch is the centre-to-centre spacing of adjacent lines, not the line width or transistor size."
+            ]
+          },
+          {
+            "heading": "Three results must not be confused",
+            "paragraphs": [
+              "The partners printed curved layouts in a single exposure. In a separate electrical test, ruthenium line structures at the same pitch showed no detected breaks or shorts in the reported test set. This does not show that the full curved layout was electrically validated or that production chips will all pass.",
+              "In a separate design study, the curved layout freed 11% more routing resources in the next metal layer. The block-level design also showed 13% fewer vias across the layers studied. Those figures apply to the design investigated, not to all products. The report accompanies paper 21-1 at the International Electron Devices Meeting."
+            ]
+          },
+          {
+            "heading": "What Vietnamese chip designers can take from it",
+            "paragraphs": [
+              "Viet Nam’s semiconductor strategy, Decision 1018/QĐ-TTg, identifies design alongside fabrication, packaging and testing. The practical takeaway for design teams is to compare routing options against an actual foundry rule set and evaluate electrical delay and via reliability. The work does not imply access to EUV tools or a manufacturing agreement in Viet Nam."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/imec-day-dan-cong-chip-18-nanomet.svg",
+          "alt": {
+            "vi": "Sơ đồ nguyên lý của Verti, không phải ảnh thí nghiệm",
+            "en": "Verti schematic, not an experimental image"
+          },
+          "credit": "Verti · Sơ đồ nguyên lý / Original explanatory illustration"
+        }
+      ]
+    },
+    {
+      "slug": "c4ir-xuong-nho-do-du-lieu-xanh",
+      "status": "published",
+      "date": "2026-12-15",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Khách hàng hỏi dữ liệu xanh: nhà máy nhỏ bắt đầu từ đâu?",
+        "en": "Where can a small factory start when buyers ask for sustainability data?"
+      },
+      "summary": {
+        "vi": "Một nhà máy không cần chờ đủ mọi chỉ số mới bắt đầu. Theo dõi điện năng và sản lượng trên một dây chuyền có thể giúp đo khoản tiết kiệm và chuẩn bị bằng chứng để trả lời khách hàng. Hội thảo miễn phí của HCMC C4IR và ICED ngày 18/12 sẽ giới thiệu bộ công cụ của Diễn đàn Kinh tế Thế giới.",
+        "en": "A factory does not need a complete sustainability dashboard to start. Tracking electricity and output on one line can help measure savings and prepare evidence for buyers. A free 18 December workshop hosted by HCMC C4IR and ICED will introduce the World Economic Forum’s toolkit."
+      },
+      "source": {
+        "name": "HCMC C4IR · 14/12/2026",
+        "url": "https://c4ir.vn/webinar-mot-lan-cai-tien-hai-lan-loi-ich/"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Ai tổ chức và dành cho ai?",
+            "paragraphs": [
+              "Trung tâm Cách mạng Công nghiệp lần thứ 4 tại TP.HCM và Viện Nghiên cứu Phát triển Kinh tế tuần hoàn thuộc Đại học Quốc gia TP.HCM đồng tổ chức qua Zoom ngày 18/12/2026, 14:00–15:30 giờ Việt Nam (08:00–09:30 Genève). Hội thảo miễn phí, có phiên dịch Anh–Việt, ưu tiên nhà sản xuất nhỏ và vừa hướng xuất khẩu, nhất là dệt may, da giày, điện tử và cơ khí."
+            ]
+          },
+          {
+            "heading": "Bộ câu hỏi hỗ trợ việc gì?",
+            "paragraphs": [
+              "Đại diện Diễn đàn Kinh tế Thế giới giới thiệu mẫu tự nguyện gồm 33 câu hỏi, chia tám nhóm. Ví dụ gồm năng lượng, phát thải, nước và chất thải. Schneider Electric Việt Nam, SIHUB và Sedex dự kiến chia sẻ cải tiến tại nhà máy, cách đo kết quả và chi phí. Ban tổ chức cho biết người tham dự được nhận cẩm nang tiếng Việt."
+            ]
+          },
+          {
+            "heading": "Bắt đầu từ một dây chuyền",
+            "paragraphs": [
+              "Ghi kỳ đo, sản lượng và số điện thực dùng. Chia số kWh cho sản lượng để so sánh trước và sau thay đổi; chọn các kỳ có cơ cấu sản phẩm và vận hành tương đương. Giữ hóa đơn hoặc nhật ký đồng hồ và ghi rõ phần ước tính. Đây là ví dụ tổ chức dữ liệu, không phải chứng nhận, kiểm toán phát thải hay bảo đảm đạt yêu cầu của mọi khách hàng."
+            ]
+          },
+          {
+            "heading": "Đăng ký và đọc tài liệu",
+            "paragraphs": [
+              "Đăng ký chính thức: https://c4ir.vn/AMSC26. Ban tổ chức gửi link Zoom cho người đã đăng ký. Có thể đọc cẩm nang tiếng Anh ngay cả khi không dự: https://initiatives.weforum.org/industry-net-zero-accelerator/sustainability-questionnaire-guidance-manual."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Who is it for?",
+            "paragraphs": [
+              "The HCMC Centre for the Fourth Industrial Revolution and the Institute for Circular Economy Development at Viet Nam National University Ho Chi Minh City are hosting a free Zoom workshop on 18 December 2026, 14:00–15:30 in Viet Nam (08:00–09:30 in Geneva). English–Vietnamese interpretation is available. Priority goes to smaller export-oriented producers, including textiles, footwear, electronics and mechanical manufacturing."
+            ]
+          },
+          {
+            "heading": "What does the toolkit do?",
+            "paragraphs": [
+              "The World Economic Forum will introduce a voluntary set of 33 questions across eight themes, including energy, emissions, water and waste. Schneider Electric Viet Nam, SIHUB and Sedex are due to discuss factory improvements and how to measure results. The organisers say participants will receive a Vietnamese version of the guidance."
+            ]
+          },
+          {
+            "heading": "Start with one production line",
+            "paragraphs": [
+              "Record the measurement period, units produced and electricity used. Compare kilowatt-hours per unit before and after a change, using periods with comparable products and operating conditions. Keep the bills or meter logs and mark estimates. This is an example of organising evidence, not certification, a carbon audit or a guarantee of compliance with individual buyer requirements."
+            ]
+          },
+          {
+            "heading": "Register or read the manual",
+            "paragraphs": [
+              "Official registration: https://c4ir.vn/AMSC26. The organisers will send the Zoom link to registrants. The English guidance is available without attending: https://initiatives.weforum.org/industry-net-zero-accelerator/sustainability-questionnaire-guidance-manual."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/c4ir-xuong-nho-do-du-lieu-xanh.svg",
+          "alt": {
+            "vi": "Sơ đồ minh họa các bước tổ chức dữ liệu điện năng và sản lượng",
+            "en": "Illustration of how to organise electricity and production data"
+          },
+          "credit": "Verti · Sơ đồ minh họa / Original illustration"
+        }
+      ]
+    },
+    {
       "slug": "pin-the-ran-hat-lon-dan-ion",
       "status": "published",
       "date": "2026-12-15",

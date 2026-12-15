@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Verti concept illustration of a reusable robot task procedure">
+ <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#061521"/><stop offset="1" stop-color="#124253"/></linearGradient></defs>
+ <rect width="1200" height="675" fill="url(#bg)"/>
+ <g font-family="DejaVu Sans, sans-serif"><text x="75" y="86" fill="#84ffe4" font-weight="700" font-size="28">VERTI  |  ROBOTICS</text><text x="75" y="161" fill="#fff" font-weight="700" font-size="58">OPENSAUCE</text>
+ <text x="75" y="613" fill="#b8e2ed" font-size="24">MINH HỌA NGUYÊN LÝ / CONCEPT ILLUSTRATION</text></g>
+ <g fill="#133342" stroke="#b4f4e4" stroke-width="15" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M104 485h220v46H104z"/><path d="M193 486l20-100 77-70 54 31"/><circle cx="214" cy="386" r="21"/><circle cx="290" cy="316" r="24"/><path d="M345 348v46m0-10-17 18m17-18 17 18"/>
+ <path d="M880 485h220v46H880z"/><path d="M1017 486l-14-116-78-65-65 37"/><circle cx="1003" cy="370" r="24"/><circle cx="925" cy="305" r="25"/><path d="M860 342v52m0-10-17 18m17-18 17 18"/>
+ </g>
+ <g fill="none" stroke="#eccb76" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M381 357h103m232 0h105m-20-15 20 15-20 15" stroke-dasharray="16 12"/><rect x="506" y="268" width="188" height="177" rx="22"/><path d="m534 312 11 11 18-21m23 14h72m-124 45 11 11 18-21m23 14h72m-124 45 11 11 18-21m23 14h72"/></g>
+</svg>

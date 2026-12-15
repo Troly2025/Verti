@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Verti concept illustration of curved chip interconnect tracks">
+ <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101027"/><stop offset="1" stop-color="#283f6b"/></linearGradient><pattern id="grid" width="43" height="43" patternUnits="userSpaceOnUse"><path d="M43 0H0V43" fill="none" stroke="#7594bf" stroke-opacity=".21"/></pattern></defs>
+ <rect width="1200" height="675" fill="url(#bg)"/><rect x="74" y="216" width="1052" height="300" rx="24" fill="url(#grid)" stroke="#7696c3" stroke-opacity=".6"/>
+ <g font-family="DejaVu Sans, sans-serif"><text x="75" y="86" fill="#c4ddff" font-weight="700" font-size="28">VERTI  |  CHIPS</text><text x="75" y="160" fill="#fff" font-weight="700" font-size="58">18 nm</text>
+ <text x="252" y="158" fill="#c4ddff" font-size="27">BƯỚC DÂY / WIRE PITCH</text><text x="75" y="610" fill="#c4ddff" font-size="24">MINH HỌA NGUYÊN LÝ / CONCEPT ILLUSTRATION • NOT TO SCALE</text></g>
+ <g fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="13">
+ <path d="M128 270h230c90 0 108 62 207 62h482" stroke="#a3f1e4"/><path d="M128 320h184c101 0 148 62 241 62h494" stroke="#81aaff"/><path d="M128 370h142c90 0 183 62 279 62h498" stroke="#ffd496"/><path d="M128 420h101c86 0 201 59 302 59h516" stroke="#c7abff"/>
+ </g><g fill="#d9e8ff"><circle cx="128" cy="270" r="10"/><circle cx="128" cy="320" r="10"/><circle cx="128" cy="370" r="10"/><circle cx="128" cy="420" r="10"/><circle cx="1047" cy="332" r="10"/><circle cx="1047" cy="382" r="10"/><circle cx="1047" cy="432" r="10"/><circle cx="1047" cy="479" r="10"/></g>
+</svg>
