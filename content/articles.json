@@ -1,6 +1,498 @@
 {
   "articles": [
     {
+      "slug": "quang-dien-tu-ma-tran-65536",
+      "status": "published",
+      "date": "2026-12-15",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Vì sao 65.536 linh kiện quang trên một tấm bán dẫn đáng chú ý?",
+        "en": "Why do 65,536 optical devices on one wafer matter?"
+      },
+      "summary": {
+        "vi": "Nhóm liên ngành tại Trung Quốc chế tạo ma trận 256 × 256 linh kiện trên đế bốn inch từ hai vật liệu bổ trợ nhau. Kết quả đáng chú ý ở bước tích hợp trên cả tấm đế, chưa phải thông số của một camera thương mại.",
+        "en": "A team in China fabricated a 256-by-256 device array on a four-inch substrate by combining two complementary materials. This is evidence of wafer-scale integration, not the specifications of a camera on the market."
+      },
+      "source": {
+        "name": "Yang và cộng sự · Nature Communications · 14/12/2026",
+        "url": "https://www.nature.com/articles/s41467-026-80842-9"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Ai làm gì và bằng cách nào?",
+            "paragraphs": [
+              "Nhóm có Đại học Ký Nam ở Quảng Châu và Viện Vật lý Kỹ thuật Thượng Hải, thuộc Viện Hàn lâm Khoa học Trung Quốc, công bố nghiên cứu ngày 14/12/2026. Họ tạo cấu trúc ghép lithium niobate với bismuth selenide ở kích thước đế bốn inch, sau đó dùng quang khắc tử ngoại thông thường có căn chỉnh để định hình lưới linh kiện 256 × 256."
+            ]
+          },
+          {
+            "heading": "Vì sao hai vật liệu bổ trợ?",
+            "paragraphs": [
+              "Biến thiên nhiệt độ có thể làm thay đổi phân cực điện trong lithium niobate, tạo tín hiệu điện. Bismuth selenide dẫn điện tốt và giúp chuyển điện tích. Nhóm báo cáo hệ vật liệu tích hợp đáp ứng một dải rộng, từ tử ngoại tới hồng ngoại bước sóng dài trong phép thử ở nhiệt độ phòng. Việc kết hợp hai vai trò là trọng tâm của kết quả, không chỉ là làm một đế lớn hơn."
+            ]
+          },
+          {
+            "heading": "65.536 là số vị trí thiết kế",
+            "paragraphs": [
+              "Đó là phép nhân 256 × 256. Không nên đọc con số này thành 65.536 điểm ảnh đã được xác nhận đồng đều ở mọi bước sóng, cũng không có nghĩa thiết bị là một camera đã bán. Nhóm có minh họa cảnh báo và tránh chướng ngại, nhưng thử nghiệm minh họa không thay thế dữ liệu độ đồng đều, nhiễu và tỷ lệ đạt trên tấm đế."
+            ]
+          },
+          {
+            "heading": "Việt Nam có thể theo dõi chỉ số nào?",
+            "paragraphs": [
+              "Các nhóm quang điện tử có thể so độ đáp ứng giữa tâm và rìa tấm đế, tách nhiễu điện khỏi ảnh hưởng nhiệt, và yêu cầu kết quả trên nhiều lô thay vì trông vào một linh kiện tốt nhất. Khoảng cách từ một linh kiện đến một ma trận đáng tin nằm ở khả năng lặp lại này."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Who built the array?",
+            "paragraphs": [
+              "The research, published on 14 December 2026, involved Jinan University in Guangzhou and the Shanghai Institute of Technical Physics at the Chinese Academy of Sciences. The team formed a four-inch heterostructure of lithium niobate and bismuth selenide, then patterned the 256-by-256 array using conventional aligned ultraviolet photolithography."
+            ]
+          },
+          {
+            "heading": "Why combine two materials?",
+            "paragraphs": [
+              "A temperature change can alter the electrical polarization of lithium niobate and produce a signal. Bismuth selenide is electrically conductive and helps carry charge. In room-temperature tests, the authors reported a broad response from ultraviolet to long-wave infrared. The result concerns complementary material functions, not size alone."
+            ]
+          },
+          {
+            "heading": "65,536 is a layout count",
+            "paragraphs": [
+              "Multiplying 256 by 256 gives the number of designed device positions. It does not establish that every position worked uniformly at every measured wavelength, or that a finished camera is on sale. The study showed warning and obstacle-avoidance demonstrations, but those are not substitutes for wafer-wide yield, noise and uniformity measurements."
+            ]
+          },
+          {
+            "heading": "What Vietnamese teams could watch",
+            "paragraphs": [
+              "Photonics groups can look for measurements at the centre and edge of the wafer, separate electrical noise from thermal effects, and ask whether results repeat across batches. Those details often separate one promising detector from a useful array."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/quang-dien-tu-ma-tran-65536-verti.svg",
+          "alt": {
+            "vi": "Sơ đồ nguyên lý do Verti minh họa, không phải ảnh thực nghiệm: Từ hai vật liệu tới ma trận 256 × 256",
+            "en": "Original Verti concept diagram, not experimental imagery: From two materials to a 256 × 256 array"
+          },
+          "credit": "Verti · Sơ đồ minh họa / Original concept diagram"
+        }
+      ]
+    },
+    {
+      "slug": "khuyet-selen-lam-toi-anh-sang-luong-tu",
+      "status": "published",
+      "date": "2026-12-15",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Mất một nguyên tử: vùng quanh nó sáng hơn hay tối đi?",
+        "en": "Remove one atom: brighter or darker?"
+      },
+      "summary": {
+        "vi": "Một chỗ khuyết nguyên tử không mặc nhiên là tâm phát sáng. Trên hai lớp bán dẫn được khảo sát, nhóm nghiên cứu quan sát ánh sáng yếu đi gần các vị trí khuyết selen riêng lẻ mang điện.",
+        "en": "A missing atom is not automatically a source of light. In two monolayer semiconductors, the researchers observed weaker emission near isolated charged selenium vacancies."
+      },
+      "source": {
+        "name": "Nature Nanotechnology · nghiên cứu về khuyết selen · 14/12/2026",
+        "url": "https://www.nature.com/articles/s41565-026-02334-7"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Vì sao phải nhìn đúng vị trí?",
+            "paragraphs": [
+              "Nếu chỉ đo ánh sáng trên một vùng rộng, người nghiên cứu thấy tổng tín hiệu nhưng khó biết nó phát ra từ loại khuyết tật nào. Một vùng có nhiều vị trí khác nhau có thể sáng, dù một nhóm vị trí riêng lẻ thực ra làm giảm phát quang. Bản đồ kết hợp vị trí bề mặt và tín hiệu quang giúp tách hai câu hỏi đó."
+            ]
+          },
+          {
+            "heading": "Đo trên hai bán dẫn một lớp",
+            "paragraphs": [
+              "Nhóm có Phòng thí nghiệm Quốc gia Lawrence Berkeley ở Hoa Kỳ cùng các đối tác công bố nghiên cứu ngày 14/12/2026 trên Nature Nanotechnology. Họ dùng phép đo quang ở thang nguyên tử trên molybdenum diselenide (MoSe₂) và tungsten diselenide (WSe₂) đơn lớp. Trong cả hai vật liệu, phát quang xung quanh vị trí khuyết selen riêng lẻ mang điện giảm, thay vì xuất hiện một điểm phát sáng tại đó."
+            ]
+          },
+          {
+            "heading": "Điều gì vẫn có thể xảy ra?",
+            "paragraphs": [
+              "Kết quả thu hẹp những ứng viên làm tâm phát photon, nhưng không loại mọi khuyết tật. Một tổ hợp chỗ khuyết với nguyên tử khác, trạng thái điện tích khác hoặc cách kích thích khác có thể cho kết quả khác. Cũng không nên từ quan sát trên hai mẫu kết luận về mọi bán dẫn hai chiều."
+            ]
+          },
+          {
+            "heading": "Gợi ý cho nghiên cứu vật liệu trong nước",
+            "paragraphs": [
+              "Nếu mục tiêu là nguồn photon đơn, trước hết cần đối chiếu vị trí cấu trúc với đúng vị trí phát quang, rồi kiểm tra tín hiệu theo điều kiện đo. Chỉ thấy toàn mẫu sáng hơn chưa đủ để gán cơ chế cho một khuyết tật cụ thể. Dữ liệu của nghiên cứu có hồ sơ riêng tại Harvard Dataverse: https://doi.org/10.7910/DVN/NHWVAJ."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "The location changes the question",
+            "paragraphs": [
+              "A large-area measurement adds up light from different sites. A region can glow even if one particular class of defects reduces emission nearby. A spatially resolved optical map can distinguish the brightness of a region from the response next to an identified defect."
+            ]
+          },
+          {
+            "heading": "What the team measured",
+            "paragraphs": [
+              "Researchers including Lawrence Berkeley National Laboratory in the United States and partners published the study in Nature Nanotechnology on 14 December 2026. They examined atomic-scale optical response in monolayer molybdenum diselenide (MoSe₂) and tungsten diselenide (WSe₂). In both materials, emission weakened near isolated charged selenium vacancies rather than becoming a bright spot at those positions."
+            ]
+          },
+          {
+            "heading": "What the finding does not rule out",
+            "paragraphs": [
+              "The result narrows the candidates for light-emitting sites but does not rule out all defects. A vacancy complex with other atoms, another charge state or different excitation conditions could behave differently. Two materials and the conditions tested cannot stand in for every two-dimensional semiconductor."
+            ]
+          },
+          {
+            "heading": "A practical lesson for materials labs",
+            "paragraphs": [
+              "Teams in Viet Nam investigating single-photon sources can first align an identified structural feature with its optical signal, then check how that signal holds under the chosen measurement conditions. A brighter sample alone does not establish a specific defect mechanism. The study’s data record is available at https://doi.org/10.7910/DVN/NHWVAJ."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/khuyet-selen-lam-toi-anh-sang-luong-tu-verti.svg",
+          "alt": {
+            "vi": "Sơ đồ nguyên lý do Verti minh họa, không phải ảnh thực nghiệm: Chỗ khuyết có thể làm vùng quanh tối đi",
+            "en": "Original Verti concept diagram, not experimental imagery: A vacancy can dim its surroundings"
+          },
+          "credit": "Verti · Sơ đồ minh họa / Original concept diagram"
+        }
+      ]
+    },
+    {
+      "slug": "qt-rex-mo-dun-luong-tu-tich-hop",
+      "status": "published",
+      "date": "2026-12-15",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Bớt mối nối có giúp phần cứng lượng tử dễ lắp hơn?",
+        "en": "Could fewer joints simplify quantum hardware?"
+      },
+      "summary": {
+        "vi": "Tại Ness Ziona, Israel, QTREX công bố đưa vào danh mục thương mại một nền tảng tích hợp phần dẫn điện, lớp chắn và lớp cách điện cho thiết bị lượng tử lạnh sâu. Đây là thông báo của doanh nghiệp, chưa phải kết quả kiểm nghiệm độc lập.",
+        "en": "QTREX announced a commercial platform in Ness Ziona, Israel, that integrates conductors, shielding and dielectrics for cryogenic quantum hardware. The announcement is the issuer’s claim, not independent performance testing."
+      },
+      "source": {
+        "name": "QTREX · Form 6-K, Exhibit 99.2 · SEC",
+        "url": "https://www.sec.gov/Archives/edgar/data/1837493/000118518526006013/qtrexex99-2.htm"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Đường dây có thể mang cả tín hiệu lẫn nhiệt",
+            "paragraphs": [
+              "Dây nối các tầng nhiệt độ thực hiện hai việc cùng lúc: truyền tín hiệu điện và tạo đường cho nhiệt đi qua vật liệu. Trong hệ làm lạnh có ngân sách nhiệt thấp, độ dẫn nhiệt, số đầu nối và chất lượng tiếp xúc đều đáng quan tâm. Một thay đổi làm đường tín hiệu ngắn hơn vẫn có thể bất lợi nếu truyền thêm nhiệt vào tầng lạnh."
+            ]
+          },
+          {
+            "heading": "QTREX thay đổi phần nào của thiết kế?",
+            "paragraphs": [
+              "Ngày 14/12/2026, QTREX công bố Quantum Monolith Platform (QMP) tại Ness Ziona; thông cáo được nộp kèm báo cáo Form 6-K cho Ủy ban Chứng khoán và Giao dịch Hoa Kỳ. Công ty mô tả việc tạo phần dẫn điện, lớp chắn và lớp điện môi chịu lạnh trong cùng một cấu trúc, thay vì ghép các bo và chi tiết rời. Ứng dụng dự kiến gồm mô-đun điều khiển và đọc tín hiệu, cảm biến lượng tử và mạch vi sóng lạnh sâu."
+            ]
+          },
+          {
+            "heading": "Ra mắt thương mại chưa bằng số đo",
+            "paragraphs": [
+              "Thông cáo không đưa dữ liệu kiểm chứng độc lập về tải nhiệt, suy hao tín hiệu, số chu kỳ làm lạnh hoặc giao hàng. Việc hồ sơ xuất hiện trên hệ thống SEC cho biết doanh nghiệp đã công bố thông tin, không có nghĩa cơ quan này chứng thực hiệu năng. Muốn so công bằng cần biết nhiệt độ đo, dải tần, đối chứng và sai số, thay vì chỉ đếm số đầu nối."
+            ]
+          },
+          {
+            "heading": "Một bộ câu hỏi cho chuỗi cung ứng",
+            "paragraphs": [
+              "Với đơn vị cơ khí chính xác và điện tử tại Việt Nam, có thể hỏi nhà tích hợp về tải nhiệt trên mỗi đường dây, suy hao tại dải tần làm việc và độ ổn định sau các chu kỳ lạnh. Đó là cách xác định một linh kiện có hợp yêu cầu hệ thống, không phải dấu hiệu rằng QTREX có đơn hàng hay tìm nhà cung cấp Việt Nam."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "One connection, two effects",
+            "paragraphs": [
+              "A link between stages carries an electrical signal and also provides a path through which heat can flow. For a refrigerator with a limited heat budget, material conductivity, connector count and contact quality all matter. Shortening a signal path would not help if it also imposed too much heat on the cold stage."
+            ]
+          },
+          {
+            "heading": "What QTREX changed",
+            "paragraphs": [
+              "On 14 December 2026, QTREX announced its Quantum Monolith Platform (QMP) in Ness Ziona. The company filed the announcement as an exhibit to its Form 6-K with the US Securities and Exchange Commission. The design forms conductors, shielding and cryogenic dielectrics as one structure, rather than joining separate boards and parts. Target applications include control and readout modules, quantum sensors and cryogenic microwave electronics."
+            ]
+          },
+          {
+            "heading": "Availability is not a benchmark",
+            "paragraphs": [
+              "The release does not provide independent measurements of heat load, signal attenuation, reliability after cooling cycles or deliveries. Filing the release with the SEC is disclosure, not regulatory endorsement of any stated performance. A useful comparison would specify the test temperature, frequency band, reference assembly and uncertainty."
+            ]
+          },
+          {
+            "heading": "How a supplier could assess the opportunity",
+            "paragraphs": [
+              "Vietnamese precision manufacturing and electronics teams can ask an integrator about heat load per interconnect, loss in the operating band and stability after repeated cooling. Those questions help determine whether a component fits the system. They do not imply a QTREX purchase or a Vietnamese supplier search."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/qt-rex-mo-dun-luong-tu-tich-hop-verti.svg",
+          "alt": {
+            "vi": "Sơ đồ nguyên lý do Verti minh họa, không phải ảnh thực nghiệm: Vì sao dây dẫn đưa nhiệt vào tầng lạnh?",
+            "en": "Original Verti concept diagram, not experimental imagery: Why can a wire warm the cold stage?"
+          },
+          "credit": "Verti · Sơ đồ minh họa / Original concept diagram"
+        }
+      ]
+    },
+    {
+      "slug": "mot-nen-tang-giai-trinh-tu-ban-do-gen-3d",
+      "status": "published",
+      "date": "2026-12-15",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Một máy đọc DNA có thể giúp lập bản đồ bộ gen ba chiều?",
+        "en": "Can one sequencing platform help map the genome in 3D?"
+      },
+      "summary": {
+        "vi": "Nhóm tại Đại học Tübingen và các đối tác kết hợp dữ liệu đọc trình tự và dữ liệu tiếp xúc trên cùng một nền tảng giải trình tự lỗ nano. Họ phân biệt được hai bản sao nhiễm sắc thể và phát triển bản đồ các vùng DNA thường ở gần nhau.",
+        "en": "A team at the University of Tübingen and partners combined sequence reads and contact data on the same nanopore-sequencing platform. They separated chromosome copies and mapped which DNA regions tend to be near one another."
+      },
+      "source": {
+        "name": "Gross và cộng sự · Nature Communications · 14/12/2026",
+        "url": "https://www.nature.com/articles/s41467-026-80297-y"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Đọc chuỗi và đo sự gần nhau là hai việc",
+            "paragraphs": [
+              "Trình tự cho biết các đoạn DNA nối tiếp nhau theo thứ tự nào. Bản đồ tiếp xúc trả lời câu hỏi khác: trong dữ liệu thu được, hai đoạn ở xa trên chuỗi có thường ở gần nhau trong nhân tế bào hay không. Bản đồ này là tập hợp phép đo xác suất tiếp xúc, không phải ảnh chụp trực tiếp một nhiễm sắc thể đang gấp."
+            ]
+          },
+          {
+            "heading": "Hai nguồn dữ liệu, một loại thiết bị đọc",
+            "paragraphs": [
+              "Nhóm Đại học Tübingen ở Đức và các đối tác dùng cùng nền tảng đọc lỗ nano cho dữ liệu đọc dài và dữ liệu tiếp xúc. Đoạn đọc dài giúp nối các mảnh trình tự. Dữ liệu tiếp xúc giúp phân biệt các tín hiệu thuộc hai bản sao nhiễm sắc thể và lập bản đồ riêng. Cùng nền tảng không có nghĩa chỉ có một loại phép đo hoặc không cần xử lý dữ liệu."
+            ]
+          },
+          {
+            "heading": "Đọc đúng con số 360",
+            "paragraphs": [
+              "Trên mẫu của 23 người, nhóm báo cáo 360 nhiễm sắc thể không còn khoảng trống trong bản lắp ráp. Đó là một đầu ra của nhóm nghiên cứu, không có nghĩa mọi nhiễm sắc thể của mọi người trong mẫu đều đạt mức đó, hoặc bản đồ tiếp xúc có độ phân giải tương đương ảnh hiển vi. Nghiên cứu không xác lập giá thành triển khai đại trà hay độ chính xác chẩn đoán."
+            ]
+          },
+          {
+            "heading": "Các nhóm tại Việt Nam có thể so gì?",
+            "paragraphs": [
+              "Khi cân nhắc ứng dụng nghiên cứu, nên tách ba tiêu chí: độ hoàn chỉnh chuỗi, độ tin cậy khi phân biệt hai bản sao và độ lặp của bản đồ tiếp xúc. Chi phí thực tế cần tính cả chuẩn bị mẫu, thời lượng đọc và phân tích. Kết quả từ 23 người cũng không thay thế việc đánh giá trên quần thể mà nhóm muốn nghiên cứu."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Reading sequence is not mapping proximity",
+            "paragraphs": [
+              "A sequence records the order of DNA segments. A contact map asks how often regions far apart along that sequence were seen near each other in the data. The map summarises measured contacts; it is not a direct photograph of a folded chromosome."
+            ]
+          },
+          {
+            "heading": "Two datasets, one sequencing platform",
+            "paragraphs": [
+              "The University of Tübingen team in Germany and collaborators used one kind of nanopore platform for long reads and contact data. Long reads helped assemble sequence. Contact information supported the assignment of DNA regions to the two chromosome copies and their separate maps. A common platform does not make the measurements identical or remove the need for computational analysis."
+            ]
+          },
+          {
+            "heading": "What 360 counts",
+            "paragraphs": [
+              "Using samples from 23 people, the researchers reported 360 gapless chromosome assemblies. That is an assembly result under the study’s design, not a claim that every chromosome for every person was gapless, or that a contact map captures a chromosome at microscopic resolution. The study does not validate population-wide costs or diagnostic performance."
+            ]
+          },
+          {
+            "heading": "What researchers in Viet Nam might compare",
+            "paragraphs": [
+              "For a research deployment, separate three questions: completeness of the assembled sequence, reliability of assigning sequence to each copy, and repeatability of the contact maps. Costs include sample preparation, sequencing time and analysis. A cohort of 23 cannot replace evaluation in the population a team actually studies."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/mot-nen-tang-giai-trinh-tu-ban-do-gen-3d-verti.svg",
+          "alt": {
+            "vi": "Sơ đồ nguyên lý do Verti minh họa, không phải ảnh thực nghiệm: Đọc chuỗi DNA và lập bản đồ tiếp xúc",
+            "en": "Original Verti concept diagram, not experimental imagery: Read the sequence and map its contacts"
+          },
+          "credit": "Verti · Sơ đồ minh họa / Original concept diagram"
+        }
+      ]
+    },
+    {
+      "slug": "darpa-keu-goi-tu-dong-hoa-phong-thi-nghiem",
+      "status": "published",
+      "date": "2026-12-15",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Vì sao khả năng lặp lại đáng được tài trợ riêng?",
+        "en": "Why fund reproducibility in its own right?"
+      },
+      "summary": {
+        "vi": "Cơ quan nghiên cứu thuộc Bộ Quốc phòng Hoa Kỳ mở lịch nhận đề xuất cho UC-RAPIDS, một chương trình về tự động hóa nghiên cứu tế bào. Điểm đáng đọc là cách chương trình đặt mục tiêu về độ lặp và khả năng bàn giao giữa các nơi. Đây chưa phải công bố trao tài trợ.",
+        "en": "DARPA has announced a proposal timetable for UC-RAPIDS, a programme concerning automation in cell research. The notice is useful for its emphasis on reproducibility and transfer between laboratories. It is not an announcement of a contract or award."
+      },
+      "source": {
+        "name": "DARPA · UC-RAPIDS · thông báo mời đề xuất",
+        "url": "https://www.darpa.mil/research/programs/uc-rapids"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Thông báo gì, từ ai?",
+            "paragraphs": [
+              "Defense Advanced Research Projects Agency (DARPA) công bố thông báo UC-RAPIDS ngày 2/12/2026. Lịch đăng trên trang chương trình ghi mở nhận đề xuất ngày 6/1/2027 và đóng ngày 3/2/2027 lúc 12:00 giờ miền Đông Hoa Kỳ. Đây là lịch trong thông báo; đơn vị quan tâm cần kiểm tra điều kiện và cập nhật trên cổng chính thức trước khi hành động."
+            ]
+          },
+          {
+            "heading": "Tự động hóa và độ lặp là hai tiêu chí khác nhau",
+            "paragraphs": [
+              "Máy tự động có thể thực hiện công việc đều đặn, nhưng không bảo đảm một nhóm khác tái lập được kết quả. Hồ sơ cần cho người đánh giá biết phiên bản thiết bị và phần mềm, điều kiện nào đã được giữ nguyên, dữ liệu nào bị loại và sai lệch đã được xử lý ra sao. Một hệ thống nhanh nhưng không để lại hồ sơ kiểm tra được vẫn có thể khó chuyển giao."
+            ]
+          },
+          {
+            "heading": "Không nên đọc mục tiêu như kết quả",
+            "paragraphs": [
+              "Mốc thời gian, yêu cầu hồ sơ và các mục tiêu trong thông báo không chứng minh một nền tảng đã đạt yêu cầu. Thông báo không nêu rằng một đơn vị cụ thể đã nhận tiền. Cũng không thể từ đó suy ra một tổ chức tại Việt Nam được nộp trực tiếp."
+            ]
+          },
+          {
+            "heading": "Bài học về tổ chức dữ liệu",
+            "paragraphs": [
+              "Với phòng nghiên cứu ở Việt Nam, có thể bắt đầu từ chuẩn đặt tên và lưu phiên bản dữ liệu, ghi lý do loại một kết quả, và nhờ người không tham gia lượt đầu kiểm lại hồ sơ. Những việc này kiểm được bằng quy trình vận hành thử, không cần đợi mua thêm thiết bị hay có tài trợ từ chương trình này."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Who issued the call?",
+            "paragraphs": [
+              "The U.S. Defense Advanced Research Projects Agency published the UC-RAPIDS notice on 2 December 2026. Its programme page lists an opening date of 6 January 2027 and a closing date of 3 February 2027 at noon Eastern time. Potential applicants should confirm the terms and any updates through the official portal."
+            ]
+          },
+          {
+            "heading": "Automation is not the same as reproducibility",
+            "paragraphs": [
+              "An automated system can carry out work consistently without necessarily making results repeatable by another team. Reviewers still need records of equipment and software versions, what was held constant, what data were excluded, and how discrepancies were handled. Speed alone does not make a process transferable."
+            ]
+          },
+          {
+            "heading": "Targets are not delivered results",
+            "paragraphs": [
+              "Dates, proposal requirements and milestones in a call do not establish that a platform has met them. The notice cited here does not identify an award recipient. It does not establish that an organisation in Viet Nam can apply directly."
+            ]
+          },
+          {
+            "heading": "A data-management lesson",
+            "paragraphs": [
+              "Labs in Viet Nam can test a simpler practice: use a clear naming and versioning convention for data, record the reasons for excluding a result, and have someone outside the initial run review the evidence record. This can be assessed in an internal trial without new equipment or funding from this programme."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/darpa-keu-goi-tu-dong-hoa-phong-thi-nghiem-verti.svg",
+          "alt": {
+            "vi": "Sơ đồ nguyên lý do Verti minh họa, không phải ảnh thực nghiệm: Tự động hóa không thay thế kiểm chứng",
+            "en": "Original Verti concept diagram, not experimental imagery: Automation does not replace verification"
+          },
+          "credit": "Verti · Sơ đồ minh họa / Original concept diagram"
+        }
+      ]
+    },
+    {
+      "slug": "ai-nghien-cuu-nguoi-kiem-tra",
+      "status": "published",
+      "date": "2026-12-15",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Khi AI làm nghiên cứu nhanh hơn, ai hiểu vì sao kết quả đúng?",
+        "en": "If AI speeds up research, who understands why the result is right?"
+      },
+      "summary": {
+        "vi": "OpenAI muốn đánh giá liệu người làm nghiên cứu còn đủ hiểu biết để kiểm chứng và quyết định khi giao thêm công việc cho AI. Bài viết nêu mục tiêu và cách giám sát dự kiến, chưa công bố một thước đo đã được kiểm định.",
+        "en": "OpenAI says it wants to assess whether researchers can still understand, check and direct their work as they delegate more to AI. The proposal describes objectives and oversight practices, not a validated measurement."
+      },
+      "source": {
+        "name": "OpenAI · Preserving human understanding",
+        "url": "https://openai.com/index/preserving-human-understanding/"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Hiểu khác với đọc được lời giải thích",
+            "paragraphs": [
+              "Một đoạn giải thích rõ ràng có thể giúp đặt câu hỏi, nhưng không cho biết kết quả có đúng hay có lặp lại được. Với một thí nghiệm do AI hỗ trợ, người đánh giá còn cần theo dấu bằng chứng về dữ liệu, giả định, điều kiện đo và đối chứng. Nếu chỉ có bản tổng hợp do cùng hệ thống viết, người đọc khó phân biệt lỗi nghiên cứu với cách diễn giải trôi chảy."
+            ]
+          },
+          {
+            "heading": "OpenAI nói sẽ làm gì?",
+            "paragraphs": [
+              "OpenAI, tổ chức phát triển AI có trụ sở tại Hoa Kỳ, đề xuất nghiên cứu cách làm cho công việc do AI hỗ trợ dễ kiểm tra hơn: giải thích hữu ích hơn, theo dõi tiến trình khi nhiều tác nhân phối hợp và công cụ nối kết luận trở lại bằng chứng thực nghiệm. Trước khi đưa một phương pháp mới vào huấn luyện quy mô lớn, hãng nói người phụ trách phải trình bày bằng chứng và trả lời chất vấn của người có chuyên môn. Đây là mô tả của chính OpenAI về quy trình và mục tiêu của họ."
+            ]
+          },
+          {
+            "heading": "Chưa có một điểm số giải quyết bài toán",
+            "paragraphs": [
+              "Hãng cho biết đang phát triển các phép đo định lượng cho mức độ người nghiên cứu hiểu và kiểm soát công việc. Bài viết chưa đưa kết quả kiểm định một chuẩn chung hoặc một ngưỡng cụ thể buộc phải dừng. Tự động hóa một số thí nghiệm dưới giới hạn do con người đặt cũng khác với giao trọn vòng phát triển cho hệ thống tự quyết định mà không có người đánh giá."
+            ]
+          },
+          {
+            "heading": "Một việc có thể kiểm ngay",
+            "paragraphs": [
+              "Nhóm AI tại Việt Nam có thể thử giữ hồ sơ ngắn cho một kết quả quan trọng: dữ liệu gốc ở đâu, nhóm dùng đối chứng nào, ai kiểm độc lập và bằng chứng nào sẽ khiến người phụ trách đổi ý. Nếu người khác không lần theo được, một báo cáo dài hơn chưa chắc là giải pháp; trước hết cần sửa cách ghi và kiểm lại thí nghiệm."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "An explanation is not verification",
+            "paragraphs": [
+              "A clear explanation can help a reviewer start asking questions, but it does not make the result correct or reproducible. A reviewer also needs to trace an AI-assisted finding back to the data, assumptions, measurement conditions and controls. A polished summary produced by the same system can make an error harder to notice."
+            ]
+          },
+          {
+            "heading": "What OpenAI proposes",
+            "paragraphs": [
+              "OpenAI, a US-based AI developer, describes research on legible explanations, inspecting work spread across multiple agents, and tools that connect reported findings back to experimental evidence. The company says a human research owner should present evidence and answer technical questions before a new method is used for large-scale training. This is OpenAI’s account of its approach, not an independent audit."
+            ]
+          },
+          {
+            "heading": "What remains open",
+            "paragraphs": [
+              "The company says it is developing quantitative measures of researchers’ understanding and control. The article does not validate a common benchmark or set a numerical threshold that requires development to stop. Automating some experiments inside human-set limits is also distinct from a fully self-directed development cycle without human assessment."
+            ]
+          },
+          {
+            "heading": "One practice teams can test now",
+            "paragraphs": [
+              "Vietnamese AI teams can try a short evidence record for one important result: where the inputs came from, how the baseline was set, who checked it independently, and what evidence would change the owner’s mind. If another person cannot retrace the claim, a longer narrative may not help; a clearer record and a new test may."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/ai-nghien-cuu-nguoi-kiem-tra-verti.svg",
+          "alt": {
+            "vi": "Sơ đồ nguyên lý do Verti minh họa, không phải ảnh thực nghiệm: AI đưa kết quả. Ai kiểm bằng chứng?",
+            "en": "Original Verti concept diagram, not experimental imagery: AI produces results. Who checks the evidence?"
+          },
+          "credit": "Verti · Sơ đồ minh họa / Original concept diagram"
+        }
+      ]
+    },
+    {
       "slug": "opensauce-robot-truyen-ky-nang",
       "status": "published",
       "date": "2026-12-15",
