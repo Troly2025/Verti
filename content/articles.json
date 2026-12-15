@@ -1,6 +1,88 @@
 {
   "articles": [
     {
+      "slug": "pin-the-ran-hat-lon-dan-ion",
+      "status": "published",
+      "date": "2026-12-15",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Vì sao hạt lớn hơn lại giúp ion đi qua điện cực pin thể rắn?",
+        "en": "Why can bigger particles help ions move through a solid-state battery?"
+      },
+      "summary": {
+        "vi": "Nhóm Viện Công nghệ Cáp Nhĩ Tân tại Thâm Quyến và các đối tác cho thấy, trong một điện cực dương tổ hợp dùng chất điện phân rắn, hạt cỡ 1 micromet vận chuyển ion hiệu quả hơn hạt cỡ 0,2 micromet. Chìa khóa là đường đi xuyên qua cả lớp điện cực, không chỉ quãng đường trong từng hạt.",
+        "en": "A team led by Harbin Institute of Technology, Shenzhen, found that particles around one micrometre improved ion transport in a particular composite solid-state cathode compared with particles around 0.2 micrometres. The finding is about transport across the electrode, not just diffusion inside an individual grain."
+      },
+      "source": {
+        "name": "Nature Communications · Geng et al., 14/12/2026",
+        "url": "https://www.nature.com/articles/s41467-026-80201-8"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Hạt nhỏ không phải lúc nào cũng tốt",
+            "paragraphs": [
+              "Nhóm tại Viện Công nghệ Cáp Nhĩ Tân, Thâm Quyến (Trung Quốc), cùng các đối tác ở Quảng Đông và Nam Kinh công bố nghiên cứu ngày 14/12/2026. Họ so sánh điện cực dương dùng các hạt đơn tinh thể oxide giàu lithium, nền mangan, khi kích thước hạt tăng từ khoảng 0,2 lên 1 micromet. Trong cấu hình họ thử, hạt lớn hơn cho kết quả điện hóa tốt hơn."
+            ]
+          },
+          {
+            "heading": "Ion phải đi qua cả lớp điện cực",
+            "paragraphs": [
+              "Trong nhiều pin dùng chất điện phân lỏng, hạt nhỏ có thể rút ngắn quãng đường khuếch tán bên trong từng hạt. Nhưng với điện cực tổ hợp thể rắn, ion còn phải tìm được đường liên tục qua mạng vật liệu tiếp xúc với nhau. Trong hệ đã thử, hạt cỡ micromet tạo các đường vận chuyển ion dài và liên tục hơn. Một hạt nhỏ có thể thuận lợi ở cự ly ngắn mà cả lớp điện cực vẫn là nút thắt."
+            ]
+          },
+          {
+            "heading": "Đọc đúng con số 200,2",
+            "paragraphs": [
+              "Điện cực tối ưu đạt dung lượng xả riêng 200,2 mAh/g tại 30 °C và dòng riêng 10 mA/g. Mẫu có 80% vật liệu hoạt tính theo khối lượng và mức tải 15,9 mg/cm². Đây là chỉ số của điện cực trong điều kiện phòng thí nghiệm; không phải mật độ năng lượng của bộ pin hoàn chỉnh, và dòng thử này không chứng minh sạc nhanh."
+            ]
+          },
+          {
+            "heading": "Đổi kích thước hạt là một hướng thử, không phải công thức chung",
+            "paragraphs": [
+              "Kết quả phụ thuộc hóa học vật liệu và cách các pha tiếp xúc trong điện cực. Bước tiếp theo đáng theo dõi là tuổi thọ ở áp suất vận hành thực tế, ở mật độ dòng cao hơn và ở quy mô chế tạo lớn hơn. Với nhóm phát triển vật liệu tại Việt Nam, phép đối chiếu hữu ích là đo cả đường dẫn ion xuyên điện cực, thay vì chỉ chọn loại bột mịn nhất."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Smaller is not always better",
+            "paragraphs": [
+              "Researchers at Harbin Institute of Technology in Shenzhen, China, and partners including groups in Guangdong and Nanjing published the study on 14 December 2026. They compared composite positive electrodes made with single-crystal lithium-rich manganese-based oxide particles around 0.2 and 1 micrometre. In this setup, the larger particles performed better electrochemically."
+            ]
+          },
+          {
+            "heading": "Ions need a route across the entire electrode",
+            "paragraphs": [
+              "In many liquid-electrolyte batteries, small particles can shorten the distance ions travel inside a particle. In a composite solid-state electrode, ions also need a connected route across neighbouring solids. In the tested material, the micrometre-sized particles helped form longer, continuous transport paths. Shorter diffusion within a grain is of little help if transport through the electrode remains the bottleneck."
+            ]
+          },
+          {
+            "heading": "What 200.2 does and does not tell us",
+            "paragraphs": [
+              "The optimized electrode delivered a specific discharge capacity of 200.2 mAh/g at 30 °C and a specific current of 10 mA/g. It contained 80% active material by weight, at a loading of 15.9 mg/cm². These are laboratory electrode metrics, not pack energy density or evidence of fast charging."
+            ]
+          },
+          {
+            "heading": "A design variable, not a universal rule",
+            "paragraphs": [
+              "The result depends on the materials and how their phases meet. The next useful checks are cycle life at practical operating pressure, higher-current operation and reproducibility at larger scale. A useful lesson for materials labs in Viet Nam is to measure transport across the electrode, not just select the finest available powder."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/pin-the-ran-hat-lon-dan-ion.svg",
+          "alt": {
+            "vi": "Minh họa nguyên lý đối chiếu hai cỡ hạt điện cực, không phải ảnh thực nghiệm",
+            "en": "Conceptual comparison of two electrode particle sizes, not experimental imagery"
+          },
+          "credit": "Verti · Sơ đồ nguyên lý / Original explanatory diagram"
+        }
+      ]
+    },
+    {
       "slug": "pin-chat-dien-phan-cung-len-khi-va-dap",
       "status": "published",
       "date": "2026-12-14T13:00:00Z",
