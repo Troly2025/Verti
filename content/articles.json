@@ -1,6 +1,786 @@
 {
   "articles": [
     {
+      "slug": "gan-silicon-bo-khuech-dai-6g",
+      "status": "published",
+      "date": "2026-12-16",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Transistor GaN trên silicon tiến tới dải tần 6G",
+        "en": "Silicon-based GaN transistors push toward 6G frequencies"
+      },
+      "summary": {
+        "vi": "W/mm chuẩn hóa theo bề rộng cổng transistor, không phải công suất của cả trạm phát.",
+        "en": "W/mm normalizes output to gate width; it is not a base station's power."
+      },
+      "source": {
+        "name": "imec",
+        "url": "https://www.imec-int.com/en/press/imecs-rf-gan-silicon-hemts-demonstrate-record-power-density-6g-infrastructure-applications"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Kết quả được công bố",
+            "paragraphs": [
+              "Ngày 15/12, imec (Bỉ) báo cáo transistor gallium nitride (GaN) trên đế silicon 200 mm đạt công suất đầu ra sóng liên tục 5,9 W/mm trong phép thử RF của nhóm. Linh kiện đạt hiệu suất công suất gia tăng 46,5%, thước đo hiệu quả chuyển điện năng cấp vào thành công suất cao tần tăng thêm."
+            ]
+          },
+          {
+            "heading": "Cách đọc kết quả",
+            "paragraphs": [
+              "W/mm chuẩn hóa theo bề rộng cổng transistor, không phải công suất của cả trạm phát."
+            ]
+          },
+          {
+            "heading": "Giới hạn và bước tiếp theo",
+            "paragraphs": [
+              "Đế silicon có thể mang lại lợi thế chế tạo so với đế silicon carbide, nhưng tản nhiệt vẫn là thách thức. Đây là kết quả cấp linh kiện, chưa phải bộ khuếch đại trạm gốc đạt chuẩn; giai đoạn 2027–2029 cần theo dõi mạch tích hợp, độ tin cậy, bộ công cụ thiết kế và chuyển giao công nghệ cho nhà máy chế tạo chip."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What was reported",
+            "paragraphs": [
+              "On 15 December, imec (Belgium) reported a gallium nitride (GaN) transistor on a 200 mm silicon substrate delivering 5.9 W/mm of continuous-wave output power in the group’s RF test. The device achieved 46.5% power-added efficiency, a measure of how effectively it converts supplied electrical power into additional radio-frequency output."
+            ]
+          },
+          {
+            "heading": "How to interpret it",
+            "paragraphs": [
+              "W/mm normalizes output to gate width; it is not a base station's power."
+            ]
+          },
+          {
+            "heading": "Limits and next tests",
+            "paragraphs": [
+              "Silicon substrates could offer manufacturing advantages over silicon carbide substrates, but heat dissipation remains a challenge. This is a device-level result, not a qualified base-station amplifier; watch in 2027–2029 for integrated circuits, reliability, design kits and foundry technology transfer."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "vat-lieu-quang-ghi-nho-chuyen-dong",
+      "status": "published",
+      "date": "2026-12-16",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Vật liệu phát quang có thể ghi dấu chuyển động thế nào?",
+        "en": "How can a light-emitting material retain traces of motion?"
+      },
+      "summary": {
+        "vi": "Các vị trí trên vật liệu nhận ánh sáng vào những thời điểm khác nhau. Mức phát quang còn lại có thể lưu dấu thứ tự đó.",
+        "en": "Different points receive light at different times. Residual luminescence can preserve information about that sequence."
+      },
+      "source": {
+        "name": "Nature Communications",
+        "url": "https://www.nature.com/articles/s41467-026-80117-3"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Kết quả được công bố",
+            "paragraphs": [
+              "Ngày 15/12, Đại học Khoa học và Công nghệ Ma Cao (Trung Quốc), Đại học Khoa học và Công nghệ Phương Nam (Trung Quốc), Đại học Hồng Kông (Trung Quốc), Đại học Thâm Quyến (Trung Quốc), Đại học Khoa học và Công nghệ Hồng Kông tại Quảng Châu (Trung Quốc) và Shenzhen Quanguang Times Technology (Trung Quốc) công bố nghiên cứu đã được chấp nhận về hệ thống điện toán quang sử dụng phát quang kéo dài. Đáp ứng của vật liệu phụ thuộc ánh sáng chiếu trước đó; tác giả báo cáo độ chính xác nhận dạng hành động 90,37% và nhận dạng hướng 99,92% trong các phép thử, với độ trễ lan truyền 2,67 ns ở khâu đọc quang thụ động."
+            ]
+          },
+          {
+            "heading": "Cách đọc kết quả",
+            "paragraphs": [
+              "Các vị trí trên vật liệu nhận ánh sáng vào những thời điểm khác nhau. Mức phát quang còn lại có thể lưu dấu thứ tự đó."
+            ]
+          },
+          {
+            "heading": "Giới hạn và bước tiếp theo",
+            "paragraphs": [
+              "Kết hợp cảm biến, bộ nhớ tạm thời và tính toán trong một vật liệu có thể giảm nhu cầu chuyển dữ liệu video giữa các linh kiện. Thời gian lan truyền quang học không phải tổng độ trễ từ camera đến quyết định, và đây là các nhiệm vụ phòng thí nghiệm được chọn; giai đoạn 2027–2030 cần theo dõi năng lượng toàn hệ thống, hiệu chuẩn, độ bền và so sánh độc lập."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What was reported",
+            "paragraphs": [
+              "On 15 December, Macau University of Science and Technology (China), Southern University of Science and Technology (China), University of Hong Kong (China), Shenzhen University (China), Hong Kong University of Science and Technology (Guangzhou) (China) and Shenzhen Quanguang Times Technology (China) published accepted research on an optical computing system using persistent luminescence. The material's response depends on earlier illumination, and the authors report 90.37% action-recognition accuracy and 99.92% direction-recognition accuracy in their tests, with 2.67 ns propagation latency in the passive optical readout."
+            ]
+          },
+          {
+            "heading": "How to interpret it",
+            "paragraphs": [
+              "Different points receive light at different times. Residual luminescence can preserve information about that sequence."
+            ]
+          },
+          {
+            "heading": "Limits and next tests",
+            "paragraphs": [
+              "Combining sensing, temporary memory and computation in one material could reduce the need to move video data between components. The optical propagation time is not total camera-to-decision latency, and these are selected laboratory tasks; watch in 2027–2030 for full-system energy, calibration, durability and independent comparisons."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "openphysics-bench-vat-ly-mo",
+      "status": "published",
+      "date": "2026-12-16",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Nghiên cứu bằng AI được thử sức với các bài toán vật lý chưa có lời giải",
+        "en": "AI research is tested against unsolved physics problems"
+      },
+      "summary": {
+        "vi": "Cải thiện một cận không có nghĩa đã giải trọn bài toán. Cần xem chứng minh hoặc mã và đối chiếu tài liệu độc lập.",
+        "en": "Improving a bound is not the same as solving the whole problem. The proof or code and the literature need independent checks."
+      },
+      "source": {
+        "name": "arXiv",
+        "url": "https://arxiv.org/html/2612.18501v1"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Kết quả được công bố",
+            "paragraphs": [
+              "OpenPhysics-Bench, đăng ngày 11/12 và được giới thiệu ngày 15/12, đến từ nhóm hợp tác gồm Đại học Johns Hopkins (Hoa Kỳ), Đại học California tại San Diego (Hoa Kỳ) và Đại học Stanford (Hoa Kỳ). Trong 1.200 lượt thử với ngân sách sáu giờ mỗi nhiệm vụ, tác giả báo cáo ít nhất một cấu hình tác nhân vượt kết quả tham chiếu đã có ở 30 trong 41 bài toán mở; nhóm xác định 35 kết quả là mới sau kiểm chứng và đối chiếu tài liệu."
+            ]
+          },
+          {
+            "heading": "Cách đọc kết quả",
+            "paragraphs": [
+              "Cải thiện một cận không có nghĩa đã giải trọn bài toán. Cần xem chứng minh hoặc mã và đối chiếu tài liệu độc lập."
+            ]
+          },
+          {
+            "heading": "Giới hạn và bước tiếp theo",
+            "paragraphs": [
+              "Nghiên cứu có giá trị thông tin cao hơn bài kiểm tra câu hỏi giáo khoa vì đối chiếu tiến bộ với kết quả nghiên cứu tham chiếu, kể cả các bảng mã sửa lỗi lượng tử. Đây là bản thảo chưa qua phản biện, chưa xác nhận độc lập mọi tuyên bố tính mới, và kết quả tổng hợp không phải tỷ lệ thành công của một tác nhân; trong năm 2027 cần theo dõi thẩm tra toán học bên ngoài và tái lập trên bài toán mới."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What was reported",
+            "paragraphs": [
+              "OpenPhysics-Bench, posted on 11 December and highlighted on 15 December, comes from a collaboration including Johns Hopkins University (United States), University of California San Diego (United States) and Stanford University (United States). In 1,200 runs with a six-hour budget per task, the authors report that at least one tested agent configuration surpassed the established reference on 30 of 41 open problems; they identify 35 results as new after verification and literature checks."
+            ]
+          },
+          {
+            "heading": "How to interpret it",
+            "paragraphs": [
+              "Improving a bound is not the same as solving the whole problem. The proof or code and the literature need independent checks."
+            ]
+          },
+          {
+            "heading": "Limits and next tests",
+            "paragraphs": [
+              "The study is more informative than a test of textbook questions because it checks progress against research references, including quantum error-correcting code tables. It is an unreviewed preprint, not independent confirmation of all novelty claims, and the aggregate is not a single agent's success rate; watch in 2027 for external mathematical scrutiny and replication on fresh problems."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "nextron-ram-may-chu-gpu",
+      "status": "published",
+      "date": "2026-12-16",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Phần mềm huấn luyện sử dụng bộ nhớ máy chủ thông thường để giảm điểm nghẽn bộ nhớ GPU",
+        "en": "Training software uses ordinary server memory to ease the GPU memory bottleneck"
+      },
+      "summary": {
+        "vi": "RAM giống tủ hồ sơ cạnh bàn GPU: trống chỗ hơn nhưng đôi khi phải chờ chuyển dữ liệu.",
+        "en": "Host RAM is like a cabinet beside the GPU workbench: it frees space but transfers can make the work wait."
+      },
+      "source": {
+        "name": "arXiv / Physion Labs",
+        "url": "https://arxiv.org/html/2612.20313v1"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Kết quả được công bố",
+            "paragraphs": [
+              "Physion Labs (Hoa Kỳ) công bố bản thảo NexTron ngày 12/12, được giới thiệu ngày 15/12. Hệ thống lưu trạng thái mô hình lâu dài trong RAM máy chủ và dành bộ nhớ GPU cho tính toán đang thực hiện; tác giả báo cáo sử dụng tối đa 54,9% năng lực tính toán mô hình lý thuyết trên GPU H100 và đạt 97,5% thông lượng tuyến tính lý tưởng khi mở rộng khối lượng huấn luyện trước mô hình hỗn hợp chuyên gia lên 224 GPU."
+            ]
+          },
+          {
+            "heading": "Cách đọc kết quả",
+            "paragraphs": [
+              "RAM giống tủ hồ sơ cạnh bàn GPU: trống chỗ hơn nhưng đôi khi phải chờ chuyển dữ liệu."
+            ]
+          },
+          {
+            "heading": "Giới hạn và bước tiếp theo",
+            "paragraphs": [
+              "Chuyển dữ liệu ra khỏi bộ nhớ GPU là ý tưởng đã có; tiến bộ được tuyên bố là phối hợp hiệu quả di chuyển dữ liệu và tính toán ở quy mô lớn. Phép so sánh do nhà phát triển báo cáo với các cấu hình khác nhau, và thông lượng cao hơn chưa chứng minh tổng chi phí sở hữu thấp hơn hay chất lượng mô hình cuối tương đương; trong năm 2027 cần theo dõi các lượt huấn luyện độc lập với nguồn lực tương đương."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What was reported",
+            "paragraphs": [
+              "Physion Labs (United States) published its NexTron preprint on 12 December, highlighted on 15 December. The engine stores persistent model states in server RAM and reserves GPU memory for active computation; the authors report up to 54.9% utilization of theoretical model-computation capacity on H100 GPUs and 97.5% of ideal linear throughput when scaling a mixture-of-experts pretraining workload to 224 GPUs."
+            ]
+          },
+          {
+            "heading": "How to interpret it",
+            "paragraphs": [
+              "Host RAM is like a cabinet beside the GPU workbench: it frees space but transfers can make the work wait."
+            ]
+          },
+          {
+            "heading": "Limits and next tests",
+            "paragraphs": [
+              "Moving data out of GPU memory is an existing idea; the claimed advance is coordinating movement and computation efficiently at scale. The comparison is developer-reported, with varying configurations, and higher throughput does not prove lower total ownership cost or equivalent final model quality; watch in 2027 for independent matched-resource training runs."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "robot-tam-theo-doi-diem-3d",
+      "status": "published",
+      "date": "2026-12-16",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Robot học hành động bằng cách dự đoán chuyển động vật thể trong không gian ba chiều",
+        "en": "Robots learn to act by predicting how objects move in three dimensions"
+      },
+      "summary": {
+        "vi": "Dự đoán đường đi của vật không thay thế phản hồi từ cảm biến khi vật bị dịch chuyển giữa chừng.",
+        "en": "A predicted object trajectory does not replace sensor feedback when the object is displaced mid-task."
+      },
+      "source": {
+        "name": "arXiv / KAIST",
+        "url": "https://arxiv.org/html/2612.22942v1"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Kết quả được công bố",
+            "paragraphs": [
+              "Ngày 14/12, Viện Khoa học và Công nghệ Tiên tiến Hàn Quốc (KAIST, Hàn Quốc) và Đại học Queen Mary London (Vương quốc Anh) đăng Track Action Model (TAM), điều chỉnh bộ theo dõi điểm ba chiều đã huấn luyện trước để dự đoán chuyển động robot từ ảnh có thông tin độ sâu. Huấn luyện thành phần thao tác bằng dữ liệu tổng hợp cho phép thực hiện một số nhiệm vụ thực tế mà không cần thao tác mẫu thực tế riêng cho nhiệm vụ, và mười lượt thao tác mẫu đủ để thích ứng với một số nhiệm vụ mới được chọn."
+            ]
+          },
+          {
+            "heading": "Cách đọc kết quả",
+            "paragraphs": [
+              "Dự đoán đường đi của vật không thay thế phản hồi từ cảm biến khi vật bị dịch chuyển giữa chừng."
+            ]
+          },
+          {
+            "heading": "Giới hạn và bước tiếp theo",
+            "paragraphs": [
+              "Dự đoán chuyển động hình học có thể hữu ích hơn cho điều khiển robot so với chỉ tạo video trông chân thực. Phương pháp hiện thực hiện thao tác mà không lập lại kế hoạch theo phản hồi, và phép thử mô phỏng chuyển giữa robot riêng biệt chỉ đạt tỷ lệ thành công trung bình 32,3%; trong năm 2027 cần theo dõi điều khiển phản hồi, mã mở và thử nghiệm phần cứng có thể tái lập."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What was reported",
+            "paragraphs": [
+              "On 14 December, KAIST (South Korea) and Queen Mary University of London (United Kingdom) posted Track Action Model (TAM), which adapts a pretrained 3D point tracker to predict robot movement from images with depth information. Training the manipulation component with synthetic data enabled selected real-world tasks without task-specific real demonstrations, and ten demonstrations were enough to adapt it to selected new tasks."
+            ]
+          },
+          {
+            "heading": "How to interpret it",
+            "paragraphs": [
+              "A predicted object trajectory does not replace sensor feedback when the object is displaced mid-task."
+            ]
+          },
+          {
+            "heading": "Limits and next tests",
+            "paragraphs": [
+              "Predicting geometric motion may be more useful for robot control than generating realistic-looking video alone. The method currently executes without closed-loop replanning, and a separate simulated cross-robot test averaged only 32.3% task success; watch in 2027 for feedback control, open code and repeatable hardware tests."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "be-mat-xuc-tac-kem-co2",
+      "status": "published",
+      "date": "2026-12-16",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Hóa học bề mặt chất xúc tác đảo ngược một giả định về chuyển đổi CO₂",
+        "en": "Catalyst surface chemistry overturns an assumption about CO₂ conversion"
+      },
+      "summary": {
+        "vi": "Hai vật liệu cùng thành phần trung bình vẫn có thể khác hoạt tính nếu các nguyên tử lộ ra trên bề mặt khác nhau.",
+        "en": "Two materials with the same bulk composition can differ in activity if different atoms are exposed at the surface."
+      },
+      "source": {
+        "name": "Nature Communications",
+        "url": "https://www.nature.com/articles/s41467-026-80587-5"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Kết quả được công bố",
+            "paragraphs": [
+              "Ngày 15/12, các nhà nghiên cứu tại Đại học Lâm nghiệp Bắc Kinh (Trung Quốc), Phòng thí nghiệm Tô Châu (Trung Quốc), Đại học Đông Nam (Trung Quốc), Đại học Quốc gia Singapore (Singapore) và Đại học Công nghệ Nam Kinh (Trung Quốc) báo cáo các vị trí giàu kẽm trên bề mặt ngoài chất xúc tác oxide kẽm–zirconium giúp thúc đẩy tạo methanol. Phép đo và phân tích cấu trúc điện tử cho thấy các vị trí này hỗ trợ hoạt hóa hydro, trái với một số báo cáo trước đây rằng cụm oxide kẽm có tác động bất lợi."
+            ]
+          },
+          {
+            "heading": "Cách đọc kết quả",
+            "paragraphs": [
+              "Hai vật liệu cùng thành phần trung bình vẫn có thể khác hoạt tính nếu các nguyên tử lộ ra trên bề mặt khác nhau."
+            ]
+          },
+          {
+            "heading": "Giới hạn và bước tiếp theo",
+            "paragraphs": [
+              "Nghiên cứu đã được chấp nhận cho thấy cách bố trí chính xác nguyên tử trên bề mặt có thể quan trọng hơn chỉ riêng thành phần vật liệu khối. Kết quả chưa xác lập chi phí methanol công nghiệp thấp hơn hay giải quyết mọi bất đồng trước đây; giai đoạn 2027–2030 cần theo dõi độ ổn định, tính chọn lọc trong điều kiện công nghiệp và hiệu suất quy trình được đo độc lập."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What was reported",
+            "paragraphs": [
+              "On 15 December, researchers at Beijing Forestry University (China), Suzhou Laboratory (China), Southeast University (China), National University of Singapore (Singapore) and Nanjing Tech University (China) reported that zinc-rich sites on the outer surface of a zinc–zirconium oxide catalyst helped promote methanol production. Their measurements and electronic-structure analysis indicate that these sites facilitate hydrogen activation, contrary to earlier reports that some zinc oxide clusters were detrimental."
+            ]
+          },
+          {
+            "heading": "How to interpret it",
+            "paragraphs": [
+              "Two materials with the same bulk composition can differ in activity if different atoms are exposed at the surface."
+            ]
+          },
+          {
+            "heading": "Limits and next tests",
+            "paragraphs": [
+              "The accepted study suggests that the exact arrangement of atoms on the surface can matter more than bulk composition alone. It does not establish lower industrial methanol costs or resolve every earlier disagreement; watch in 2027–2030 for stability, selectivity under industrial conditions and independently measured process efficiency."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "vat-lieu-in-3d-mat-do-ben",
+      "status": "published",
+      "date": "2026-12-16",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Các nhà khoa học mô hình hóa mức suy giảm độ bền của vật liệu y tế in 3D khi phân hủy",
+        "en": "Scientists model how 3D-printed medical materials lose strength as they degrade"
+      },
+      "summary": {
+        "vi": "Vật có thể giữ hình dạng dù mạng polymer bên trong đã yếu đi; còn khối lượng không có nghĩa còn chịu tải tốt.",
+        "en": "An object can retain its shape after its polymer network weakens; remaining mass does not guarantee load-bearing strength."
+      },
+      "source": {
+        "name": "Nature Communications",
+        "url": "https://www.nature.com/articles/s41467-026-81048-9"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Kết quả được công bố",
+            "paragraphs": [
+              "Ngày 15/12, Đại học Duke (Hoa Kỳ), Phòng thí nghiệm Quốc gia Lawrence Livermore (Hoa Kỳ) và Đại học North Carolina tại Chapel Hill (Hoa Kỳ) công bố nghiên cứu đã được chấp nhận liên hệ thành phần hóa học của nhựa với suy giảm cơ tính trong ba mạng polymer in 3D. Các tác giả cũng công bố đã nộp thông tin sáng chế cho Đại học Duke, nhưng chưa kiểm chứng độc lập yêu cầu bảo hộ công khai hay tình trạng pháp lý."
+            ]
+          },
+          {
+            "heading": "Cách đọc kết quả",
+            "paragraphs": [
+              "Vật có thể giữ hình dạng dù mạng polymer bên trong đã yếu đi; còn khối lượng không có nghĩa còn chịu tải tốt."
+            ]
+          },
+          {
+            "heading": "Giới hạn và bước tiếp theo",
+            "paragraphs": [
+              "Khả năng dự đoán phân hủy có thể giúp nhà thiết kế điều chỉnh thiết bị y tế tạm thời để giữ độ bền trong thời gian cần thiết. Các phép thử sử dụng điều kiện sinh lý mô phỏng, không phải bệnh nhân; giai đoạn 2027–2031 cần theo dõi tương thích sinh học, tác động của tiệt trùng và phát triển lâm sàng độc lập."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What was reported",
+            "paragraphs": [
+              "On 15 December, Duke University (United States), Lawrence Livermore National Laboratory (United States) and University of North Carolina at Chapel Hill (United States) published accepted research linking resin chemistry to mechanical degradation in three printed polymer networks. The authors also disclose invention submissions to Duke University, but no public patent claims or legal status were independently verified."
+            ]
+          },
+          {
+            "heading": "How to interpret it",
+            "paragraphs": [
+              "An object can retain its shape after its polymer network weakens; remaining mass does not guarantee load-bearing strength."
+            ]
+          },
+          {
+            "heading": "Limits and next tests",
+            "paragraphs": [
+              "Predictable degradation could help designers tailor temporary medical devices to retain strength for the required period. Tests used simulated physiological conditions, not patients; over 2027–2031, watch for biocompatibility, sterilization effects and independent clinical development."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "icecube-gen2-neutrino-nam-cuc",
+      "status": "published",
+      "date": "2026-12-16",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Khoản tài trợ 17,5 triệu USD hỗ trợ thế hệ thiết bị phát hiện neutrino tiếp theo",
+        "en": "A $17.5 million award supports the next generation of neutrino detectors"
+      },
+      "summary": {
+        "vi": "Dụng cụ ghi tín hiệu từ những tương tác hiếm, không chụp ảnh neutrino như máy ảnh ghi vật thể.",
+        "en": "The instrument measures signals from rare interactions rather than photographing a neutrino."
+      },
+      "source": {
+        "name": "IceCube",
+        "url": "https://icecube.wisc.edu/news/awards/2026/12/the-u-s-national-science-foundation-award-propels-the-next-generation-of-icecube/"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Kết quả được công bố",
+            "paragraphs": [
+              "Ngày 15/12, IceCube (hợp tác quốc tế; điều phối từ Hoa Kỳ) công bố khoản tài trợ 17,5 triệu USD do Quỹ Khoa học Quốc gia (Hoa Kỳ) cấp tuần trước. Khoản tiền hỗ trợ thiết kế và phát triển đài quan sát IceCube-Gen2 dự kiến, gồm công nghệ phát hiện quang học và vô tuyến tại Nam Cực."
+            ]
+          },
+          {
+            "heading": "Cách đọc kết quả",
+            "paragraphs": [
+              "Dụng cụ ghi tín hiệu từ những tương tác hiếm, không chụp ảnh neutrino như máy ảnh ghi vật thể."
+            ]
+          },
+          {
+            "heading": "Giới hạn và bước tiếp theo",
+            "paragraphs": [
+              "Đây là tín hiệu hạ tầng sớm cho cảm biến chính xác và thiết bị khoa học quy mô lớn, chưa phải phê duyệt toàn bộ kinh phí xây dựng. Giai đoạn 2027–2030 cần theo dõi đánh giá kỹ thuật, hiệu năng nguyên mẫu và cam kết tài trợ quốc tế; chưa kiểm chứng được lịch xây dựng cuối cùng."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What was reported",
+            "paragraphs": [
+              "On 15 December, IceCube (international collaboration; led from the United States) disclosed a $17.5 million award made the previous week by the National Science Foundation (United States). It supports design and development of the proposed IceCube-Gen2 observatory, including optical and radio detection technologies for the Antarctic site."
+            ]
+          },
+          {
+            "heading": "How to interpret it",
+            "paragraphs": [
+              "The instrument measures signals from rare interactions rather than photographing a neutrino."
+            ]
+          },
+          {
+            "heading": "Limits and next tests",
+            "paragraphs": [
+              "This is an early infrastructure signal for precision sensors and large scientific instruments, not approval of the entire construction budget. Watch for engineering reviews, prototype performance and international funding commitments in 2027–2030; no final construction schedule was verified."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "my-kiem-soat-thiet-bi-luong-tu-ban-dan",
+      "status": "published",
+      "date": "2026-12-16",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Kiểm soát xuất khẩu mới của Hoa Kỳ hướng tới các điểm nghẽn lượng tử và chế tạo chip",
+        "en": "New US export controls target quantum and chip-manufacturing bottlenecks"
+      },
+      "summary": {
+        "vi": "Hạn góp ý không phải ngày bắt đầu hiệu lực. Không suy phân loại pháp lý chỉ từ tên thương mại.",
+        "en": "The comment deadline is not the effective date. A trade name alone does not establish legal classification."
+      },
+      "source": {
+        "name": "Federal Register",
+        "url": "https://www.federalregister.gov/d/2026-25447"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Kết quả được công bố",
+            "paragraphs": [
+              "Ngày 15/12, Cục Công nghiệp và An ninh (Hoa Kỳ) công bố quy định cuối cùng tạm thời có hiệu lực cùng ngày, đặt yêu cầu cấp phép trên phạm vi toàn cầu đối với một số hệ thống làm lạnh helium quy mô lớn, phần mềm thiết kế điện tử nhiệt độ cực thấp, khoang cộng hưởng siêu ổn định và phần mềm, công nghệ cấp điện từ mặt sau chip. Quy định bổ sung bốn mã phân loại xuất khẩu và sửa bốn mã khác; hạn góp ý công khai là 16/2/2027."
+            ]
+          },
+          {
+            "heading": "Cách đọc kết quả",
+            "paragraphs": [
+              "Hạn góp ý không phải ngày bắt đầu hiệu lực. Không suy phân loại pháp lý chỉ từ tên thương mại."
+            ]
+          },
+          {
+            "heading": "Giới hạn và bước tiếp theo",
+            "paragraphs": [
+              "Các nhóm này cho thấy những công nghệ nền tảng mà nhà hoạch định chính sách coi là quan trọng về chiến lược, chứ không chứng minh mức trưởng thành kỹ thuật. Yêu cầu cấp phép không phải lệnh cấm toàn diện, và phạm vi phụ thuộc phân loại chính xác cùng ngoại lệ; đối tác nghiên cứu và công nghiệp Việt Nam cần xem xét quy định áp dụng trước khi thu xếp chuyển giao."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What was reported",
+            "paragraphs": [
+              "On 15 December, the Bureau of Industry and Security (United States) published an interim final rule, effective the same day, introducing worldwide licensing requirements for specified large helium refrigeration systems, cryogenic electronic design software, ultra-stable resonator cavities and backside power-delivery software and technology. The rule adds four export classification codes and revises four others; the public comment deadline is 16 February 2027."
+            ]
+          },
+          {
+            "heading": "How to interpret it",
+            "paragraphs": [
+              "The comment deadline is not the effective date. A trade name alone does not establish legal classification."
+            ]
+          },
+          {
+            "heading": "Limits and next tests",
+            "paragraphs": [
+              "These categories indicate where policymakers see strategically important enabling technologies, rather than proving their technical maturity. A licensing requirement is not a blanket ban, and the scope depends on the exact classification and exceptions; Vietnamese research and industrial partners should examine applicable rules before arranging transfers."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "anthropic-nhom-tac-nhan-ai",
+      "status": "published",
+      "date": "2026-12-16",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Nghiên cứu AI chuyển từ tác nhân riêng lẻ sang các nhóm phối hợp",
+        "en": "AI research shifts from individual agents toward coordinated teams"
+      },
+      "summary": {
+        "vi": "Ít giờ hơn không đồng nghĩa ít tài nguyên hơn. Cần đo chi phí toàn bộ và công sức người rà soát.",
+        "en": "Less elapsed time does not imply fewer resources. Compare total cost and the human review burden."
+      },
+      "source": {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/institute/scaling-agents"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Kết quả được công bố",
+            "paragraphs": [
+              "Ngày 15/12, Anthropic (Hoa Kỳ) báo cáo nền tảng tác nhân nội bộ được sử dụng nhiều nhất có khoảng 43.000 tác nhân chạy cùng thời điểm trong tháng 10, so với khoảng 5.300 nhân viên."
+            ]
+          },
+          {
+            "heading": "Cách đọc kết quả",
+            "paragraphs": [
+              "Ít giờ hơn không đồng nghĩa ít tài nguyên hơn. Cần đo chi phí toàn bộ và công sức người rà soát."
+            ]
+          },
+          {
+            "heading": "Giới hạn và bước tiếp theo",
+            "paragraphs": [
+              "Tìm kiếm song song và phối hợp có thể rút ngắn dự án nghiên cứu, nhưng số phiên phần mềm chạy đồng thời không tương đương số nhân viên. Đây là các phép thử do doanh nghiệp thực hiện, chưa chứng minh AI độc lập xây dựng thế hệ kế tiếp; năm 2027 cần theo dõi thí nghiệm cùng tổng chi phí, giám sát của con người và kết quả khoa học được kiểm chứng bên ngoài."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What was reported",
+            "paragraphs": [
+              "On 15 December, Anthropic (United States) reported that its most-used internal agent platform had about 43,000 agents running at a given time in October, compared with roughly 5,300 employees."
+            ]
+          },
+          {
+            "heading": "How to interpret it",
+            "paragraphs": [
+              "Less elapsed time does not imply fewer resources. Compare total cost and the human review burden."
+            ]
+          },
+          {
+            "heading": "Limits and next tests",
+            "paragraphs": [
+              "Parallel search and coordination could shorten research projects, but concurrent software instances are not equivalent to employees. These are company-run tests, not proof that AI independently builds its successors; watch in 2027 for matched-total-cost experiments, human oversight and externally verified scientific outcomes."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "wipo-mongolia-fit-korea-so-huu-tri-tue-so",
+      "category": "wipo-news",
+      "date": "2026-12-16",
+      "status": "published",
+      "title": {
+        "vi": "WIPO và Mông Cổ đào tạo cách bảo vệ tài sản số",
+        "en": "WIPO and Mongolia train researchers to protect digital assets"
+      },
+      "summary": {
+        "vi": "Tại Ulaanbaatar, 53 học viên thực hành nhận diện và thương mại hóa tài sản trí tuệ. Chương trình diễn ra tháng 10, không phải đợt đang tuyển.",
+        "en": "In Ulaanbaatar, 53 participants worked on identifying and commercializing intellectual assets. The training took place in October and is not an open call."
+      },
+      "source": {
+        "name": "WIPO Academy",
+        "url": "https://www.wipo.int/en/web/wipo-academy/w/news/2026/building-ip-expertise-for-mongolia-s-digital-economy"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Ai tổ chức, ở đâu?",
+            "paragraphs": [
+              "Từ 5 đến 8/10/2026, WIPO và Cơ quan Sở hữu trí tuệ Mông Cổ tổ chức IP Meister tại Ulaanbaatar với hỗ trợ của quỹ tín thác Hàn Quốc. Bản tin ngày 15/12 của WIPO ghi nhận 53 người, gồm nhà nghiên cứu, cán bộ, giới đại học và doanh nghiệp."
+            ]
+          },
+          {
+            "heading": "Họ thực hành gì?",
+            "paragraphs": [
+              "Học viên giải tình huống nhóm và làm bài tập cuối khóa về danh mục sở hữu trí tuệ, phần mềm, dữ liệu, định giá và thương mại hóa. Ví dụ, một nhóm phát triển công cụ số cần tách người sở hữu mã nguồn, quyền dùng dữ liệu và quyền chuyển giao cho khách hàng."
+            ]
+          },
+          {
+            "heading": "Bài học cho nhóm nghiên cứu",
+            "paragraphs": [
+              "Trước khi giới thiệu sản phẩm, lập danh mục tài sản, ghi ai đã đóng góp và kiểm lại điều khoản dữ liệu hoặc mã bên thứ ba. Đây là bài học biên tập, không phải kết quả đo doanh thu của học viên hay thông báo tài trợ mới."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Who organized the course?",
+            "paragraphs": [
+              "WIPO and Mongolia’s intellectual property office ran IP Meister in Ulaanbaatar on 5–8 October 2026 with support from the Republic of Korea’s funds-in-trust. WIPO’s 15 December account records 53 participants from research, government, universities and business."
+            ]
+          },
+          {
+            "heading": "What did they practise?",
+            "paragraphs": [
+              "Group cases and a final exercise addressed IP portfolios, software, data, valuation and commercialization. A digital-product team, for example, should distinguish who owns the code, who may use the data and what rights it can pass on to a customer."
+            ]
+          },
+          {
+            "heading": "A lesson for research teams",
+            "paragraphs": [
+              "Inventory the assets, record contributions and check third-party data and code terms before demonstrating a product. This is an editorial lesson, not evidence of participant revenue or a new funding announcement."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "wto-cuoi-nam-131-thanh-vien-ifda",
+      "category": "wto-news",
+      "date": "2026-12-16",
+      "status": "published",
+      "title": {
+        "vi": "131 thành viên ủng hộ, vì sao hiệp định đầu tư chưa vào WTO?",
+        "en": "Why has the investment facilitation agreement not joined the WTO framework?"
+      },
+      "summary": {
+        "vi": "Đề nghị lần thứ 13 chưa được thông qua tại Đại hội đồng WTO. Mức ủng hộ không đồng nghĩa văn kiện đã được đưa vào Phụ lục 4.",
+        "en": "The thirteenth request was not adopted at the WTO General Council. Support for the text is not the same as adding it to Annex 4."
+      },
+      "source": {
+        "name": "WTO",
+        "url": "https://www.wto.org/english/news_e/news26_e/gc_11dec26_586_e.htm"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Vấn đề được đưa ra ở đâu?",
+            "paragraphs": [
+              "Tại Đại hội đồng WTO cuối năm ở Genève, họp ngày 11 và 14–15/12/2026, các bên đồng bảo trợ đề nghị đưa Hiệp định Thuận lợi hóa Đầu tư vì Phát triển vào Phụ lục 4. Hàn Quốc thay mặt nhóm nêu 131 trên 164 thành viên ủng hộ; Ấn Độ không ủng hộ quyết định đề xuất."
+            ]
+          },
+          {
+            "heading": "Hai bước khác nhau",
+            "paragraphs": [
+              "Ủng hộ nội dung thỏa thuận và chấp thuận đưa thỏa thuận vào khung pháp lý WTO không phải cùng một việc. Chủ tịch Clare Kelly kết luận các đoàn cần thêm thời gian. Bản tin Ban Thư ký không phải biên bản đầy đủ."
+            ]
+          },
+          {
+            "heading": "Mốc cần theo dõi",
+            "paragraphs": [
+              "Phiên thường kỳ tiếp theo dự kiến 23–24/2/2027. Chủ tịch định triệu tập phiên đặc biệt tuần thứ hai tháng 1 về thời gian và địa điểm MC15; không nên hiểu đó là lịch bỏ phiếu IFDA."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Where did this happen?",
+            "paragraphs": [
+              "At the year-end General Council in Geneva on 11 and 14–15 December 2026, co-sponsors asked for the Investment Facilitation for Development Agreement to enter Annex 4. The Republic of Korea reported support from 131 of 164 members. India did not support the proposed decision."
+            ]
+          },
+          {
+            "heading": "Two distinct steps",
+            "paragraphs": [
+              "Supporting the agreement and accepting its incorporation into the WTO legal framework are separate steps. Chair Clare Kelly concluded that delegations needed more time. The Secretariat account is not the full minutes."
+            ]
+          },
+          {
+            "heading": "What to watch",
+            "paragraphs": [
+              "The next regular meeting is planned for 23–24 February 2027. A special meeting is intended for the second week of January on MC15 timing and venue; that is not an announced IFDA vote."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "pin-luoi-phuc-son-giam-ap-luc-gio-cao-diem",
+      "category": "future-research",
+      "date": "2026-12-16",
+      "status": "published",
+      "title": {
+        "vi": "Vì sao pin lưới vẫn có ích dù trả ít điện hơn lúc sạc?",
+        "en": "Why use a grid battery if it returns less energy than it takes?"
+      },
+      "summary": {
+        "vi": "Trạm Phúc Sơn ở Ninh Bình minh họa khác biệt giữa công suất, dung lượng và giá trị của điện đúng giờ.",
+        "en": "The Phuc Son substation in Ninh Binh illustrates the difference between power, energy and the value of delivery at the right hour."
+      },
+      "source": {
+        "name": "EVN",
+        "url": "https://evn.com.vn/d/vi-VN/news/EVNNPC-dua-vao-van-hanh-he-thong-BESS-dau-tien-tai-Ninh-Binh-60-13-509348"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Một ví dụ ở Ninh Bình",
+            "paragraphs": [
+              "Ngày 21/8/2026, Tổng công ty Điện lực miền Bắc đưa hệ thống lưu trữ vào vận hành tại trạm 110 kV Phúc Sơn. EVN nêu công suất 5 MW và dung lượng 10 MWh. Chia hai số danh định cho khoảng hai giờ, không phải bảo đảm xả đủ trong mọi điều kiện."
+            ]
+          },
+          {
+            "heading": "Vì sao chấp nhận hao hụt?",
+            "paragraphs": [
+              "Sạc khi đường dây còn dư tải, rồi xả gần nơi tiêu thụ trong giờ cao điểm, có thể giảm áp lực đúng lúc lưới dễ quá tải. Hệ thống vẫn mất một phần năng lượng; mục tiêu ở đây là dịch thời điểm cấp điện, không phải sản xuất thêm điện."
+            ]
+          },
+          {
+            "heading": "Cách đánh giá",
+            "paragraphs": [
+              "Cần ghi đồng thời công suất tại trạm, điện nạp/xả, thời lượng và phần công suất cao điểm giảm được. Thông số công bố không đủ để suy hiệu suất vận hành hoặc một gói mua sắm mới."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "An example in Ninh Binh",
+            "paragraphs": [
+              "Northern Power Corporation brought the battery into service at the 110 kV Phuc Son substation on 21 August 2026. EVN reports a 5 MW power rating and 10 MWh of storage. The ratio gives about two nominal hours, not a guaranteed runtime in all conditions."
+            ]
+          },
+          {
+            "heading": "Why accept losses?",
+            "paragraphs": [
+              "Charging while lines have spare capacity and discharging near demand at the peak can reduce pressure when the grid is most constrained. Some energy is lost; the aim is to shift delivery in time, not generate electricity."
+            ]
+          },
+          {
+            "heading": "How to assess it",
+            "paragraphs": [
+              "Measure substation load, charge and discharge energy, runtime and peak demand avoided. The announced ratings cannot establish operating efficiency or a new procurement opportunity."
+            ]
+          }
+        ]
+      }
+    },
+    {
       "slug": "cern-hoc-sinh-do-chum-hat",
       "status": "published",
       "date": "2026-12-15",
