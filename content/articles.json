@@ -1,6 +1,126 @@
 {
   "articles": [
     {
+      "slug": "wipo-samarkand-do-hieu-qua-co-quan-so-huu-tri-tue",
+      "status": "published",
+      "date": "2026-12-16",
+      "category": "wipo-news",
+      "title": {
+        "vi": "Đo hiệu quả cơ quan sở hữu trí tuệ: Không chỉ đếm số hồ sơ",
+        "en": "Measuring IP office performance: Beyond counting applications"
+      },
+      "summary": {
+        "vi": "Tại Samarkand, WIPO và Bộ Tư pháp Uzbekistan đưa câu hỏi về chất lượng dịch vụ, chỉ số và hợp tác với đại học ra thảo luận liên khu vực.",
+        "en": "In Samarkand, WIPO and Uzbekistan’s Ministry of Justice convened an interregional discussion on service quality, performance measures and cooperation with universities."
+      },
+      "source": {
+        "name": "WIPO",
+        "url": "https://www.wipo.int/en/web/cooperation/w/news/2026/cross-regional-caceec-arab-forum-from-strategic-planning-to-impact"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Ai họp và để làm gì?",
+            "paragraphs": [
+              "Ngày 25–26/11/2026 tại Samarkand, Uzbekistan, Tổ chức Sở hữu trí tuệ thế giới (WIPO) phối hợp với Bộ Tư pháp Uzbekistan tổ chức diễn đàn cho lãnh đạo các cơ quan sở hữu trí tuệ vùng Kavkaz, Trung Á, Đông Âu và các nước Ả Rập. Bản tin WIPO ngày 15/12 ghi nhận trao đổi về cách chuyển mục tiêu chiến lược thành kết quả đo được. Tunisia và Saudi Arabia chia sẻ kinh nghiệm về chỉ số, công cụ số và rà soát hiệu quả."
+            ]
+          },
+          {
+            "heading": "Đếm hồ sơ và đo kết quả khác nhau thế nào?",
+            "paragraphs": [
+              "Số hồ sơ xử lý cho biết khối lượng công việc, nhưng không tự nó cho biết người nộp đơn phải chờ bao lâu, dịch vụ có dễ tiếp cận không, hay chất lượng có giữ được khi tăng tốc. Một cơ quan muốn cải thiện dịch vụ có thể theo dõi đồng thời thời gian xử lý, tỷ lệ hồ sơ phải bổ sung và trải nghiệm của người dùng. Đây là ví dụ về cách xây dựng chỉ số, không phải bộ chỉ số diễn đàn ban hành."
+            ]
+          },
+          {
+            "heading": "Liên quan gì đến các trường và viện?",
+            "paragraphs": [
+              "Ở phiên bàn tròn, đại biểu nêu nhu cầu phối hợp chặt giữa cơ quan sở hữu trí tuệ, trường đại học và viện nghiên cứu để bảo hộ và thương mại hóa kết quả nghiên cứu. Bản tin không công bố một chương trình tuyển mới hay bộ chỉ số chung bắt buộc. Điểm đáng theo dõi là mỗi cơ quan sẽ dùng chỉ số nào để biết nhà nghiên cứu thực sự được phục vụ tốt hơn, thay vì chỉ đếm số buổi tập huấn."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Who met, and why?",
+            "paragraphs": [
+              "On 25–26 November 2026 in Samarkand, Uzbekistan, the World Intellectual Property Organization (WIPO) and Uzbekistan’s Ministry of Justice convened senior IP office officials from the Caucasus, Central Asia, Eastern Europe and the Arab region. WIPO’s 15 December report describes a discussion about translating strategic priorities into measurable results. Tunisia and Saudi Arabia contributed national examples involving indicators, digital tools and performance reviews."
+            ]
+          },
+          {
+            "heading": "What is the difference between volume and outcomes?",
+            "paragraphs": [
+              "Counting processed applications tells an office how much work it handled. It does not, on its own, show how long applicants waited, how accessible the service was, or whether speed came at the expense of quality. An office could compare processing time with requests for corrections and users’ experience. These are examples of possible measures, not standards adopted at the forum."
+            ]
+          },
+          {
+            "heading": "Why does it matter to universities?",
+            "paragraphs": [
+              "The closing discussion called for closer cooperation among IP offices, universities and research institutions to help protect and commercialize research. The announcement describes neither a new open programme nor mandatory common indicators. The practical question is how offices will tell whether researchers receive better support rather than simply counting training sessions."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "globerise-ban-sao-so-kiem-suc-chiu-chuoi-cung-ung",
+      "status": "published",
+      "date": "2026-12-16",
+      "category": "cooperation",
+      "title": {
+        "vi": "Bản sao số có thể kiểm tra sức chịu đựng của chuỗi cung ứng ra sao?",
+        "en": "How could a digital twin stress-test a supply chain?"
+      },
+      "summary": {
+        "vi": "Đại học Bocconi điều phối dự án GLOBERISE do EU tài trợ, với hai đối tác Malaysia. Nhóm sẽ thử mô phỏng các cú sốc, chưa công bố kết quả triển khai.",
+        "en": "Bocconi University coordinates the EU-backed GLOBERISE project with two Malaysian partners. It plans to simulate disruptions; deployment results have not been announced."
+      },
+      "source": {
+        "name": "European Commission CORDIS; EURAXESS ASEAN",
+        "url": "https://cordis.europa.eu/project/id/101299924"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Dự án nào, ai tham gia?",
+            "paragraphs": [
+              "Ngày 16/12, EURAXESS ASEAN giới thiệu GLOBERISE, dự án Trao đổi nhân sự thuộc chương trình Marie Skłodowska-Curie do Đại học Bocconi tại Milan, Italy điều phối. Hai đối tác tại Đông Nam Á được nêu là Universiti Malaysia Sabah và doanh nghiệp Redivivus Solutions tại Malaysia. Hồ sơ CORDIS ghi dự án chạy từ 01/11/2026 đến 31/10/2030, với phần đóng góp của EU là 1.487.970 euro. Đây không phải số tiền dành riêng cho Malaysia hay cho một doanh nghiệp."
+            ]
+          },
+          {
+            "heading": "Bản sao số sẽ kiểm gì?",
+            "paragraphs": [
+              "Dự án dự kiến kết hợp mô hình hóa bằng trí tuệ nhân tạo với bản sao số để khảo sát điểm dễ đứt gãy của chuỗi cung ứng. Hình dung một mô hình có dữ liệu về nhà cung cấp, công suất, tồn kho và tuyến vận chuyển: nếu một tuyến ngừng hoạt động, có thể thử các kịch bản đổi tuyến hoặc đổi nguồn trước khi áp dụng ngoài thực tế. Đây là ví dụ minh họa cơ chế, không phải một kịch bản đã được nhóm xác nhận."
+            ]
+          },
+          {
+            "heading": "Điều gì cần theo dõi?",
+            "paragraphs": [
+              "Cần xem mô hình được kiểm lại bằng dữ liệu thực như thế nào và liệu phương án phục hồi có đánh đổi chi phí, phát thải hay việc làm hay không. Đây là dự án đã có tài trợ và đang trong giai đoạn nghiên cứu, chưa phải công cụ đã chứng minh hiệu quả tại nhà máy hay đợt gọi hồ sơ mới. Bản giới thiệu không nêu đơn vị Việt Nam tham gia."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Which project, and who is involved?",
+            "paragraphs": [
+              "On 16 December, EURAXESS ASEAN highlighted GLOBERISE, a Marie Skłodowska-Curie Staff Exchanges project coordinated by Bocconi University in Milan, Italy. The two Southeast Asian institutions named are Universiti Malaysia Sabah and Redivivus Solutions, both in Malaysia. The European Commission’s CORDIS record lists 1 November 2026 to 31 October 2030 as the project period and €1,487,970 as the EU contribution for the project, not an allocation to Malaysia or to one company."
+            ]
+          },
+          {
+            "heading": "What would the digital twin test?",
+            "paragraphs": [
+              "The project plans to combine AI modelling and digital twins to examine where supply chains may break under pressure. Imagine a model with suppliers, capacity, inventory and transport links: if one link goes down, it can compare alternative routes or suppliers before an operator makes an actual decision. This illustrates the method; it is not a scenario the consortium has confirmed."
+            ]
+          },
+          {
+            "heading": "What evidence would matter next?",
+            "paragraphs": [
+              "Look for validation against real disruption and recovery data, and whether faster recovery trades off against cost, emissions or jobs. This is a funded research project, not a demonstrated factory deployment or a new call for applications. The announcement does not name a Vietnamese participant."
+            ]
+          }
+        ]
+      }
+    },
+    {
       "slug": "gan-silicon-bo-khuech-dai-6g",
       "status": "published",
       "date": "2026-12-16",
