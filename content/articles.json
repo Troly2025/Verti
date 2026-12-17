@@ -1,6 +1,158 @@
 {
   "articles": [
     {
+      "slug": "eurostars-12-thuy-si-viet-nam-doi-tac",
+      "status": "published",
+      "date": "2026-12-17",
+      "category": "cooperation",
+      "title": {
+        "vi": "Doanh nghiệp Thụy Sĩ và đối tác Việt Nam có đủ để nộp Eurostars?",
+        "en": "Can a Swiss SME and a Vietnamese partner apply to Eurostars on their own?"
+      },
+      "summary": {
+        "vi": "Đợt 12 mở ngày 17/12. Một liên danh chỉ gồm hai bên Thụy Sĩ và Việt Nam không đủ điều kiện; phía Việt Nam có thể tham gia một liên danh đủ điều kiện nếu tự trang trải chi phí.",
+        "en": "Call 12 opened on 17 December. A Swiss–Vietnamese pair alone is ineligible, but a Vietnamese partner can join an otherwise eligible bid with its own funding."
+      },
+      "source": {
+        "name": "Innosuisse",
+        "url": "https://www.innosuisse.admin.ch/dam/en/sd-web/Fd4kjcCfEY-9/Innosuisse%20funding%20conditions%20for%20Swiss%20Eurostars-3%20Call%2012.pdf"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Ai có thể đứng tên?",
+            "paragraphs": [
+              "Eurostars tài trợ dự án nghiên cứu và đổi mới dân sự do một doanh nghiệp nhỏ và vừa (SME) đổi mới sáng tạo ở nước tham gia đứng đầu. Liên danh phải có ít nhất hai tổ chức độc lập từ hai nước Eurostars khác nhau; ít nhất một tổ chức ở EU hoặc một nước liên kết Horizon Europe. Thụy Sĩ đáp ứng tiêu chí sau."
+            ]
+          },
+          {
+            "heading": "Vai trò thực tế cho phía Việt Nam",
+            "paragraphs": [
+              "Ví dụ, một SME Thụy Sĩ cùng một đối tác độc lập tại Pháp có thể hình thành nhóm đáp ứng điều kiện về quốc gia. Một viện hoặc doanh nghiệp Việt Nam có thể bổ sung một gói nghiên cứu nếu tự chi trả toàn bộ và nộp cam kết tự tài trợ. Phía Việt Nam không thay được thành viên đủ điều kiện ở nước Eurostars thứ hai và không nhận tài trợ Eurostars."
+            ]
+          },
+          {
+            "heading": "Hai hồ sơ, một mốc hạn",
+            "paragraphs": [
+              "Hạn nộp ngày 4/3/2027 lúc 14:00 Genève, tức 20:00 Việt Nam. Nhóm nộp hồ sơ chung qua Eureka; phía Thụy Sĩ còn nộp phần quốc gia trên Innolink. Trước khi viết đề xuất, kiểm tra đối tác, tỷ trọng chi phí của các SME đủ điều kiện và quy định tài trợ của từng nước. Đây không phải quỹ tài trợ song phương Thụy Sĩ–Việt Nam."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Who can lead?",
+            "paragraphs": [
+              "Eurostars supports civilian research and innovation led by an innovative small or medium-sized enterprise (SME) from a participating country. At least two independent organisations from two Eurostars countries are required, with at least one based in the EU or a Horizon Europe associated country. Switzerland meets the latter requirement."
+            ]
+          },
+          {
+            "heading": "Where a Vietnamese partner fits",
+            "paragraphs": [
+              "A Swiss SME and an independent French organisation, for example, could meet the country requirement. A Vietnamese institute or company could add a research work package if it pays all its own costs and submits a self-funding declaration. It cannot count as the second Eurostars country or receive Eurostars funding."
+            ]
+          },
+          {
+            "heading": "Two submissions, one deadline",
+            "paragraphs": [
+              "The deadline is 4 March 2027 at 14:00 in Geneva and 20:00 in Viet Nam. The consortium submits to Eureka, and Swiss applicants also file the national component on Innolink. Check partner independence, the eligible SMEs’ cost share and national funding rules before drafting. This is not a bilateral Swiss–Viet Nam grant."
+            ]
+          }
+        ]
+      },
+      "references": [
+        {
+          "url": "https://myeurekaproject.org/",
+          "label": {
+            "vi": "Cổng nộp hồ sơ Eureka",
+            "en": "Eureka application portal"
+          }
+        },
+        {
+          "url": "https://www.unine.ch/actualite/eurostars-call-for-projects",
+          "label": {
+            "vi": "Lịch đợt 12",
+            "en": "Call 12 timeline"
+          }
+        },
+        {
+          "url": "https://www.eurekanetwork.org/programme-resources/eurostars-frequently-asked-questions/",
+          "label": {
+            "vi": "Quy định về tự tài trợ",
+            "en": "Self-funding rules"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "wipo-cach-doc-so-lieu-so-huu-tri-tue-2026",
+      "status": "published",
+      "date": "2026-12-17",
+      "category": "publications",
+      "title": {
+        "vi": "Vì sao không thể đếm sáng chế, nhãn hiệu và kiểu dáng theo cùng một cách?",
+        "en": "Why patents, trademarks and designs cannot be counted the same way"
+      },
+      "summary": {
+        "vi": "Bản tóm lược mới của WIPO giúp phân biệt đơn sáng chế, nhóm hàng hóa và dịch vụ của nhãn hiệu, và số kiểu dáng trong đơn. Cả ba có thể kể những câu chuyện khác nhau.",
+        "en": "WIPO’s statistical guide distinguishes patent applications, trademark classes and designs included in applications. They are different measures, not a single score."
+      },
+      "source": {
+        "name": "WIPO",
+        "url": "https://www.wipo.int/publications/en/details.jsp?id=4893"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Cùng là số liệu nộp đơn, khác đơn vị",
+            "paragraphs": [
+              "Ấn phẩm IP Facts and Figures 2026 của WIPO ở Genève tóm lược dữ liệu năm 2025. WIPO ghi nhận khoảng 3,9 triệu đơn sáng chế trên toàn cầu, tăng 6%. Đây là đơn nộp, không phải số bằng cấp hoặc số phát minh độc nhất."
+            ]
+          },
+          {
+            "heading": "Một đơn nhãn hiệu có thể tính nhiều nhóm",
+            "paragraphs": [
+              "Một nhãn hiệu có thể được nộp cho nhiều nhóm hàng hóa và dịch vụ. Khi WIPO dùng số nhóm trong đơn, một đơn có ba nhóm đóng góp ba đơn vị vào chỉ tiêu đó. Với kiểu dáng công nghiệp, chỉ tiêu có thể đếm số kiểu dáng đưa vào các đơn, vì một đơn có thể chứa nhiều thiết kế ở nơi pháp luật cho phép."
+            ]
+          },
+          {
+            "heading": "Cách đọc để không so nhầm",
+            "paragraphs": [
+              "Kiểm tra ba nhãn trước khi dùng bảng: đơn vị thống kê, đếm theo cơ quan tiếp nhận hay theo xuất xứ người nộp, và đếm dòng đơn mới hay số quyền còn hiệu lực. Ấn phẩm rút từ World Intellectual Property Indicators 2026; đây là hướng dẫn đọc dữ liệu, không phải một đợt thống kê độc lập mới."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Filing figures use different units",
+            "paragraphs": [
+              "WIPO’s IP Facts and Figures 2026, produced in Geneva, summarises 2025 data. It reports about 3.9 million patent applications worldwide, up 6%. Those are filings, not patents granted or unique inventions."
+            ]
+          },
+          {
+            "heading": "One trademark filing can cover several classes",
+            "paragraphs": [
+              "A trademark application can cover more than one class of goods or services. In class-count statistics, a single filing covering three classes contributes three units. Industrial design statistics can count each design included in applications, since a filing may contain more than one design where local rules permit it."
+            ]
+          },
+          {
+            "heading": "Three checks before making comparisons",
+            "paragraphs": [
+              "Check the unit, whether figures are grouped by receiving office or applicant origin, and whether the table covers new filings or rights in force. The guide draws on World Intellectual Property Indicators 2026; it is a guide to the existing data, not a second independent census."
+            ]
+          }
+        ]
+      },
+      "references": [
+        {
+          "url": "https://www.wipo.int/web-publications/wipo-ip-facts-and-figures-2026/en/index.html",
+          "label": {
+            "vi": "Bản đầy đủ và biểu đồ",
+            "en": "Full publication and charts"
+          }
+        }
+      ]
+    },
+    {
       "slug": "sieu-dan-hydride-ap-suat-hai-trieu-atmosphere",
       "status": "published",
       "date": "2026-12-17",
@@ -7878,6 +8030,12 @@
             "paragraphs": [
               "Điều 9 yêu cầu lưu hồ sơ chứng minh; Điều 12 cho tiếp tục dùng nhãn trên hàng đã ghi xuất xứ Việt Nam hợp pháp trước ngày hiệu lực đến khi hàng hết hạn sử dụng. Bài không suy từ điều này ra quyền dùng bao bì trống đã in, hay coi đây là thông báo mua hàng."
             ]
+          },
+          {
+            "heading": "Cập nhật 17/12: Có phải xin giấy chứng nhận xuất xứ nội địa?",
+            "paragraphs": [
+              "Không. Tại cuộc đối thoại ngày 10/12 ở Hà Nội với Hiệp hội Thương mại Mỹ tại Việt Nam, Bộ Công Thương làm rõ rằng doanh nghiệp chọn ghi xuất xứ Việt Nam cho hàng sản xuất và lưu thông trong nước thì tự xác định theo Nghị định 384. Không phát sinh giấy chứng nhận nội địa hay bước xin phép mới. Theo Điều 9, phải lưu hồ sơ như chứng từ đầu vào, bảng kê nguyên liệu, mô tả quy trình để chứng minh khi được yêu cầu. Kết luận nội địa không thay hồ sơ xuất xứ xuất khẩu."
+            ]
           }
         ],
         "en": [
@@ -7898,6 +8056,12 @@
             "paragraphs": [
               "Article 9 requires supporting records. Article 12 covers goods already lawfully carrying a Vietnamese-origin label before the effective date, allowing the label through product expiry. That does not by itself establish an allowance to use leftover printed packaging. This is regulatory intelligence, not a purchase opportunity."
             ]
+          },
+          {
+            "heading": "17 December update: Is a domestic certificate of origin required?",
+            "paragraphs": [
+              "No. At its 10 December dialogue with the American Chamber of Commerce in Viet Nam in Hanoi, the Ministry of Industry and Trade clarified that businesses choosing to claim Vietnamese origin for locally produced and circulated goods make that determination themselves under Decree 384. It does not introduce a domestic certificate or an advance approval step. Article 9 still requires supporting records, such as input invoices, a bill of materials and production-process records, for inspection. The domestic determination does not replace an export-origin assessment."
+            ]
           }
         ]
       },
@@ -7917,6 +8081,13 @@
           "label": {
             "vi": "Nghị định đã ký",
             "en": "Signed decree"
+          }
+        },
+        {
+          "url": "https://moit.gov.vn/media/video/bo-cong-thuong-doi-thoai-voi-amcham-ve-quy-dinh-xuat-xu-hang-hoa.html",
+          "label": {
+            "vi": "Bộ Công Thương: đối thoại ngày 10/12",
+            "en": "Ministry of Industry and Trade: 10 December dialogue"
           }
         }
       ]
