@@ -2,7 +2,7 @@ name: 'Verti - 17 December afternoon edition'
 on:
   push:
     branches: [main]
-    paths: ['.github/releases/verti-17dec-pm.json']
+    paths: ['.github/releases/verti-17dec-pm-retry.json']
 permissions:
   contents: read
 jobs:
@@ -19,7 +19,7 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
           ref: ${{ github.sha }}
-          fetch-depth: 2
+          fetch-depth: 3
           persist-credentials: false
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
         with:
@@ -27,8 +27,8 @@ jobs:
           package-manager-cache: false
       - name: Validate site and exact static bundle
         run: |
-          test "$(git rev-parse HEAD~2)" = 56f5586f786d1d47c7f55d58ac6d32eae34936c2
-          test "$(git diff --name-only HEAD~1 HEAD)" = '.github/releases/verti-17dec-pm.json'
+          test "$(git rev-parse HEAD~2)" = 2083eb293f201fc2b81b546e8601d889343f7599
+          test "$(git diff --name-only HEAD~1 HEAD)" = '.github/releases/verti-17dec-pm-retry.json'
           test "$(git hash-object content/articles.json)" = a46924b9cc2618111c33ed915cac4d09fbde3002
           npm test
           bash scripts/test-worker-release.sh
@@ -50,7 +50,7 @@ jobs:
           python3 - <<'PYPROOF'
           import hashlib,json,os,xml.etree.ElementTree as ET
           from pathlib import Path
-          m=json.loads(Path('.github/releases/verti-17dec-pm.json').read_text())
+          m=json.loads(Path('.github/releases/verti-17dec-pm-retry.json').read_text())
           out={}
           for rel in m['pages']:
               path=Path('dist')/rel/('index.html' if rel.endswith('/') else '')
