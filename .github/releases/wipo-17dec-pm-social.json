@@ -1,0 +1,19 @@
+{
+  "pages": [
+    "articles/eurostars-12-thuy-si-viet-nam-doi-tac/",
+    "en/articles/eurostars-12-thuy-si-viet-nam-doi-tac/",
+    "articles/wipo-cach-doc-so-lieu-so-huu-tri-tue-2026/",
+    "en/articles/wipo-cach-doc-so-lieu-so-huu-tri-tue-2026/"
+  ],
+  "files": {
+    "wipo-17dec-pm-social/eurostars-12-thuy-si-viet-nam-doi-tac.jpg.b64": "925c1a9c1bd86cae6cc9c2fd34f4f1f1c2f728dc3881b7e3ed05465ceb7249b7",
+    "wipo-17dec-pm-social/wipo-cach-doc-so-lieu-so-huu-tri-tue-2026.jpg.b64": "38f456765045885cc1a632f0eac9a870667fcd17452f7f1ab7d8d36e322be8e2",
+    "wipo-17dec-pm-social/batch.json": "29ec045b72938468f4afe15859feed7fbc39e88503f49b08ef78567aad612911"
+  },
+  "proof": {
+    "articles/eurostars-12-thuy-si-viet-nam-doi-tac/": "760b69ee17ca9d549849571789ad839ce79c81f304a12c7ef04970fd34571afb",
+    "en/articles/eurostars-12-thuy-si-viet-nam-doi-tac/": "365f8b9e47cb16def4522884389b3b14702b730ad7a1724149e20a5307df7cda",
+    "articles/wipo-cach-doc-so-lieu-so-huu-tri-tue-2026/": "a08c1b95f3ad50933b356196a47da14063f76aaaac2bb062c80d07ed9260a6e9",
+    "en/articles/wipo-cach-doc-so-lieu-so-huu-tri-tue-2026/": "4d686eddbbad6f158a994dba7d0150989d8deae47ff250d2871d5667ddfcc6a4"
+  }
+}
