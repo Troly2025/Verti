@@ -1,0 +1,113 @@
+{
+  "files": {
+    "wipo-17dec-pm-reels/1-vi-00.txt": "0e643fca8a9f4ec1399680ca19ad9a0ecc772b7a1b9ab361cd19c2accf046045",
+    "wipo-17dec-pm-reels/1-vi-01.txt": "7f3ac1841ce4677cfcdccdb0e39973c3f79a58addd8d246a9b012db4e413fe36",
+    "wipo-17dec-pm-reels/1-vi-02.txt": "57394041e4c1151b5c273ee32aa01b9ea2d87fc00682cb73ba141788c1edf14d",
+    "wipo-17dec-pm-reels/1-vi-03.txt": "d3b16767ff8a3b3d6711edc5ef2b65506b6f4401352c64cacd471d2e4629cdd0",
+    "wipo-17dec-pm-reels/1-vi-04.txt": "57ef728f0ac4213387efffbe745a10428be7c28d17456fe34d5748bf6894b914",
+    "wipo-17dec-pm-reels/1-vi-05.txt": "2bb12ea76c658b92f2c44101ce6b68220f737af94939b3062e814f8eb83397a1",
+    "wipo-17dec-pm-reels/1-vi-06.txt": "0f9735bcfbde7087f0b941374858aa816bb926d233f94b02baa7cc3def6d9706",
+    "wipo-17dec-pm-reels/1-vi-07.txt": "d787129927d47690029dc477f75a197e08fbd749eeb9d310bf26e9894e90be68",
+    "wipo-17dec-pm-reels/1-vi-08.txt": "71901f5feea78a79677a27b6c85c36a80b0a4f46048d94ba12d12dc06fd9a67a",
+    "wipo-17dec-pm-reels/1-vi-09.txt": "286477d81c329c350379b3fe488c22516e1a549102bb193e0fda5f0a0289a47b",
+    "wipo-17dec-pm-reels/1-vi-10.txt": "64d1df084c14c6d4a1e67748035d975d06a063499cab0a7b8d1f126be3bd3485",
+    "wipo-17dec-pm-reels/1-en-00.txt": "34fc41457539eedcef5be5f02538d9e4722bd613f025f343da3c14029faa0256",
+    "wipo-17dec-pm-reels/1-en-01.txt": "62c008ddedab46e9598a1e26e3997a2241eaacf9827a9906bd4a78f33ea5b289",
+    "wipo-17dec-pm-reels/1-en-02.txt": "eaae9b240dc107014756bff8c3204867cd0585ec760d5a2d3d263d0a653883b4",
+    "wipo-17dec-pm-reels/1-en-03.txt": "864b993484a42daef65e6905087f7db2cd0a1b9d7c4956ac035f046d111cff89",
+    "wipo-17dec-pm-reels/1-en-04.txt": "65dbfe6cd563d073b979efc5f90a7d6ac6684cf5619dde42e65ac61c7da3286f",
+    "wipo-17dec-pm-reels/1-en-05.txt": "409e6597ff5e42361c6a1cb2d988502a23d87cb49203ee92a6c84f2852c30485",
+    "wipo-17dec-pm-reels/1-en-06.txt": "7763fec8552ed87b96bcc1a12944ea5dd80f017ecd1fe74e80ada86661b5ecdc",
+    "wipo-17dec-pm-reels/1-en-07.txt": "a90a9b8c1dd3a67c9cb3b1cdb73d3b879656aaa78e193c01339b3b5f29803ccb",
+    "wipo-17dec-pm-reels/1-en-08.txt": "b8374c786066f483332d1a793543fee0ca3927286647f1238926240b98045359",
+    "wipo-17dec-pm-reels/1-en-09.txt": "2ed5fcf6cd3425e780b20a07e47ae1da795b14fb64afabbd7988b05458f9735c",
+    "wipo-17dec-pm-reels/1-en-10.txt": "17b2584308cf7a202b8a4b243594f500710877264a4f26031e5a31f084133be8",
+    "wipo-17dec-pm-reels/1-en-11.txt": "930ca7f1ef5f74afd0b293cae63720e0e6f979760cd905346c241540d3cb4140",
+    "wipo-17dec-pm-reels/1-en-12.txt": "901e1144c7ef83ad00a87e62b27fd489f7103dce1891bd9bfc543deb534988b3",
+    "wipo-17dec-pm-reels/1-en-13.txt": "0245c3b52afc2d9da44975ad7be3d43554ca97412a0fcf0358dc02fbaa9f66de",
+    "wipo-17dec-pm-reels/2-vi-00.txt": "6614427ec4033f641f7e278958d3b70a9429131ccd083f90735078796d9e6e6e",
+    "wipo-17dec-pm-reels/2-vi-01.txt": "5d1dbda1bd88b7e82dbf9977e911d8cd8c9acc9664c2294019cf1327819986a4",
+    "wipo-17dec-pm-reels/2-vi-02.txt": "bd561f088a15d5f5f3d8947d30235c1ae30dec80cf39eb860425d0747b851e61",
+    "wipo-17dec-pm-reels/2-vi-03.txt": "95ec129786f7f138f304a189ce0cc69ca5aa5cecba05c0fd3103607e73a9c317",
+    "wipo-17dec-pm-reels/2-vi-04.txt": "2d3e1aab4f55d775efd15f9d27e006b497d915105ee3f3bfa5f84009ef56928f",
+    "wipo-17dec-pm-reels/2-vi-05.txt": "59a557d0dd0e1bcd48a5c0dfaef23552ece225d965b0d7cd2c65d01dc105977a",
+    "wipo-17dec-pm-reels/2-vi-06.txt": "bc85103dbeeebd1d9a4881ac67c8a9bbb7664a2b87f066129d9eb238b7608d79",
+    "wipo-17dec-pm-reels/2-vi-07.txt": "cfcdb8021fd848f753dcbf1597d00d6b16f14552b2a0ba71ca0b19b517c4eb11",
+    "wipo-17dec-pm-reels/2-en-00.txt": "d37e8938f56d658d73d2b97a1b87a9942bbdc2d389ce7e993875076d4475d624",
+    "wipo-17dec-pm-reels/2-en-01.txt": "10173ac61800ddabe4473fe2f0ce344bbb15c24ad53be88b5b4eae9b1a39c379",
+    "wipo-17dec-pm-reels/2-en-02.txt": "a81bdc790f1dd950be7d9ff4783de2a347e6d36802a2fd3c17a07f13a2d2954c",
+    "wipo-17dec-pm-reels/2-en-03.txt": "83259dcace8016dd910c221174e26a8d4fbfbebddd18e1e1fc906d69258f1d74",
+    "wipo-17dec-pm-reels/2-en-04.txt": "4b1532714baf12f6bc85d5ae478282ea9d648a49d0b677acb0ac570080f9655b",
+    "wipo-17dec-pm-reels/2-en-05.txt": "9609c00929333eb06d923e351e20d608a3b55ca78cd54c9dafa457463f2086ef",
+    "wipo-17dec-pm-reels/2-en-06.txt": "5a79989a498cc67883b3ac9feea8b5eb9166e944f945bbeedd4771c78241de92",
+    "wipo-17dec-pm-reels/batch.json": "c251083615e0d664c1c3492e86233bae02a01052ce56996944b9c1557bcc9de8"
+  },
+  "videos": {
+    "eurostars-12-thuy-si-viet-nam-doi-tac/vi.mp4": {
+      "parts": [
+        "wipo-17dec-pm-reels/1-vi-00.txt",
+        "wipo-17dec-pm-reels/1-vi-01.txt",
+        "wipo-17dec-pm-reels/1-vi-02.txt",
+        "wipo-17dec-pm-reels/1-vi-03.txt",
+        "wipo-17dec-pm-reels/1-vi-04.txt",
+        "wipo-17dec-pm-reels/1-vi-05.txt",
+        "wipo-17dec-pm-reels/1-vi-06.txt",
+        "wipo-17dec-pm-reels/1-vi-07.txt",
+        "wipo-17dec-pm-reels/1-vi-08.txt",
+        "wipo-17dec-pm-reels/1-vi-09.txt",
+        "wipo-17dec-pm-reels/1-vi-10.txt"
+      ],
+      "sha": "695ec3a484e1949b19e21be96cd11e5bdd0a1ef935a0f5a9e8f431fda7c62dd3"
+    },
+    "eurostars-12-thuy-si-viet-nam-doi-tac/en.mp4": {
+      "parts": [
+        "wipo-17dec-pm-reels/1-en-00.txt",
+        "wipo-17dec-pm-reels/1-en-01.txt",
+        "wipo-17dec-pm-reels/1-en-02.txt",
+        "wipo-17dec-pm-reels/1-en-03.txt",
+        "wipo-17dec-pm-reels/1-en-04.txt",
+        "wipo-17dec-pm-reels/1-en-05.txt",
+        "wipo-17dec-pm-reels/1-en-06.txt",
+        "wipo-17dec-pm-reels/1-en-07.txt",
+        "wipo-17dec-pm-reels/1-en-08.txt",
+        "wipo-17dec-pm-reels/1-en-09.txt",
+        "wipo-17dec-pm-reels/1-en-10.txt",
+        "wipo-17dec-pm-reels/1-en-11.txt",
+        "wipo-17dec-pm-reels/1-en-12.txt",
+        "wipo-17dec-pm-reels/1-en-13.txt"
+      ],
+      "sha": "2238d8e7722944af0961fc32f3794c922d0f1b38cae61b95bb5d4ff817ec64b2"
+    },
+    "wipo-cach-doc-so-lieu-so-huu-tri-tue-2026/vi.mp4": {
+      "parts": [
+        "wipo-17dec-pm-reels/2-vi-00.txt",
+        "wipo-17dec-pm-reels/2-vi-01.txt",
+        "wipo-17dec-pm-reels/2-vi-02.txt",
+        "wipo-17dec-pm-reels/2-vi-03.txt",
+        "wipo-17dec-pm-reels/2-vi-04.txt",
+        "wipo-17dec-pm-reels/2-vi-05.txt",
+        "wipo-17dec-pm-reels/2-vi-06.txt",
+        "wipo-17dec-pm-reels/2-vi-07.txt"
+      ],
+      "sha": "3e3cbe7d2e73f163981db45fdc7b2528abe6a13ea2e09217dbd262d357c62284"
+    },
+    "wipo-cach-doc-so-lieu-so-huu-tri-tue-2026/en.mp4": {
+      "parts": [
+        "wipo-17dec-pm-reels/2-en-00.txt",
+        "wipo-17dec-pm-reels/2-en-01.txt",
+        "wipo-17dec-pm-reels/2-en-02.txt",
+        "wipo-17dec-pm-reels/2-en-03.txt",
+        "wipo-17dec-pm-reels/2-en-04.txt",
+        "wipo-17dec-pm-reels/2-en-05.txt",
+        "wipo-17dec-pm-reels/2-en-06.txt"
+      ],
+      "sha": "f19001211e8eee3968876dfa9653d49ab74ce4234e1526d8715cdf9bcdcd61cf"
+    }
+  },
+  "website": {
+    "articles/eurostars-12-thuy-si-viet-nam-doi-tac/": "760b69ee17ca9d549849571789ad839ce79c81f304a12c7ef04970fd34571afb",
+    "en/articles/eurostars-12-thuy-si-viet-nam-doi-tac/": "365f8b9e47cb16def4522884389b3b14702b730ad7a1724149e20a5307df7cda",
+    "articles/wipo-cach-doc-so-lieu-so-huu-tri-tue-2026/": "a08c1b95f3ad50933b356196a47da14063f76aaaac2bb062c80d07ed9260a6e9",
+    "en/articles/wipo-cach-doc-so-lieu-so-huu-tri-tue-2026/": "4d686eddbbad6f158a994dba7d0150989d8deae47ff250d2871d5667ddfcc6a4"
+  }
+}
