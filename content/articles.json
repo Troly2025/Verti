@@ -1,6 +1,666 @@
 {
   "articles": [
     {
+      "slug": "sieu-dan-hydride-ap-suat-hai-trieu-atmosphere",
+      "status": "published",
+      "date": "2026-12-17",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Siêu dẫn gần nhiệt độ phòng: vì sao vẫn cần áp suất cực lớn?",
+        "en": "Near room temperature, under immense pressure: what the superconductivity results mean"
+      },
+      "summary": {
+        "vi": "Ba nhóm công bố kết quả về hydride lanthanum–scandium. Nhiệt độ bắt đầu chuyển trạng thái và nhiệt độ điện trở bằng không là hai phép đo khác nhau.",
+        "en": "Three teams report on lanthanum–scandium hydrides. A transition onset and a zero-resistance temperature are two different measurements."
+      },
+      "source": {
+        "name": "Nature",
+        "url": "https://www.nature.com/articles/s41586-026-11437-z"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Ba công bố ghi nhận gì?",
+            "paragraphs": [
+              "Ngày 16/12, Nature công bố ba nghiên cứu về hydride lanthanum–scandium. Nhóm do Đại học Cát Lâm dẫn dắt tại Trung Quốc ghi nhận dấu hiệu bắt đầu chuyển trạng thái trên 270 K dưới áp suất 195–268 GPa. Hai nghiên cứu độc lập ghi nhận điện trở về không ở khoảng 236 K và 243 K."
+            ]
+          },
+          {
+            "heading": "Vì sao số 270 K không đủ?",
+            "paragraphs": [
+              "Điện trở có thể bắt đầu giảm tại một nhiệt độ nhưng chỉ về không khi làm lạnh thêm. Mức 200 GPa tương đương gần hai triệu lần áp suất khí quyển; điều kiện ấy khác xa môi trường mà một dây truyền tải điện phải chịu."
+            ]
+          },
+          {
+            "heading": "Kết quả cần kiểm chứng thêm",
+            "paragraphs": [
+              "Các báo cáo củng cố bằng chứng trong phòng thí nghiệm, nhưng chưa xác lập cách tạo vật liệu hoạt động ở áp suất thường. Hướng kiểm tra là lặp lại phép đo ở các phòng thí nghiệm khác và đối chiếu bằng chứng từ tính, cấu trúc mẫu."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What did the three teams report?",
+            "paragraphs": [
+              "On 16 December, Nature published three studies on lanthanum–scandium hydrides. A team led by Jilin University in China observed a transition onset above 270 K at 195–268 GPa. Two independent studies reported zero resistance at about 236 K and 243 K."
+            ]
+          },
+          {
+            "heading": "Why is 270 K only part of the story?",
+            "paragraphs": [
+              "Resistance can start falling at one temperature and reach zero only after further cooling. A pressure of 200 GPa is close to two million atmospheres, far beyond the conditions a power cable must tolerate."
+            ]
+          },
+          {
+            "heading": "What remains to be tested?",
+            "paragraphs": [
+              "The reports strengthen the laboratory evidence, not the case for operation at ordinary pressure. Independent replication, magnetic measurements and agreement on the structure of the samples will matter."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "hydrogel-mong-hut-nuoc-khong-khi",
+      "status": "published",
+      "date": "2026-12-17",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Gel mỏng hút nước từ không khí: 1,16 lít/ngày đo ở đâu?",
+        "en": "A thin gel pulls water from air: where was 1.16 litres a day measured?"
+      },
+      "summary": {
+        "vi": "Thử nghiệm ngoài trời ở miền trung Trung Quốc đo nước thu được trong một ngày, không phải công suất của máy thương mại.",
+        "en": "An outdoor test in central China measured daily water output, not the capacity of a commercial machine."
+      },
+      "source": {
+        "name": "Nature Communications",
+        "url": "https://www.nature.com/articles/s41467-026-79345-4"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Đo trực tiếp trong mùa đông",
+            "paragraphs": [
+              "Nhóm có Đại học Công nghệ Hợp Phì, Đại học Khoa học và Công nghệ Hoa Trung và Đại học Khoa học và Công nghệ Trung Quốc thử một lớp hydrogel hút ẩm trên giá đỡ xốp. Trong thử nghiệm mùa đông ở miền trung Trung Quốc, với nhiệt độ 12,4°C và độ ẩm tương đối 70,4%, nhóm thu 1,16 lít mỗi ngày."
+            ]
+          },
+          {
+            "heading": "Mỏng để nước đi nhanh hơn",
+            "paragraphs": [
+              "Gel trước hết giữ hơi nước, rồi nhả nước khi được tái sinh. Lớp mỏng làm ngắn đường khuếch tán vào và ra khỏi vật liệu. Giá trị 10,56 lít mỗi kilogram gel mỗi ngày là kết quả quy đổi từ chính phép thử này, không phải lượng nước tuyệt đối thu được."
+            ]
+          },
+          {
+            "heading": "Còn thiếu gì để dùng thực tế?",
+            "paragraphs": [
+              "Con số 33,3 lít/kg/ngày ở độ ẩm 30% là tính toán lý thuyết, không phải kết quả thực địa. Cần đo thêm năng lượng trên mỗi lít, độ bền khi hút–nhả lặp lại và chất lượng nước thu được."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "A winter field measurement",
+            "paragraphs": [
+              "A team including Hefei University of Technology, Huazhong University of Science and Technology and the University of Science and Technology of China tested a thin water-absorbing gel on a porous support. In a winter field test in central China, at 12.4°C and 70.4% relative humidity, it collected 1.16 litres per day."
+            ]
+          },
+          {
+            "heading": "Why make the gel thin?",
+            "paragraphs": [
+              "The gel first captures water vapour and releases it during regeneration. Making the layer thin shortens the path that water travels into and out of the material. The figure of 10.56 litres per kilogram per day normalises the same test by gel mass; it is not the absolute collection volume."
+            ]
+          },
+          {
+            "heading": "What a production system would still need",
+            "paragraphs": [
+              "The figure of 33.3 litres per kilogram per day at 30% humidity is theoretical. Energy per litre, performance over repeated cycles and water quality still need to be tested."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "membranes-lithium-luu-luong-do-chon-loc",
+      "status": "published",
+      "date": "2026-12-17",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Tách lithium: màng lọc chọn kỹ hơn có luôn tốt hơn?",
+        "en": "Lithium extraction: is a more selective membrane always better?"
+      },
+      "summary": {
+        "vi": "Một phân tích của nhóm Mỹ–Australia cho thấy câu trả lời phụ thuộc vào thành phần nước muối và cả quy trình.",
+        "en": "A US–Australian analysis shows why the answer depends on the brine and the rest of the process."
+      },
+      "source": {
+        "name": "Nature Communications",
+        "url": "https://www.nature.com/articles/s41467-026-80434-7"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Ai đặt lại câu hỏi?",
+            "paragraphs": [
+              "Ngày 16/12, nhóm từ Đại học Bang Arizona (Hoa Kỳ) và Đại học Queensland (Australia) công bố phân tích định lượng về thu hồi lithium từ dung dịch bằng lọc nano. Họ xem xét hiệu quả toàn quy trình thay vì chỉ tối ưu độ chọn lọc của riêng màng."
+            ]
+          },
+          {
+            "heading": "Đạt ngưỡng rồi thì sao?",
+            "paragraphs": [
+              "Với mỗi nguồn nước muối, màng cần đủ chọn lọc để giảm lượng ion cạnh tranh. Sau khi đạt ngưỡng cần thiết, khả năng cho lithium đi qua và cách phối hợp với các bước xử lý còn lại có thể tác động nhiều hơn tới lượng thu hồi."
+            ]
+          },
+          {
+            "heading": "Chưa phải kết quả vận hành nhà máy",
+            "paragraphs": [
+              "Đây là khung phân tích, không phải dữ liệu của một dây chuyền thương mại mới. Để so sánh hai màng, cần xét cùng nguồn nước, mức tinh khiết đích và ảnh hưởng của cặn bám khi vận hành lâu."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Who re-examined the problem?",
+            "paragraphs": [
+              "On 16 December, researchers from Arizona State University and the University of Queensland published a quantitative analysis of lithium recovery using nanofiltration. They assessed the process as a whole rather than maximising membrane selectivity alone."
+            ]
+          },
+          {
+            "heading": "What changes once a threshold is met?",
+            "paragraphs": [
+              "Each brine requires enough selectivity to reduce competing ions. Beyond the required threshold, lithium permeance and how the membrane fits into other processing steps can contribute more to recovery."
+            ]
+          },
+          {
+            "heading": "Not a plant trial",
+            "paragraphs": [
+              "This is an analytical framework, not operating data from a new commercial plant. Compare membranes on the same feed, with a common purity target and attention to fouling in longer runs."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "imec-transistor-dien-ap-cao-3d-nand",
+      "status": "published",
+      "date": "2026-12-17",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Chip nhớ xếp cao, vì sao mạch điều khiển bên cạnh vẫn tốn chỗ?",
+        "en": "Why stacked flash still needs room for the circuits beside it"
+      },
+      "summary": {
+        "vi": "Tại IEDM ở San Francisco, imec trình bày transistor điện áp cao nhỏ gọn cho mạch ngoại vi 3D NAND.",
+        "en": "At IEDM in San Francisco, imec presented compact high-voltage transistors for the circuits around 3D NAND."
+      },
+      "source": {
+        "name": "imec",
+        "url": "https://www.imec-int.com/en/press/imec-demonstrates-advanced-high-voltage-devices-3d-nand-flash-periphery-meet-rising-data"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Kết quả của imec",
+            "paragraphs": [
+              "Viện imec ở Leuven, Bỉ, thông báo ngày 16/12 về các linh kiện thử nghiệm trình bày tại Hội nghị Thiết bị Điện tử Quốc tế ở San Francisco. FinFET chịu trên 30 V trước đánh thủng khi tắt và cho dòng trên một đơn vị diện tích khoảng gấp đôi linh kiện phẳng dùng đối chứng."
+            ]
+          },
+          {
+            "heading": "Bộ nhớ và mạch ngoại vi",
+            "paragraphs": [
+              "Việc xếp nhiều lớp ô nhớ không làm mất phần mạch bên cạnh hoặc bên dưới có nhiệm vụ chọn ô và cấp điện áp. Thu nhỏ linh kiện ở phần ngoại vi giúp giảm diện tích mà không phải đánh đổi ngay khả năng chịu áp."
+            ]
+          },
+          {
+            "heading": "Mẫu thử, chưa phải chip bán ra",
+            "paragraphs": [
+              "Một mẫu transistor xếp tầng dùng vật liệu oxide khác vượt 27 V trong thử nghiệm riêng. Không dùng hai con số để suy ra mức cải thiện dung lượng, độ bền hay hiệu suất của một chip thương mại."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What imec demonstrated",
+            "paragraphs": [
+              "On 16 December, imec in Leuven, Belgium, announced devices presented at the International Electron Devices Meeting in San Francisco. Its FinFET test devices withstood over 30 V before off-state breakdown and delivered around twice the drive current per area of planar reference devices."
+            ]
+          },
+          {
+            "heading": "Why periphery matters",
+            "paragraphs": [
+              "Stacking memory cells does not remove the surrounding circuits that select cells and supply voltage. Smaller high-voltage components may reduce that footprint while preserving the required voltage tolerance."
+            ]
+          },
+          {
+            "heading": "Test devices, not a product",
+            "paragraphs": [
+              "A separate stacked oxide transistor prototype exceeded 27 V. Neither figure alone establishes storage density, reliability or speed for a commercial NAND chip."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "cea-leti-laser-transistor-lop-chip-400-do",
+      "status": "published",
+      "date": "2026-12-17",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Dùng laser gia công lớp chip mới mà không làm hỏng lớp dưới thế nào?",
+        "en": "How can a laser process a new chip layer without overheating the one below?"
+      },
+      "summary": {
+        "vi": "CEA-Leti báo cáo xử lý nhiệt bằng xung laser ở IEDM. Mốc 20 năm là ngoại suy độ bền, không phải thời gian vận hành đã quan sát.",
+        "en": "CEA-Leti reported pulsed laser annealing at IEDM. The 20-year figure is a reliability extrapolation, not observed operating time."
+      },
+      "source": {
+        "name": "CEA-Leti",
+        "url": "https://www.cea.fr/cea-tech/leti/english/Pages/What%27s-On/Press%20release/IEDM-Fames.aspx"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Kết quả công bố ở San Francisco",
+            "paragraphs": [
+              "CEA-Leti của Pháp trình bày tại IEDM 2026 phương pháp xử lý nhiệt bằng xung laser nano giây cho transistor trên nền silicon cách điện, trong giới hạn nhiệt quy trình 400°C."
+            ]
+          },
+          {
+            "heading": "Giữ lớp đã chế tạo",
+            "paragraphs": [
+              "Khi chế tạo transistor phía trên một mạch có sẵn, nhiệt của công đoạn sau có thể đổi tính chất lớp dưới. Xung ngắn tập trung nhiệt vào vùng cần xử lý và giảm thời gian nhiệt truyền sang các lớp khác."
+            ]
+          },
+          {
+            "heading": "20 năm có nghĩa gì?",
+            "paragraphs": [
+              "Con số đến từ ngoại suy thử độ bền của transistor, không phải 20 năm vận hành thực tế. Báo cáo chưa chứng minh một chip nhiều tầng sản xuất hàng loạt: cần thêm thử nghiệm mạch hoàn chỉnh và tỷ lệ đạt chuẩn trên dây chuyền."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What was reported in San Francisco",
+            "paragraphs": [
+              "French research institute CEA-Leti presented nanosecond laser annealing for silicon-on-insulator transistors at IEDM 2026, within a 400°C process budget."
+            ]
+          },
+          {
+            "heading": "Protecting earlier layers",
+            "paragraphs": [
+              "Fabricating transistors above a finished circuit can expose that circuit to heat that changes its properties. A short pulse concentrates heating in the region that needs processing and limits the time available for heat to spread."
+            ]
+          },
+          {
+            "heading": "What the 20-year number means",
+            "paragraphs": [
+              "That number is an extrapolation from transistor reliability tests, not observed operation over two decades. Full stacked circuits and production yields remain to be demonstrated."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "tsmc-ke-hoach-nha-may-2nm-texas",
+      "status": "published",
+      "date": "2026-12-17",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "TSMC chọn Texas cho nhà máy 2 nm: dự án đang ở bước nào?",
+        "en": "TSMC chooses Texas for a planned 2 nm fab: what stage is the project at?"
+      },
+      "summary": {
+        "vi": "Thông báo nêu chi đầu tư ước tính 22,6 tỷ USD ở hạt Brazos. Mua đất và đặt thiết bị sớm chưa đồng nghĩa nhà máy đã vận hành.",
+        "en": "TSMC estimates capital expenditure of $22.6 billion in Brazos County. Land and early equipment orders do not mean the fab is already operating."
+      },
+      "source": {
+        "name": "TSMC",
+        "url": "https://pr.tsmc.com/english/news/3364"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Dự án ở đâu?",
+            "paragraphs": [
+              "Ngày 17/12 theo giờ Đài Loan, TSMC công bố kế hoạch xây dựng và vận hành một cơ sở chế tạo bán dẫn 2 nm tại hạt Brazos, Texas, Hoa Kỳ. Công ty nêu mức đầu tư ước tính 22,6 tỷ USD và cho biết đã bắt đầu mua đất."
+            ]
+          },
+          {
+            "heading": "Vì sao đặt thiết bị từ sớm?",
+            "paragraphs": [
+              "Một số thiết bị và cấu phần nhà máy mất nhiều thời gian chế tạo. Doanh nghiệp có thể đặt trước để giảm nguy cơ chậm tiến độ, ngay cả khi việc xây dựng, lắp đặt và thử dây chuyền vẫn còn ở phía trước."
+            ]
+          },
+          {
+            "heading": "Đọc đúng giai đoạn",
+            "paragraphs": [
+              "Thông báo chưa chứng minh công suất đang hoạt động hay thời điểm giao lô chip đầu tiên. Mốc đáng theo dõi là tiến độ xây dựng, lắp đặt và xác nhận dây chuyền đáp ứng yêu cầu khách hàng."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Where is the project?",
+            "paragraphs": [
+              "In an announcement dated 17 December in Taiwan, TSMC outlined plans for a 2 nm semiconductor fab in Brazos County, Texas. It estimates capital expenditure of $22.6 billion and says land acquisition has begun."
+            ]
+          },
+          {
+            "heading": "Why order equipment early?",
+            "paragraphs": [
+              "Some manufacturing equipment and facility components take a long time to make. Early orders may reduce delays even while construction, installation and line testing remain ahead."
+            ]
+          },
+          {
+            "heading": "What has not happened yet?",
+            "paragraphs": [
+              "The announcement does not establish operating capacity or a date for first shipments. The next milestones are construction, equipment installation and qualification against customer requirements."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "protein-tap-hop-cau-dang-idpfold2",
+      "status": "published",
+      "date": "2026-12-17",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Vì sao một bức ảnh không kể hết hình dạng của protein?",
+        "en": "Why one snapshot cannot describe every shape of a protein"
+      },
+      "summary": {
+        "vi": "Một nghiên cứu của nhóm Trung Quốc–Đan Mạch xem hình dạng protein như một tập hợp trạng thái, không phải một mô hình tĩnh.",
+        "en": "A study by researchers in China and Denmark treats protein shape as a collection of states rather than a single fixed model."
+      },
+      "source": {
+        "name": "Nature",
+        "url": "https://www.nature.com/articles/s41586-026-11440-4"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Từ ảnh chụp sang nhiều trạng thái",
+            "paragraphs": [
+              "Ngày 16/12, nhóm tại Đại học Giao thông Thượng Hải và Đại học Copenhagen công bố nghiên cứu IDPFold2 trên Nature. Bài báo xét cách dự đoán một tập hợp cấu dạng, vì một số vùng protein không giữ một hình dạng ổn định."
+            ]
+          },
+          {
+            "heading": "Một hình đúng có thể vẫn chưa đủ",
+            "paragraphs": [
+              "Hãy hình dung một dải ruy-băng có đoạn được buộc và đoạn để tự do. Một ảnh có thể cho thấy dáng của đoạn tự do ở đúng một khoảnh khắc, nhưng không nói lên các dáng khác mà nó có thể nhận. So sánh với nhiều phép đo giúp kiểm tra bức tranh rộng hơn."
+            ]
+          },
+          {
+            "heading": "Còn phải kiểm nghiệm",
+            "paragraphs": [
+              "Kết quả là các so sánh được báo cáo trong nghiên cứu. Đó không phải phép đo trực tiếp mọi trạng thái trong tế bào, cũng không phải một quy trình phát triển thuốc đã được chứng minh."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "From one snapshot to many states",
+            "paragraphs": [
+              "On 16 December, researchers at Shanghai Jiao Tong University and the University of Copenhagen published the IDPFold2 study in Nature. It examines how to predict a collection of possible shapes, since some protein regions do not maintain a stable structure."
+            ]
+          },
+          {
+            "heading": "Why one correct image can still be incomplete",
+            "paragraphs": [
+              "Imagine a ribbon tied down in one place and loose in another. A photograph can capture the loose section in one pose without describing the other poses it can take. Comparing predictions with multiple measurements helps test the wider picture."
+            ]
+          },
+          {
+            "heading": "Where validation still matters",
+            "paragraphs": [
+              "The findings are comparisons reported in the study. They are not a direct measurement of every state in a living cell or a demonstrated drug discovery pipeline."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "nsf-dmref-2027-vong-lap-vat-lieu",
+      "status": "published",
+      "date": "2026-12-17",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Quỹ NSF dự kiến 40 triệu USD cho nghiên cứu vật liệu theo vòng phản hồi",
+        "en": "NSF expects $40 million for materials research that feeds experiments back into design"
+      },
+      "summary": {
+        "vi": "Chương trình DMREF tiếp tục tài trợ nghiên cứu kết hợp mô hình với phép thử. Hạn của tổ chức nộp là 1/2/2027.",
+        "en": "The DMREF call supports research that links modelling to experiments. Proposals are due on 1 February 2027 in the submitting institution’s time zone."
+      },
+      "source": {
+        "name": "National Science Foundation",
+        "url": "https://www.nsf.gov/funding/opportunities/dmref-designing-materials-revolutionize-engineer-our-future/nsf27-504/solicitation"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Ai mở đợt gọi?",
+            "paragraphs": [
+              "Quỹ Khoa học Quốc gia Hoa Kỳ (NSF) công bố hướng dẫn NSF 27-504. Tổng kinh phí dự kiến 40 triệu USD, tương ứng khoảng 20–25 khoản tài trợ, với mức thông thường 1,5–2 triệu USD trong bốn năm. Đây là dự kiến, không phải danh sách trúng tuyển."
+            ]
+          },
+          {
+            "heading": "Một vòng nghiên cứu hoạt động ra sao?",
+            "paragraphs": [
+              "Mô hình giúp chọn vật liệu hoặc phép thử tiếp theo; thí nghiệm cung cấp kết quả để kiểm tra và cập nhật dự đoán. Nhóm thực hiện phải làm cho các bước ấy tác động qua lại, thay vì chỉ ghép ba nhóm chuyên môn làm việc tách biệt."
+            ]
+          },
+          {
+            "heading": "Hạn và đối tượng",
+            "paragraphs": [
+              "Hạn 1/2/2027 lúc 17:00 theo giờ địa phương của tổ chức nộp. Phải kiểm tra tư cách của tổ chức và chủ nhiệm trong hồ sơ chính thức; không phải lời mời tài trợ trực tiếp cho mọi viện nước ngoài."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Who issued the call?",
+            "paragraphs": [
+              "The US National Science Foundation (NSF) issued solicitation NSF 27-504. It expects $40 million for roughly 20–25 awards, typically $1.5–2 million over four years. These are estimates, not awards already made."
+            ]
+          },
+          {
+            "heading": "What does feedback mean in practice?",
+            "paragraphs": [
+              "Models inform the choice of materials or experiments. The experimental results then test and update the predictions. The work is meant to connect those steps iteratively rather than keep modelling and measurement in separate tracks."
+            ]
+          },
+          {
+            "heading": "Deadline and eligibility",
+            "paragraphs": [
+              "Proposals are due on 1 February 2027 at 5 p.m. local time for the submitting institution. Check the formal rules for organisations and principal investigators; this is not a direct grant invitation to every overseas institute."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "erc-han-quoc-trao-doi-nha-nghien-cuu",
+      "status": "published",
+      "date": "2026-12-17",
+      "category": "cooperation",
+      "title": {
+        "vi": "Châu Âu và Hàn Quốc mở rộng trao đổi nhà nghiên cứu theo cách nào?",
+        "en": "How Europe and South Korea widened access to research visits"
+      },
+      "summary": {
+        "vi": "Thỏa thuận mới cho phép thêm nghiên cứu sinh và người có bằng tiến sĩ tại các tổ chức Hàn Quốc tham gia chuyến thăm nhóm được ERC tài trợ.",
+        "en": "A renewed arrangement broadens research-visit eligibility for doctoral candidates and PhD holders at Korean institutions."
+      },
+      "source": {
+        "name": "European Research Council",
+        "url": "https://erc.europa.eu/news-events/news/more-opportunities-korean-researchers-join-erc-funded-teams-europe"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Thoả thuận mới",
+            "paragraphs": [
+              "Ngày 15/12, Ủy ban châu Âu và Bộ Khoa học và Công nghệ thông tin truyền thông Hàn Quốc ký gia hạn cơ chế để nhà nghiên cứu ở Hàn Quốc đến các nhóm được Hội đồng Nghiên cứu châu Âu (ERC) tài trợ."
+            ]
+          },
+          {
+            "heading": "Đối tượng rộng hơn",
+            "paragraphs": [
+              "Đối tượng nay gồm nghiên cứu sinh và người có bằng tiến sĩ thuộc các tổ chức nghiên cứu Hàn Quốc. Cơ chế mới cũng bỏ một số quy định chi tiết về thời điểm và thời lượng chuyến thăm. Theo ERC, 186 nhà nghiên cứu tham gia theo thỏa thuận trước."
+            ]
+          },
+          {
+            "heading": "Việt Nam có thể tham khảo gì?",
+            "paragraphs": [
+              "Có thể thiết kế trao đổi quanh các nhóm đang nghiên cứu một đề tài cụ thể, không nhất thiết lập một quỹ nghiên cứu mới từ đầu. Đây là mô hình để tham khảo, không phải chương trình đã mở cho nhà nghiên cứu Việt Nam."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What was signed?",
+            "paragraphs": [
+              "On 15 December, the European Commission and South Korea’s Ministry of Science and ICT renewed an arrangement allowing researchers based in South Korea to visit teams funded by the European Research Council (ERC)."
+            ]
+          },
+          {
+            "heading": "Who can participate?",
+            "paragraphs": [
+              "It now covers doctoral candidates and PhD holders affiliated with Korean research institutions. It also removes detailed restrictions on the timing and duration of visits. The ERC reports that 186 researchers took part under the previous arrangement."
+            ]
+          },
+          {
+            "heading": "A comparison for Viet Nam",
+            "paragraphs": [
+              "Research exchanges can be built around teams already pursuing a specific project, without creating a new grant programme from scratch. This is a model to study, not a scheme already open to Vietnamese researchers."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "arm-anthropic-giao-dien-robot-cong-nghiep",
+      "status": "published",
+      "date": "2026-12-17",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "AI nói chuyện với robot nhà máy: một giao diện chung giải quyết việc gì?",
+        "en": "A shared interface for factory robots: what problem is it trying to solve?"
+      },
+      "summary": {
+        "vi": "Anthropic, Arm và Janelia mở rộng một bản thử nghiệm để giảm công tích hợp giữa AI và máy móc công nghiệp dân sự.",
+        "en": "Anthropic, Arm and Janelia are extending a research preview intended to reduce integration work for civilian industrial equipment."
+      },
+      "source": {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Ai đang phát triển?",
+            "paragraphs": [
+              "Ngày 16/12, Anthropic, Arm và Cơ sở Nghiên cứu Janelia của Viện Y khoa Howard Hughes mô tả việc mở rộng đề xuất giao diện Model Hardware Standard cho cảm biến và robot công nghiệp. Universal Robots của Đan Mạch tham gia thử nghiệm với robot của hãng."
+            ]
+          },
+          {
+            "heading": "Vấn đề thực tế ở nhà máy",
+            "paragraphs": [
+              "Hai thiết bị làm việc tương tự có thể nói bằng hai giao diện khác nhau. Cách mô tả chung về khả năng của thiết bị có thể giảm phần việc tích hợp phải làm lại. Quyền thao tác và giới hạn an toàn vẫn do thiết bị và hệ thống của nhà máy kiểm soát."
+            ]
+          },
+          {
+            "heading": "Chưa phải chuẩn đã triển khai rộng",
+            "paragraphs": [
+              "Đây là bản thử nghiệm nghiên cứu. Công bố không xác lập chứng nhận an toàn độc lập hay khả năng dùng trên mọi thiết bị. Công bố thêm dự kiến trong nửa đầu năm 2027 không đồng nghĩa đã có lịch triển khai thương mại."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Who is working on it?",
+            "paragraphs": [
+              "On 16 December, Anthropic, Arm and the Howard Hughes Medical Institute’s Janelia Research Campus described extending the proposed Model Hardware Standard to industrial sensors and robots. Denmark’s Universal Robots has experimented with the approach on its equipment."
+            ]
+          },
+          {
+            "heading": "What a factory would gain",
+            "paragraphs": [
+              "Two machines that do a similar job can expose different interfaces. A shared way of describing equipment capabilities can reduce repeated integration work. Permission to act and safety limits still belong to the device and the factory’s control systems."
+            ]
+          },
+          {
+            "heading": "A research preview, not broad deployment",
+            "paragraphs": [
+              "The announcement does not establish independent safety certification or support for every device. Further news expected in the first half of 2027 is not a commercial deployment date."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "wto-ra-soat-chinh-sach-thuong-mai-hoa-ky-2026",
+      "status": "published",
+      "date": "2026-12-17",
+      "category": "wto-news",
+      "title": {
+        "vi": "WTO rà soát chính sách thương mại Hoa Kỳ: nên đọc hai báo cáo thế nào?",
+        "en": "WTO reviews US trade policy: how should readers use the two reports?"
+      },
+      "summary": {
+        "vi": "Tại Genève, phiên đầu ngày 16/12 mở kỳ rà soát lần thứ 16; phiên thứ hai được xếp ngày 18/12.",
+        "en": "Members began the 16th review in Geneva on 16 December, with a second session scheduled for 18 December."
+      },
+      "source": {
+        "name": "WTO",
+        "url": "https://www.wto.org/english/tratop_e/tpr_e/tpr_usa_16dec26_e.htm"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Ai rà soát và ở đâu?",
+            "paragraphs": [
+              "Các thành viên Tổ chức Thương mại Thế giới (WTO) rà soát chính sách và thực tiễn thương mại Hoa Kỳ tại Cơ quan Rà soát Chính sách Thương mại ở Genève, ngày 16 và 18/12. Ngày 17/12, trang hồ sơ đã có hai báo cáo; phần kết luận của Chủ tọa được dự kiến cho phiên thứ hai."
+            ]
+          },
+          {
+            "heading": "Hai báo cáo không có cùng vai trò",
+            "paragraphs": [
+              "Báo cáo của Ban Thư ký phân tích chính sách và thực trạng thương mại. Báo cáo của Chính phủ Hoa Kỳ trình bày chính sách từ phía thành viên được rà soát. Đọc song song giúp phân biệt biện pháp được mô tả, cách chính phủ giải thích và câu hỏi thành viên có thể nêu."
+            ]
+          },
+          {
+            "heading": "Không phải thay đổi thuế ngay",
+            "paragraphs": [
+              "Cơ chế rà soát phục vụ minh bạch và đối thoại. Nó không tự thay biểu thuế, cũng không thay phán quyết tranh chấp. Doanh nghiệp cần đối chiếu quy định có hiệu lực trước khi thay giá hay thay thị trường."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Who reviews whom, and where?",
+            "paragraphs": [
+              "Members of the World Trade Organization (WTO) are reviewing US trade policies and practices at the Trade Policy Review Body in Geneva on 16 and 18 December. As of 17 December, both reports were available; the Chair’s concluding remarks were due on the day of the second session."
+            ]
+          },
+          {
+            "heading": "Why read both reports?",
+            "paragraphs": [
+              "The Secretariat report provides an independent description and analysis. The US Government report sets out the reviewed member’s policy account. Reading the two side by side helps distinguish the measures described, the government’s rationale and questions other members may raise."
+            ]
+          },
+          {
+            "heading": "No automatic change to tariffs",
+            "paragraphs": [
+              "The review promotes transparency and dialogue. It neither changes tariff rates by itself nor replaces a dispute ruling. Companies should check the rules in force before changing pricing or market plans."
+            ]
+          }
+        ]
+      }
+    },
+    {
       "slug": "wipo-samarkand-do-hieu-qua-co-quan-so-huu-tri-tue",
       "status": "published",
       "date": "2026-12-16",
