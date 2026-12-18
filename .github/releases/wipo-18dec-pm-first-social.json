@@ -1,0 +1,20 @@
+{
+  "pages": [
+    "articles/thuy-si-stretto-5-ca-phe-bao-bi-bisphenol/",
+    "en/articles/thuy-si-stretto-5-ca-phe-bao-bi-bisphenol/",
+    "articles/wipo-bao-cao-dien-dan-tham-phan-shtt-2026/",
+    "en/articles/wipo-bao-cao-dien-dan-tham-phan-shtt-2026/"
+  ],
+  "proof": {
+    "articles/thuy-si-stretto-5-ca-phe-bao-bi-bisphenol/": "4d1f7355448b08279505672b769bb9258290beb2f20228ec9b15bd9108832488",
+    "en/articles/thuy-si-stretto-5-ca-phe-bao-bi-bisphenol/": "7ff7e23b224633822435d55590d4189c3c3dc8c37f7271808d0c57d83d077a18",
+    "articles/wipo-bao-cao-dien-dan-tham-phan-shtt-2026/": "cecbd358e53b121ab9cf418664309fad8772ca3344b306ab6459e5905ff77dc9",
+    "en/articles/wipo-bao-cao-dien-dan-tham-phan-shtt-2026/": "5294b5a8b4f67c9ff37a363644133f82e32b9f900aff568220a11f4a61a0f8ae"
+  },
+  "files": {
+    "src/images/stretto-coffee-packaging.jpg": "183c62c13cb7e1c1b8631165ba84535d519870fdaa8ee897c72b1ea47a8f6ce6",
+    "src/images/wipo-judges-opening.jpg": "9270e3257fcf51fdd31afb31424e668119640a5c354a79c70904fd22c768ca69",
+    "wipo-18dec-pm-first-social/batch.json": "3568635850499c3761dc233385a4f83dbb962053bc93f8a35afa12ce6425bc81",
+    "scripts/wipo-18dec-pm-first-social.py": "6f275130ac0969e8127617718ccfaea86247bf1d776ad5fb53ab480bbab0d1fe"
+  }
+}
