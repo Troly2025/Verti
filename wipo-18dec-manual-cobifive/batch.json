@@ -1,0 +1,92 @@
+[
+  {
+    "slug": "cobifive-chip-dao-dong-toi-uu",
+    "status": "published",
+    "date": "2026-12-18",
+    "category": "frontier-tech",
+    "title": {
+      "vi": "Một chip cho các tín hiệu dao động để tìm lời giải nhanh ra sao?",
+      "en": "How can a chip use oscillations to find a good answer faster?"
+    },
+    "summary": {
+      "vi": "Chip COBIFIVE của nhóm Đại học Minnesota dùng năm lõi dao động để tìm lời giải cho bài toán tối ưu. Thời gian khoảng 0,3 mili giây trong phép thử không có nghĩa mọi lần đều đạt nghiệm tốt nhất.",
+      "en": "The University of Minnesota team’s COBIFIVE chip uses five oscillating cores to search for optimization solutions. Its test time of about 0.3 milliseconds does not mean every run found the best possible answer."
+    },
+    "source": {
+      "name": "Đại học Minnesota, Nature Electronics",
+      "url": "https://www.nature.com/articles/s41928-026-01744-8"
+    },
+    "images": [
+      {
+        "src": "/images/cobifive-chip-dao-dong-toi-uu.jpg",
+        "alt": {
+          "vi": "Sơ đồ Verti: Một chip cho các tín hiệu dao động để tìm lời giải nhanh ra sao?",
+          "en": "Verti editorial illustration: How can a chip use oscillations to find a good answer faster?"
+        },
+        "credit": "Minh họa biên tập / Editorial illustration: VERTI"
+      }
+    ],
+    "body": {
+      "vi": [
+        {
+          "heading": "Dao động làm việc gì?",
+          "paragraphs": [
+            "Công bố ngày 17/12 trên Nature Electronics mô tả một chip CMOS năm lõi do nhóm Đại học Minnesota ở Hoa Kỳ phát triển. Các bộ dao động trên chip ảnh hưởng lẫn nhau. Khi chúng ổn định, trạng thái của chúng có thể biểu diễn một lời giải cho bài toán tối ưu được mã hóa. Chip là phần cứng cổ điển, không dùng máy tính lượng tử."
+          ]
+        },
+        {
+          "heading": "Tốc độ và chất lượng là hai thước đo khác nhau",
+          "paragraphs": [
+            "Nhóm báo cáo khoảng 0,3 mili giây với bài toán 45 spin, tính cả lập trình và đọc kết quả; công suất khoảng 24 miliwatt là của mỗi lõi, không phải toàn bộ máy. Trong một ví dụ, 29,8% lượt thử tìm đúng nghiệm tối ưu, trong khi 99,9% đạt tiêu chí năng lượng 95% của nhóm. Hai tỷ lệ không đo cùng một mức chính xác."
+          ]
+        },
+        {
+          "heading": "Cần kiểm tra theo bài toán muốn giải",
+          "paragraphs": [
+            "Bước tiếp theo là đối chiếu trên bài toán lớn hơn, tính cả năng lượng của hệ thống và dùng bộ giải cổ điển đã được tối ưu làm mốc so sánh. Kết quả hiện tại cho thấy cách tìm lời giải gần đúng bằng phần cứng, không phải bảo đảm tối ưu ở mọi lượt."
+          ]
+        },
+        {
+          "heading": "Nguồn gốc",
+          "paragraphs": [
+            "https://www.nature.com/articles/s41928-026-01744-8 | https://doi.org/10.1038/s41928-026-01744-8"
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "What do the oscillations do?",
+          "paragraphs": [
+            "Published in Nature Electronics on 17 December, the US University of Minnesota team’s five-core CMOS chip lets coupled oscillators influence one another. When they settle, their states can represent a candidate solution to the encoded optimization problem. The hardware is classical, not a quantum computer."
+          ]
+        },
+        {
+          "heading": "Speed and solution quality are different metrics",
+          "paragraphs": [
+            "The group reported about 0.3 milliseconds for a 45-spin problem including programming and readout, and about 24 milliwatts for each core, not the full system. In one example, 29.8% of runs found the exact optimum, whereas 99.9% met the authors’ 95% energy criterion. The figures reflect different thresholds."
+          ]
+        },
+        {
+          "heading": "The next comparison needs larger problems",
+          "paragraphs": [
+            "Testing on larger problems, counting system-wide energy and comparing with tuned classical solvers will help establish where the approach is useful. This is an approach to finding approximate solutions rather than a guarantee of global optimality."
+          ]
+        },
+        {
+          "heading": "Primary source",
+          "paragraphs": [
+            "https://www.nature.com/articles/s41928-026-01744-8 | https://doi.org/10.1038/s41928-026-01744-8"
+          ]
+        }
+      ]
+    },
+    "languages": [
+      "vi",
+      "en"
+    ],
+    "post_id": "927870153743820_122158734411188514",
+    "sync": {
+      "credit": "Sơ đồ nguyên lý do Verti tự dựng, không phải ảnh chip hay hình của bài báo / Original Verti concept diagram, not a chip photograph or figure from the paper."
+    }
+  }
+]

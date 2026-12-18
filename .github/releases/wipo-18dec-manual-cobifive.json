@@ -1,0 +1,64 @@
+{
+  "files": {
+    "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/vi-00.b64": "ed4ee7e14aa89be71bf57d36e73da25a2d62990f95053690ff2d0ed9baa72d5a",
+    "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/vi-01.b64": "0f6c4b5ba65899b8bde033b2c84d55a310d478b3806fa41deb3d66a74554e2eb",
+    "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/vi-02.b64": "631a5d00f726acd09c8d0c0ac0cf9309fa40d32520325e35aea3df6c1f4a3482",
+    "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/vi-03.b64": "fe808bf106bd7b32b8a06c695763cc1b2a7c4b4b88878508a5422d3c6131eb0d",
+    "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/vi-04.b64": "4eec1437f8541813fb5bf6bd0c105a15dbeb45271948a422f1be4c0961d7aa62",
+    "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/vi-05.b64": "0ab216be756950b354443b9fff35d5be7446cf23e68a90ce38d12a1f4dd24cad",
+    "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/vi-06.b64": "969613cf3dc4d5c00ec8652f8e02a07262f90d1723f844312879da7abbea21be",
+    "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/vi-07.b64": "07a70c792872f5aa4cadd1f63d20559a757a7e6c4529f0a3b33c9b49aebd6ec2",
+    "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/vi-08.b64": "580de481602c2eb0a97ba2d5aca93ea01a6ec68b3e04308000105a2c535d4e81",
+    "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/vi-09.b64": "9c31e05488b02b453ccbc1cf5589791e7ea407f1b7c316aaa2e2a1e08a0f55b3",
+    "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/vi-10.b64": "dc9d2b9435c5bc628edb3a462cb30580204df7d03d39bdcb20c35e464cb2bef8",
+    "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/en-00.b64": "6d9de662312c2ecc8dd35fc9bfbbbc177b35278cb88713f132874846f421b847",
+    "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/en-01.b64": "b538a065fee8699be23388883f116f7126e92f3f7ae2128d75849253fad80625",
+    "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/en-02.b64": "b7d34ae3e371fe5ba37e59fd39e14987d5025fc8197875d66aa2e92a1e6cfc27",
+    "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/en-03.b64": "3c4a5d19ac6031c5edf45fcbbed51771bc6dc0ce54d1fb46d4e5b2b5a996577d",
+    "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/en-04.b64": "7b48a0b022cb5c7200db2fc7f819efc5e5d5a800f74cdf6b511fb9a44af2e3ed",
+    "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/en-05.b64": "34a21dd7da02e969838e51ab8298b4274f989c8a939c2b28f4f4431e25028f83",
+    "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/en-06.b64": "b2d4477925711f69c9e74ea869b748f020258a70a2a3605a9ae75187ae8d8c5c",
+    "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/en-07.b64": "8197128512b11339d3e828377b459b8c38c3ee8aa9d9c414dd0a3dbd3bfbb1ba",
+    "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/en-08.b64": "48093cdefb959a060283bb08ca28f77fb9ad1707126a81c2106361f48c516c3a",
+    "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/en-09.b64": "ce8477da03d6ebacaceb737a10c16279802782fc22e6d9a696dc56393b6f202f",
+    "wipo-18dec-manual-cobifive/batch.json": "5b2b7ee09bba21de7f3f2d4088b9fe5f72a8ee8c3c9eed1294e6093a2b416e8b",
+    "scripts/wipo-18dec-manual-cobifive.py": "938de0332abce62725933362b0cfe568f4d145f5539501a616173067b71a381d"
+  },
+  "videos": {
+    "cobifive-chip-dao-dong-toi-uu/vi.mp4": {
+      "parts": [
+        "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/vi-00.b64",
+        "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/vi-01.b64",
+        "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/vi-02.b64",
+        "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/vi-03.b64",
+        "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/vi-04.b64",
+        "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/vi-05.b64",
+        "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/vi-06.b64",
+        "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/vi-07.b64",
+        "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/vi-08.b64",
+        "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/vi-09.b64",
+        "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/vi-10.b64"
+      ],
+      "sha": "5d3e34db404137e6d0593a24c8244a4e019dd2d189237f7bfb1bbecadcbd530a"
+    },
+    "cobifive-chip-dao-dong-toi-uu/en.mp4": {
+      "parts": [
+        "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/en-00.b64",
+        "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/en-01.b64",
+        "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/en-02.b64",
+        "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/en-03.b64",
+        "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/en-04.b64",
+        "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/en-05.b64",
+        "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/en-06.b64",
+        "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/en-07.b64",
+        "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/en-08.b64",
+        "wipo-18dec-manual-cobifive/cobifive-chip-dao-dong-toi-uu/en-09.b64"
+      ],
+      "sha": "5439e2a31fe925bedb58ac6a11506fe71e28f39397eeacba594a7f98808107e5"
+    }
+  },
+  "website": {
+    "articles/cobifive-chip-dao-dong-toi-uu/": "7263751243fb646c27e539a5243ad71f5ebee346085d6cdd9a4d22369e688878",
+    "en/articles/cobifive-chip-dao-dong-toi-uu/": "a59363c139d4baebfc3a3811c1013bb440502c5d87a490cfa5cab61cd90a7b20"
+  }
+}
