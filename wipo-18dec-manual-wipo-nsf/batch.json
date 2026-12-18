@@ -1,0 +1,260 @@
+[
+  {
+    "slug": "wipo-asean-ip-register-tinh-trang-phap-ly",
+    "status": "published",
+    "date": "2026-12-18",
+    "category": "wipo-news",
+    "title": {
+      "vi": "Tra cứu sở hữu trí tuệ ASEAN: Vì sao biết có hồ sơ vẫn chưa đủ?",
+      "en": "ASEAN IP searches: Why finding a record is only the first step"
+    },
+    "summary": {
+      "vi": "WIPO, Ban Thư ký ASEAN và Cơ quan Sở hữu trí tuệ Philippines họp tại Cebu với đại diện 10 nước, có Việt Nam. Người dùng muốn dữ liệu tình trạng pháp lý và mốc phản đối được cập nhật tốt hơn.",
+      "en": "WIPO, the ASEAN Secretariat and the Intellectual Property Office of the Philippines convened representatives from ten countries, including Viet Nam, in Cebu. Practitioners flagged gaps in legal status and key procedural dates."
+    },
+    "source": {
+      "name": "WIPO",
+      "url": "https://www.wipo.int/en/web/fit-japan/w/news/2026/10th-asean-ip-register-regional-coordinators-meeting-advancing-the-platform"
+    },
+    "images": [
+      {
+        "src": "/images/wipo-asean-ip-register-tinh-trang-phap-ly.jpg",
+        "alt": {
+          "vi": "Sơ đồ biên tập do Verti tự dựng, không phải ảnh sự kiện.",
+          "en": "Original Verti editorial diagram, not a photograph of the event."
+        },
+        "credit": "Minh họa biên tập / Editorial illustration: Verti"
+      }
+    ],
+    "body": {
+      "vi": [
+        {
+          "heading": "Ai gặp nhau ở Cebu?",
+          "paragraphs": [
+            "Theo WIPO, cuộc họp điều phối viên ASEAN IP Register lần thứ 10 diễn ra từ 16 đến 20/11/2026 tại Cebu, Philippines, với hỗ trợ từ quỹ tín thác Nhật Bản. WIPO công bố thông tin ngày 17/12. Đại diện Việt Nam tham dự cùng chín nước khác; một số người hành nghề sở hữu trí tuệ tham gia trực tuyến."
+          ]
+        },
+        {
+          "heading": "Có hồ sơ không đồng nghĩa còn quyền",
+          "paragraphs": [
+            "Người hành nghề nêu nhu cầu tăng độ phủ, chất lượng và tính kịp thời của dữ liệu, nhất là thông tin tình trạng pháp lý và mốc thủ tục như thời hạn phản đối. Tìm thấy hồ sơ mới là bước đầu: trước khi giao dịch hoặc hành động theo thời hạn, cần kiểm tra nguồn có thẩm quyền tại nước liên quan."
+          ]
+        },
+        {
+          "heading": "Điều gì đang thay đổi?",
+          "paragraphs": [
+            "Nhóm kỹ thuật trao đổi về quyền truy cập dữ liệu, giao diện lập trình, danh mục tài liệu sáng chế của từng cơ quan và trao đổi toàn văn. Tại cuộc họp cũng công bố quyết định của Singapore tham gia sáng kiến chia sẻ dữ liệu. Quyết định tham gia không xác nhận dữ liệu đã được kết nối đầy đủ hoặc lịch triển khai chung đã được chốt."
+          ]
+        },
+        {
+          "heading": "Nguồn gốc",
+          "paragraphs": [
+            "https://www.wipo.int/en/web/fit-japan/w/news/2026/10th-asean-ip-register-regional-coordinators-meeting-advancing-the-platform (Trích nguồn WIPO)"
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "Who met in Cebu?",
+          "paragraphs": [
+            "WIPO says the tenth ASEAN IP Register regional coordinators meeting took place in Cebu, the Philippines, from 16 to 20 November 2026, supported by a Japanese trust fund. WIPO published its account on 17 December. Viet Nam was among ten participating countries; some IP practitioners joined online."
+          ]
+        },
+        {
+          "heading": "A record does not necessarily mean a right is in force",
+          "paragraphs": [
+            "Practitioners called for better coverage, quality and timeliness, particularly for legal status and procedural dates such as opposition periods. A search result is a starting point. Before acting on a deadline or making a transaction, verify the details with the authoritative local source."
+          ]
+        },
+        {
+          "heading": "What is changing?",
+          "paragraphs": [
+            "The technical agenda covered access permissions, application interfaces, patent authority files and full-text exchange. Singapore’s decision to join the data-sharing initiative was announced at the meeting. Participation does not establish that integration is complete or that the meeting adopted a common rollout schedule."
+          ]
+        },
+        {
+          "heading": "Primary source",
+          "paragraphs": [
+            "https://www.wipo.int/en/web/fit-japan/w/news/2026/10th-asean-ip-register-regional-coordinators-meeting-advancing-the-platform (Source: WIPO)"
+          ]
+        }
+      ]
+    },
+    "languages": [
+      "vi",
+      "en"
+    ],
+    "post_id": "927870153743820_122158737285188514",
+    "sync": {
+      "credit": "Sơ đồ Verti, không phải giao diện hoặc cảnh sự kiện / Original Verti diagram, not event footage or a product screenshot. Minh họa từ khóa ASL / ASL keyword only."
+    }
+  },
+  {
+    "slug": "wipo-nice-tim-kiem-theo-ngu-nghia",
+    "status": "published",
+    "date": "2026-12-18",
+    "category": "wipo-news",
+    "title": {
+      "vi": "Tìm nhóm hàng cho nhãn hiệu: WIPO bổ sung tìm kiếm theo ngữ nghĩa",
+      "en": "WIPO’s Nice tool adds semantic search for goods and services"
+    },
+    "summary": {
+      "vi": "Ngày 16/12, WIPO thông báo NCLPUB có chế độ tìm kiếm theo ngữ nghĩa. Có thể dùng để tìm cách mô tả hàng hóa, dịch vụ, nhưng không thay thế việc xác nhận với cơ quan nhận đơn.",
+      "en": "WIPO announced a semantic search option for NCLPUB on 16 December. It is a discovery tool for goods and services terminology, not a substitute for filing-office requirements."
+    },
+    "source": {
+      "name": "WIPO",
+      "url": "https://www.wipo.int/en/web/classification-nice/w/news/2026/a-new-semantic-search-function-is-now-available-in-nclpub."
+    },
+    "images": [
+      {
+        "src": "/images/wipo-nice-tim-kiem-theo-ngu-nghia.jpg",
+        "alt": {
+          "vi": "Sơ đồ biên tập do Verti tự dựng, không phải ảnh sự kiện.",
+          "en": "Original Verti editorial diagram, not a photograph of the event."
+        },
+        "credit": "Minh họa biên tập / Editorial illustration: Verti"
+      }
+    ],
+    "body": {
+      "vi": [
+        {
+          "heading": "Hai cửa tìm trên cùng một công cụ",
+          "paragraphs": [
+            "WIPO thông báo ngày 16/12/2026 trên trang Phân loại Nice rằng NCLPUB có thêm chức năng tìm kiếm theo ngữ nghĩa. Giao diện NCLPUB hiển thị mục Semantic Search bên cạnh Search. Phân loại Nice sắp xếp hàng hóa và dịch vụ dùng trong hồ sơ nhãn hiệu."
+          ]
+        },
+        {
+          "heading": "Dùng để tìm ứng viên, không đoán kết quả hồ sơ",
+          "paragraphs": [
+            "Khi mô tả hàng hoặc dịch vụ bằng từ thông dụng, mục tìm theo ngữ nghĩa là một lối thử thêm. Sau khi tìm được ứng viên, kiểm tra tên mục, nhóm, phiên bản phân loại và chú giải; dùng mô tả phản ánh hàng hoặc dịch vụ thực tế. Thông báo không công bố độ chính xác hay khẳng định mọi kết quả được chấp nhận."
+          ]
+        },
+        {
+          "heading": "Đừng nhầm phân nhóm với tra cứu xung đột",
+          "paragraphs": [
+            "Hai nhãn cùng nhóm không tự động xung đột; tra cứu nhóm để mô tả phạm vi đơn là việc khác với tra cứu nhãn hiệu có trước. Công cụ: https://nclpub.wipo.int/enfr/"
+          ]
+        },
+        {
+          "heading": "Nguồn gốc",
+          "paragraphs": [
+            "https://www.wipo.int/en/web/classification-nice/w/news/2026/a-new-semantic-search-function-is-now-available-in-nclpub. (Trích nguồn WIPO)"
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "Two search routes in one tool",
+          "paragraphs": [
+            "On 16 December 2026, WIPO announced that NCLPUB had added semantic search. Its interface lists Semantic Search alongside ordinary Search. The Nice Classification organizes categories of goods and services for trademark applications."
+          ]
+        },
+        {
+          "heading": "Use it to discover candidates",
+          "paragraphs": [
+            "Start with a plain description of the goods or services. After finding a candidate term, check the exact wording, class, version and explanatory notes. The announcement gives no benchmark or assurance that every suggested result will be accepted by a filing office."
+          ]
+        },
+        {
+          "heading": "Classification is not trademark clearance",
+          "paragraphs": [
+            "Finding a goods or services class does not clear a proposed mark against earlier rights. Those are separate checks. Tool: https://nclpub.wipo.int/enfr/"
+          ]
+        },
+        {
+          "heading": "Primary source",
+          "paragraphs": [
+            "https://www.wipo.int/en/web/classification-nice/w/news/2026/a-new-semantic-search-function-is-now-available-in-nclpub. (Source: WIPO)"
+          ]
+        }
+      ]
+    },
+    "languages": [
+      "vi",
+      "en"
+    ],
+    "post_id": "927870153743820_122158741299188514",
+    "sync": {
+      "credit": "Sơ đồ Verti, không phải giao diện của WIPO / Original Verti diagram, not the WIPO interface."
+    }
+  },
+  {
+    "slug": "nsf-accelphd-cu-nhan-tien-si-sau-nam",
+    "status": "published",
+    "date": "2026-12-18",
+    "category": "frontier-tech",
+    "title": {
+      "vi": "Mỹ thử lộ trình lấy cả bằng cử nhân và tiến sĩ trong sáu năm",
+      "en": "The US tests a six-year pathway to both a bachelor’s degree and a PhD"
+    },
+    "summary": {
+      "vi": "Quỹ Khoa học Quốc gia Hoa Kỳ thí điểm đưa nghiên cứu vào sớm hơn và nối hai bậc đào tạo. Mốc sáu năm là mục tiêu thiết kế, không phải kết quả đã đạt hay cam kết tuyển sinh.",
+      "en": "The US National Science Foundation is piloting earlier research and better-integrated degrees. Six years is a design objective, not an observed outcome or an admissions guarantee."
+    },
+    "source": {
+      "name": "U.S. National Science Foundation",
+      "url": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd/nsf27-503/solicitation"
+    },
+    "images": [
+      {
+        "src": "/images/nsf-accelphd-cu-nhan-tien-si-sau-nam.jpg",
+        "alt": {
+          "vi": "Minh họa biên tập: lộ trình đào tạo kết nối cử nhân, nghiên cứu sớm và tiến sĩ.",
+          "en": "Editorial diagram linking undergraduate study, early research and a doctorate."
+        },
+        "credit": "Minh họa biên tập / Editorial illustration: Verti"
+      }
+    ],
+    "body": {
+      "vi": [
+        {
+          "heading": "Rút ngắn bằng cách nối hai bậc học",
+          "paragraphs": [
+            "Quỹ Khoa học Quốc gia Hoa Kỳ công bố AccelPhD ngày 7/12/2026. Các trường được mời thiết kế lộ trình STEM tích hợp để người học có thể hoàn thành cả bằng cử nhân và tiến sĩ trong sáu năm hoặc ít hơn. Chương trình đề cao nghiên cứu sớm, thực tập và cố vấn, nhưng vẫn yêu cầu làm rõ các bước đánh giá học thuật và bảo vệ luận án."
+          ]
+        },
+        {
+          "heading": "Tài trợ cho dự án của trường",
+          "paragraphs": [
+            "Quỹ dự kiến đầu tư 50 triệu USD mỗi năm, tùy kinh phí; mỗi dự án có thể đề xuất tới 6 triệu USD cho tối đa bảy năm. Hồ sơ đứng tên cơ sở giáo dục đại học được kiểm định và có cơ sở tại Hoa Kỳ. Đây không phải học bổng quốc tế để từng sinh viên tự nộp cho quỹ."
+          ]
+        },
+        {
+          "heading": "Hai hạn đã công bố",
+          "paragraphs": [
+            "Hồ sơ đầy đủ nộp trên Research.gov trước 17:00 giờ địa phương của tổ chức nộp vào 3/3 hoặc 14/9/2027. Mốc 15/12/2026 là buổi giới thiệu đã qua, không phải ngày mở hồ sơ mới. Với các trường Việt Nam, câu hỏi có ích là có thể bỏ bớt phần học trùng và đưa sinh viên vào nhóm nghiên cứu sớm thế nào, mà vẫn kiểm được chất lượng đầu ra."
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "Integrating the two degrees",
+          "paragraphs": [
+            "The US National Science Foundation announced AccelPhD on 7 December 2026. The pilot invites institutions to design integrated STEM pathways enabling students to finish both a bachelor’s degree and a doctorate within six years or less. It calls for early research, internships and mentoring alongside an explicit plan for academic milestones and dissertation defence."
+          ]
+        },
+        {
+          "heading": "Institutional funding, not individual applications",
+          "paragraphs": [
+            "The foundation anticipates $50 million a year, subject to available funds, and projects may request up to $6 million over no more than seven years. Proposals come from accredited higher-education institutions with a campus in the United States. It is not a scholarship that individual international students apply to NSF for directly."
+          ]
+        },
+        {
+          "heading": "Two proposal deadlines",
+          "paragraphs": [
+            "Full proposals go through Research.gov by 5 pm in the submitting institution’s local time on 3 March or 14 September 2027. The information webinar was on 15 December 2026, not a new launch. Universities in Viet Nam can look at how to reduce duplicated training and offer earlier research experience without giving up standards or support."
+          ]
+        }
+      ]
+    },
+    "languages": [
+      "vi",
+      "en"
+    ],
+    "post_id": "927870153743820_122158735857188514",
+    "sync": {
+      "credit": "Sơ đồ biên tập Verti / Original Verti diagrams. Minh họa từ khóa ASL / ASL keyword only."
+    }
+  }
+]
