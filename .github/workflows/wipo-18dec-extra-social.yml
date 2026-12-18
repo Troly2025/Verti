@@ -1,0 +1,30 @@
+name: Verti 18 December WIPO continuation Facebook articles
+on:
+  push:
+    branches: [main]
+    paths: ['.github/releases/wipo-18dec-extra-social.json']
+permissions:
+  contents: read
+jobs:
+  facebook:
+    if: github.repository == 'Troly2025/Verti' && github.event.before == '73a725a00ee633007133652a4229d19b8b9897fb' && github.run_attempt == 1
+    concurrency:
+      group: verti-facebook-manual-publication
+      cancel-in-progress: false
+    environment: facebook-production
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 3
+          persist-credentials: false
+      - name: Verify pinned batch
+        run: |
+          test "$(git rev-parse HEAD^)" = 73a725a00ee633007133652a4229d19b8b9897fb
+          python3 -I scripts/wipo-18dec-extra-social.py --check
+      - name: Publish only missing long Facebook articles
+        env:
+          FACEBOOK_PAGE_ACCESS_TOKEN: ${{ secrets.FACEBOOK_PAGE_ACCESS_TOKEN }}
+        run: python3 -I scripts/wipo-18dec-extra-social.py

@@ -1,0 +1,25 @@
+{
+  "pages": [
+    "articles/wipo-nice-tim-kiem-theo-ngu-nghia/",
+    "en/articles/wipo-nice-tim-kiem-theo-ngu-nghia/",
+    "articles/wipo-brazil-nhan-hieu-kieu-dang-ngon-ngu-de-hieu/",
+    "en/articles/wipo-brazil-nhan-hieu-kieu-dang-ngon-ngu-de-hieu/",
+    "articles/wipo-tajikistan-armenia-dao-tao-tham-phan-so-huu-tri-tue/",
+    "en/articles/wipo-tajikistan-armenia-dao-tao-tham-phan-so-huu-tri-tue/"
+  ],
+  "proof": {
+    "articles/wipo-nice-tim-kiem-theo-ngu-nghia/": "ba723e2176572407b84b62d545b17ec7f4e96acff015746e18dfb2eaf8fe5815",
+    "en/articles/wipo-nice-tim-kiem-theo-ngu-nghia/": "4ca2dbd4ad223e08ba387c4f2d9da8d07c0a42481ad79265dbb8928080e0b719",
+    "articles/wipo-brazil-nhan-hieu-kieu-dang-ngon-ngu-de-hieu/": "3579f5dbc4b08e43746c1c0b3da50425913171e54b0a69ef584be55d4359a88c",
+    "en/articles/wipo-brazil-nhan-hieu-kieu-dang-ngon-ngu-de-hieu/": "2f51ef3fc7ae41db863e51a71ce34ce44d8e61da066c3338ad270e42b9675791",
+    "articles/wipo-tajikistan-armenia-dao-tao-tham-phan-so-huu-tri-tue/": "0b7ada33fab8b92c285d2b4f5af90528d9d745f99b03ec8b6bce509a123ee785",
+    "en/articles/wipo-tajikistan-armenia-dao-tao-tham-phan-so-huu-tri-tue/": "28c50bd6b8ebe23b5e47e5d37007765ad9d0bf40bdab8c6839a4bc1038cae091"
+  },
+  "files": {
+    "src/images/wipo-nice-tim-kiem-theo-ngu-nghia.jpg": "0a24320d3dc746499712fce96d21ead96ebfe9e801785338403a49dbdedadce2",
+    "src/images/wipo-brazil-nhan-hieu-kieu-dang-ngon-ngu-de-hieu.jpg": "8759cd37a635f6d42e83f7d82f8307f92b4d78af028021676ae15867fd60e500",
+    "src/images/wipo-tajikistan-armenia-dao-tao-tham-phan-so-huu-tri-tue.jpg": "59f040c21a43e07092d43b451051327ea3ca86603711940c750822fcc29a2b5f",
+    "wipo-18dec-extra-social/batch.json": "37fb6ae75564702a049fba47fdc36df148ab00fbd1c86ac097d9adcd3ed82f5c",
+    "scripts/wipo-18dec-extra-social.py": "30f19b013177cd93d987bae6c81c41d3dfe5c078ca8f687ceefb1b0619884e84"
+  }
+}
