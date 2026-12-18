@@ -1,0 +1,88 @@
+name: 'Verti - 18 December morning edition'
+on:
+  push:
+    branches: [main]
+    paths: ['.github/releases/verti-18dec-am.json']
+permissions:
+  contents: read
+jobs:
+  website:
+    outputs:
+      proof: ${{ steps.proof.outputs.pages }}
+    if: github.repository == 'Troly2025/Verti' && github.run_attempt == 1
+    concurrency:
+      group: verti-cloudflare-production-worker
+      cancel-in-progress: false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Validate site and exact static bundle
+        run: |
+          test "$(git rev-parse HEAD~1)" = eeca768c78fcab21395a737cc7e3d0dfe087068b
+          test "$(git hash-object content/articles.json)" = 486f29e8ee586a3f119fda6d4b630fa3a0d02170
+          npm test
+          bash scripts/test-worker-release.sh
+          npm run build
+          for prefix in articles en/articles; do
+            for slug in atlas-dau-vet-instanton-chan-khong cern-open-research-europe-khong-phi intmosaic-dung-dung-48-de-chip robot-chuyen-mang-ban-dan-hai-chieu bo-thu-quang-germanium-520-gigabit samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd cobifive-chip-dao-dong-toi-uu cam-bien-tu-kim-cuong-buong-cong-huong-laser pin-kem-chat-dien-phan-dac-van-dan-ion robot-dung-mo-hinh-video-khong-tao-khung-hinh nsf-accelphd-cu-nhan-tien-si-sau-nam wto-lap-ban-hoi-tham-brazil-hoa-ky-ds646 my-lay-y-kien-thue-muc-301-viet-nam-thuy-si adb-ldc-100-trieu-usd-ca-phe-viet-nam wipo-asean-ip-register-tinh-trang-phap-ly wipo-sierra-leone-zambia-dua-nghien-cuu-ra-thi-truong wipo-ecovacs-madrid-luot-chi-dinh; do
+              test -s "dist/$prefix/$slug/index.html"
+            done
+          done
+          for f in dist/index.html dist/en/index.html; do
+            grep -Fq 'id="contact"' "$f"
+            test "$(grep -Fo '+41 76543 5869' "$f" | wc -l)" -eq 2
+            test "$(grep -Fo '+84 91 78910 56' "$f" | wc -l)" -eq 2
+          done
+          npm ci --ignore-scripts --no-fund --no-audit
+      - name: Record hashes for the tested output files
+        id: proof
+        run: |
+          python3 - <<'PYPROOF'
+          import hashlib,json,os,xml.etree.ElementTree as ET
+          from pathlib import Path
+          m=json.loads(Path('.github/releases/verti-18dec-am.json').read_text())
+          out={}
+          for rel in m['pages']:
+              path=Path('dist')/rel/('index.html' if rel.endswith('/') else '')
+              data=path.read_bytes()
+              assert (len(data)>3000 and b'verti.ch' in data) if rel.endswith('/') else (data.startswith(b'\xff\xd8') if rel.endswith('.jpg') else data.startswith(b'\x89PNG\r\n\x1a\n') if rel.endswith('.png') else rel.endswith('.svg') and ET.fromstring(data).tag == '{http://www.w3.org/2000/svg}svg')
+              out[rel]=hashlib.sha256(data).hexdigest()
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f:
+              f.write('pages='+json.dumps(out,separators=(',',':'))+'\n')
+          PYPROOF
+      - name: Stage verified pages
+        id: stage
+        env:
+          CLOUDFLARE_ACCOUNT_ID: d29afda5c9fd5a4bb66ffdab0e1d5ab1
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          VERTI_OPERATION: stage
+          WRANGLER_SEND_METRICS: 'false'
+        run: bash scripts/worker-release.sh
+      - name: Promote only that stage
+        env:
+          CLOUDFLARE_ACCOUNT_ID: d29afda5c9fd5a4bb66ffdab0e1d5ab1
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          VERTI_OPERATION: promote
+          VERTI_VERSION_ID: ${{ steps.stage.outputs.version_id }}
+          VERTI_EXPECTED_ACTIVE_VERSION: ${{ steps.stage.outputs.previous_version }}
+          WRANGLER_SEND_METRICS: 'false'
+        run: |
+          ready=0
+          for delay in 5 10 20; do
+            sleep "$delay"
+            if ./node_modules/.bin/wrangler versions view "$VERTI_VERSION_ID" --name steep-meadow-46e1 --json >/dev/null 2>&1; then
+              ready=1
+              break
+            fi
+          done
+          test "$ready" = 1
+          bash scripts/worker-release.sh

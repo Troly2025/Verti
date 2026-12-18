@@ -1,6 +1,1360 @@
 {
   "articles": [
     {
+      "slug": "atlas-dau-vet-instanton-chan-khong",
+      "status": "published",
+      "date": "2026-12-18",
+      "category": "future-research",
+      "title": {
+        "vi": "ATLAS đo dấu vết của chân không như thế nào?",
+        "en": "How can ATLAS look for a trace of the vacuum?"
+      },
+      "summary": {
+        "vi": "Nhóm ATLAS tại CERN gần Genève thấy một dấu hiệu phù hợp với instanton trong dữ liệu va chạm proton. Kết quả 3,5 sigma chưa phải phát hiện.",
+        "en": "The ATLAS team at CERN near Geneva found a feature consistent with instantons in proton-collision data. At 3.5 sigma, it is not a discovery."
+      },
+      "source": {
+        "name": "CERN / ATLAS",
+        "url": "https://home.cern/atlas-sees-possible-hint-of-instantons/"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Cơ chế",
+            "paragraphs": [
+              "Instanton không phải hạt bay tới máy dò. Trong lý thuyết tương tác mạnh, đó là một chuyển tiếp lượng tử ngắn giữa những trạng thái chân không tương đương. ATLAS tìm hệ quả gián tiếp: nhiều hạt mang điện tỏa theo các hướng, thay vì vài chùm hẹp."
+            ]
+          },
+          {
+            "heading": "Đọc đúng bằng chứng",
+            "paragraphs": [
+              "Trong bản thảo 2611.22092, nhóm dùng dữ liệu va chạm proton 13 TeV với điều kiện ít va chạm chồng lấp, rồi so hình dạng và số hạt với mô hình nền. Phần dư 3,5 sigma có thể đáng theo dõi nhưng còn phụ thuộc cách mô hình hóa nền. Cần dữ liệu độc lập và kiểm tra khác trước khi kết luận."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "The mechanism",
+            "paragraphs": [
+              "An instanton is not a particle that reaches the detector. In the theory of the strong interaction it is a brief quantum transition between equivalent vacuum configurations. ATLAS looks for indirect signs such as charged particles spread broadly instead of concentrated in a few narrow jets."
+            ]
+          },
+          {
+            "heading": "What the data support",
+            "paragraphs": [
+              "Preprint 2611.22092 uses low-pileup 13 TeV proton collisions to compare event shape and particle activity against a background model. The 3.5-sigma excess merits more tests, but it depends on how the background is understood. Independent data and cross-checks are needed."
+            ]
+          }
+        ]
+      },
+      "references": [
+        {
+          "url": "https://arxiv.org/abs/2611.22092",
+          "label": {
+            "vi": "Bản thảo nghiên cứu",
+            "en": "Research preprint"
+          }
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/atlas-dau-vet-instanton-chan-khong.jpg",
+          "alt": {
+            "vi": "Sơ đồ biên tập Verti: ATLAS đo dấu vết của chân không như thế nào?",
+            "en": "Verti editorial diagram: How can ATLAS look for a trace of the vacuum?"
+          },
+          "credit": "Minh họa biên tập / Editorial illustration: Verti"
+        }
+      ]
+    },
+    {
+      "slug": "cern-open-research-europe-khong-phi",
+      "status": "published",
+      "date": "2026-12-18",
+      "category": "cooperation",
+      "title": {
+        "vi": "Ai trả tiền khi bài khoa học miễn phí cho cả tác giả lẫn độc giả?",
+        "en": "Who pays when a research paper is free to publish and read?"
+      },
+      "summary": {
+        "vi": "Tại Genève, CERN vận hành Open Research Europe với sự hỗ trợ của 17 tổ chức. Mô hình chuyển chi phí xuất bản từ từng bài sang hạ tầng dùng chung.",
+        "en": "In Geneva, CERN operates Open Research Europe with support from 17 organisations. The model shifts publishing costs from individual papers to shared infrastructure."
+      },
+      "source": {
+        "name": "CERN",
+        "url": "https://home.cern/in-case-you-missed-it-new-publishing-option-available-to-the-cern-community/"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Mỗi bên góp gì?",
+            "paragraphs": [
+              "Ủy ban châu Âu lập nền tảng năm 2021; CERN đảm nhiệm vận hành kỹ thuật trong giai đoạn mới, với sự hỗ trợ của 17 tổ chức nghiên cứu và tài trợ tại châu Âu. CERN nói nền tảng có thể phục vụ hơn 2,5 triệu nhà nghiên cứu; đây là phạm vi tiếp cận, không phải số người đã đăng bài."
+            ]
+          },
+          {
+            "heading": "Miễn phí không có nghĩa không tốn tiền",
+            "paragraphs": [
+              "Tác giả và độc giả đủ điều kiện không trả phí xuất bản hoặc đọc. Chi phí hạ tầng và vận hành vẫn tồn tại; năng lực biên tập, phản biện công khai và nguồn tài trợ dài hạn quyết định chất lượng. Nền tảng bổ sung cho kho preprint và tạp chí chứ chưa thay thế chúng. Nhóm bên ngoài cần kiểm tra điều kiện tham gia trước khi gửi bài."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Who contributes what?",
+            "paragraphs": [
+              "The European Commission established the platform in 2021. CERN now provides technical operations, supported by 17 European research organisations and funders. CERN says the platform is available to over 2.5 million researchers, not that this many people have published."
+            ]
+          },
+          {
+            "heading": "Free to use is not free to run",
+            "paragraphs": [
+              "Eligible authors are not charged to publish, and readers pay no access fees. Infrastructure and publishing services still need sustained funding, editorial capacity and transparent review. The platform complements repositories and journals rather than replacing them. External groups should check eligibility before submitting."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/cern-open-research-europe-khong-phi.jpg",
+          "alt": {
+            "vi": "Sơ đồ biên tập Verti: Ai trả tiền khi bài khoa học miễn phí cho cả tác giả lẫn độc giả?",
+            "en": "Verti editorial diagram: Who pays when a research paper is free to publish and read?"
+          },
+          "credit": "Minh họa biên tập / Editorial illustration: Verti"
+        }
+      ]
+    },
+    {
+      "slug": "intmosaic-dung-dung-48-de-chip",
+      "status": "published",
+      "date": "2026-12-18",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Dựng đứng 48 đế chip: Đường dây chạy ở đâu nếu không xuyên silicon?",
+        "en": "How do 48 chip dies connect without drilling through silicon?"
+      },
+      "summary": {
+        "vi": "Đại học Tokyo và Cơ quan Khoa học và Công nghệ Nhật Bản đã thử nghiệm IntMOSAIC. Thay vì khoan lỗ xuyên các đế chip, nhóm chuyển dây dẫn xuống một đế trung gian hữu cơ. Nguyên mẫu mới kiểm chứng kết nối điện, chưa phải bộ nhớ hoàn chỉnh.",
+        "en": "The University of Tokyo and the Japan Science and Technology Agency tested IntMOSAIC, which moves interconnects into an organic substrate rather than drilling through the silicon. The prototype verified electrical links, not a complete memory product."
+      },
+      "source": {
+        "name": "Đại học Tokyo và Cơ quan Khoa học và Công nghệ Nhật Bản",
+        "url": "https://www.jst.go.jp/pr/announce/20261215/index.html"
+      },
+      "images": [
+        {
+          "src": "/images/intmosaic-dung-dung-48-de-chip.jpg",
+          "alt": {
+            "vi": "Sơ đồ Verti: Dựng đứng 48 đế chip: Đường dây chạy ở đâu nếu không xuyên silicon?",
+            "en": "Verti editorial illustration: How do 48 chip dies connect without drilling through silicon?"
+          },
+          "credit": "Minh họa biên tập / Editorial illustration: VERTI"
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Nếu đường dây không đi xuyên chip, nó đi đâu?",
+            "paragraphs": [
+              "Để tạo bộ nhớ băng thông cao, nhiều đế chip thường được chồng lên nhau và nối theo chiều dọc qua các lỗ dẫn xuyên silicon. Trong thiết kế công bố ngày 15/12, nhóm Đại học Tokyo dựng các đế chip vuông góc với đế nền. Đường nối giữa chúng đi trong đế trung gian hữu cơ, tương tự đưa dây xuống một mặt phẳng chung thay vì chạy xuyên từng tấm."
+            ]
+          },
+          {
+            "heading": "Mẫu 48 đế chứng minh điều gì?",
+            "paragraphs": [
+              "Ở cụm kiểm thử, các đường được đo đều có kết nối; tín hiệu đạt tới 6,4 gigabit mỗi giây trên một đường. Các giá trị 84 GB dung lượng, 3,1 TB mỗi giây và 1,10 picojoule mỗi bit là ước tính cho thiết kế áp dụng kỹ thuật, không phải số đo của một bộ nhớ hoàn chỉnh."
+            ]
+          },
+          {
+            "heading": "Bước tiếp theo là làm bộ nhớ chạy thật",
+            "paragraphs": [
+              "Cách đi dây khác có thể đơn giản hóa một số công đoạn đắt tiền. Trước khi nói tới thay thế bộ nhớ băng thông cao, vẫn phải kiểm chứng khả năng chạy bộ nhớ thật, thoát nhiệt, tỷ lệ lắp ráp đạt chuẩn và chi phí. Công trình được giới thiệu tại hội nghị thiết bị điện tử IEEE IEDM ở Hoa Kỳ."
+            ]
+          },
+          {
+            "heading": "Nguồn gốc",
+            "paragraphs": [
+              "https://www.jst.go.jp/pr/announce/20261215/index.html | https://www.t.u-tokyo.ac.jp/press/pr2026-12-15-001"
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Where do the connections go?",
+            "paragraphs": [
+              "High-bandwidth memory normally stacks dies and links them vertically through the silicon. In the design jointly announced on 15 December, the University of Tokyo team stands the dies upright and carries the wiring in an organic interposer, a common substrate beneath them."
+            ]
+          },
+          {
+            "heading": "What did the 48-die prototype show?",
+            "paragraphs": [
+              "The team confirmed continuity across the measured paths and signal quality up to 6.4 gigabits per second per connection. The projected 84 GB capacity, 3.1 TB/s bandwidth and 1.10 picojoules per bit are design estimates, not performance measured on a finished memory product."
+            ]
+          },
+          {
+            "heading": "The next test is working memory",
+            "paragraphs": [
+              "Moving the wiring could simplify some expensive manufacturing steps. Functional memory, cooling, assembly yield and cost still need to be demonstrated before drawing comparisons with commercial high-bandwidth memory. The work was presented at IEEE IEDM in the United States."
+            ]
+          },
+          {
+            "heading": "Primary source",
+            "paragraphs": [
+              "https://www.jst.go.jp/pr/announce/20261215/index.html | https://www.t.u-tokyo.ac.jp/press/pr2026-12-15-001"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "robot-chuyen-mang-ban-dan-hai-chieu",
+      "status": "published",
+      "date": "2026-12-18",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Robot nhấc một màng mỏng cấp nguyên tử khỏi tấm nền thế nào?",
+        "en": "How does a robot pick up an atomically thin film?"
+      },
+      "summary": {
+        "vi": "Nhóm Đại học Đông Nam và các đối tác ở Trung Quốc dùng robot để chuyển màng bán dẫn sang tấm nền khác mà không làm hỏng bề mặt. Hơn 95% trong bộ 720 linh kiện molypden disulfua đạt tiêu chí của thí nghiệm.",
+        "en": "Researchers led by Southeast University used a robot to move semiconductor films between substrates without damaging the interface. More than 95% of the 720 molybdenum disulfide devices passed in the reported test."
+      },
+      "source": {
+        "name": "Đại học Đông Nam và Nature Electronics",
+        "url": "https://physics.seu.edu.cn/2026/1217/c23138a594701/pagem.htm"
+      },
+      "images": [
+        {
+          "src": "/images/robot-chuyen-mang-ban-dan-hai-chieu.jpg",
+          "alt": {
+            "vi": "Sơ đồ Verti: Robot nhấc một màng mỏng cấp nguyên tử khỏi tấm nền thế nào?",
+            "en": "Verti editorial illustration: How does a robot pick up an atomically thin film?"
+          },
+          "credit": "Minh họa biên tập / Editorial illustration: VERTI"
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Bài toán là nhấc lên và đặt xuống mà không làm nhăn",
+            "paragraphs": [
+              "Ngày 17/12, Đại học Đông Nam tại Nam Kinh cùng Đại học Công nghệ Đại Liên, Phòng thí nghiệm Vật liệu Liêu Ninh và Đại học Bách khoa Hồng Kông công bố một hệ thống chuyển khô. Màng bán dẫn mỏng dễ rách, nhăn hoặc bám bẩn khi được đưa từ nền tạo màng sang nền làm linh kiện."
+            ]
+          },
+          {
+            "heading": "Cánh tay robot căn lực thay cho thao tác tay",
+            "paragraphs": [
+              "Cánh tay robot nhấc màng qua lớp tiếp xúc tạm, sau đó đặt và nhả màng bằng cách kiểm soát lực và độ bám. Nhóm báo cáo bề mặt tiếp giáp có độ nhám dưới 0,2 nanomet trên tấm hai inch, và trình diễn xếp tối đa 20 lớp. Đại học Đông Nam nói thao tác chuyển hiệu quả hơn khoảng mười lần so với làm tay trong phép so sánh của họ."
+            ]
+          },
+          {
+            "heading": "Tỷ lệ đạt là của linh kiện thử",
+            "paragraphs": [
+              "Trong thử nghiệm 720 linh kiện molypden disulfua đơn lớp, tỷ lệ đạt vượt 95%. Con số này không phải tỷ lệ đạt ở dây chuyền sản xuất tấm 300 mm, và không cho biết một bộ xử lý hoàn chỉnh sẽ chạy ra sao. Bước sau là thử độ lặp lại và mức nhiễm bẩn ở quy mô lớn hơn."
+            ]
+          },
+          {
+            "heading": "Nguồn gốc",
+            "paragraphs": [
+              "https://physics.seu.edu.cn/2026/1217/c23138a594701/pagem.htm | https://www.nature.com/articles/s41928-026-01747-5"
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "The hard part is moving the film intact",
+            "paragraphs": [
+              "On 17 December, Southeast University in Nanjing and collaborators at Dalian University of Technology, Liaoning Academy of Materials and Hong Kong Polytechnic University reported a dry-transfer platform. Atomically thin films can wrinkle, tear or collect contamination when moved from the surface where they are grown to a device substrate."
+            ]
+          },
+          {
+            "heading": "A robot controls the force",
+            "paragraphs": [
+              "The platform uses a temporary contact layer to pick up and release the film while controlling adhesion and force. The researchers report interface roughness below 0.2 nanometres over two-inch wafers, and demonstrate stacking up to 20 layers. The university reported roughly tenfold higher transfer efficiency than manual handling in its comparison."
+            ]
+          },
+          {
+            "heading": "Device yield is not factory yield",
+            "paragraphs": [
+              "Over 95% of the 720 single-layer molybdenum disulfide devices met the experimental criteria. This does not establish yield on a 300 mm production line or the performance of a finished processor. Larger substrates, contamination and repeatability are the next questions."
+            ]
+          },
+          {
+            "heading": "Primary source",
+            "paragraphs": [
+              "https://physics.seu.edu.cn/2026/1217/c23138a594701/pagem.htm | https://www.nature.com/articles/s41928-026-01747-5"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "bo-thu-quang-germanium-520-gigabit",
+      "status": "published",
+      "date": "2026-12-18",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Một bước sóng ánh sáng mang 520 gigabit mỗi giây như thế nào?",
+        "en": "How can one wavelength carry 520 gigabits per second?"
+      },
+      "summary": {
+        "vi": "GlobalFoundries tại Malta, bang New York, trình diễn linh kiện chuyển tín hiệu ánh sáng thành tín hiệu điện trên nền tảng quang tử silicon 300 mm. Mốc 520 gigabit mỗi giây là phép đo linh kiện trong phòng thử, không phải tốc độ sản phẩm đã giao.",
+        "en": "GlobalFoundries in Malta, New York, demonstrated a device that converts light into electrical signals on a 300 mm silicon-photonics platform. Its 520-gigabit-per-second test is a laboratory device result, not the throughput of a shipping product."
+      },
+      "source": {
+        "name": "GlobalFoundries, Nature",
+        "url": "https://www.nature.com/articles/s41586-026-11314-9"
+      },
+      "images": [
+        {
+          "src": "/images/bo-thu-quang-germanium-520-gigabit.jpg",
+          "alt": {
+            "vi": "Sơ đồ Verti: Một bước sóng ánh sáng mang 520 gigabit mỗi giây như thế nào?",
+            "en": "Verti editorial illustration: How can one wavelength carry 520 gigabits per second?"
+          },
+          "credit": "Minh họa biên tập / Editorial illustration: VERTI"
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Bộ thu phải phân biệt nhiều mức sáng",
+            "paragraphs": [
+              "Để chuyển dữ liệu bằng ánh sáng, bộ phát thay đổi biên độ tín hiệu; ở đầu kia, linh kiện thu quang đổi biến thiên ánh sáng thành tín hiệu điện. Khi gán nhiều mức cho tín hiệu, mỗi ký hiệu có thể mang thêm thông tin, nhưng bộ thu cũng khó phân biệt giữa các mức hơn."
+            ]
+          },
+          {
+            "heading": "Đo trên cùng một bước sóng",
+            "paragraphs": [
+              "Bài báo công bố ngày 16/12 trên Nature mô tả linh kiện germanium trên silicon của nhóm GlobalFoundries. Nhóm đạt 448 gigabit mỗi giây với điều chế bốn mức và tới 520 gigabit mỗi giây với điều chế sáu mức, trên một bước sóng. Thiết bị thuộc nền tảng quang tử silicon có thể chế tạo trên tấm 300 mm."
+            ]
+          },
+          {
+            "heading": "Nhanh trong phòng thử chưa đủ",
+            "paragraphs": [
+              "Phép đo dùng thiết bị ngoài và chưa tích hợp bộ khuếch đại chuyển dòng thành điện áp. Cần thêm dữ liệu về tỷ lệ lỗi bit, năng lượng mỗi bit và độ tin cậy của bộ thu phát hoàn chỉnh trước khi suy ra tốc độ hay hiệu quả của một sản phẩm trung tâm dữ liệu."
+            ]
+          },
+          {
+            "heading": "Nguồn gốc",
+            "paragraphs": [
+              "https://www.nature.com/articles/s41586-026-11314-9 | https://doi.org/10.1038/s41586-026-11314-9"
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "The receiver has to tell levels apart",
+            "paragraphs": [
+              "An optical transmitter varies the signal amplitude to carry data. The detector turns those light changes back into an electrical signal. Using more amplitude levels can carry more information per symbol, but makes the levels harder to distinguish at the receiver."
+            ]
+          },
+          {
+            "heading": "The rate is on one wavelength",
+            "paragraphs": [
+              "In Nature on 16 December, GlobalFoundries reported a germanium-on-silicon detector reaching 448 gigabits per second with four-level modulation and up to 520 with six-level modulation on a single wavelength. It was made on a 300 mm silicon-photonics platform."
+            ]
+          },
+          {
+            "heading": "A device test is not a complete transceiver",
+            "paragraphs": [
+              "The measurements used external instrumentation without an integrated transimpedance amplifier. A complete link still has to demonstrate error rates, energy per bit and reliability before the lab result can be translated into data-centre product performance."
+            ]
+          },
+          {
+            "heading": "Primary source",
+            "paragraphs": [
+              "https://www.nature.com/articles/s41586-026-11314-9 | https://doi.org/10.1038/s41586-026-11314-9"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd",
+      "status": "published",
+      "date": "2026-12-18",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Samsung tính nâng đầu tư chip ở Texas lên 133 tỷ USD: Nhà máy nào đã chạy?",
+        "en": "Samsung plans up to $133 billion in Texas chip investment. Which fab is running?"
+      },
+      "summary": {
+        "vi": "Samsung nâng trần kế hoạch đầu tư bán dẫn tại Texas lên 133 tỷ USD, với khoảng 75 tỷ USD dành cho ba cơ sở chế tạo bổ sung ở Taylor. Con số lũy kế không phải vốn đã chi hay công suất đã đưa vào sản xuất.",
+        "en": "Samsung plans to raise cumulative semiconductor investment in Texas to as much as $133 billion, including about $75 billion for three additional Taylor fabs. The figure is a plan, not money already spent or production capacity in service."
+      },
+      "source": {
+        "name": "Samsung Semiconductor",
+        "url": "https://semiconductor.samsung.com/sas/local-news/samsung-electronics-to-expand-advanced-semiconductor-manufacturing-investment-in-texas-to-us133-billion/"
+      },
+      "images": [
+        {
+          "src": "/images/samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd.jpg",
+          "alt": {
+            "vi": "Sơ đồ Verti: Samsung tính nâng đầu tư chip ở Texas lên 133 tỷ USD: Nhà máy nào đã chạy?",
+            "en": "Verti editorial illustration: Samsung plans up to $133 billion in Texas chip investment. Which fab is running?"
+          },
+          "credit": "Minh họa biên tập / Editorial illustration: VERTI"
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Ba cơ sở mới để làm gì?",
+            "paragraphs": [
+              "Samsung Electronics của Hàn Quốc công bố qua Samsung Austin Semiconductor kế hoạch mở rộng tại Austin và Taylor, bang Texas, Hoa Kỳ. Hãng dự kiến dành khoảng 75 tỷ USD cho ba cơ sở chế tạo bổ sung ở Taylor. Các cơ sở này hướng tới chip logic dùng tiến trình 2 nanomet hoặc nhỏ hơn, chẳng hạn đế logic cho bộ nhớ băng thông cao, và hỗ trợ đóng gói tiên tiến."
+            ]
+          },
+          {
+            "heading": "Đang vận hành không đồng nghĩa sản xuất hàng loạt",
+            "paragraphs": [
+              "Samsung cho biết nhà máy Taylor đầu tiên đang vận hành và đặt mục tiêu sản xuất hàng loạt năm 2027. Nhà máy thứ hai đang xây, với mục tiêu bắt đầu sản xuất năm 2030. Con số tối đa 133 tỷ USD lấy kế hoạch trước hơn 37 tỷ USD làm điểm xuất phát, không phải một khoản tăng thêm 133 tỷ USD. Công bố không nói cả ba cơ sở bổ sung đã xây xong."
+            ]
+          },
+          {
+            "heading": "Nên nhìn vào sản lượng cụ thể",
+            "paragraphs": [
+              "Với phía cung ứng, đơn hàng thiết bị, lịch thẩm định dây chuyền và sản lượng đạt chuẩn là những tín hiệu đáng theo dõi. Mốc doanh nghiệp đặt ra không tự xác nhận công suất, khách hàng hay đơn hàng của từng nhà máy."
+            ]
+          },
+          {
+            "heading": "Nguồn gốc",
+            "paragraphs": [
+              "https://semiconductor.samsung.com/sas/local-news/samsung-electronics-to-expand-advanced-semiconductor-manufacturing-investment-in-texas-to-us133-billion/"
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What are the additional fabs for?",
+            "paragraphs": [
+              "South Korea’s Samsung Electronics announced plans through Samsung Austin Semiconductor to expand its operations in Austin and Taylor, Texas. It earmarked about $75 billion for three additional Taylor fabrication facilities to make chips on 2-nanometre and smaller logic processes, including base dies for high-bandwidth memory, and to support advanced packaging."
+            ]
+          },
+          {
+            "heading": "Operating is not the same as producing at scale",
+            "paragraphs": [
+              "Samsung says its first Taylor fab is operating and targets mass production in 2027. It says the second is under construction with production targeted for 2030. The up-to-$133 billion figure builds on a previous plan of more than $37 billion; it is not an extra $133 billion or confirmation that the three additional plants are complete."
+            ]
+          },
+          {
+            "heading": "What would signal actual capacity?",
+            "paragraphs": [
+              "Equipment orders, line qualification and qualified output are stronger indicators than an investment ceiling. Corporate targets do not by themselves establish output, customers or orders for an individual facility."
+            ]
+          },
+          {
+            "heading": "Primary source",
+            "paragraphs": [
+              "https://semiconductor.samsung.com/sas/local-news/samsung-electronics-to-expand-advanced-semiconductor-manufacturing-investment-in-texas-to-us133-billion/"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "cobifive-chip-dao-dong-toi-uu",
+      "status": "published",
+      "date": "2026-12-18",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Một chip cho các tín hiệu dao động để tìm lời giải nhanh ra sao?",
+        "en": "How can a chip use oscillations to find a good answer faster?"
+      },
+      "summary": {
+        "vi": "Chip COBIFIVE của nhóm Đại học Minnesota dùng năm lõi dao động để tìm lời giải cho bài toán tối ưu. Thời gian khoảng 0,3 mili giây trong phép thử không có nghĩa mọi lần đều đạt nghiệm tốt nhất.",
+        "en": "The University of Minnesota team’s COBIFIVE chip uses five oscillating cores to search for optimization solutions. Its test time of about 0.3 milliseconds does not mean every run found the best possible answer."
+      },
+      "source": {
+        "name": "Đại học Minnesota, Nature Electronics",
+        "url": "https://www.nature.com/articles/s41928-026-01744-8"
+      },
+      "images": [
+        {
+          "src": "/images/cobifive-chip-dao-dong-toi-uu.jpg",
+          "alt": {
+            "vi": "Sơ đồ Verti: Một chip cho các tín hiệu dao động để tìm lời giải nhanh ra sao?",
+            "en": "Verti editorial illustration: How can a chip use oscillations to find a good answer faster?"
+          },
+          "credit": "Minh họa biên tập / Editorial illustration: VERTI"
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Dao động làm việc gì?",
+            "paragraphs": [
+              "Công bố ngày 17/12 trên Nature Electronics mô tả một chip CMOS năm lõi do nhóm Đại học Minnesota ở Hoa Kỳ phát triển. Các bộ dao động trên chip ảnh hưởng lẫn nhau. Khi chúng ổn định, trạng thái của chúng có thể biểu diễn một lời giải cho bài toán tối ưu được mã hóa. Chip là phần cứng cổ điển, không dùng máy tính lượng tử."
+            ]
+          },
+          {
+            "heading": "Tốc độ và chất lượng là hai thước đo khác nhau",
+            "paragraphs": [
+              "Nhóm báo cáo khoảng 0,3 mili giây với bài toán 45 spin, tính cả lập trình và đọc kết quả; công suất khoảng 24 miliwatt là của mỗi lõi, không phải toàn bộ máy. Trong một ví dụ, 29,8% lượt thử tìm đúng nghiệm tối ưu, trong khi 99,9% đạt tiêu chí năng lượng 95% của nhóm. Hai tỷ lệ không đo cùng một mức chính xác."
+            ]
+          },
+          {
+            "heading": "Cần kiểm tra theo bài toán muốn giải",
+            "paragraphs": [
+              "Bước tiếp theo là đối chiếu trên bài toán lớn hơn, tính cả năng lượng của hệ thống và dùng bộ giải cổ điển đã được tối ưu làm mốc so sánh. Kết quả hiện tại cho thấy cách tìm lời giải gần đúng bằng phần cứng, không phải bảo đảm tối ưu ở mọi lượt."
+            ]
+          },
+          {
+            "heading": "Nguồn gốc",
+            "paragraphs": [
+              "https://www.nature.com/articles/s41928-026-01744-8 | https://doi.org/10.1038/s41928-026-01744-8"
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What do the oscillations do?",
+            "paragraphs": [
+              "Published in Nature Electronics on 17 December, the US University of Minnesota team’s five-core CMOS chip lets coupled oscillators influence one another. When they settle, their states can represent a candidate solution to the encoded optimization problem. The hardware is classical, not a quantum computer."
+            ]
+          },
+          {
+            "heading": "Speed and solution quality are different metrics",
+            "paragraphs": [
+              "The group reported about 0.3 milliseconds for a 45-spin problem including programming and readout, and about 24 milliwatts for each core, not the full system. In one example, 29.8% of runs found the exact optimum, whereas 99.9% met the authors’ 95% energy criterion. The figures reflect different thresholds."
+            ]
+          },
+          {
+            "heading": "The next comparison needs larger problems",
+            "paragraphs": [
+              "Testing on larger problems, counting system-wide energy and comparing with tuned classical solvers will help establish where the approach is useful. This is an approach to finding approximate solutions rather than a guarantee of global optimality."
+            ]
+          },
+          {
+            "heading": "Primary source",
+            "paragraphs": [
+              "https://www.nature.com/articles/s41928-026-01744-8 | https://doi.org/10.1038/s41928-026-01744-8"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "cam-bien-tu-kim-cuong-buong-cong-huong-laser",
+      "status": "published",
+      "date": "2026-12-18",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Vì sao cho ánh sáng đi nhiều lượt giúp kim cương đo từ trường?",
+        "en": "Why can repeated passes of light help diamond sense a magnetic field?"
+      },
+      "summary": {
+        "vi": "Một nhóm nghiên cứu ở Đức đặt kim cương trong buồng cộng hưởng laser. So với phép đo cho ánh sáng đi qua một lần, độ nhạy từ cải thiện 180 lần trong bố trí thí nghiệm; mốc femtotesla vẫn là mô phỏng.",
+        "en": "A German research team placed diamond inside a laser cavity. Its setup improved magnetic sensitivity 180-fold against a single-pass reference; femtotesla performance remains simulated."
+      },
+      "source": {
+        "name": "Nature Communications",
+        "url": "https://www.nature.com/articles/s41467-026-80051-4"
+      },
+      "images": [
+        {
+          "src": "/images/cam-bien-tu-kim-cuong-buong-cong-huong-laser.jpg",
+          "alt": {
+            "vi": "Minh họa biên tập: ánh sáng phản xạ qua một mẫu kim cương giữa hai gương, không phải ảnh thí nghiệm.",
+            "en": "Editorial diagram of light passing a diamond sample between two mirrors; not a laboratory photograph."
+          },
+          "credit": "Minh họa biên tập / Editorial illustration: Verti"
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Đức thử đo từ trường bằng tín hiệu ánh sáng",
+            "paragraphs": [
+              "Nhóm Đại học Humboldt Berlin, Viện Ferdinand-Braun và Viện Leibniz về biến đổi bề mặt công bố kết quả đã qua phản biện trên Nature Communications ngày 17/12/2026. Cảm biến dùng các tâm khuyết tật nitơ–lỗ trống trong kim cương. Sự thay đổi trạng thái của các tâm này theo từ trường được chuyển thành thay đổi tín hiệu ánh sáng."
+            ]
+          },
+          {
+            "heading": "Hai con số có hai ý nghĩa",
+            "paragraphs": [
+              "Trong buồng cộng hưởng, ánh sáng tương tác nhiều lần với mẫu thay vì chỉ đi qua một lượt. Gần ngưỡng bắt đầu phát laser, nhóm ghi nhận độ tương phản quang lớn hơn 475 lần và độ nhạy từ tốt hơn 180 lần so với chính bố trí một lượt dùng làm đối chứng. Đó không phải mức tăng so với mọi cảm biến từ trên thị trường."
+            ]
+          },
+          {
+            "heading": "Điều vẫn phải đo",
+            "paragraphs": [
+              "Mức pico­tesla theo căn bậc hai của hertz là dự báo giới hạn nhiễu photon rút ra từ dữ liệu. Mức femtotesla là mô phỏng với cải tiến thiết bị, không phải độ nhạy đo trực tiếp. Công trình đã có bản thảo từ 31/12/2025; điểm mới của ngày 17/12/2026 là công bố qua phản biện. Việc kiểm chứng độ nhạy tuyệt đối và nhiễu môi trường sẽ quan trọng hơn việc chỉ so hệ số cải thiện."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Reading a magnetic field through light",
+            "paragraphs": [
+              "Researchers from Humboldt University of Berlin, the Ferdinand-Braun-Institut and the Leibniz Institute of Surface Modification in Germany published the peer-reviewed accepted work in Nature Communications on 17 December 2026. Nitrogen-vacancy centres in diamond respond to changes in magnetic fields, and the sensor reads that response optically."
+            ]
+          },
+          {
+            "heading": "Two gains, two different meanings",
+            "paragraphs": [
+              "Inside a laser cavity the light interacts with the material repeatedly, rather than passing through once. Close to the onset of lasing, the researchers reported 475 times the optical contrast and 180 times the magnetic sensitivity of their single-pass reference. These are gains against one setup, not against every commercial magnetometer."
+            ]
+          },
+          {
+            "heading": "What has yet to be measured",
+            "paragraphs": [
+              "The picotesla-scale shot-noise limit was projected from measurements. Femtotesla sensitivity was simulated with device improvements, not measured directly. The first preprint appeared on 31 December 2025; 17 December 2026 marks peer-reviewed publication, not a new invention. The next useful comparisons are absolute sensitivity and performance under environmental noise."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "pin-kem-chat-dien-phan-dac-van-dan-ion",
+      "status": "published",
+      "date": "2026-12-18",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Vì sao chất điện phân đặc hơn vẫn có thể giúp ion kẽm di chuyển?",
+        "en": "How can a thicker electrolyte still help zinc ions move?"
+      },
+      "summary": {
+        "vi": "Nhóm Đại học Sơn Đông và Đại học Khoa học và Công nghệ Duy Phường thử chất điện phân nước chứa silica và sorbitol. Điện phân có độ nhớt cao hơn, nhưng theo nhóm, đường dẫn vi mô vẫn hỗ trợ ion kẽm trong mẫu pin thí nghiệm.",
+        "en": "Shandong University and Weifang University of Science and Technology researchers tested a water-based electrolyte with silica and sorbitol. It was more viscous, yet microscopic pathways still supported zinc-ion transport in their laboratory cells."
+      },
+      "source": {
+        "name": "Nature Communications",
+        "url": "https://www.nature.com/articles/s41467-026-79955-y"
+      },
+      "images": [
+        {
+          "src": "/images/pin-kem-chat-dien-phan-dac-van-dan-ion.jpg",
+          "alt": {
+            "vi": "Sơ đồ minh họa đường đi của ion kẽm trong chất điện phân, không phải ảnh cấu trúc thật.",
+            "en": "Editorial diagram of possible zinc-ion pathways; not a micrograph."
+          },
+          "credit": "Minh họa biên tập / Editorial illustration: Verti"
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Nhìn vào đường đi của ion, không chỉ độ đặc",
+            "paragraphs": [
+              "Nghiên cứu của các tác giả ở Trung Quốc, đăng ngày 17/12/2026, xem xét chất điện phân dạng keo. Nhóm giải thích rằng các hạt silica giúp môi trường bền hơn và tạo đường dẫn vi mô; sorbitol giảm bám silica không đều trên điện cực âm. Vì vậy, trong mẫu này, độ nhớt tăng không đồng nghĩa ion kẽm di chuyển chậm hơn."
+            ]
+          },
+          {
+            "heading": "Hai phép thử riêng",
+            "paragraphs": [
+              "Nhóm báo cáo mẫu pin dạng túi giữ 82,3% dung lượng ban đầu sau 30 ngày lưu trữ. Một phép thử sạc–xả riêng ở 60°C và 5 mA/cm² ghi 104,9% so với dung lượng ban đầu sau 130 chu kỳ. Con số sau phụ thuộc mốc so sánh và điều kiện đo; đó không phải hiệu suất năng lượng trên 100%."
+            ]
+          },
+          {
+            "heading": "Chưa thể suy ra tuổi thọ thương mại",
+            "paragraphs": [
+              "Kết quả là tín hiệu về cách thiết kế đường dẫn ion ngay trong chất điện phân. Để biết liệu công nghệ có hợp cho lưu trữ điện lưới không, vẫn cần dữ liệu chu kỳ dài, suy giảm theo thời gian, mật độ năng lượng và chi phí ở quy mô lớn."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Look at pathways, not just viscosity",
+            "paragraphs": [
+              "The researchers in China reported the accepted study on 17 December 2026. They attribute the result to microscopic pathways in a silica-containing colloid, while sorbitol reduced uneven silica adsorption on the negative electrode. In this formulation, a thicker electrolyte did not mean slower zinc-ion transport."
+            ]
+          },
+          {
+            "heading": "Two separate tests",
+            "paragraphs": [
+              "The team reported pouch cells retaining 82.3% of their starting capacity after 30 days in storage. A separate cycling test at 60°C and 5 mA/cm² recorded 104.9% of starting capacity after 130 cycles. This is relative to the chosen baseline under specified conditions, not energy efficiency above 100%."
+            ]
+          },
+          {
+            "heading": "What would make it practical?",
+            "paragraphs": [
+              "The work suggests a way to help ions travel through the electrolyte. Commercial grid storage would still need evidence about long-cycle and calendar ageing, energy density and cost at scale."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "robot-dung-mo-hinh-video-khong-tao-khung-hinh",
+      "status": "published",
+      "date": "2026-12-18",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Robot có thể học từ mô hình video mà không phải tạo video không?",
+        "en": "Can a robot learn from a video model without generating a video?"
+      },
+      "summary": {
+        "vi": "Nhóm NVIDIA, Đại học Công nghệ Nanyang và Đại học Bắc Kinh thử cho robot dùng tín hiệu nội bộ của mô hình video thay vì dựng từng khung hình tương lai. Bản thảo báo cáo 81% thành công trung bình trong năm tác vụ vật lý.",
+        "en": "Researchers from NVIDIA, Nanyang Technological University and Peking University tested whether robots could act from a video model’s internal signals without rendering future frames. Their preprint reports 81% average success across five physical tasks."
+      },
+      "source": {
+        "name": "arXiv; Cosmos-Latent-Policy",
+        "url": "https://arxiv.org/abs/2612.23913"
+      },
+      "images": [
+        {
+          "src": "/images/robot-dung-mo-hinh-video-khong-tao-khung-hinh.jpg",
+          "alt": {
+            "vi": "Minh họa biên tập: tín hiệu từ camera chuyển thành lệnh cho cánh tay robot, không phải khung từ thử nghiệm.",
+            "en": "Editorial diagram of camera signals driving a robot arm; not a frame from the experiment."
+          },
+          "credit": "Minh họa biên tập / Editorial illustration: Verti"
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Từ dự đoán hình ảnh đến hành động",
+            "paragraphs": [
+              "Bản thảo Cosmos-Latent-Policy đăng lên arXiv ngày 15/12/2026. Ý tưởng là dùng thông tin về chuyển động vốn có trong mô hình video để điều khiển robot. Khi chạy điều khiển, cách làm này không cần tạo thành một đoạn phim hoàn chỉnh rồi mới ra lệnh."
+            ]
+          },
+          {
+            "heading": "Năm tác vụ trên robot thật",
+            "paragraphs": [
+              "Theo trang của tác giả, thử nghiệm dùng một cánh tay UR7e trên năm tác vụ, mỗi tác vụ 40 lượt. Nhóm báo cáo trung bình 81,0%, so với 54,5% của phương pháp đối chứng đạt kết quả cao nhất họ đã thử. Tác giả cũng báo độ trễ mỗi nhóm lệnh hành động thấp hơn tới năm lần so với mô hình nền; đó không phải thời gian hoàn tất tác vụ giảm năm lần."
+            ]
+          },
+          {
+            "heading": "Robot đa dụng vẫn là câu hỏi mở",
+            "paragraphs": [
+              "Đây là bản thảo chưa qua phản biện. Năm tác vụ trong một thiết lập hẹp không chứng minh robot làm tốt mọi công việc hay hoạt động an toàn trong sản xuất. Những phép thử độc lập với đồ vật, điều kiện ánh sáng và robot khác nhau mới giúp làm rõ mức độ khái quát."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "From predicting images to acting",
+            "paragraphs": [
+              "The Cosmos-Latent-Policy preprint was posted to arXiv on 15 December 2026. Its idea is to reuse motion information already present inside a video model. At control time, it does not have to render a finished sequence of future frames before issuing an action."
+            ]
+          },
+          {
+            "heading": "Five tasks on a physical robot",
+            "paragraphs": [
+              "The authors’ project page identifies a UR7e arm and 40 trials per task. They report 81.0% average success, compared with 54.5% for their best tested comparator. Action-chunk latency was up to five times lower than their base model; that is not a fivefold reduction in the time needed to finish the task."
+            ]
+          },
+          {
+            "heading": "General-purpose performance is still open",
+            "paragraphs": [
+              "The evidence is from a non-peer-reviewed preprint. Five tasks under a limited setup do not establish general robot competence or production safety. Independent tests with different objects, lighting and hardware would show how well it transfers."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "nsf-accelphd-cu-nhan-tien-si-sau-nam",
+      "status": "published",
+      "date": "2026-12-18",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Mỹ thử lộ trình lấy cả bằng cử nhân và tiến sĩ trong sáu năm",
+        "en": "The US tests a six-year pathway to both a bachelor’s degree and a PhD"
+      },
+      "summary": {
+        "vi": "Quỹ Khoa học Quốc gia Hoa Kỳ thí điểm đưa nghiên cứu vào sớm hơn và nối hai bậc đào tạo. Mốc sáu năm là mục tiêu thiết kế, không phải kết quả đã đạt hay cam kết tuyển sinh.",
+        "en": "The US National Science Foundation is piloting earlier research and better-integrated degrees. Six years is a design objective, not an observed outcome or an admissions guarantee."
+      },
+      "source": {
+        "name": "U.S. National Science Foundation",
+        "url": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd/nsf27-503/solicitation"
+      },
+      "images": [
+        {
+          "src": "/images/nsf-accelphd-cu-nhan-tien-si-sau-nam.jpg",
+          "alt": {
+            "vi": "Minh họa biên tập: lộ trình đào tạo kết nối cử nhân, nghiên cứu sớm và tiến sĩ.",
+            "en": "Editorial diagram linking undergraduate study, early research and a doctorate."
+          },
+          "credit": "Minh họa biên tập / Editorial illustration: Verti"
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Rút ngắn bằng cách nối hai bậc học",
+            "paragraphs": [
+              "Quỹ Khoa học Quốc gia Hoa Kỳ công bố AccelPhD ngày 7/12/2026. Các trường được mời thiết kế lộ trình STEM tích hợp để người học có thể hoàn thành cả bằng cử nhân và tiến sĩ trong sáu năm hoặc ít hơn. Chương trình đề cao nghiên cứu sớm, thực tập và cố vấn, nhưng vẫn yêu cầu làm rõ các bước đánh giá học thuật và bảo vệ luận án."
+            ]
+          },
+          {
+            "heading": "Tài trợ cho dự án của trường",
+            "paragraphs": [
+              "Quỹ dự kiến đầu tư 50 triệu USD mỗi năm, tùy kinh phí; mỗi dự án có thể đề xuất tới 6 triệu USD cho tối đa bảy năm. Hồ sơ đứng tên cơ sở giáo dục đại học được kiểm định và có cơ sở tại Hoa Kỳ. Đây không phải học bổng quốc tế để từng sinh viên tự nộp cho quỹ."
+            ]
+          },
+          {
+            "heading": "Hai hạn đã công bố",
+            "paragraphs": [
+              "Hồ sơ đầy đủ nộp trên Research.gov trước 17:00 giờ địa phương của tổ chức nộp vào 3/3 hoặc 14/9/2027. Mốc 15/12/2026 là buổi giới thiệu đã qua, không phải ngày mở hồ sơ mới. Với các trường Việt Nam, câu hỏi có ích là có thể bỏ bớt phần học trùng và đưa sinh viên vào nhóm nghiên cứu sớm thế nào, mà vẫn kiểm được chất lượng đầu ra."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Integrating the two degrees",
+            "paragraphs": [
+              "The US National Science Foundation announced AccelPhD on 7 December 2026. The pilot invites institutions to design integrated STEM pathways enabling students to finish both a bachelor’s degree and a doctorate within six years or less. It calls for early research, internships and mentoring alongside an explicit plan for academic milestones and dissertation defence."
+            ]
+          },
+          {
+            "heading": "Institutional funding, not individual applications",
+            "paragraphs": [
+              "The foundation anticipates $50 million a year, subject to available funds, and projects may request up to $6 million over no more than seven years. Proposals come from accredited higher-education institutions with a campus in the United States. It is not a scholarship that individual international students apply to NSF for directly."
+            ]
+          },
+          {
+            "heading": "Two proposal deadlines",
+            "paragraphs": [
+              "Full proposals go through Research.gov by 5 pm in the submitting institution’s local time on 3 March or 14 September 2027. The information webinar was on 15 December 2026, not a new launch. Universities in Viet Nam can look at how to reduce duplicated training and offer earlier research experience without giving up standards or support."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "wto-lap-ban-hoi-tham-brazil-hoa-ky-ds646",
+      "status": "published",
+      "date": "2026-12-18",
+      "category": "wto-news",
+      "title": {
+        "vi": "WTO lập ban hội thẩm xem xét thuế bổ sung của Mỹ với hàng Brazil",
+        "en": "WTO establishes panel to review additional US duties on Brazilian goods"
+      },
+      "summary": {
+        "vi": "Ngày 17/12 tại Genève, WTO chấp thuận yêu cầu lần hai của Brazil trong vụ DS646. Thụy Sĩ bảo lưu quyền bên thứ ba. Việc lập ban hội thẩm chưa phải là phán quyết về thuế.",
+        "en": "On 17 December in Geneva, the WTO granted Brazil’s second request in dispute DS646. Switzerland reserved its third-party rights. Establishing a panel is not a ruling on the duties."
+      },
+      "source": {
+        "name": "WTO",
+        "url": "https://www.wto.org/english/news_e/news26_e/dsb_17dec26_587_e.htm"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Từ yêu cầu lần đầu đến quyết định lập ban",
+            "paragraphs": [
+              "Brazil yêu cầu xem xét hai biện pháp thuế bổ sung của Mỹ với hàng xuất xứ Brazil. Mỹ phản đối việc lập ban tại cuộc họp 24/11. Khi Brazil đưa yêu cầu lần hai, Cơ quan Giải quyết Tranh chấp WTO ngày 17/12 đồng ý thành lập ban hội thẩm. Đây là bước tiến mới so với cuộc họp tháng 11."
+            ]
+          },
+          {
+            "heading": "Hai biện pháp, không phải một mức thuế chung",
+            "paragraphs": [
+              "Theo bản tin WTO, một biện pháp áp thuế bổ sung 25% và biện pháp kia áp 12,5%, đều có ngoại lệ. Chúng phát sinh từ hai cuộc điều tra Mục 301 riêng của Mỹ; cuộc thứ hai liên quan đến cáo buộc về lao động cưỡng bức. Brazil cho rằng các biện pháp vi phạm nghĩa vụ WTO; phía Mỹ trình bày quan điểm của mình về thương mại hàng làm bằng lao động cưỡng bức. Đây là lập trường của các bên, không phải kết luận của ban hội thẩm."
+            ]
+          },
+          {
+            "heading": "Thụy Sĩ tham gia với tư cách nào?",
+            "paragraphs": [
+              "Thụy Sĩ nằm trong danh sách các thành viên bảo lưu quyền bên thứ ba; Việt Nam không nằm trong danh sách được công bố ở cuộc họp này. Quyền bên thứ ba cho phép tham gia trình bày quan điểm theo thủ tục WTO, không biến Thụy Sĩ thành bên khiếu kiện. Chưa có phán quyết hay quyết định đổi thuế từ việc lập ban."
+            ]
+          },
+          {
+            "heading": "Một vụ khác tại cùng phiên",
+            "paragraphs": [
+              "Cùng ngày, WTO đồng ý lùi việc xem xét thông qua báo cáo ban hội thẩm trong vụ DS629 về biện pháp của Türkiye với xe có xuất xứ Trung Quốc đến 26/1/2027. Đây không phải tiến triển của DS646."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "From the first request to panel establishment",
+            "paragraphs": [
+              "Brazil requested a panel to examine two US additional duties on products originating in Brazil. The United States objected to establishment at the 24 November meeting. At Brazil’s second request on 17 December, the WTO Dispute Settlement Body agreed to establish the panel."
+            ]
+          },
+          {
+            "heading": "Two measures, not a universal combined rate",
+            "paragraphs": [
+              "The WTO readout describes separate additional duties of 25% and 12.5%, each subject to exceptions, arising from separate US Section 301 investigations. The latter concerned allegations related to forced labour. Brazil alleges breaches of WTO obligations; the United States set out its own position on addressing trade in goods produced with forced labour. Neither position is a panel finding."
+            ]
+          },
+          {
+            "heading": "What Switzerland’s role means",
+            "paragraphs": [
+              "Switzerland was among the members that reserved third-party rights. Viet Nam was not named in the list published for that meeting. Third parties may be heard under WTO procedures without becoming the complainant. Establishment did not decide the dispute or change a duty."
+            ]
+          },
+          {
+            "heading": "A separate case at the same meeting",
+            "paragraphs": [
+              "The Dispute Settlement Body also deferred consideration of the DS629 panel report on Türkiye’s measures on vehicles of Chinese origin until 26 January 2027. That is distinct from DS646."
+            ]
+          }
+        ]
+      },
+      "references": [
+        {
+          "url": "https://www.wto.org/english/news_e/news26_e/dsb_24nov26_563_e.htm",
+          "label": {
+            "vi": "Cuộc họp ngày 24/11",
+            "en": "24 November meeting"
+          }
+        },
+        {
+          "url": "https://www.wto.org/english/tratop_e/dispu_e/dsu_e.htm",
+          "label": {
+            "vi": "Điều 6 và 10 của DSU",
+            "en": "Articles 6 and 10 of the DSU"
+          }
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/wto-lap-ban-hoi-tham-brazil-hoa-ky-ds646.png",
+          "alt": {
+            "vi": "Sơ đồ diễn biến DS646 từ yêu cầu lần đầu đến lập ban hội thẩm, chưa có phán quyết",
+            "en": "Timeline from Brazil’s first DS646 request to panel establishment, with no ruling yet"
+          },
+          "credit": "Minh họa biên tập / Editorial illustration: Verti"
+        }
+      ]
+    },
+    {
+      "slug": "my-lay-y-kien-thue-muc-301-viet-nam-thuy-si",
+      "status": "published",
+      "date": "2026-12-18",
+      "category": "cooperation",
+      "title": {
+        "vi": "Mỹ lấy ý kiến về thuế Mục 301 đối với hàng Việt Nam và Thụy Sĩ đến 5/1",
+        "en": "US seeks comments by 5 January on separate Vietnam and Switzerland tariff proposals"
+      },
+      "summary": {
+        "vi": "Cơ quan Đại diện Thương mại Mỹ (USTR) công bố ngày 3/12 tại Washington hai đề xuất riêng về thuế bổ sung, sau các cuộc điều tra Mục 301 liên quan đến tình trạng dư thừa công suất sản xuất mang tính cơ cấu. Theo hai thông báo, hạn nộp ý kiến bằng văn bản và đăng ký phát biểu kèm tóm tắt là ngày 5/1/2027. Phiên điều trần bắt đầu lúc 10:00 Washington ngày 25/1, tức 16:00 Genève và 22:00 Việt Nam. Đây chưa phải thay đổi thuế có hiệu lực.",
+        "en": "On 3 December, the Office of the United States Trade Representative (USTR) published two separate proposed actions in Washington after Section 301 investigations into structural excess capacity and production in manufacturing. Written comments and requests to testify, with a testimony summary, are due 5 January 2027 under both notices. The hearings begin on 25 January at 10:00 Washington time, 16:00 Geneva and 22:00 Viet Nam. These notices do not bring new duties into force."
+      },
+      "source": {
+        "name": "U.S. Trade Representative / Federal Register",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/html/2026-24545.htm"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Đọc theo xuất xứ và mã hàng, không chỉ nhìn mức thuế",
+            "paragraphs": [
+              "Hai hồ sơ có công thức và danh mục ngoại lệ riêng. Trong bản công bố chính thức của hồ sơ Việt Nam, ví dụ được đề xuất ngoại lệ gồm cà phê chưa rang, chưa khử caffeine (0901.11.00), cà phê hòa tan không hương liệu (2101.11.21), và các chiết xuất, tinh chất, chế phẩm cô đặc khác thuộc 2101.11.29. Bảng còn có cà phê rang và một số chế phẩm thuộc mã 2101.12.90. Các ví dụ này không bảo đảm mọi hỗn hợp cà phê được ngoại lệ, cũng không loại trừ sắc thuế khác. Doanh nghiệp nên đối chiếu mã HTSUS tám số, xuất xứ và cột giới hạn phạm vi của đúng phụ lục; không dùng danh mục Việt Nam cho hàng Thụy Sĩ."
+            ]
+          },
+          {
+            "heading": "Góp ý ở đâu?",
+            "paragraphs": [
+              "Hồ sơ ý kiến viết: Việt Nam USTR-2026-0740, Thụy Sĩ USTR-2026-0737. Thông báo Thụy Sĩ ghi USTR-2026-0741 cho đăng ký phát biểu; thông báo Việt Nam ghi hai mã khác nhau ở phần đầu và Mục VIII. Nếu đăng ký phát biểu về Việt Nam, đối chiếu tên hồ sơ theo quốc gia trên cổng USTR thay vì dựa vào một mã chưa thống nhất. Hạn lấy ý kiến không phải ngày bắt đầu áp thuế."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Read the annex by origin and tariff code",
+            "paragraphs": [
+              "The treatment depends on the origin, the eight-digit US tariff code and the scope column in the relevant annex. The published Viet Nam annex includes proposed exceptions for non-decaffeinated unroasted coffee (0901.11.00), unflavoured instant coffee (2101.11.21), other coffee extracts or concentrates covered by 2101.11.29, and certain preparations under 2101.12.90. The list also includes roasted coffee. That does not mean all blends qualify or that other duties disappear. Switzerland has a separate annex."
+            ]
+          },
+          {
+            "heading": "Where should comments go?",
+            "paragraphs": [
+              "The written-comment dockets are USTR-2026-0740 for Viet Nam and USTR-2026-0737 for Switzerland. Switzerland’s hearing-request docket is USTR-2026-0741. The Viet Nam notice gives inconsistent hearing-request numbers in its front matter and Section VIII, so verify the country-specific docket title in USTR’s portal rather than relying on a disputed number. The comment deadline is not the date a duty begins."
+            ]
+          }
+        ]
+      },
+      "references": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/html/2026-24547.htm",
+          "label": {
+            "vi": "Thông báo riêng về hàng Thụy Sĩ",
+            "en": "Separate notice for Swiss goods"
+          }
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/pdf/2026-24545.pdf#page=12",
+          "label": {
+            "vi": "Phụ lục hàng Việt Nam (cà phê hạt)",
+            "en": "Viet Nam annex (coffee beans)"
+          }
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/pdf/2026-24545.pdf#page=17",
+          "label": {
+            "vi": "Phụ lục hàng Việt Nam (cà phê hòa tan)",
+            "en": "Viet Nam annex (instant coffee)"
+          }
+        },
+        {
+          "url": "https://comments.ustr.gov/s/",
+          "label": {
+            "vi": "Cổng góp ý USTR",
+            "en": "USTR comment portal"
+          }
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/my-lay-y-kien-thue-muc-301-viet-nam-thuy-si.png",
+          "alt": {
+            "vi": "Đồ họa nêu hai ví dụ mã cà phê trong danh mục ngoại lệ dự kiến và hạn góp ý",
+            "en": "Graphic showing two example coffee codes in the proposed exceptions and the comment deadline"
+          },
+          "credit": "Minh họa biên tập / Editorial illustration: Verti"
+        }
+      ]
+    },
+    {
+      "slug": "adb-ldc-100-trieu-usd-ca-phe-viet-nam",
+      "status": "published",
+      "date": "2026-12-18",
+      "category": "cooperation",
+      "title": {
+        "vi": "ADB cho LDC vay 100 triệu USD: Cà phê Việt Nam nằm ở đâu trong thương vụ?",
+        "en": "Where does Vietnamese coffee fit in ADB’s $100 million loan to LDC?"
+      },
+      "summary": {
+        "vi": "Ngày 14/12, từ Manila, Ngân hàng Phát triển châu Á (ADB) công bố đã ký khoản vay 100 triệu USD với hai pháp nhân của Louis Dreyfus Company (LDC). Khoản vay bổ sung vốn lưu động cho hoạt động thu mua, chế biến và xuất khẩu cà phê hoặc bông ở bốn nước. Phần hoạt động tại Việt Nam liên quan đến cà phê, nhưng ADB không công bố bao nhiêu vốn dành riêng cho Việt Nam.",
+        "en": "On 14 December, the Asian Development Bank (ADB) announced in Manila that it had signed a $100 million loan with two Louis Dreyfus Company (LDC) entities. The working-capital facility supports the procurement, processing and export of coffee or cotton across four countries. The Viet Nam component concerns coffee, but ADB did not disclose a country allocation."
+      },
+      "source": {
+        "name": "Asian Development Bank",
+        "url": "https://www.adb.org/news/adb-louis-dreyfus-company-sign-100-million-loan-deal-strengthen-resilience-46000-smallholder-farmers"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Khoản vay đi qua khâu nào?",
+            "paragraphs": [
+              "Một nhà kinh doanh phải trả tiền khi thu mua, rồi tiếp tục chi cho kho, chế biến và vận chuyển trước khi thu được tiền từ khách hàng. Vốn lưu động giúp tài trợ khoảng thời gian đó. Con số 46.000 là số nông hộ dự kiến hưởng lợi trên cả bốn nước, không phải số hộ đã nhận tiền hay số hộ ở Việt Nam. Gói hỗ trợ kỹ thuật được công bố dành cho đào tạo ở Indonesia và Pakistan; khoản riêng 225.000 USD dùng để thiết kế một mô hình thí điểm tại Sumatra. Thông báo không nêu khoản cấp trực tiếp cho nông dân Việt Nam hoặc một đợt mời chào nhà cung cấp."
+            ]
+          },
+          {
+            "heading": "Genève liên quan thế nào?",
+            "paragraphs": [
+              "Genève là một trong các trung tâm giao dịch cà phê của LDC. Tại Việt Nam, LDC cho biết hãng có hai trạm thu mua Robusta ở Lâm Đồng và Đắk Lắk, cùng một nhà máy chế biến khô tại Pleiku. Đó là mạng lưới hoạt động đã có, không phải các cơ sở được ADB xác nhận sẽ nhận tiền từ khoản vay."
+            ]
+          },
+          {
+            "heading": "Nhà cung cấp nên chuẩn bị gì?",
+            "paragraphs": [
+              "Bộ quy tắc của LDC yêu cầu truy ngược từng lô ít nhất tới nhà cung cấp trực tiếp và quốc gia xuất xứ, ghi nhận giao dịch và khối lượng nhập–xuất, lưu dữ liệu truy xuất sáu năm. Cà phê có chứng nhận phải được tách vật lý khỏi cà phê không có chứng nhận. Nhà cung cấp có thể thử chọn ngẫu nhiên một lô trong kho: hồ sơ có nối được mã lô, bên bán, nguồn gốc và khối lượng hay không? Đây là yêu cầu của người mua; với lô thuộc phạm vi Quy định chống phá rừng của EU (EUDR), hồ sơ vị trí thửa đất và nghĩa vụ thẩm định phải được xem xét riêng. Xác nhận phiên bản quy tắc và yêu cầu hợp đồng với bên mua."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What does the money finance?",
+            "paragraphs": [
+              "A trader can pay suppliers and bear storage, processing and delivery costs before it receives payment from customers. Working capital helps finance that interval. The 46,000 smallholders are projected beneficiaries across all four countries, not Vietnamese households or recipients already paid. The announced technical assistance covers training in Indonesia and Pakistan; a separate $225,000 supports pilot design in Sumatra. The announcement is not a grant for Vietnamese growers or a call for suppliers."
+            ]
+          },
+          {
+            "heading": "Where does Geneva come in?",
+            "paragraphs": [
+              "Geneva is one of LDC’s coffee trading centres. In Viet Nam, the company lists two Robusta buying stations in Lâm Đồng and Đắk Lắk and a dry mill in Pleiku. Those are existing operations, not locations that ADB has identified as recipients of the financing."
+            ]
+          },
+          {
+            "heading": "What should suppliers have ready?",
+            "paragraphs": [
+              "LDC’s coffee code asks suppliers to trace each lot at least to the direct supplier and country of origin, document purchases, sales and input/output volumes, and retain traceability data for six years. It calls for physical segregation of certified and non-certified coffee. Pick a lot in the warehouse: can your paperwork connect its ID to the supplier, origin and quantity? That buyer requirement does not replace plot-level records and due diligence for shipments covered by the EU Deforestation Regulation (EUDR). Confirm the applicable code and contract requirements with the buyer."
+            ]
+          }
+        ]
+      },
+      "references": [
+        {
+          "url": "https://www.adb.org/projects/59068-001/main",
+          "label": {
+            "vi": "Hồ sơ ADB 59068-001",
+            "en": "ADB project 59068-001"
+          }
+        },
+        {
+          "url": "https://www.ldc.com/who-we-are/about-us/our-business-lines/coffee/",
+          "label": {
+            "vi": "Mạng lưới cà phê LDC",
+            "en": "LDC coffee network"
+          }
+        },
+        {
+          "url": "https://www.ldc.com/vn/en/business-lines/coffee/",
+          "label": {
+            "vi": "Hoạt động LDC tại Việt Nam",
+            "en": "LDC operations in Viet Nam"
+          }
+        },
+        {
+          "url": "https://www.ldc.com/wp-content/uploads/LDC_Global_Code_of_Conduct_for_Coffee_Suppliers_V4_EN.pdf#page=9",
+          "label": {
+            "vi": "Bộ quy tắc nhà cung cấp cà phê",
+            "en": "Coffee supplier code"
+          }
+        },
+        {
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AC_202603896#page=23",
+          "label": {
+            "vi": "Hướng dẫn chính thức về EUDR",
+            "en": "Official EUDR guidance"
+          }
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/adb-ldc-100-trieu-usd-ca-phe-viet-nam.png",
+          "alt": {
+            "vi": "Sơ đồ truy xuất cà phê từ mã lô tới nhà cung cấp trực tiếp và nước xuất xứ",
+            "en": "Diagram tracing coffee from its lot identifier to its direct supplier and origin"
+          },
+          "credit": "Minh họa biên tập / Editorial illustration: Verti"
+        }
+      ]
+    },
+    {
+      "slug": "wipo-asean-ip-register-tinh-trang-phap-ly",
+      "status": "published",
+      "date": "2026-12-18",
+      "category": "wipo-news",
+      "title": {
+        "vi": "Tra cứu sở hữu trí tuệ ASEAN: Vì sao biết có hồ sơ vẫn chưa đủ?",
+        "en": "ASEAN IP searches: Why finding a record is only the first step"
+      },
+      "summary": {
+        "vi": "WIPO, Ban Thư ký ASEAN và Cơ quan Sở hữu trí tuệ Philippines họp tại Cebu với đại diện 10 nước, có Việt Nam. Người dùng muốn dữ liệu tình trạng pháp lý và mốc phản đối được cập nhật tốt hơn.",
+        "en": "WIPO, the ASEAN Secretariat and the Intellectual Property Office of the Philippines convened representatives from ten countries, including Viet Nam, in Cebu. Practitioners flagged gaps in legal status and key procedural dates."
+      },
+      "source": {
+        "name": "WIPO",
+        "url": "https://www.wipo.int/en/web/fit-japan/w/news/2026/10th-asean-ip-register-regional-coordinators-meeting-advancing-the-platform"
+      },
+      "images": [
+        {
+          "src": "/images/wipo-asean-ip-register-tinh-trang-phap-ly.jpg",
+          "alt": {
+            "vi": "Sơ đồ biên tập do Verti tự dựng, không phải ảnh sự kiện.",
+            "en": "Original Verti editorial diagram, not a photograph of the event."
+          },
+          "credit": "Minh họa biên tập / Editorial illustration: Verti"
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Ai gặp nhau ở Cebu?",
+            "paragraphs": [
+              "Theo WIPO, cuộc họp điều phối viên ASEAN IP Register lần thứ 10 diễn ra từ 16 đến 20/11/2026 tại Cebu, Philippines, với hỗ trợ từ quỹ tín thác Nhật Bản. WIPO công bố thông tin ngày 17/12. Đại diện Việt Nam tham dự cùng chín nước khác; một số người hành nghề sở hữu trí tuệ tham gia trực tuyến."
+            ]
+          },
+          {
+            "heading": "Có hồ sơ không đồng nghĩa còn quyền",
+            "paragraphs": [
+              "Người hành nghề nêu nhu cầu tăng độ phủ, chất lượng và tính kịp thời của dữ liệu, nhất là thông tin tình trạng pháp lý và mốc thủ tục như thời hạn phản đối. Tìm thấy hồ sơ mới là bước đầu: trước khi giao dịch hoặc hành động theo thời hạn, cần kiểm tra nguồn có thẩm quyền tại nước liên quan."
+            ]
+          },
+          {
+            "heading": "Điều gì đang thay đổi?",
+            "paragraphs": [
+              "Nhóm kỹ thuật trao đổi về quyền truy cập dữ liệu, giao diện lập trình, danh mục tài liệu sáng chế của từng cơ quan và trao đổi toàn văn. Tại cuộc họp cũng công bố quyết định của Singapore tham gia sáng kiến chia sẻ dữ liệu. Quyết định tham gia không xác nhận dữ liệu đã được kết nối đầy đủ hoặc lịch triển khai chung đã được chốt."
+            ]
+          },
+          {
+            "heading": "Nguồn gốc",
+            "paragraphs": [
+              "https://www.wipo.int/en/web/fit-japan/w/news/2026/10th-asean-ip-register-regional-coordinators-meeting-advancing-the-platform (Trích nguồn WIPO)"
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Who met in Cebu?",
+            "paragraphs": [
+              "WIPO says the tenth ASEAN IP Register regional coordinators meeting took place in Cebu, the Philippines, from 16 to 20 November 2026, supported by a Japanese trust fund. WIPO published its account on 17 December. Viet Nam was among ten participating countries; some IP practitioners joined online."
+            ]
+          },
+          {
+            "heading": "A record does not necessarily mean a right is in force",
+            "paragraphs": [
+              "Practitioners called for better coverage, quality and timeliness, particularly for legal status and procedural dates such as opposition periods. A search result is a starting point. Before acting on a deadline or making a transaction, verify the details with the authoritative local source."
+            ]
+          },
+          {
+            "heading": "What is changing?",
+            "paragraphs": [
+              "The technical agenda covered access permissions, application interfaces, patent authority files and full-text exchange. Singapore’s decision to join the data-sharing initiative was announced at the meeting. Participation does not establish that integration is complete or that the meeting adopted a common rollout schedule."
+            ]
+          },
+          {
+            "heading": "Primary source",
+            "paragraphs": [
+              "https://www.wipo.int/en/web/fit-japan/w/news/2026/10th-asean-ip-register-regional-coordinators-meeting-advancing-the-platform (Source: WIPO)"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "wipo-sierra-leone-zambia-dua-nghien-cuu-ra-thi-truong",
+      "status": "published",
+      "date": "2026-12-18",
+      "category": "wipo-news",
+      "title": {
+        "vi": "Từ đề tài đến thị trường: Hai tuần sở hữu trí tuệ ở châu Phi thử cách nào?",
+        "en": "From research to market: What did two African IP weeks try?"
+      },
+      "summary": {
+        "vi": "WIPO hỗ trợ các tuần sở hữu trí tuệ ở Freetown và Lusaka. Sierra Leone chia hoạt động cho nhóm nghiên cứu và doanh nghiệp; tại Zambia, các nhóm xây dựng đề xuất cho chương trình hành động 12 tháng.",
+        "en": "WIPO supported IP weeks in Freetown and Lusaka. Sierra Leone held separate workshops for researchers and firms, while Zambian participants developed proposals for a 12-month action agenda."
+      },
+      "source": {
+        "name": "WIPO",
+        "url": "https://www.wipo.int/en/web/cooperation/w/news/2026/wipo-supports-ip-weeks-in-sierra-leone-and-zambia-for-innovation-and-businesses"
+      },
+      "images": [
+        {
+          "src": "/images/wipo-sierra-leone-zambia-dua-nghien-cuu-ra-thi-truong.jpg",
+          "alt": {
+            "vi": "Sơ đồ biên tập do Verti tự dựng, không phải ảnh sự kiện.",
+            "en": "Original Verti editorial diagram, not a photograph of the event."
+          },
+          "credit": "Minh họa biên tập / Editorial illustration: Verti"
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Hai nhóm, hai câu hỏi",
+            "paragraphs": [
+              "Tại Freetown, tuần sở hữu trí tuệ diễn ra từ 13 đến 16/10/2026, do WIPO và cơ quan đăng ký của Sierra Leone tổ chức với hỗ trợ từ quỹ tín thác Nhật Bản. Khoảng 70 người từ đại học và cơ sở nghiên cứu dự hội thảo đầu tiên về chính sách sở hữu trí tuệ, chuyển giao và thương mại hóa. Khoảng 50 doanh nghiệp nhỏ và vừa dự buổi thứ hai về lợi thế cạnh tranh và đưa sản phẩm ra thị trường."
+            ]
+          },
+          {
+            "heading": "Lusaka đưa công cụ bảo hộ vào tình huống kinh doanh",
+            "paragraphs": [
+              "Tại Lusaka từ 20 đến 23/10, WIPO phối hợp với Bộ Thương mại, Công nghiệp và Thương mại nội địa và cơ quan đăng ký PACRA của Zambia. Các nhóm xem xét cách dùng hệ thống quốc tế về sáng chế, nhãn hiệu và kiểu dáng khi cần bảo hộ ngoài nước. Họ đề xuất tăng hỗ trợ cho đại học, doanh nghiệp do phụ nữ và thanh niên điều hành, và cộng đồng sản xuất."
+            ]
+          },
+          {
+            "heading": "Đề xuất chưa phải kết quả triển khai",
+            "paragraphs": [
+              "Theo bản tin WIPO công bố ngày 17/12, bước tiếp theo tại Zambia là chuyển các đề xuất thành chương trình hành động 12 tháng do Zambia dẫn dắt. Bản tin không báo số kỹ thuật được cấp phép, doanh nghiệp nhận vốn hay doanh thu tạo thêm."
+            ]
+          },
+          {
+            "heading": "Nguồn gốc",
+            "paragraphs": [
+              "https://www.wipo.int/en/web/cooperation/w/news/2026/wipo-supports-ip-weeks-in-sierra-leone-and-zambia-for-innovation-and-businesses (Trích nguồn WIPO)"
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Different questions for labs and firms",
+            "paragraphs": [
+              "WIPO and Sierra Leone’s registration authority organized the national IP week in Freetown on 13–16 October 2026 with Japanese trust fund support. About 70 participants from universities and research institutions joined the first workshop on policy, technology transfer and commercialization. About 50 small and medium-sized businesses joined a second workshop on IP and bringing products to market."
+            ]
+          },
+          {
+            "heading": "Lusaka explored IP tools in business situations",
+            "paragraphs": [
+              "WIPO partnered with Zambia’s commerce ministry and its registration agency PACRA in Lusaka on 20–23 October. Participants discussed international patent, trademark and design systems and recommended more support for institutions, women- and youth-led firms and producer communities."
+            ]
+          },
+          {
+            "heading": "Recommendations are not completed outcomes",
+            "paragraphs": [
+              "WIPO’s account, published 17 December, says Zambia’s next step is to shape the recommendations into a locally led 12-month agenda. It reports neither signed licences nor funding or additional sales from the workshops."
+            ]
+          },
+          {
+            "heading": "Primary source",
+            "paragraphs": [
+              "https://www.wipo.int/en/web/cooperation/w/news/2026/wipo-supports-ip-weeks-in-sierra-leone-and-zambia-for-innovation-and-businesses (Source: WIPO)"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "wipo-ecovacs-madrid-luot-chi-dinh",
+      "status": "published",
+      "date": "2026-12-18",
+      "category": "wipo-news",
+      "title": {
+        "vi": "61 đăng ký nhãn hiệu mà có hơn 800 lượt chỉ định: ECOVACS tính thế nào?",
+        "en": "61 registrations, more than 800 designations: How does ECOVACS count them?"
+      },
+      "summary": {
+        "vi": "Case study do WIPO công bố ngày 17/12 nêu cách hãng robot gia dụng từ Tô Châu sắp xếp thương hiệu chính và dòng sản phẩm khi mở rộng ra nước ngoài. Một lượt chỉ định không phải là một quyền đã được cấp.",
+        "en": "A WIPO case study describes how the Suzhou home-robotics company organized its main brands and product lines for overseas markets. A designation is not a grant of protection."
+      },
+      "source": {
+        "name": "WIPO",
+        "url": "https://www.wipo.int/en/web/ip-advantage/w/stories/ecovacs-the-global-trademark-journey-of-a-robotics-brand"
+      },
+      "images": [
+        {
+          "src": "/images/wipo-ecovacs-madrid-luot-chi-dinh.jpg",
+          "alt": {
+            "vi": "Sơ đồ biên tập do Verti tự dựng, không phải ảnh sự kiện.",
+            "en": "Original Verti editorial diagram, not a photograph of the event."
+          },
+          "credit": "Minh họa biên tập / Editorial illustration: Verti"
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Một thương hiệu có thể đi qua nhiều thị trường",
+            "paragraphs": [
+              "ECOVACS Robotics được thành lập tại Tô Châu năm 1998. Case study WIPO công bố ngày 17/12/2026 mô tả việc hãng chuyển từ nộp đơn riêng ở từng thị trường sang dùng Hệ thống Madrid làm trục chính. Công ty xây chiến lược quanh hai thương hiệu ECOVACS và TINECO, đồng thời nộp cho các nhãn dòng sản phẩm như DEEBOT và WINBOT."
+            ]
+          },
+          {
+            "heading": "61 đăng ký, hơn 800 lượt chỉ định",
+            "paragraphs": [
+              "Theo nghiên cứu tình huống, đến năm 2025 tập đoàn có 61 đăng ký quốc tế, cộng dồn hơn 800 lượt chỉ định tại các nước và khu vực. Một đăng ký có thể chỉ định nhiều thành viên; cùng một thị trường có thể xuất hiện trong nhiều đăng ký khác nhau. Không được đọc 800 là số quốc gia hoặc số nhãn hiệu đã được cấp. Mỗi cơ quan được chỉ định vẫn xem xét theo quy định trong phạm vi của mình."
+            ]
+          },
+          {
+            "heading": "Điều doanh nghiệp có thể áp dụng",
+            "paragraphs": [
+              "Trước khi ra mắt, lập danh sách tên thương hiệu chính, nhãn dòng sản phẩm, thị trường ưu tiên và nhóm hàng hóa hoặc dịch vụ thực tế. Việc tập trung hồ sơ giúp quản lý thay đổi và gia hạn, nhưng không thay thế kiểm tra xung đột và yêu cầu của từng thị trường. Nguồn cơ chế: https://www.wipo.int/en/web/madrid-system/members/index"
+            ]
+          },
+          {
+            "heading": "Nguồn gốc",
+            "paragraphs": [
+              "https://www.wipo.int/en/web/ip-advantage/w/stories/ecovacs-the-global-trademark-journey-of-a-robotics-brand (Trích nguồn WIPO)"
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "One brand can reach many jurisdictions",
+            "paragraphs": [
+              "ECOVACS Robotics began in Suzhou in 1998. A WIPO case study released on 17 December 2026 describes its move from applications market by market to using Madrid as the backbone of its trademark strategy. ECOVACS and TINECO anchor the portfolio, alongside product marks such as DEEBOT and WINBOT."
+            ]
+          },
+          {
+            "heading": "61 registrations and over 800 designations",
+            "paragraphs": [
+              "The case study reports that by 2025 the group held 61 international registrations and more than 800 designations across countries and regions. One registration may designate multiple members, and the same market can appear across multiple registrations. The figure is neither a count of countries nor a count of protection grants. Each designated office still assesses protection under its own framework."
+            ]
+          },
+          {
+            "heading": "What other businesses can do",
+            "paragraphs": [
+              "Before launch, map parent brands, product marks, priority markets, and the goods or services actually sold. Centralized administration can simplify changes and renewals but does not replace clearance or country-specific requirements. System background: https://www.wipo.int/en/web/madrid-system/members/index"
+            ]
+          },
+          {
+            "heading": "Primary source",
+            "paragraphs": [
+              "https://www.wipo.int/en/web/ip-advantage/w/stories/ecovacs-the-global-trademark-journey-of-a-robotics-brand (Source: WIPO)"
+            ]
+          }
+        ]
+      }
+    },
+    {
       "slug": "eurostars-12-thuy-si-viet-nam-doi-tac",
       "status": "published",
       "date": "2026-12-17",
