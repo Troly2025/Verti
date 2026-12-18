@@ -1,0 +1,50 @@
+{
+  "files": {
+    "wipo-18dec-am-brazil/batch.json": "b8202dafe66e05ad231fe91528f5bc6ec1ae13233bf46615756cbe023fadb0ca",
+    "wipo-18dec-am-brazil/wipo-brazil-nhan-hieu-kieu-dang-ngon-ngu-de-hieu/vi-00.b64": "c62c819cfff7ca2f1d9c566624664859d39e97d64291a3866ea6c0f1607d095d",
+    "wipo-18dec-am-brazil/wipo-brazil-nhan-hieu-kieu-dang-ngon-ngu-de-hieu/vi-01.b64": "04380d70a9262e3947362789d095c3c031ca7b3c80ea59961b4e678f4514e42e",
+    "wipo-18dec-am-brazil/wipo-brazil-nhan-hieu-kieu-dang-ngon-ngu-de-hieu/vi-02.b64": "5a7b1309b9f4980a0320a0cc89b80e89679fd9e22aa86dcd6b82bf7637a5f271",
+    "wipo-18dec-am-brazil/wipo-brazil-nhan-hieu-kieu-dang-ngon-ngu-de-hieu/vi-03.b64": "a0ef00ad7f9b87152d4566e140961e51628b643053af640d0d5f371b1a0c7305",
+    "wipo-18dec-am-brazil/wipo-brazil-nhan-hieu-kieu-dang-ngon-ngu-de-hieu/vi-04.b64": "4f7533f5ce21080e45ae4e597cb004c7b1fc81ca8e17d572133ff78a923a129e",
+    "wipo-18dec-am-brazil/wipo-brazil-nhan-hieu-kieu-dang-ngon-ngu-de-hieu/vi-05.b64": "c4e48a62087eef3e3f912b87df2c2bb6b1f965ebce0fdf0826fc301036feabe1",
+    "wipo-18dec-am-brazil/wipo-brazil-nhan-hieu-kieu-dang-ngon-ngu-de-hieu/vi-06.b64": "7e7f65398d2cb6d56871a81ecfa22d8c4e17b0a58535144eeb6e6d9b2de29a02",
+    "wipo-18dec-am-brazil/wipo-brazil-nhan-hieu-kieu-dang-ngon-ngu-de-hieu/en-00.b64": "aae1605ae00557992f996137f2cd706552ecf0b386de683e6321c0ae371a2a7d",
+    "wipo-18dec-am-brazil/wipo-brazil-nhan-hieu-kieu-dang-ngon-ngu-de-hieu/en-01.b64": "91aadf0f1a596eb2f97007ded1f5a8c741bad930fa4f45cce2a23bb3fade6727",
+    "wipo-18dec-am-brazil/wipo-brazil-nhan-hieu-kieu-dang-ngon-ngu-de-hieu/en-02.b64": "a0a1676e413cba3cc37c9a2baecc84a997ab45cfcb0ad3f21202941843ffe7b4",
+    "wipo-18dec-am-brazil/wipo-brazil-nhan-hieu-kieu-dang-ngon-ngu-de-hieu/en-03.b64": "003e6acd8bd25556f2854a50a1052563952bcf03cd86afd5bd2e02e2d98531ac",
+    "wipo-18dec-am-brazil/wipo-brazil-nhan-hieu-kieu-dang-ngon-ngu-de-hieu/en-04.b64": "a68aa32b2ed7872d8b2e9e68c1391e77188e364404fd746a00936086bd55c90d",
+    "wipo-18dec-am-brazil/wipo-brazil-nhan-hieu-kieu-dang-ngon-ngu-de-hieu/en-05.b64": "575e33566e6695214d1902915fc769cfba5a7129400d33a977785bab151a37e1",
+    "wipo-18dec-am-brazil/wipo-brazil-nhan-hieu-kieu-dang-ngon-ngu-de-hieu/en-06.b64": "52d1252bba73554eb13cb1d56de3e03db40e352e3ec9bab373007b05ad5e3a68",
+    "scripts/wipo-18dec-am-brazil.py": "6602572bf46b68add822ed9839ed6df327f5399764ad1c3ae86de47db3de238f"
+  },
+  "videos": {
+    "wipo-brazil-nhan-hieu-kieu-dang-ngon-ngu-de-hieu/vi.mp4": {
+      "parts": [
+        "wipo-18dec-am-brazil/wipo-brazil-nhan-hieu-kieu-dang-ngon-ngu-de-hieu/vi-00.b64",
+        "wipo-18dec-am-brazil/wipo-brazil-nhan-hieu-kieu-dang-ngon-ngu-de-hieu/vi-01.b64",
+        "wipo-18dec-am-brazil/wipo-brazil-nhan-hieu-kieu-dang-ngon-ngu-de-hieu/vi-02.b64",
+        "wipo-18dec-am-brazil/wipo-brazil-nhan-hieu-kieu-dang-ngon-ngu-de-hieu/vi-03.b64",
+        "wipo-18dec-am-brazil/wipo-brazil-nhan-hieu-kieu-dang-ngon-ngu-de-hieu/vi-04.b64",
+        "wipo-18dec-am-brazil/wipo-brazil-nhan-hieu-kieu-dang-ngon-ngu-de-hieu/vi-05.b64",
+        "wipo-18dec-am-brazil/wipo-brazil-nhan-hieu-kieu-dang-ngon-ngu-de-hieu/vi-06.b64"
+      ],
+      "sha": "f965c15e029fff90951049e34892649b741d227f0a6926e878d8f717f437eed9"
+    },
+    "wipo-brazil-nhan-hieu-kieu-dang-ngon-ngu-de-hieu/en.mp4": {
+      "parts": [
+        "wipo-18dec-am-brazil/wipo-brazil-nhan-hieu-kieu-dang-ngon-ngu-de-hieu/en-00.b64",
+        "wipo-18dec-am-brazil/wipo-brazil-nhan-hieu-kieu-dang-ngon-ngu-de-hieu/en-01.b64",
+        "wipo-18dec-am-brazil/wipo-brazil-nhan-hieu-kieu-dang-ngon-ngu-de-hieu/en-02.b64",
+        "wipo-18dec-am-brazil/wipo-brazil-nhan-hieu-kieu-dang-ngon-ngu-de-hieu/en-03.b64",
+        "wipo-18dec-am-brazil/wipo-brazil-nhan-hieu-kieu-dang-ngon-ngu-de-hieu/en-04.b64",
+        "wipo-18dec-am-brazil/wipo-brazil-nhan-hieu-kieu-dang-ngon-ngu-de-hieu/en-05.b64",
+        "wipo-18dec-am-brazil/wipo-brazil-nhan-hieu-kieu-dang-ngon-ngu-de-hieu/en-06.b64"
+      ],
+      "sha": "a4617716ec1a7a8bd8d2bf1bf9d41816cf557793de24be379a4877a8ee6630c5"
+    }
+  },
+  "website": {
+    "articles/wipo-brazil-nhan-hieu-kieu-dang-ngon-ngu-de-hieu/": "3579f5dbc4b08e43746c1c0b3da50425913171e54b0a69ef584be55d4359a88c",
+    "en/articles/wipo-brazil-nhan-hieu-kieu-dang-ngon-ngu-de-hieu/": "2f51ef3fc7ae41db863e51a71ce34ce44d8e61da066c3338ad270e42b9675791"
+  }
+}
