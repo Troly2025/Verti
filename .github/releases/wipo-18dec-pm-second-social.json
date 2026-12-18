@@ -1,0 +1,25 @@
+{
+  "pages": [
+    "articles/wipo-cong-nghe-xanh-phuc-hoi-he-sinh-thai/",
+    "en/articles/wipo-cong-nghe-xanh-phuc-hoi-he-sinh-thai/",
+    "articles/meta-muse-tro-ly-giong-noi-khong-ngat-mach/",
+    "en/articles/meta-muse-tro-ly-giong-noi-khong-ngat-mach/",
+    "articles/mistral-nvidia-mo-hinh-ai-chi-bat-mot-phan/",
+    "en/articles/mistral-nvidia-mo-hinh-ai-chi-bat-mot-phan/"
+  ],
+  "proof": {
+    "articles/wipo-cong-nghe-xanh-phuc-hoi-he-sinh-thai/": "431aa1c9a405099d744f2cdc746ac156e11f67cec3339ee0b3d29d7cfcf031cc",
+    "en/articles/wipo-cong-nghe-xanh-phuc-hoi-he-sinh-thai/": "396b1cc4160bb0833363fb6db2a9d13f4488cc5fd4412cc6bfd484708acfc034",
+    "articles/meta-muse-tro-ly-giong-noi-khong-ngat-mach/": "10deab324bcf7de386d0202e691b1fe477252200ac15091c8c751bb3fecd414c",
+    "en/articles/meta-muse-tro-ly-giong-noi-khong-ngat-mach/": "0f9542d3732fca95360972f9529ac36a0a8ac2859211f99951e7a4466fe505ac",
+    "articles/mistral-nvidia-mo-hinh-ai-chi-bat-mot-phan/": "a4ecc3bdc4a9571afb3767515dfcc4cba1ce236d3950854091ffbddcddfd2371",
+    "en/articles/mistral-nvidia-mo-hinh-ai-chi-bat-mot-phan/": "431b9fb09adcdc2869c647d58992e22298cd6901b5bc7b9ad604c7945f7896a3"
+  },
+  "files": {
+    "src/images/wipo-green-mangrove.jpg": "01a36337720edc06d38881a1946e3cbf60f6fe86dbdf76687591df79929cd48d",
+    "src/images/muse-phone.jpg": "677d6fef25b68ade66a7dce82be01124e6513b46ed83ade47c6a7d6d629363d2",
+    "src/images/mistral-rack.jpg": "a69cb3d22cb92aacc482fdccfd7bf09031fd60812d381b33998046fc1a996cdf",
+    "wipo-18dec-pm-second-social/batch.json": "9807ccf35d0db1e2b6b04b4df291f84b400733dd89cb4b53db518a829fc83f07",
+    "scripts/wipo-18dec-pm-second-social.py": "73c81829553e4bbd4b6217309b4f9490253ebc1ec02850a64666b0076c1731a2"
+  }
+}

@@ -1,0 +1,297 @@
+[
+  {
+    "slug": "wipo-cong-nghe-xanh-phuc-hoi-he-sinh-thai",
+    "status": "published",
+    "date": "2026-12-18",
+    "category": "publications",
+    "title": {
+      "vi": "Vệ tinh nhìn thấy gì khi một hệ sinh thái đang phục hồi?",
+      "en": "What can satellites tell us about ecosystem recovery?"
+    },
+    "summary": {
+      "vi": "Ngày 17/12, WIPO đưa lên danh mục ấn phẩm bản tóm tắt riêng của Sách Công nghệ xanh 2026. Tài liệu giải thích vai trò của ảnh vệ tinh, cảm biến và mô hình dự báo trong phục hồi hệ sinh thái.",
+      "en": "On 17 December, WIPO listed a standalone summary of its 2026 Green Technology Book, explaining how satellite images, sensors and forecasts can support restoration."
+    },
+    "source": {
+      "name": "WIPO",
+      "url": "https://www.wipo.int/edocs/pubdocs/en/wipo-pub-1080-2026-exec-summary-xxx-en-green-technology-book.pdf"
+    },
+    "body": {
+      "vi": [
+        {
+          "heading": "Vệ tinh chỉ ra chỗ nào đang đổi",
+          "paragraphs": [
+            "Ảnh lặp lại theo thời gian có thể cho thấy thay đổi độ che phủ cây hoặc mực nước. Nhưng ảnh chỉ cho biết vùng nào đang đổi; cảm biến và khảo sát thực địa mới giúp xác định nguyên nhân và nên can thiệp ở đâu."
+          ]
+        },
+        {
+          "heading": "Đo kết quả thay vì chỉ đếm cây",
+          "paragraphs": [
+            "Ở rừng ngập mặn, cây còn sống và điều kiện ngập theo mùa có thể cho biết nhiều hơn số cây đã trồng. Một phép đo hữu ích cần dữ liệu đủ tốt, người tại chỗ tham gia và phương pháp kiểm chứng nhất quán."
+          ]
+        },
+        {
+          "heading": "Ví dụ để đặt câu hỏi ở Cù Lao Dung",
+          "paragraphs": [
+            "Ảnh tư liệu cho thấy rừng ngập mặn lúc triều cao và khảo sát dòng nước ở Đồng bằng sông Cửu Long. Ảnh vệ tinh giả màu cho thấy các vệt trầm tích, không phải kết quả trước và sau phục hồi. Đây là tư liệu minh họa, không phải dự án do WIPO tài trợ."
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "Satellites show where things change",
+          "paragraphs": [
+            "Repeated images can reveal changes in vegetation or water levels. But they show where change happens; sensors and fieldwork help explain why and where an intervention might be useful."
+          ]
+        },
+        {
+          "heading": "Measure recovery, not just planting",
+          "paragraphs": [
+            "In mangroves, tree survival and seasonal flooding can tell a team more than planting totals alone. Good monitoring depends on suitable data, local participation and consistent verification."
+          ]
+        },
+        {
+          "heading": "A question to test in Cù Lao Dung",
+          "paragraphs": [
+            "The archive images show mangroves at high tide and water-flow fieldwork in the Mekong Delta. The false-colour satellite image shows sediment, not a before-and-after restoration result. None of the images depicts a WIPO-funded project."
+          ]
+        }
+      ]
+    },
+    "references": [
+      {
+        "url": "https://www.wipo.int/publications/en/details.jsp?id=4894&plang=EN",
+        "label": {
+          "vi": "Hồ sơ bản tóm tắt riêng",
+          "en": "Standalone summary record"
+        }
+      },
+      {
+        "url": "https://www.usgs.gov/media/images/mangrove-forest-high-tide",
+        "label": {
+          "vi": "Ảnh Cù Lao Dung lúc triều cao",
+          "en": "Cù Lao Dung mangroves at high tide"
+        }
+      },
+      {
+        "url": "https://www.usgs.gov/media/images/benjamin-norris-mekong-delta",
+        "label": {
+          "vi": "Ảnh khảo sát dòng nước",
+          "en": "Water-velocity field photograph"
+        }
+      },
+      {
+        "url": "https://eu-space.europa.eu/node/3855",
+        "label": {
+          "vi": "Ảnh Sentinel-2 giả màu từ nguồn Copernicus",
+          "en": "Copernicus false-colour Sentinel-2 image"
+        }
+      }
+    ],
+    "images": [
+      {
+        "src": "/images/wipo-green-mangrove.jpg",
+        "alt": {
+          "vi": "Cù Lao Dung lúc triều cao",
+          "en": "Cù Lao Dung mangroves at high tide"
+        },
+        "credit": "Benjamin K. Norris / USGS, public domain. Ảnh tư liệu / Archive photo."
+      },
+      {
+        "src": "/images/wipo-green-fieldwork.jpg",
+        "alt": {
+          "vi": "Đo dòng nước ở Đồng bằng sông Cửu Long",
+          "en": "Mekong Delta water-velocity fieldwork"
+        },
+        "credit": "USGS, public domain. Ảnh tư liệu / Archive photo."
+      },
+      {
+        "src": "/images/wipo-green-satellite.jpg",
+        "alt": {
+          "vi": "Ảnh vệ tinh giả màu: vệt trầm tích, không phải ảnh trước/sau phục hồi",
+          "en": "False-colour satellite image of sediment; not a before-and-after restoration comparison"
+        },
+        "credit": "Contains modified Copernicus Sentinel data 2026."
+      }
+    ],
+    "sync": {
+      "credit": "Benjamin K. Norris / USGS, public domain. Ảnh tư liệu / Archive photo.",
+      "source_name": "WIPO",
+      "photo": "src/images/wipo-green-mangrove.jpg",
+      "pages": [
+        "articles/wipo-cong-nghe-xanh-phuc-hoi-he-sinh-thai/",
+        "en/articles/wipo-cong-nghe-xanh-phuc-hoi-he-sinh-thai/"
+      ],
+      "anchors": [],
+      "anchor_pairs": []
+    }
+  },
+  {
+    "slug": "meta-muse-tro-ly-giong-noi-khong-ngat-mach",
+    "status": "published",
+    "date": "2026-12-18",
+    "category": "future-research",
+    "title": {
+      "vi": "Vì sao trợ lý AI vẫn trò chuyện khi đang tra cứu?",
+      "en": "How can a voice assistant keep talking during a lookup?"
+    },
+    "summary": {
+      "vi": "Ngày 17/12, Meta mở Muse Realtime Voice cho lập trình viên qua giao diện lập trình mô hình. Lớp giọng nói có thể tiếp tục cuộc trò chuyện trong khi một hệ thống khác tra cứu. Tiếng Việt chưa nằm trong 11 ngôn ngữ Meta đã kiểm chứng kỹ.",
+      "en": "On 17 December, Meta opened Muse Realtime Voice to developers through its Model API. Its voice layer can keep the conversation going while another system runs a lookup. Vietnamese is not among the 11 languages Meta validated extensively."
+    },
+    "source": {
+      "name": "Meta AI Research",
+      "url": "https://research.meta.ai/blog/muse-realtime-voice"
+    },
+    "body": {
+      "vi": [
+        {
+          "heading": "Tách cuộc trò chuyện khỏi việc tra cứu",
+          "paragraphs": [
+            "Ví dụ, khi người gọi hỏi lịch hẹn, mô hình giọng nói giao việc tra cho hệ thống phía sau. Trong khi chờ kết quả, nó vẫn có thể xác nhận đang kiểm tra hoặc tiếp tục trao đổi. Điểm khác biệt nằm ở trải nghiệm chờ, không nhất thiết ở thời gian chạy của tra cứu."
+          ]
+        },
+        {
+          "heading": "Tiếng Việt cần được kiểm riêng",
+          "paragraphs": [
+            "Mô hình được huấn luyện với hơn 70 ngôn ngữ nhưng Meta chỉ nêu 11 ngôn ngữ đã kiểm chứng kỹ ở đợt đầu. Đừng suy từ bài đánh giá của hãng sang chất lượng tổng đài thật. Các nhóm Việt Nam có thể thử tên riêng, giọng vùng miền, nhường lời, và việc hệ thống có đợi dữ liệu thật trước khi báo kết quả hay không."
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "Separate the conversation from the lookup",
+          "paragraphs": [
+            "For an appointment query, the voice model delegates the lookup to a separate system. It can say what it is checking or keep the exchange going while it waits. That changes the experience of waiting, not necessarily the speed of the lookup."
+          ]
+        },
+        {
+          "heading": "Vietnamese still needs separate testing",
+          "paragraphs": [
+            "Meta says the model trained on more than 70 languages but lists 11 extensively validated languages at launch. A company evaluation is not evidence of quality on a production help line. Vietnamese teams can test names, regional accents, interruptions and whether the assistant waits for real data before confirming an answer."
+          ]
+        }
+      ]
+    },
+    "references": [
+      {
+        "url": "https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice",
+        "label": {
+          "vi": "Thông báo Meta dành cho lập trình viên",
+          "en": "Meta developer launch announcement"
+        }
+      }
+    ],
+    "images": [
+      {
+        "src": "/images/muse-phone.jpg",
+        "alt": {
+          "vi": "Cảnh minh họa thao tác trên điện thoại",
+          "en": "Illustration: using a phone"
+        },
+        "credit": "RDNE Stock project / Pexels. Cảnh minh họa có cắt khung / Cropped illustrative footage."
+      },
+      {
+        "src": "/images/muse-ringing.jpg",
+        "alt": {
+          "vi": "Cảnh minh họa nhấc điện thoại đang reo",
+          "en": "Illustration: answering a ringing phone"
+        },
+        "credit": "Pexels video 5985881. Cảnh minh họa có cắt khung / Cropped illustrative footage."
+      }
+    ],
+    "sync": {
+      "credit": "RDNE Stock project / Pexels. Cảnh minh họa có cắt khung / Cropped illustrative footage.",
+      "source_name": "Meta AI Research",
+      "photo": "src/images/muse-phone.jpg",
+      "pages": [
+        "articles/meta-muse-tro-ly-giong-noi-khong-ngat-mach/",
+        "en/articles/meta-muse-tro-ly-giong-noi-khong-ngat-mach/"
+      ],
+      "anchors": [],
+      "anchor_pairs": []
+    }
+  },
+  {
+    "slug": "mistral-nvidia-mo-hinh-ai-chi-bat-mot-phan",
+    "status": "published",
+    "date": "2026-12-18",
+    "category": "cooperation",
+    "title": {
+      "vi": "95 tỷ tham số, sao mô hình chỉ huy động khoảng 7 tỷ mỗi lượt?",
+      "en": "Why does a 95-billion-parameter model activate only about 7 billion at a time?"
+    },
+    "summary": {
+      "vi": "Ngày 17/12, Mistral AI của Pháp công bố bản xem trước Mistral 5 Nano và Flash, phát triển cùng NVIDIA và nhóm Nemotron. Nano có 95 tỷ tham số, nhưng chỉ kích hoạt khoảng 7 tỷ khi xử lý.",
+      "en": "On 17 December, France’s Mistral AI announced previews of Mistral 5 Nano and Flash, developed with NVIDIA and the Nemotron coalition. Nano has 95 billion total parameters and activates around 7 billion during processing."
+    },
+    "source": {
+      "name": "Mistral AI",
+      "url": "https://mistral.ai/news/mistral-5/"
+    },
+    "body": {
+      "vi": [
+        {
+          "heading": "Hai nhóm hợp tác ở khâu nào?",
+          "paragraphs": [
+            "Theo Mistral, nhóm tiền huấn luyện của hãng phối hợp với đội Nemotron; Mistral phụ trách hậu huấn luyện. Hai phiên bản là bản xem trước, không phải bằng chứng về chất lượng trên mọi hệ thống đang vận hành."
+          ]
+        },
+        {
+          "heading": "Vì sao có hai con số?",
+          "paragraphs": [
+            "Bộ định tuyến chọn nhóm tham số cần thiết cho từng phần dữ liệu. Khoảng 7 tỷ tham số hoạt động không có nghĩa là toàn bộ mô hình chỉ cần bộ nhớ cho 7 tỷ; các nhóm khác vẫn phải được lưu hoặc tải khi gọi tới. Nhóm ở Việt Nam cần đo bộ nhớ, tốc độ và chất lượng tiếng Việt trên bài toán thực."
+          ]
+        },
+        {
+          "heading": "Trọng số mở có điều kiện",
+          "paragraphs": [
+            "Các trọng số dùng giấy phép riêng Mistral Ecosystem Open-Weight 5, không phải MIT nguyên bản. Đọc điều khoản trước khi dùng thương mại. Thông báo không nêu phía Việt Nam tham gia."
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "Where did the teams collaborate?",
+          "paragraphs": [
+            "Mistral says its pretraining team worked with Nemotron and it led post-training. The two previews are not proof of performance in every production setup."
+          ]
+        },
+        {
+          "heading": "Why are there two numbers?",
+          "paragraphs": [
+            "A router selects the groups of parameters needed for each part of the input. Around 7 billion active parameters do not mean the full model only needs room for 7 billion; other groups must still be stored or loaded. Teams in Viet Nam should measure memory, latency and Vietnamese-language quality on their own workloads."
+          ]
+        },
+        {
+          "heading": "Open weights come with conditions",
+          "paragraphs": [
+            "The weights use the Mistral Ecosystem Open-Weight 5 license, not plain MIT. Review its terms before commercial use. The announcement does not identify participation from Viet Nam."
+          ]
+        }
+      ]
+    },
+    "references": [],
+    "images": [
+      {
+        "src": "/images/mistral-rack.jpg",
+        "alt": {
+          "vi": "Tủ máy chủ minh họa, không phải hệ thống Mistral",
+          "en": "Illustrative server rack, not a Mistral system"
+        },
+        "credit": "ALL IZ Well / Pexels. Cảnh minh họa có cắt khung / Cropped illustrative footage."
+      }
+    ],
+    "sync": {
+      "credit": "ALL IZ Well / Pexels. Cảnh minh họa có cắt khung / Cropped illustrative footage.",
+      "source_name": "Mistral AI",
+      "photo": "src/images/mistral-rack.jpg",
+      "pages": [
+        "articles/mistral-nvidia-mo-hinh-ai-chi-bat-mot-phan/",
+        "en/articles/mistral-nvidia-mo-hinh-ai-chi-bat-mot-phan/"
+      ],
+      "anchors": [],
+      "anchor_pairs": []
+    }
+  }
+]
