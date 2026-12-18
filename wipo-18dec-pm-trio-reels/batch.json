@@ -1,0 +1,71 @@
+[
+  {
+    "slug": "wipo-bao-cao-dien-dan-tham-phan-shtt-2026",
+    "title": {
+      "vi": "Tòa án dùng AI đến đâu? Những câu hỏi từ diễn đàn thẩm phán WIPO",
+      "en": "How far should courts go with AI? Questions from the WIPO Judges Forum"
+    },
+    "summary": {
+      "vi": "Ngày 17/12, Tổ chức Sở hữu trí tuệ thế giới (WIPO) công bố báo cáo về diễn đàn thẩm phán tổ chức tại Genève và trực tuyến ngày 14–15/10/2026. Báo cáo ghi nhận 641 thẩm phán tham gia và phân biệt hai vấn đề: tòa án dùng AI như thế nào, và xét xử ra sao khi chính AI liên quan đến tranh chấp.",
+      "en": "On 17 December, the World Intellectual Property Organization (WIPO) published its report on the judges forum held in Geneva and online on 14–15 October 2026. It records 641 judges taking part and separates two questions: how courts can use AI, and how courts deal with disputes involving AI itself."
+    },
+    "source": {
+      "name": "WIPO",
+      "url": "https://www.wipo.int/edocs/mdocs/mdocs/en/wipo_ip_ju_ge_26/wipo_ip_ju_ge_26_5.pdf"
+    },
+    "languages": [
+      "vi",
+      "en"
+    ],
+    "post_id": "927870153743820_122158783983188514",
+    "sync": {
+      "credit": "Actual forum photos / Ảnh diễn đàn • WIPO / Emmanuel Berrod, CC BY 4.0."
+    }
+  },
+  {
+    "slug": "wipo-cong-nghe-xanh-phuc-hoi-he-sinh-thai",
+    "title": {
+      "vi": "Vệ tinh nhìn thấy gì khi một hệ sinh thái đang phục hồi?",
+      "en": "What can satellites tell us about ecosystem recovery?"
+    },
+    "summary": {
+      "vi": "Ngày 17/12, WIPO đưa lên danh mục ấn phẩm bản tóm tắt riêng của Sách Công nghệ xanh 2026. Tài liệu giải thích vai trò của ảnh vệ tinh, cảm biến và mô hình dự báo trong phục hồi hệ sinh thái.",
+      "en": "On 17 December, WIPO listed a standalone summary of its 2026 Green Technology Book, explaining how satellite images, sensors and forecasts can support restoration."
+    },
+    "source": {
+      "name": "WIPO",
+      "url": "https://www.wipo.int/edocs/pubdocs/en/wipo-pub-1080-2026-exec-summary-xxx-en-green-technology-book.pdf"
+    },
+    "languages": [
+      "vi",
+      "en"
+    ],
+    "post_id": "927870153743820_122158785495188514",
+    "sync": {
+      "credit": "Illustrative field photos and satellite image / Ảnh tư liệu USGS, Copernicus Sentinel; not a WIPO project."
+    }
+  },
+  {
+    "slug": "mistral-nvidia-mo-hinh-ai-chi-bat-mot-phan",
+    "title": {
+      "vi": "95 tỷ tham số, sao mô hình chỉ huy động khoảng 7 tỷ mỗi lượt?",
+      "en": "Why does a 95-billion-parameter model activate only about 7 billion at a time?"
+    },
+    "summary": {
+      "vi": "Ngày 17/12, Mistral AI của Pháp công bố bản xem trước Mistral 5 Nano và Flash, phát triển cùng NVIDIA và nhóm Nemotron. Nano có 95 tỷ tham số, nhưng chỉ kích hoạt khoảng 7 tỷ khi xử lý.",
+      "en": "On 17 December, France’s Mistral AI announced previews of Mistral 5 Nano and Flash, developed with NVIDIA and the Nemotron coalition. Nano has 95 billion total parameters and activates around 7 billion during processing."
+    },
+    "source": {
+      "name": "Mistral AI",
+      "url": "https://mistral.ai/news/mistral-5/"
+    },
+    "languages": [
+      "vi",
+      "en"
+    ],
+    "post_id": "927870153743820_122158785669188514",
+    "sync": {
+      "credit": "Illustrative server-room footage / Cảnh minh họa • Pexels; not footage of company hardware."
+    }
+  }
+]

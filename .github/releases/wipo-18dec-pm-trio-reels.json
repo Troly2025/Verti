@@ -1,0 +1,70 @@
+{
+  "files": {
+    "wipo-18dec-pm-trio-reels/wipo-bao-cao-dien-dan-tham-phan-shtt-2026/vi-00.b64": "9ff385401bdb9734b40c386a775097a423da39bd21ddca1e06a1650f994bfceb",
+    "wipo-18dec-pm-trio-reels/wipo-bao-cao-dien-dan-tham-phan-shtt-2026/vi-01.b64": "264355033f3106dd8c8cc9a58d1519e136201c764a44eddfb4a2d2c8fb7c057f",
+    "wipo-18dec-pm-trio-reels/wipo-bao-cao-dien-dan-tham-phan-shtt-2026/en-00.b64": "02b77275b99555457e74a118c6b8fbe408f69d90d9ad5ff120ca82f7b6e0790e",
+    "wipo-18dec-pm-trio-reels/wipo-bao-cao-dien-dan-tham-phan-shtt-2026/en-01.b64": "5a5be7412063c5bb5f825088ce539582f78b93ac562e0ece40f2b6c589a88cd6",
+    "wipo-18dec-pm-trio-reels/wipo-cong-nghe-xanh-phuc-hoi-he-sinh-thai/vi-00.b64": "48ab0aea10703556613b5cc918b558fc8b2efe3967338de8e6090a41b713cce9",
+    "wipo-18dec-pm-trio-reels/wipo-cong-nghe-xanh-phuc-hoi-he-sinh-thai/vi-01.b64": "09665d740f365c4dd48652b3e09b3015c74915413d5a41956c0e6586e9d33715",
+    "wipo-18dec-pm-trio-reels/wipo-cong-nghe-xanh-phuc-hoi-he-sinh-thai/en-00.b64": "5a00302b0961159732edef1d0bffe7c553f4ca6f2a85b2c18ccc09b5d9393c01",
+    "wipo-18dec-pm-trio-reels/wipo-cong-nghe-xanh-phuc-hoi-he-sinh-thai/en-01.b64": "c490dd14be8b37f1b37d841e113378e386c90f75b7a316e13e9900ac38942425",
+    "wipo-18dec-pm-trio-reels/mistral-nvidia-mo-hinh-ai-chi-bat-mot-phan/vi-00.b64": "8bf075186fd5248ceefa4cbbc9192d0d5d7d9a47130caa7686ee15519b033d02",
+    "wipo-18dec-pm-trio-reels/mistral-nvidia-mo-hinh-ai-chi-bat-mot-phan/vi-01.b64": "038e8574e24180ee6ee85438a17bba3f2a621ea81e2e279143569641833901ce",
+    "wipo-18dec-pm-trio-reels/mistral-nvidia-mo-hinh-ai-chi-bat-mot-phan/en-00.b64": "6160b596076b60638adacc63e744b334ccdaf4469a40b6abd29d9b4b4437ecf4",
+    "wipo-18dec-pm-trio-reels/mistral-nvidia-mo-hinh-ai-chi-bat-mot-phan/en-01.b64": "e5cb981f2ac4a558323cac73ad45e76ab782fedaa09493abad5a6e962023408b",
+    "wipo-18dec-pm-trio-reels/batch.json": "a9a1b2f7b0512be85f0228d329e876f240cae4e1820388579c33ab69660ec123",
+    "scripts/wipo-18dec-pm-trio-reels.py": "3088f819e4a1dd2c073e155c1d54e4db491487dff32c5587b5f097b1205cfb7b"
+  },
+  "videos": {
+    "wipo-bao-cao-dien-dan-tham-phan-shtt-2026/vi.mp4": {
+      "parts": [
+        "wipo-18dec-pm-trio-reels/wipo-bao-cao-dien-dan-tham-phan-shtt-2026/vi-00.b64",
+        "wipo-18dec-pm-trio-reels/wipo-bao-cao-dien-dan-tham-phan-shtt-2026/vi-01.b64"
+      ],
+      "sha": "3bcbe6fb60689f00ffe632362560cd5745b033bfbd5fc709d13c7324b43c67df"
+    },
+    "wipo-bao-cao-dien-dan-tham-phan-shtt-2026/en.mp4": {
+      "parts": [
+        "wipo-18dec-pm-trio-reels/wipo-bao-cao-dien-dan-tham-phan-shtt-2026/en-00.b64",
+        "wipo-18dec-pm-trio-reels/wipo-bao-cao-dien-dan-tham-phan-shtt-2026/en-01.b64"
+      ],
+      "sha": "26dd08754de26a9be04bcae1ae8892284894937aa953bb0c646aad318945e530"
+    },
+    "wipo-cong-nghe-xanh-phuc-hoi-he-sinh-thai/vi.mp4": {
+      "parts": [
+        "wipo-18dec-pm-trio-reels/wipo-cong-nghe-xanh-phuc-hoi-he-sinh-thai/vi-00.b64",
+        "wipo-18dec-pm-trio-reels/wipo-cong-nghe-xanh-phuc-hoi-he-sinh-thai/vi-01.b64"
+      ],
+      "sha": "deebcc95f1567a7c953b2a824f6544874380729762acd844263344d7503307f6"
+    },
+    "wipo-cong-nghe-xanh-phuc-hoi-he-sinh-thai/en.mp4": {
+      "parts": [
+        "wipo-18dec-pm-trio-reels/wipo-cong-nghe-xanh-phuc-hoi-he-sinh-thai/en-00.b64",
+        "wipo-18dec-pm-trio-reels/wipo-cong-nghe-xanh-phuc-hoi-he-sinh-thai/en-01.b64"
+      ],
+      "sha": "18b462544d5426c6cde58339db82627a6c19c34e64bc71ba5d28c52eb1dc97d9"
+    },
+    "mistral-nvidia-mo-hinh-ai-chi-bat-mot-phan/vi.mp4": {
+      "parts": [
+        "wipo-18dec-pm-trio-reels/mistral-nvidia-mo-hinh-ai-chi-bat-mot-phan/vi-00.b64",
+        "wipo-18dec-pm-trio-reels/mistral-nvidia-mo-hinh-ai-chi-bat-mot-phan/vi-01.b64"
+      ],
+      "sha": "672cef5ead1c0b575da335b8e1fdeaba14429865e7186bacb1a394225c6a42b9"
+    },
+    "mistral-nvidia-mo-hinh-ai-chi-bat-mot-phan/en.mp4": {
+      "parts": [
+        "wipo-18dec-pm-trio-reels/mistral-nvidia-mo-hinh-ai-chi-bat-mot-phan/en-00.b64",
+        "wipo-18dec-pm-trio-reels/mistral-nvidia-mo-hinh-ai-chi-bat-mot-phan/en-01.b64"
+      ],
+      "sha": "991a97fdb366c275658f6841ff2febbaba54f87a1d72b4ffdaac9eea8797b0df"
+    }
+  },
+  "website": {
+    "articles/wipo-bao-cao-dien-dan-tham-phan-shtt-2026/": "9a77af003da1c979efbdb6200ccb6ccb710b7841bdde11a63182260472ec0a54",
+    "en/articles/wipo-bao-cao-dien-dan-tham-phan-shtt-2026/": "747823765cbd82392221f0c6785a633414faba0f4eb172b1085a05a8486a7460",
+    "articles/wipo-cong-nghe-xanh-phuc-hoi-he-sinh-thai/": "431aa1c9a405099d744f2cdc746ac156e11f67cec3339ee0b3d29d7cfcf031cc",
+    "en/articles/wipo-cong-nghe-xanh-phuc-hoi-he-sinh-thai/": "396b1cc4160bb0833363fb6db2a9d13f4488cc5fd4412cc6bfd484708acfc034",
+    "articles/mistral-nvidia-mo-hinh-ai-chi-bat-mot-phan/": "a4ecc3bdc4a9571afb3767515dfcc4cba1ce236d3950854091ffbddcddfd2371",
+    "en/articles/mistral-nvidia-mo-hinh-ai-chi-bat-mot-phan/": "431b9fb09adcdc2869c647d58992e22298cd6901b5bc7b9ad604c7945f7896a3"
+  }
+}
