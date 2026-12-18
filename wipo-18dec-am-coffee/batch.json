@@ -1,0 +1,117 @@
+[
+  {
+    "slug": "adb-ldc-100-trieu-usd-ca-phe-viet-nam",
+    "status": "published",
+    "date": "2026-12-18",
+    "category": "cooperation",
+    "title": {
+      "vi": "ADB cho LDC vay 100 triệu USD: Cà phê Việt Nam nằm ở đâu trong thương vụ?",
+      "en": "Where does Vietnamese coffee fit in ADB’s $100 million loan to LDC?"
+    },
+    "summary": {
+      "vi": "Ngày 14/12, từ Manila, Ngân hàng Phát triển châu Á (ADB) công bố đã ký khoản vay 100 triệu USD với hai pháp nhân của Louis Dreyfus Company (LDC). Khoản vay bổ sung vốn lưu động cho hoạt động thu mua, chế biến và xuất khẩu cà phê hoặc bông ở bốn nước. Phần hoạt động tại Việt Nam liên quan đến cà phê, nhưng ADB không công bố bao nhiêu vốn dành riêng cho Việt Nam.",
+      "en": "On 14 December, the Asian Development Bank (ADB) announced in Manila that it had signed a $100 million loan with two Louis Dreyfus Company (LDC) entities. The working-capital facility supports the procurement, processing and export of coffee or cotton across four countries. The Viet Nam component concerns coffee, but ADB did not disclose a country allocation."
+    },
+    "source": {
+      "name": "Asian Development Bank",
+      "url": "https://www.adb.org/news/adb-louis-dreyfus-company-sign-100-million-loan-deal-strengthen-resilience-46000-smallholder-farmers"
+    },
+    "body": {
+      "vi": [
+        {
+          "heading": "Khoản vay đi qua khâu nào?",
+          "paragraphs": [
+            "Một nhà kinh doanh phải trả tiền khi thu mua, rồi tiếp tục chi cho kho, chế biến và vận chuyển trước khi thu được tiền từ khách hàng. Vốn lưu động giúp tài trợ khoảng thời gian đó. Con số 46.000 là số nông hộ dự kiến hưởng lợi trên cả bốn nước, không phải số hộ đã nhận tiền hay số hộ ở Việt Nam. Gói hỗ trợ kỹ thuật được công bố dành cho đào tạo ở Indonesia và Pakistan; khoản riêng 225.000 USD dùng để thiết kế một mô hình thí điểm tại Sumatra. Thông báo không nêu khoản cấp trực tiếp cho nông dân Việt Nam hoặc một đợt mời chào nhà cung cấp."
+          ]
+        },
+        {
+          "heading": "Genève liên quan thế nào?",
+          "paragraphs": [
+            "Genève là một trong các trung tâm giao dịch cà phê của LDC. Tại Việt Nam, LDC cho biết hãng có hai trạm thu mua Robusta ở Lâm Đồng và Đắk Lắk, cùng một nhà máy chế biến khô tại Pleiku. Đó là mạng lưới hoạt động đã có, không phải các cơ sở được ADB xác nhận sẽ nhận tiền từ khoản vay."
+          ]
+        },
+        {
+          "heading": "Nhà cung cấp nên chuẩn bị gì?",
+          "paragraphs": [
+            "Bộ quy tắc của LDC yêu cầu truy ngược từng lô ít nhất tới nhà cung cấp trực tiếp và quốc gia xuất xứ, ghi nhận giao dịch và khối lượng nhập–xuất, lưu dữ liệu truy xuất sáu năm. Cà phê có chứng nhận phải được tách vật lý khỏi cà phê không có chứng nhận. Nhà cung cấp có thể thử chọn ngẫu nhiên một lô trong kho: hồ sơ có nối được mã lô, bên bán, nguồn gốc và khối lượng hay không? Đây là yêu cầu của người mua; với lô thuộc phạm vi Quy định chống phá rừng của EU (EUDR), hồ sơ vị trí thửa đất và nghĩa vụ thẩm định phải được xem xét riêng. Xác nhận phiên bản quy tắc và yêu cầu hợp đồng với bên mua."
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "What does the money finance?",
+          "paragraphs": [
+            "A trader can pay suppliers and bear storage, processing and delivery costs before it receives payment from customers. Working capital helps finance that interval. The 46,000 smallholders are projected beneficiaries across all four countries, not Vietnamese households or recipients already paid. The announced technical assistance covers training in Indonesia and Pakistan; a separate $225,000 supports pilot design in Sumatra. The announcement is not a grant for Vietnamese growers or a call for suppliers."
+          ]
+        },
+        {
+          "heading": "Where does Geneva come in?",
+          "paragraphs": [
+            "Geneva is one of LDC’s coffee trading centres. In Viet Nam, the company lists two Robusta buying stations in Lâm Đồng and Đắk Lắk and a dry mill in Pleiku. Those are existing operations, not locations that ADB has identified as recipients of the financing."
+          ]
+        },
+        {
+          "heading": "What should suppliers have ready?",
+          "paragraphs": [
+            "LDC’s coffee code asks suppliers to trace each lot at least to the direct supplier and country of origin, document purchases, sales and input/output volumes, and retain traceability data for six years. It calls for physical segregation of certified and non-certified coffee. Pick a lot in the warehouse: can your paperwork connect its ID to the supplier, origin and quantity? That buyer requirement does not replace plot-level records and due diligence for shipments covered by the EU Deforestation Regulation (EUDR). Confirm the applicable code and contract requirements with the buyer."
+          ]
+        }
+      ]
+    },
+    "references": [
+      {
+        "url": "https://www.adb.org/projects/59068-001/main",
+        "label": {
+          "vi": "Hồ sơ ADB 59068-001",
+          "en": "ADB project 59068-001"
+        }
+      },
+      {
+        "url": "https://www.ldc.com/who-we-are/about-us/our-business-lines/coffee/",
+        "label": {
+          "vi": "Mạng lưới cà phê LDC",
+          "en": "LDC coffee network"
+        }
+      },
+      {
+        "url": "https://www.ldc.com/vn/en/business-lines/coffee/",
+        "label": {
+          "vi": "Hoạt động LDC tại Việt Nam",
+          "en": "LDC operations in Viet Nam"
+        }
+      },
+      {
+        "url": "https://www.ldc.com/wp-content/uploads/LDC_Global_Code_of_Conduct_for_Coffee_Suppliers_V4_EN.pdf#page=9",
+        "label": {
+          "vi": "Bộ quy tắc nhà cung cấp cà phê",
+          "en": "Coffee supplier code"
+        }
+      },
+      {
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AC_202603896#page=23",
+        "label": {
+          "vi": "Hướng dẫn chính thức về EUDR",
+          "en": "Official EUDR guidance"
+        }
+      }
+    ],
+    "images": [
+      {
+        "src": "/images/adb-ldc-100-trieu-usd-ca-phe-viet-nam.png",
+        "alt": {
+          "vi": "Sơ đồ truy xuất cà phê từ mã lô tới nhà cung cấp trực tiếp và nước xuất xứ",
+          "en": "Diagram tracing coffee from its lot identifier to its direct supplier and origin"
+        },
+        "credit": "Minh họa biên tập / Editorial illustration: Verti"
+      }
+    ],
+    "languages": [
+      "vi",
+      "en"
+    ],
+    "post_id": "927870153743820_122158737123188514",
+    "sync": {
+      "credit": "Cảnh minh họa, không phải kho LDC / Illustrative footage, not an LDC facility: Thirdman / Pexels (https://www.pexels.com/video/a-person-putting-coffee-beans-on-a-weighing-scale-8936251/). Sơ đồ Verti / Verti diagrams. Minh họa từ khóa ASL, không phải bản dịch / ASL keyword only, not a translation."
+    }
+  }
+]
