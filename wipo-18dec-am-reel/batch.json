@@ -1,0 +1,92 @@
+[
+  {
+    "slug": "intmosaic-dung-dung-48-de-chip",
+    "status": "published",
+    "date": "2026-12-18",
+    "category": "frontier-tech",
+    "title": {
+      "vi": "Dựng đứng 48 đế chip: Đường dây chạy ở đâu nếu không xuyên silicon?",
+      "en": "How do 48 chip dies connect without drilling through silicon?"
+    },
+    "summary": {
+      "vi": "Đại học Tokyo và Cơ quan Khoa học và Công nghệ Nhật Bản đã thử nghiệm IntMOSAIC. Thay vì khoan lỗ xuyên các đế chip, nhóm chuyển dây dẫn xuống một đế trung gian hữu cơ. Nguyên mẫu mới kiểm chứng kết nối điện, chưa phải bộ nhớ hoàn chỉnh.",
+      "en": "The University of Tokyo and the Japan Science and Technology Agency tested IntMOSAIC, which moves interconnects into an organic substrate rather than drilling through the silicon. The prototype verified electrical links, not a complete memory product."
+    },
+    "source": {
+      "name": "Đại học Tokyo và Cơ quan Khoa học và Công nghệ Nhật Bản",
+      "url": "https://www.jst.go.jp/pr/announce/20261215/index.html"
+    },
+    "images": [
+      {
+        "src": "/images/intmosaic-dung-dung-48-de-chip.jpg",
+        "alt": {
+          "vi": "Sơ đồ Verti: Dựng đứng 48 đế chip: Đường dây chạy ở đâu nếu không xuyên silicon?",
+          "en": "Verti editorial illustration: How do 48 chip dies connect without drilling through silicon?"
+        },
+        "credit": "Minh họa biên tập / Editorial illustration: VERTI"
+      }
+    ],
+    "body": {
+      "vi": [
+        {
+          "heading": "Nếu đường dây không đi xuyên chip, nó đi đâu?",
+          "paragraphs": [
+            "Để tạo bộ nhớ băng thông cao, nhiều đế chip thường được chồng lên nhau và nối theo chiều dọc qua các lỗ dẫn xuyên silicon. Trong thiết kế công bố ngày 15/12, nhóm Đại học Tokyo dựng các đế chip vuông góc với đế nền. Đường nối giữa chúng đi trong đế trung gian hữu cơ, tương tự đưa dây xuống một mặt phẳng chung thay vì chạy xuyên từng tấm."
+          ]
+        },
+        {
+          "heading": "Mẫu 48 đế chứng minh điều gì?",
+          "paragraphs": [
+            "Ở cụm kiểm thử, các đường được đo đều có kết nối; tín hiệu đạt tới 6,4 gigabit mỗi giây trên một đường. Các giá trị 84 GB dung lượng, 3,1 TB mỗi giây và 1,10 picojoule mỗi bit là ước tính cho thiết kế áp dụng kỹ thuật, không phải số đo của một bộ nhớ hoàn chỉnh."
+          ]
+        },
+        {
+          "heading": "Bước tiếp theo là làm bộ nhớ chạy thật",
+          "paragraphs": [
+            "Cách đi dây khác có thể đơn giản hóa một số công đoạn đắt tiền. Trước khi nói tới thay thế bộ nhớ băng thông cao, vẫn phải kiểm chứng khả năng chạy bộ nhớ thật, thoát nhiệt, tỷ lệ lắp ráp đạt chuẩn và chi phí. Công trình được giới thiệu tại hội nghị thiết bị điện tử IEEE IEDM ở Hoa Kỳ."
+          ]
+        },
+        {
+          "heading": "Nguồn gốc",
+          "paragraphs": [
+            "https://www.jst.go.jp/pr/announce/20261215/index.html | https://www.t.u-tokyo.ac.jp/press/pr2026-12-15-001"
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "Where do the connections go?",
+          "paragraphs": [
+            "High-bandwidth memory normally stacks dies and links them vertically through the silicon. In the design jointly announced on 15 December, the University of Tokyo team stands the dies upright and carries the wiring in an organic interposer, a common substrate beneath them."
+          ]
+        },
+        {
+          "heading": "What did the 48-die prototype show?",
+          "paragraphs": [
+            "The team confirmed continuity across the measured paths and signal quality up to 6.4 gigabits per second per connection. The projected 84 GB capacity, 3.1 TB/s bandwidth and 1.10 picojoules per bit are design estimates, not performance measured on a finished memory product."
+          ]
+        },
+        {
+          "heading": "The next test is working memory",
+          "paragraphs": [
+            "Moving the wiring could simplify some expensive manufacturing steps. Functional memory, cooling, assembly yield and cost still need to be demonstrated before drawing comparisons with commercial high-bandwidth memory. The work was presented at IEEE IEDM in the United States."
+          ]
+        },
+        {
+          "heading": "Primary source",
+          "paragraphs": [
+            "https://www.jst.go.jp/pr/announce/20261215/index.html | https://www.t.u-tokyo.ac.jp/press/pr2026-12-15-001"
+          ]
+        }
+      ]
+    },
+    "languages": [
+      "vi",
+      "en"
+    ],
+    "post_id": "927870153743820_122158733751188514",
+    "sync": {
+      "credit": "Sơ đồ minh họa Verti / Original Verti diagram. Minh họa từ khóa ASL, không phải bản dịch / ASL keyword illustration, not a translation."
+    }
+  }
+]

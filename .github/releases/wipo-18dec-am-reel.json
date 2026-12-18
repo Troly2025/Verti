@@ -1,0 +1,60 @@
+{
+  "files": {
+    "wipo-18dec-am-reel/batch.json": "1bbcd74799ae08a18dcc54ee1e6d95f8cb84f29294a7a9df7c41236c02295c43",
+    "wipo-18dec-am-reel/intmosaic-dung-dung-48-de-chip/vi-00.b64": "39536cdfe7708d6dc147567ad59f913f06c28ed3877f478677974389164ba0f2",
+    "wipo-18dec-am-reel/intmosaic-dung-dung-48-de-chip/vi-01.b64": "ab328dfaa56f90543d4518e9e828c1c9cbbf76389b175c919b45e596b11a1bb4",
+    "wipo-18dec-am-reel/intmosaic-dung-dung-48-de-chip/vi-02.b64": "edd5de4e49c686141ee47573eaaa5e1fab0e0a3518a5a7e6f66348227b5660e3",
+    "wipo-18dec-am-reel/intmosaic-dung-dung-48-de-chip/vi-03.b64": "234d019c4f70041c0aadcc76d5eb68846838743dca4bbe896c0b5d9a4eb54737",
+    "wipo-18dec-am-reel/intmosaic-dung-dung-48-de-chip/vi-04.b64": "6113b2b504b33c502e4c3403287a419b8634a5c6ed107fddc8fa9929ae6695f6",
+    "wipo-18dec-am-reel/intmosaic-dung-dung-48-de-chip/vi-05.b64": "0bb99c9e0eaf31034a2fb8898b692b4a3741afaa35a01b2fc689ed288fa2c6fd",
+    "wipo-18dec-am-reel/intmosaic-dung-dung-48-de-chip/vi-06.b64": "8eec3de740ea53467a2e7bc713691fb0b95afaa0ec3fa2805198d4b33f3543b6",
+    "wipo-18dec-am-reel/intmosaic-dung-dung-48-de-chip/vi-07.b64": "4a562f9ca91e7a2029510ca0b8d3ad0c9fac020343ffe2b42b6716337b569c34",
+    "wipo-18dec-am-reel/intmosaic-dung-dung-48-de-chip/vi-08.b64": "4fa0a582b52dff6fefd0e986e23ea166dcf4bb26d73306e5747bc1026ea3bb24",
+    "wipo-18dec-am-reel/intmosaic-dung-dung-48-de-chip/vi-09.b64": "a3d8cafb00fbcb12645a5828323056e1ac8d768fcbc3046949964076e8747646",
+    "wipo-18dec-am-reel/intmosaic-dung-dung-48-de-chip/en-00.b64": "faeafa0642926afa958be22851c45054a8c49758b875f92c54a5e498ec8c37ab",
+    "wipo-18dec-am-reel/intmosaic-dung-dung-48-de-chip/en-01.b64": "31a79164739baf26a4582a388ea4357055617988aa145a0b754b2d60e0e0c1cf",
+    "wipo-18dec-am-reel/intmosaic-dung-dung-48-de-chip/en-02.b64": "09f9ecd1ae59d47283f56ac424ff25629110b477f72efe23a7c68a644b70fe6d",
+    "wipo-18dec-am-reel/intmosaic-dung-dung-48-de-chip/en-03.b64": "cc67bbe761ba6a8f97bae1a8762e02a9b69f3161a1838f9289f9962251218798",
+    "wipo-18dec-am-reel/intmosaic-dung-dung-48-de-chip/en-04.b64": "9d08f7650afbd8b4b97b441a269cdec2ca5a8b277c39da368c1fb464a1b5bc0c",
+    "wipo-18dec-am-reel/intmosaic-dung-dung-48-de-chip/en-05.b64": "10e79a4a41382ce1cf19528e1426d26907d26a83a52179434890a44ba52b231f",
+    "wipo-18dec-am-reel/intmosaic-dung-dung-48-de-chip/en-06.b64": "eb71f6a013dc5330034544c32a2a1eb6161ae43e4674551faa6f1f10eec1eec1",
+    "wipo-18dec-am-reel/intmosaic-dung-dung-48-de-chip/en-07.b64": "cce48e9af86ad963ec048042dba9a5170930e944be8f297f16bb0ee78db2b7f6",
+    "wipo-18dec-am-reel/intmosaic-dung-dung-48-de-chip/en-08.b64": "88cc9327eba98b0870405123214ecbc89bd5852fcdfb836232d3d320d924f71f",
+    "scripts/wipo-18dec-am-reel.py": "e42d7408f4ad850bc638be7dda77cf7c013802c3e017ea1f06ad192145f22034"
+  },
+  "videos": {
+    "intmosaic-dung-dung-48-de-chip/vi.mp4": {
+      "parts": [
+        "wipo-18dec-am-reel/intmosaic-dung-dung-48-de-chip/vi-00.b64",
+        "wipo-18dec-am-reel/intmosaic-dung-dung-48-de-chip/vi-01.b64",
+        "wipo-18dec-am-reel/intmosaic-dung-dung-48-de-chip/vi-02.b64",
+        "wipo-18dec-am-reel/intmosaic-dung-dung-48-de-chip/vi-03.b64",
+        "wipo-18dec-am-reel/intmosaic-dung-dung-48-de-chip/vi-04.b64",
+        "wipo-18dec-am-reel/intmosaic-dung-dung-48-de-chip/vi-05.b64",
+        "wipo-18dec-am-reel/intmosaic-dung-dung-48-de-chip/vi-06.b64",
+        "wipo-18dec-am-reel/intmosaic-dung-dung-48-de-chip/vi-07.b64",
+        "wipo-18dec-am-reel/intmosaic-dung-dung-48-de-chip/vi-08.b64",
+        "wipo-18dec-am-reel/intmosaic-dung-dung-48-de-chip/vi-09.b64"
+      ],
+      "sha": "3b2bdd8539804f620d6ca563dde1a392ad697b2a6a7094f43dd3bb4864fe09ab"
+    },
+    "intmosaic-dung-dung-48-de-chip/en.mp4": {
+      "parts": [
+        "wipo-18dec-am-reel/intmosaic-dung-dung-48-de-chip/en-00.b64",
+        "wipo-18dec-am-reel/intmosaic-dung-dung-48-de-chip/en-01.b64",
+        "wipo-18dec-am-reel/intmosaic-dung-dung-48-de-chip/en-02.b64",
+        "wipo-18dec-am-reel/intmosaic-dung-dung-48-de-chip/en-03.b64",
+        "wipo-18dec-am-reel/intmosaic-dung-dung-48-de-chip/en-04.b64",
+        "wipo-18dec-am-reel/intmosaic-dung-dung-48-de-chip/en-05.b64",
+        "wipo-18dec-am-reel/intmosaic-dung-dung-48-de-chip/en-06.b64",
+        "wipo-18dec-am-reel/intmosaic-dung-dung-48-de-chip/en-07.b64",
+        "wipo-18dec-am-reel/intmosaic-dung-dung-48-de-chip/en-08.b64"
+      ],
+      "sha": "5a094a96a7d0ba78621f846b9d2111f5fae2ab47ae141a819c5a84e433762b92"
+    }
+  },
+  "website": {
+    "articles/intmosaic-dung-dung-48-de-chip/": "1faa87b15babe21b751c17b6194e0f860361cc16012c55649d1c467ad2ebc08d",
+    "en/articles/intmosaic-dung-dung-48-de-chip/": "30973d0a667adad0ff1e2387408bc2de979c02a7e9ac7d79a770d5fe7e3f972b"
+  }
+}
