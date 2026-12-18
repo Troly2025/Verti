@@ -1,0 +1,304 @@
+{
+  "files": {
+    "wipo-18dec-manual-finalmedia/bo-thu-quang-germanium-520-gigabit/vi-00.b64": "bec265634448f008f6b32fe881d3949a211055ea470d0643ce9ea0989173239b",
+    "wipo-18dec-manual-finalmedia/bo-thu-quang-germanium-520-gigabit/vi-01.b64": "f8afc1ebcebe006859609f610bf1bb73febb90a871170e11a5c5f8ab4d33218e",
+    "wipo-18dec-manual-finalmedia/bo-thu-quang-germanium-520-gigabit/vi-02.b64": "07a3ce0c99e97b142f5fa1d7f13d575b3cb8cb4f3345355641152cdb83e9f6fd",
+    "wipo-18dec-manual-finalmedia/bo-thu-quang-germanium-520-gigabit/vi-03.b64": "3e5df4ec2ee28db1c8c0481a6f7ccb63811433d18b8b276671af1cde817b2ee9",
+    "wipo-18dec-manual-finalmedia/bo-thu-quang-germanium-520-gigabit/vi-04.b64": "44ce4140aefe51a8470cb2696be09c83fbf4b0e4dc438320e056d05ad4622dcd",
+    "wipo-18dec-manual-finalmedia/bo-thu-quang-germanium-520-gigabit/vi-05.b64": "d83e9ed79671b095961db91eefe00d4fabf6e94ee9162e1f6bb8601926a6ac33",
+    "wipo-18dec-manual-finalmedia/bo-thu-quang-germanium-520-gigabit/vi-06.b64": "b296f58fdfdda316a95b20104ac8164707226cbcadbb87b5c486a08d2ae588a2",
+    "wipo-18dec-manual-finalmedia/bo-thu-quang-germanium-520-gigabit/en-00.b64": "2362f6a21fa53c86a103ea147e5a7d55797daf0d85ee4bf690cffc6b2732078a",
+    "wipo-18dec-manual-finalmedia/bo-thu-quang-germanium-520-gigabit/en-01.b64": "45d6f9a35b1d5f0cf1d875409d580c4816bcf960120f06bdac7bc43c4afa6f88",
+    "wipo-18dec-manual-finalmedia/bo-thu-quang-germanium-520-gigabit/en-02.b64": "6b6c0b81c96f261b967c414d23f84b3d78aca3ee5ac282e1f87d28b435add4ef",
+    "wipo-18dec-manual-finalmedia/bo-thu-quang-germanium-520-gigabit/en-03.b64": "ccd2d9730cb29099d94e063399f731df1a70e3649eaceba9bda2f28ac9d048bd",
+    "wipo-18dec-manual-finalmedia/bo-thu-quang-germanium-520-gigabit/en-04.b64": "a385599f7395556f27543e8fb5a2bb8d322bd291f9d179ae33dd37f590c8858a",
+    "wipo-18dec-manual-finalmedia/bo-thu-quang-germanium-520-gigabit/en-05.b64": "4ad1c32cc2d8fb96ee60251f4393c3763f0d3a5783a838d93900333817066b99",
+    "wipo-18dec-manual-finalmedia/bo-thu-quang-germanium-520-gigabit/en-06.b64": "5ca2b5cf95b6e144ad21031a9c1ed7b4f7db810945a06a299b5e21d2fa188c89",
+    "wipo-18dec-manual-finalmedia/robot-chuyen-mang-ban-dan-hai-chieu/vi-00.b64": "233f30eee75bb3b3d78ad33eb1798fbea0623deb110becb75f574e9feac1a3fb",
+    "wipo-18dec-manual-finalmedia/robot-chuyen-mang-ban-dan-hai-chieu/vi-01.b64": "052272048d9427322f07e09aaee9254dca32a7fc494dafdafd33b6d16b877501",
+    "wipo-18dec-manual-finalmedia/robot-chuyen-mang-ban-dan-hai-chieu/vi-02.b64": "a049e486a9418a1d311d704aee6f75df3a95fcb729a1795afeef89fcbb6e3a51",
+    "wipo-18dec-manual-finalmedia/robot-chuyen-mang-ban-dan-hai-chieu/vi-03.b64": "5c31de987e84b4ca93272264732adb857e84cf47f0291b960a38f665d7ec4da8",
+    "wipo-18dec-manual-finalmedia/robot-chuyen-mang-ban-dan-hai-chieu/vi-04.b64": "27e4866d15a0182c38e039bb455f5e6dd5a2a61b98a576816356d3aaa15ba9ab",
+    "wipo-18dec-manual-finalmedia/robot-chuyen-mang-ban-dan-hai-chieu/vi-05.b64": "b4acf637d079bf468f5f1f1c328ea75a2ca6050b4008c119594ba5aa857a4a38",
+    "wipo-18dec-manual-finalmedia/robot-chuyen-mang-ban-dan-hai-chieu/vi-06.b64": "809d491bd830d3a0f4f219071f3ec3612772d915f5a61c60467e0846b0d154be",
+    "wipo-18dec-manual-finalmedia/robot-chuyen-mang-ban-dan-hai-chieu/en-00.b64": "1dee017922f0734b6e8cf7af52e5b63782e91568c3257187b8ab0a0ee36227ba",
+    "wipo-18dec-manual-finalmedia/robot-chuyen-mang-ban-dan-hai-chieu/en-01.b64": "77b7f62461d617c35b142d2f894f93f37a833d0953b89627b128e26e7561afdb",
+    "wipo-18dec-manual-finalmedia/robot-chuyen-mang-ban-dan-hai-chieu/en-02.b64": "2c0c2ba9306850501018774adb7debbc8cd40dbcd10c6aec87e479934bdd2a78",
+    "wipo-18dec-manual-finalmedia/robot-chuyen-mang-ban-dan-hai-chieu/en-03.b64": "5fd50b871313824ac3cad50a427c688b38396a61ae765263d5d189dfea48b473",
+    "wipo-18dec-manual-finalmedia/robot-chuyen-mang-ban-dan-hai-chieu/en-04.b64": "8f6b62d1239ca6a74dd6e333802d558d6b2a7c9d099cbe1f07043c58a0ddbdb7",
+    "wipo-18dec-manual-finalmedia/robot-chuyen-mang-ban-dan-hai-chieu/en-05.b64": "17b682c8476b10945c20d2dc05d320c3ad99b06d292a90d1c71d9beb9bbac284",
+    "wipo-18dec-manual-finalmedia/robot-chuyen-mang-ban-dan-hai-chieu/en-06.b64": "6aa3d7b35ff9090c589afa98bc696f282bd49035ed0c619e7471ec990e6ea317",
+    "wipo-18dec-manual-finalmedia/samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd/vi-00.b64": "6be57934d334a80de66731bd8accdde2370251ef2fd42048ae9f23484039299e",
+    "wipo-18dec-manual-finalmedia/samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd/vi-01.b64": "13ddb65b410290c188159857158a5835ea58573d67be03d8d16b8f91890f5026",
+    "wipo-18dec-manual-finalmedia/samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd/vi-02.b64": "031f177ee56c990ff3bcc7c14a85ad7e90eb032243f097a3d2b02f6499e5d082",
+    "wipo-18dec-manual-finalmedia/samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd/vi-03.b64": "fb25fa6f8dbcc75fb7380f0a53ab32b0f5d4d821d0221799647f07ad4ea60db8",
+    "wipo-18dec-manual-finalmedia/samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd/vi-04.b64": "799f83138741749d9e5d73c698e55fa8f488bcef68f32d4825c842c21ee749f4",
+    "wipo-18dec-manual-finalmedia/samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd/vi-05.b64": "013ba873b9720df386d844018424231805e2cfe3d8979e528b85446a98aad14b",
+    "wipo-18dec-manual-finalmedia/samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd/vi-06.b64": "38c336eddf17374f30d033dc559fd4d49e6fd25d993db7c19e1e2a5a978157a3",
+    "wipo-18dec-manual-finalmedia/samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd/vi-07.b64": "3c2278f9f32c8b8fe6df99c1fede46c218dc6e888e8070d9ac17b097df7a3a3e",
+    "wipo-18dec-manual-finalmedia/samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd/en-00.b64": "8140900c63823c5ccab755a233f2f3144f027760b4de9dff99967534e1b6517e",
+    "wipo-18dec-manual-finalmedia/samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd/en-01.b64": "e44724018d14632e4ab2cd77a4e43b3ef4bdac9fd6b957b0e12e94bf4d03608f",
+    "wipo-18dec-manual-finalmedia/samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd/en-02.b64": "a30300e14360e595374a2024aec6447b8f77a648edf44bbdbbec326d2c6ab267",
+    "wipo-18dec-manual-finalmedia/samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd/en-03.b64": "7bcf78b304dbe2baeec4dcea01d28e5efe224f84b5dd08dfdae0bc1af6b973fb",
+    "wipo-18dec-manual-finalmedia/samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd/en-04.b64": "ec6633807d63a48b204cd005e154e123a85f8bcb4a671c5baa1c1687d9f716f9",
+    "wipo-18dec-manual-finalmedia/samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd/en-05.b64": "7a547cbc26d9a862ead67ba1f10c4938d5c6f17ec5453dd5f8a653dc4c9be7a6",
+    "wipo-18dec-manual-finalmedia/samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd/en-06.b64": "af00c00285567242f8fa74af8058509db0a14a6cccff8f888123a45de2111238",
+    "wipo-18dec-manual-finalmedia/pin-kem-chat-dien-phan-dac-van-dan-ion/vi-00.b64": "c46b1e743e88d1e5d1812830c5f2d8faf468c39a4dab4e739fc54bcb11f4e0d6",
+    "wipo-18dec-manual-finalmedia/pin-kem-chat-dien-phan-dac-van-dan-ion/vi-01.b64": "e5884722f02a0c3ce02bd70da542fa0b380749f441470e7c859f97c8ce489b0c",
+    "wipo-18dec-manual-finalmedia/pin-kem-chat-dien-phan-dac-van-dan-ion/vi-02.b64": "6207d84b9bf81c6f852622f09bcca736d5c7c5df2a1f2203f63b5aef3061bbf5",
+    "wipo-18dec-manual-finalmedia/pin-kem-chat-dien-phan-dac-van-dan-ion/vi-03.b64": "0233225ae3ba15a6d0c7ad338c3f7976b069e63d577cd77f3db41227554d5887",
+    "wipo-18dec-manual-finalmedia/pin-kem-chat-dien-phan-dac-van-dan-ion/vi-04.b64": "5326063d7c6cc2e0882719b608beebf4c9910119e52c0ab7d33b4d2db1e80901",
+    "wipo-18dec-manual-finalmedia/pin-kem-chat-dien-phan-dac-van-dan-ion/vi-05.b64": "1072d3e7017ab889318c43e7d311f27b8515e0523a3555b465865de4ccc74b5e",
+    "wipo-18dec-manual-finalmedia/pin-kem-chat-dien-phan-dac-van-dan-ion/vi-06.b64": "092c1093af9a0cd94b985990ee05c5c5bcdb00fdfd88fdbeef86da5a38f66945",
+    "wipo-18dec-manual-finalmedia/pin-kem-chat-dien-phan-dac-van-dan-ion/vi-07.b64": "0a9e1ee4d8ec1d04551c5b45ac7f95d45d6e16677437aa1c0d0fcc8e3f049a56",
+    "wipo-18dec-manual-finalmedia/pin-kem-chat-dien-phan-dac-van-dan-ion/vi-08.b64": "e3a6cd0060bcabee2e44badbeca57fbd894f066ffabdfcc480357b927de73373",
+    "wipo-18dec-manual-finalmedia/pin-kem-chat-dien-phan-dac-van-dan-ion/en-00.b64": "4211bc2eabba5870335c9495028937dd47af369318ebbfa1effc67df51762610",
+    "wipo-18dec-manual-finalmedia/pin-kem-chat-dien-phan-dac-van-dan-ion/en-01.b64": "0a60d3e7b733c619ea9feb4157baf79f5fb5ac6f36a82c965b8efba8e45bdaed",
+    "wipo-18dec-manual-finalmedia/pin-kem-chat-dien-phan-dac-van-dan-ion/en-02.b64": "d0b648bb3b4972aeb8ad0b9d75b9db2814b10eff4149c6262cff4ad9657849e2",
+    "wipo-18dec-manual-finalmedia/pin-kem-chat-dien-phan-dac-van-dan-ion/en-03.b64": "b1673186c8d8ce2e91f23e7e041ff2de4287b3399d97495e1dd3a647ba1761b1",
+    "wipo-18dec-manual-finalmedia/pin-kem-chat-dien-phan-dac-van-dan-ion/en-04.b64": "bb9c3a3feb9411bce6d7e72de7062f2232d35a01d6278a1a2bcf6d666dae1034",
+    "wipo-18dec-manual-finalmedia/pin-kem-chat-dien-phan-dac-van-dan-ion/en-05.b64": "bdc0955d89db256acb26c493268e22921e25ac86c8c5f33cc53649d8f5761cc3",
+    "wipo-18dec-manual-finalmedia/pin-kem-chat-dien-phan-dac-van-dan-ion/en-06.b64": "fe3765adc89bb266b6ddbd8ca0dbb261f43848cc73e43a5e94aa57ede40ee478",
+    "wipo-18dec-manual-finalmedia/pin-kem-chat-dien-phan-dac-van-dan-ion/en-07.b64": "a94ea41057f81a1400c549f581a48aa182a5e10de1e1b3616b221c80c7da5ec1",
+    "wipo-18dec-manual-finalmedia/my-lay-y-kien-thue-muc-301-viet-nam-thuy-si/vi-00.b64": "ef3284848d820ccf4e37e22fd907eab93801a2614858234773a88806ff62b259",
+    "wipo-18dec-manual-finalmedia/my-lay-y-kien-thue-muc-301-viet-nam-thuy-si/vi-01.b64": "415a06bddd4ead4971834995b1340a3d727ce386c98db8397dba33f57b9d69e6",
+    "wipo-18dec-manual-finalmedia/my-lay-y-kien-thue-muc-301-viet-nam-thuy-si/vi-02.b64": "56473e09bf69da60a9f905f44425fcf1b2054faed51e6473b9b206f56a33d8b9",
+    "wipo-18dec-manual-finalmedia/my-lay-y-kien-thue-muc-301-viet-nam-thuy-si/vi-03.b64": "e18cc9894db4bf25239bde50699760bec132cf8c05d96774708ea319761d4186",
+    "wipo-18dec-manual-finalmedia/my-lay-y-kien-thue-muc-301-viet-nam-thuy-si/vi-04.b64": "4ccbac7aeded681e846afff98a0843503bf07f38cf7db8ebf205f8a35032d073",
+    "wipo-18dec-manual-finalmedia/my-lay-y-kien-thue-muc-301-viet-nam-thuy-si/vi-05.b64": "7f079e5cb5abc6d06a2437b15a197a325e8bc871b62ee4b8eed6570c3c53dc9e",
+    "wipo-18dec-manual-finalmedia/my-lay-y-kien-thue-muc-301-viet-nam-thuy-si/vi-06.b64": "bb0ddacfc03501b7c4cf49e38c6a90c7da613e7fa829a21a450a9ee3ad8fce15",
+    "wipo-18dec-manual-finalmedia/my-lay-y-kien-thue-muc-301-viet-nam-thuy-si/en-00.b64": "7dc2791bbac67d3202911581c061099bebb397da0795352c37d158a451c8fbdb",
+    "wipo-18dec-manual-finalmedia/my-lay-y-kien-thue-muc-301-viet-nam-thuy-si/en-01.b64": "467c05fcd56929d5f93681052ea76c5c462b7c65831a380b94a4723a69eb72a7",
+    "wipo-18dec-manual-finalmedia/my-lay-y-kien-thue-muc-301-viet-nam-thuy-si/en-02.b64": "b741cf22bf47fc1b7e5d769534f2eab021910a4f5f72945548155146d5e41f97",
+    "wipo-18dec-manual-finalmedia/my-lay-y-kien-thue-muc-301-viet-nam-thuy-si/en-03.b64": "b0f2ca7e8804ab31f5eaa57415886f788604f1f449997ca16dea49282b183a13",
+    "wipo-18dec-manual-finalmedia/my-lay-y-kien-thue-muc-301-viet-nam-thuy-si/en-04.b64": "2a778f92227739c506ca752f7746a5c0330c2fa4db8ef6be899d68fbb744b6b8",
+    "wipo-18dec-manual-finalmedia/my-lay-y-kien-thue-muc-301-viet-nam-thuy-si/en-05.b64": "1a77f46dce9f366fabbe3faf0d5c18f93a0e619fcd445fa6f64c26be0d59adbe",
+    "wipo-18dec-manual-finalmedia/my-lay-y-kien-thue-muc-301-viet-nam-thuy-si/en-06.b64": "d60c57ef6b598991ff6a7381b6ccd7f6fdd4d00949b6e641a05c1b4409396e64",
+    "wipo-18dec-manual-finalmedia/my-lay-y-kien-thue-muc-301-viet-nam-thuy-si/en-07.b64": "89322f806b2aef5e6c90a7a4221f17ed5d093cf3f40a1f802b7a884811429f88",
+    "wipo-18dec-manual-finalmedia/cam-bien-tu-kim-cuong-buong-cong-huong-laser/vi-00.b64": "f9681059e9a0d2ae14d68a433f493b7ed112516004b62611a0e63a1f7c0f0290",
+    "wipo-18dec-manual-finalmedia/cam-bien-tu-kim-cuong-buong-cong-huong-laser/vi-01.b64": "61bef8dff5c14c0e1582275a6c4f3a68334e545ab0604dff2077b827534e3923",
+    "wipo-18dec-manual-finalmedia/cam-bien-tu-kim-cuong-buong-cong-huong-laser/vi-02.b64": "f8215f1d3fa9264e82ee4d1bf4061ca13789ae0b56329456a8e7a06ffd911903",
+    "wipo-18dec-manual-finalmedia/cam-bien-tu-kim-cuong-buong-cong-huong-laser/vi-03.b64": "c5acb759623249569b48ba36e291bbad02e6b3c69aa98ded992c9be6ecddfbff",
+    "wipo-18dec-manual-finalmedia/cam-bien-tu-kim-cuong-buong-cong-huong-laser/vi-04.b64": "d9a47aeac96dc08a97cc22473229467853fbef947c95cdbdf79e60d8830cc3c0",
+    "wipo-18dec-manual-finalmedia/cam-bien-tu-kim-cuong-buong-cong-huong-laser/vi-05.b64": "08eb7a3eb25449c46e46c5e2cb2a3e0f8404350279830209073014871dc9715b",
+    "wipo-18dec-manual-finalmedia/cam-bien-tu-kim-cuong-buong-cong-huong-laser/vi-06.b64": "bbb759e1bf3e69fa6cd5256b43ad22e18f3611b69e4eda7304a3ac70fdabb0a2",
+    "wipo-18dec-manual-finalmedia/cam-bien-tu-kim-cuong-buong-cong-huong-laser/vi-07.b64": "4b0ae4cde6bbdbee51ec761c767e9e0fb3f7c8d5db5c213f71f0291779c207e6",
+    "wipo-18dec-manual-finalmedia/cam-bien-tu-kim-cuong-buong-cong-huong-laser/en-00.b64": "ba0a0e5af501f1585a916885544b0561c2051c1309fa958cfd46045866e4c620",
+    "wipo-18dec-manual-finalmedia/cam-bien-tu-kim-cuong-buong-cong-huong-laser/en-01.b64": "887690c897095e6648f6ef36ed50906ff1f2237dc6159a39fe5671f8f15a7191",
+    "wipo-18dec-manual-finalmedia/cam-bien-tu-kim-cuong-buong-cong-huong-laser/en-02.b64": "2387789023116d37fe34cea1afd1f3a776f9f22d23e622bff8cf1b51a8f5c53e",
+    "wipo-18dec-manual-finalmedia/cam-bien-tu-kim-cuong-buong-cong-huong-laser/en-03.b64": "26441c0d1f56190de83d365ec6ab2ad424af73ef96acc9ba742763753971820f",
+    "wipo-18dec-manual-finalmedia/cam-bien-tu-kim-cuong-buong-cong-huong-laser/en-04.b64": "7331cffe7359aa4d3093abf3097bb4ce5cb5174f9878d45dec9d56a81f2a1a76",
+    "wipo-18dec-manual-finalmedia/cam-bien-tu-kim-cuong-buong-cong-huong-laser/en-05.b64": "3150a74ea08a93d99fdef294a67fd3244516ba8cb8045319ebc768e473d77ccc",
+    "wipo-18dec-manual-finalmedia/cam-bien-tu-kim-cuong-buong-cong-huong-laser/en-06.b64": "4d6a2659b7dfcfb1836e903fe41df368bd5c9974f518f25106c3036357e50970",
+    "wipo-18dec-manual-finalmedia/cam-bien-tu-kim-cuong-buong-cong-huong-laser/en-07.b64": "1af9d4efe935ea858d58433f53bdddbc3c5004501e10c87e5682f075a3be21fd",
+    "wipo-18dec-manual-finalmedia/robot-dung-mo-hinh-video-khong-tao-khung-hinh/vi-00.b64": "249de45454655f91e6ef2387a969d9c454fc2dea60118cb647580a6c557e6730",
+    "wipo-18dec-manual-finalmedia/robot-dung-mo-hinh-video-khong-tao-khung-hinh/vi-01.b64": "261e9c1145661607f37fb3a0955c11a33abf8adad3bafddae19aa4a4a36307aa",
+    "wipo-18dec-manual-finalmedia/robot-dung-mo-hinh-video-khong-tao-khung-hinh/vi-02.b64": "ea834d00a92e827cefaa051b6e0726726ed11304ee10e3ee61096689746c4474",
+    "wipo-18dec-manual-finalmedia/robot-dung-mo-hinh-video-khong-tao-khung-hinh/vi-03.b64": "05c5da7493876e8e8b82edf776272008b5b62abfe4821ba412c75151f538cc19",
+    "wipo-18dec-manual-finalmedia/robot-dung-mo-hinh-video-khong-tao-khung-hinh/vi-04.b64": "ee7e3b7c8a869ccb384eb3b3a20304aa2a870eb5ba6fdebffbbfaa953cd73012",
+    "wipo-18dec-manual-finalmedia/robot-dung-mo-hinh-video-khong-tao-khung-hinh/vi-05.b64": "0e9f297b75924dbd071845baf81dfc3d6069998def67699535a300b8200b5328",
+    "wipo-18dec-manual-finalmedia/robot-dung-mo-hinh-video-khong-tao-khung-hinh/vi-06.b64": "b9c0d1816c40fa1325b9cf6ca7190c190454f14fe43183719471b81774121fbb",
+    "wipo-18dec-manual-finalmedia/robot-dung-mo-hinh-video-khong-tao-khung-hinh/en-00.b64": "153d087683429fafa705c835465d503f9f994440b80a7eefe3014767dc385a7a",
+    "wipo-18dec-manual-finalmedia/robot-dung-mo-hinh-video-khong-tao-khung-hinh/en-01.b64": "473b5f835ade16975e0141f133ee7356c1ae55b286548762444a38f2fa2aeba5",
+    "wipo-18dec-manual-finalmedia/robot-dung-mo-hinh-video-khong-tao-khung-hinh/en-02.b64": "66036e4277a26bd436cdea10ff5e77164cf9b205f74ef53de63b936362ced1c4",
+    "wipo-18dec-manual-finalmedia/robot-dung-mo-hinh-video-khong-tao-khung-hinh/en-03.b64": "8148eb1ca5fece2c0e3b1c323a92c38836b983d677fc8577a79ff94a85eba38c",
+    "wipo-18dec-manual-finalmedia/robot-dung-mo-hinh-video-khong-tao-khung-hinh/en-04.b64": "bfc5652f7a9e9c4830860f721c59db6f2170ac15bceed741518956051a9ab18f",
+    "wipo-18dec-manual-finalmedia/robot-dung-mo-hinh-video-khong-tao-khung-hinh/en-05.b64": "9f5bda77d0947f955c22cef2d5d28f5c609e6b80a65c24e75a75886e9c9ecd94",
+    "wipo-18dec-manual-finalmedia/robot-dung-mo-hinh-video-khong-tao-khung-hinh/en-06.b64": "855a7a873b847b73355a7f6b18fda99a1d412d9f36ac77eb3814e94f6f40092c",
+    "wipo-18dec-manual-finalmedia/batch.json": "fe6d90addf3fb0033366e10ba9519b5e07164587fab6a7e099198213fbbfa879",
+    "scripts/wipo-18dec-manual-finalmedia.py": "c1f2df48bb2f123a6afe06c49a44bf33eead21a6de434481883c8e8d1be31cc0"
+  },
+  "videos": {
+    "bo-thu-quang-germanium-520-gigabit/vi.mp4": {
+      "parts": [
+        "wipo-18dec-manual-finalmedia/bo-thu-quang-germanium-520-gigabit/vi-00.b64",
+        "wipo-18dec-manual-finalmedia/bo-thu-quang-germanium-520-gigabit/vi-01.b64",
+        "wipo-18dec-manual-finalmedia/bo-thu-quang-germanium-520-gigabit/vi-02.b64",
+        "wipo-18dec-manual-finalmedia/bo-thu-quang-germanium-520-gigabit/vi-03.b64",
+        "wipo-18dec-manual-finalmedia/bo-thu-quang-germanium-520-gigabit/vi-04.b64",
+        "wipo-18dec-manual-finalmedia/bo-thu-quang-germanium-520-gigabit/vi-05.b64",
+        "wipo-18dec-manual-finalmedia/bo-thu-quang-germanium-520-gigabit/vi-06.b64"
+      ],
+      "sha": "1fdc6c36104159fc475bd9841901eff000b76649db7dc9e98adbeb6bd656df54"
+    },
+    "bo-thu-quang-germanium-520-gigabit/en.mp4": {
+      "parts": [
+        "wipo-18dec-manual-finalmedia/bo-thu-quang-germanium-520-gigabit/en-00.b64",
+        "wipo-18dec-manual-finalmedia/bo-thu-quang-germanium-520-gigabit/en-01.b64",
+        "wipo-18dec-manual-finalmedia/bo-thu-quang-germanium-520-gigabit/en-02.b64",
+        "wipo-18dec-manual-finalmedia/bo-thu-quang-germanium-520-gigabit/en-03.b64",
+        "wipo-18dec-manual-finalmedia/bo-thu-quang-germanium-520-gigabit/en-04.b64",
+        "wipo-18dec-manual-finalmedia/bo-thu-quang-germanium-520-gigabit/en-05.b64",
+        "wipo-18dec-manual-finalmedia/bo-thu-quang-germanium-520-gigabit/en-06.b64"
+      ],
+      "sha": "b8aa2f356499996808d5e1adca24d88ee586901aecec6b8d5e82f30c2ff80f85"
+    },
+    "robot-chuyen-mang-ban-dan-hai-chieu/vi.mp4": {
+      "parts": [
+        "wipo-18dec-manual-finalmedia/robot-chuyen-mang-ban-dan-hai-chieu/vi-00.b64",
+        "wipo-18dec-manual-finalmedia/robot-chuyen-mang-ban-dan-hai-chieu/vi-01.b64",
+        "wipo-18dec-manual-finalmedia/robot-chuyen-mang-ban-dan-hai-chieu/vi-02.b64",
+        "wipo-18dec-manual-finalmedia/robot-chuyen-mang-ban-dan-hai-chieu/vi-03.b64",
+        "wipo-18dec-manual-finalmedia/robot-chuyen-mang-ban-dan-hai-chieu/vi-04.b64",
+        "wipo-18dec-manual-finalmedia/robot-chuyen-mang-ban-dan-hai-chieu/vi-05.b64",
+        "wipo-18dec-manual-finalmedia/robot-chuyen-mang-ban-dan-hai-chieu/vi-06.b64"
+      ],
+      "sha": "bf9de9177eb26e45ca808fe465819ac88a39766e870028c8187c1955d71728e1"
+    },
+    "robot-chuyen-mang-ban-dan-hai-chieu/en.mp4": {
+      "parts": [
+        "wipo-18dec-manual-finalmedia/robot-chuyen-mang-ban-dan-hai-chieu/en-00.b64",
+        "wipo-18dec-manual-finalmedia/robot-chuyen-mang-ban-dan-hai-chieu/en-01.b64",
+        "wipo-18dec-manual-finalmedia/robot-chuyen-mang-ban-dan-hai-chieu/en-02.b64",
+        "wipo-18dec-manual-finalmedia/robot-chuyen-mang-ban-dan-hai-chieu/en-03.b64",
+        "wipo-18dec-manual-finalmedia/robot-chuyen-mang-ban-dan-hai-chieu/en-04.b64",
+        "wipo-18dec-manual-finalmedia/robot-chuyen-mang-ban-dan-hai-chieu/en-05.b64",
+        "wipo-18dec-manual-finalmedia/robot-chuyen-mang-ban-dan-hai-chieu/en-06.b64"
+      ],
+      "sha": "26f3f48c5bd071387ff4a30183e2ab3d3e6d788148c39a921da8f28c45ae2c05"
+    },
+    "samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd/vi.mp4": {
+      "parts": [
+        "wipo-18dec-manual-finalmedia/samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd/vi-00.b64",
+        "wipo-18dec-manual-finalmedia/samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd/vi-01.b64",
+        "wipo-18dec-manual-finalmedia/samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd/vi-02.b64",
+        "wipo-18dec-manual-finalmedia/samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd/vi-03.b64",
+        "wipo-18dec-manual-finalmedia/samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd/vi-04.b64",
+        "wipo-18dec-manual-finalmedia/samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd/vi-05.b64",
+        "wipo-18dec-manual-finalmedia/samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd/vi-06.b64",
+        "wipo-18dec-manual-finalmedia/samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd/vi-07.b64"
+      ],
+      "sha": "58f1f7000d82d8fc48b733454757dc478e4269ca84d2fa5bd928210ed1336614"
+    },
+    "samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd/en.mp4": {
+      "parts": [
+        "wipo-18dec-manual-finalmedia/samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd/en-00.b64",
+        "wipo-18dec-manual-finalmedia/samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd/en-01.b64",
+        "wipo-18dec-manual-finalmedia/samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd/en-02.b64",
+        "wipo-18dec-manual-finalmedia/samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd/en-03.b64",
+        "wipo-18dec-manual-finalmedia/samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd/en-04.b64",
+        "wipo-18dec-manual-finalmedia/samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd/en-05.b64",
+        "wipo-18dec-manual-finalmedia/samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd/en-06.b64"
+      ],
+      "sha": "fb65185cd1ded2a69501be9df153b473a7c57487f1b8276f4ff0f382a4ac3379"
+    },
+    "pin-kem-chat-dien-phan-dac-van-dan-ion/vi.mp4": {
+      "parts": [
+        "wipo-18dec-manual-finalmedia/pin-kem-chat-dien-phan-dac-van-dan-ion/vi-00.b64",
+        "wipo-18dec-manual-finalmedia/pin-kem-chat-dien-phan-dac-van-dan-ion/vi-01.b64",
+        "wipo-18dec-manual-finalmedia/pin-kem-chat-dien-phan-dac-van-dan-ion/vi-02.b64",
+        "wipo-18dec-manual-finalmedia/pin-kem-chat-dien-phan-dac-van-dan-ion/vi-03.b64",
+        "wipo-18dec-manual-finalmedia/pin-kem-chat-dien-phan-dac-van-dan-ion/vi-04.b64",
+        "wipo-18dec-manual-finalmedia/pin-kem-chat-dien-phan-dac-van-dan-ion/vi-05.b64",
+        "wipo-18dec-manual-finalmedia/pin-kem-chat-dien-phan-dac-van-dan-ion/vi-06.b64",
+        "wipo-18dec-manual-finalmedia/pin-kem-chat-dien-phan-dac-van-dan-ion/vi-07.b64",
+        "wipo-18dec-manual-finalmedia/pin-kem-chat-dien-phan-dac-van-dan-ion/vi-08.b64"
+      ],
+      "sha": "abec08421b03b8e428dd05c77d7dec4e62a94fab141e672ec6ac03b28ee374d4"
+    },
+    "pin-kem-chat-dien-phan-dac-van-dan-ion/en.mp4": {
+      "parts": [
+        "wipo-18dec-manual-finalmedia/pin-kem-chat-dien-phan-dac-van-dan-ion/en-00.b64",
+        "wipo-18dec-manual-finalmedia/pin-kem-chat-dien-phan-dac-van-dan-ion/en-01.b64",
+        "wipo-18dec-manual-finalmedia/pin-kem-chat-dien-phan-dac-van-dan-ion/en-02.b64",
+        "wipo-18dec-manual-finalmedia/pin-kem-chat-dien-phan-dac-van-dan-ion/en-03.b64",
+        "wipo-18dec-manual-finalmedia/pin-kem-chat-dien-phan-dac-van-dan-ion/en-04.b64",
+        "wipo-18dec-manual-finalmedia/pin-kem-chat-dien-phan-dac-van-dan-ion/en-05.b64",
+        "wipo-18dec-manual-finalmedia/pin-kem-chat-dien-phan-dac-van-dan-ion/en-06.b64",
+        "wipo-18dec-manual-finalmedia/pin-kem-chat-dien-phan-dac-van-dan-ion/en-07.b64"
+      ],
+      "sha": "be7176c42e315d9181b62f9a5fe9e984e94283b0aa9c600007773bdebbb6f880"
+    },
+    "my-lay-y-kien-thue-muc-301-viet-nam-thuy-si/vi.mp4": {
+      "parts": [
+        "wipo-18dec-manual-finalmedia/my-lay-y-kien-thue-muc-301-viet-nam-thuy-si/vi-00.b64",
+        "wipo-18dec-manual-finalmedia/my-lay-y-kien-thue-muc-301-viet-nam-thuy-si/vi-01.b64",
+        "wipo-18dec-manual-finalmedia/my-lay-y-kien-thue-muc-301-viet-nam-thuy-si/vi-02.b64",
+        "wipo-18dec-manual-finalmedia/my-lay-y-kien-thue-muc-301-viet-nam-thuy-si/vi-03.b64",
+        "wipo-18dec-manual-finalmedia/my-lay-y-kien-thue-muc-301-viet-nam-thuy-si/vi-04.b64",
+        "wipo-18dec-manual-finalmedia/my-lay-y-kien-thue-muc-301-viet-nam-thuy-si/vi-05.b64",
+        "wipo-18dec-manual-finalmedia/my-lay-y-kien-thue-muc-301-viet-nam-thuy-si/vi-06.b64"
+      ],
+      "sha": "298d1f3fbd1ffe40034d86dc83038f913f14f1c66c582acb518abf9f41b6ec37"
+    },
+    "my-lay-y-kien-thue-muc-301-viet-nam-thuy-si/en.mp4": {
+      "parts": [
+        "wipo-18dec-manual-finalmedia/my-lay-y-kien-thue-muc-301-viet-nam-thuy-si/en-00.b64",
+        "wipo-18dec-manual-finalmedia/my-lay-y-kien-thue-muc-301-viet-nam-thuy-si/en-01.b64",
+        "wipo-18dec-manual-finalmedia/my-lay-y-kien-thue-muc-301-viet-nam-thuy-si/en-02.b64",
+        "wipo-18dec-manual-finalmedia/my-lay-y-kien-thue-muc-301-viet-nam-thuy-si/en-03.b64",
+        "wipo-18dec-manual-finalmedia/my-lay-y-kien-thue-muc-301-viet-nam-thuy-si/en-04.b64",
+        "wipo-18dec-manual-finalmedia/my-lay-y-kien-thue-muc-301-viet-nam-thuy-si/en-05.b64",
+        "wipo-18dec-manual-finalmedia/my-lay-y-kien-thue-muc-301-viet-nam-thuy-si/en-06.b64",
+        "wipo-18dec-manual-finalmedia/my-lay-y-kien-thue-muc-301-viet-nam-thuy-si/en-07.b64"
+      ],
+      "sha": "b102fad86029df0074fb672d8aa49a59502937470033c88c125bdaae08fd53bc"
+    },
+    "cam-bien-tu-kim-cuong-buong-cong-huong-laser/vi.mp4": {
+      "parts": [
+        "wipo-18dec-manual-finalmedia/cam-bien-tu-kim-cuong-buong-cong-huong-laser/vi-00.b64",
+        "wipo-18dec-manual-finalmedia/cam-bien-tu-kim-cuong-buong-cong-huong-laser/vi-01.b64",
+        "wipo-18dec-manual-finalmedia/cam-bien-tu-kim-cuong-buong-cong-huong-laser/vi-02.b64",
+        "wipo-18dec-manual-finalmedia/cam-bien-tu-kim-cuong-buong-cong-huong-laser/vi-03.b64",
+        "wipo-18dec-manual-finalmedia/cam-bien-tu-kim-cuong-buong-cong-huong-laser/vi-04.b64",
+        "wipo-18dec-manual-finalmedia/cam-bien-tu-kim-cuong-buong-cong-huong-laser/vi-05.b64",
+        "wipo-18dec-manual-finalmedia/cam-bien-tu-kim-cuong-buong-cong-huong-laser/vi-06.b64",
+        "wipo-18dec-manual-finalmedia/cam-bien-tu-kim-cuong-buong-cong-huong-laser/vi-07.b64"
+      ],
+      "sha": "74b6c4cf07da5744c9a4fe50de99157a7e0eea96bf3939f5ed71495d21e1843d"
+    },
+    "cam-bien-tu-kim-cuong-buong-cong-huong-laser/en.mp4": {
+      "parts": [
+        "wipo-18dec-manual-finalmedia/cam-bien-tu-kim-cuong-buong-cong-huong-laser/en-00.b64",
+        "wipo-18dec-manual-finalmedia/cam-bien-tu-kim-cuong-buong-cong-huong-laser/en-01.b64",
+        "wipo-18dec-manual-finalmedia/cam-bien-tu-kim-cuong-buong-cong-huong-laser/en-02.b64",
+        "wipo-18dec-manual-finalmedia/cam-bien-tu-kim-cuong-buong-cong-huong-laser/en-03.b64",
+        "wipo-18dec-manual-finalmedia/cam-bien-tu-kim-cuong-buong-cong-huong-laser/en-04.b64",
+        "wipo-18dec-manual-finalmedia/cam-bien-tu-kim-cuong-buong-cong-huong-laser/en-05.b64",
+        "wipo-18dec-manual-finalmedia/cam-bien-tu-kim-cuong-buong-cong-huong-laser/en-06.b64",
+        "wipo-18dec-manual-finalmedia/cam-bien-tu-kim-cuong-buong-cong-huong-laser/en-07.b64"
+      ],
+      "sha": "77591ac7f7f98224c233b067aabdff3d33e785a8a18348f233cb2a02513ed591"
+    },
+    "robot-dung-mo-hinh-video-khong-tao-khung-hinh/vi.mp4": {
+      "parts": [
+        "wipo-18dec-manual-finalmedia/robot-dung-mo-hinh-video-khong-tao-khung-hinh/vi-00.b64",
+        "wipo-18dec-manual-finalmedia/robot-dung-mo-hinh-video-khong-tao-khung-hinh/vi-01.b64",
+        "wipo-18dec-manual-finalmedia/robot-dung-mo-hinh-video-khong-tao-khung-hinh/vi-02.b64",
+        "wipo-18dec-manual-finalmedia/robot-dung-mo-hinh-video-khong-tao-khung-hinh/vi-03.b64",
+        "wipo-18dec-manual-finalmedia/robot-dung-mo-hinh-video-khong-tao-khung-hinh/vi-04.b64",
+        "wipo-18dec-manual-finalmedia/robot-dung-mo-hinh-video-khong-tao-khung-hinh/vi-05.b64",
+        "wipo-18dec-manual-finalmedia/robot-dung-mo-hinh-video-khong-tao-khung-hinh/vi-06.b64"
+      ],
+      "sha": "1982ec1d8a520f6d456ac4052f6b371764ad1efb2ba8b30bbf467041465f7a49"
+    },
+    "robot-dung-mo-hinh-video-khong-tao-khung-hinh/en.mp4": {
+      "parts": [
+        "wipo-18dec-manual-finalmedia/robot-dung-mo-hinh-video-khong-tao-khung-hinh/en-00.b64",
+        "wipo-18dec-manual-finalmedia/robot-dung-mo-hinh-video-khong-tao-khung-hinh/en-01.b64",
+        "wipo-18dec-manual-finalmedia/robot-dung-mo-hinh-video-khong-tao-khung-hinh/en-02.b64",
+        "wipo-18dec-manual-finalmedia/robot-dung-mo-hinh-video-khong-tao-khung-hinh/en-03.b64",
+        "wipo-18dec-manual-finalmedia/robot-dung-mo-hinh-video-khong-tao-khung-hinh/en-04.b64",
+        "wipo-18dec-manual-finalmedia/robot-dung-mo-hinh-video-khong-tao-khung-hinh/en-05.b64",
+        "wipo-18dec-manual-finalmedia/robot-dung-mo-hinh-video-khong-tao-khung-hinh/en-06.b64"
+      ],
+      "sha": "e828d3ba6eab12439f1b8fb83c77e7cf220c87bda9b4719996c03af22b2c7353"
+    }
+  },
+  "website": {
+    "articles/bo-thu-quang-germanium-520-gigabit/": "d8e1d3d36b61ea8a7332007c0a8bcbc2907443e31c59846316ebab959d1e50b2",
+    "en/articles/bo-thu-quang-germanium-520-gigabit/": "56025cf89e30342af61fc0b277de9061866f3963608df8f521c416f61131fab7",
+    "articles/robot-chuyen-mang-ban-dan-hai-chieu/": "efb3444eff8de2c7829be556ffb1248fd2f32a0fb7acda57e51fef94cac9204a",
+    "en/articles/robot-chuyen-mang-ban-dan-hai-chieu/": "939fc451be8ada2ea9c054944c9db6152a63206c46911378762773b911859988",
+    "articles/samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd/": "27152135413c3d21f66da2a963d973bfb5f4139e1ab7b693b41ef52be62f4df7",
+    "en/articles/samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd/": "8720d0455c04d70ddd72514712bc12f0ed90c6c497c651e6ae69737342f68e56",
+    "articles/pin-kem-chat-dien-phan-dac-van-dan-ion/": "f3c7275e3f7c5d9273c4a6a2e92914eb6dbcfd304f7158c4ada9ca724c83fee1",
+    "en/articles/pin-kem-chat-dien-phan-dac-van-dan-ion/": "b376bbfd0df8db27fbc0ac592abc2655c3f5d3a41f540ae1368ab5a3f9bf228f",
+    "articles/my-lay-y-kien-thue-muc-301-viet-nam-thuy-si/": "c226a17b58850585d94776b30eb9778d018662e2a2d01863d8b25032d545cd74",
+    "en/articles/my-lay-y-kien-thue-muc-301-viet-nam-thuy-si/": "4fe4a5e185b140adbcba86b99b759edd1d207da90bcaabe2077138fa635a69af",
+    "articles/cam-bien-tu-kim-cuong-buong-cong-huong-laser/": "bd0dc978ff406c98f0cedae2509001cc1c101f3506b9048f589651c44fe5eb0e",
+    "en/articles/cam-bien-tu-kim-cuong-buong-cong-huong-laser/": "ae5035206af5d75adc5d42f3ebe74e8413b8ddf7fa067d4025edf81896d8c2ca",
+    "articles/robot-dung-mo-hinh-video-khong-tao-khung-hinh/": "6fd44a0d848aa3044fecb355bc683198955855572cd53f51cb33caccd47147f1",
+    "en/articles/robot-dung-mo-hinh-video-khong-tao-khung-hinh/": "9f2600c03e505a234411a2c4279a6300b4bdcf11a822dfc71e20acd459dbc41b"
+  }
+}

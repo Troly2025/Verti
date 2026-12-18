@@ -1,0 +1,602 @@
+[
+  {
+    "slug": "bo-thu-quang-germanium-520-gigabit",
+    "status": "published",
+    "date": "2026-12-18",
+    "category": "frontier-tech",
+    "title": {
+      "vi": "Một bước sóng ánh sáng mang 520 gigabit mỗi giây như thế nào?",
+      "en": "How can one wavelength carry 520 gigabits per second?"
+    },
+    "summary": {
+      "vi": "GlobalFoundries tại Malta, bang New York, trình diễn linh kiện chuyển tín hiệu ánh sáng thành tín hiệu điện trên nền tảng quang tử silicon 300 mm. Mốc 520 gigabit mỗi giây là phép đo linh kiện trong phòng thử, không phải tốc độ sản phẩm đã giao.",
+      "en": "GlobalFoundries in Malta, New York, demonstrated a device that converts light into electrical signals on a 300 mm silicon-photonics platform. Its 520-gigabit-per-second test is a laboratory device result, not the throughput of a shipping product."
+    },
+    "source": {
+      "name": "GlobalFoundries, Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11314-9"
+    },
+    "images": [
+      {
+        "src": "/images/bo-thu-quang-germanium-520-gigabit.jpg",
+        "alt": {
+          "vi": "Sơ đồ Verti: Một bước sóng ánh sáng mang 520 gigabit mỗi giây như thế nào?",
+          "en": "Verti editorial illustration: How can one wavelength carry 520 gigabits per second?"
+        },
+        "credit": "Minh họa biên tập / Editorial illustration: VERTI"
+      }
+    ],
+    "body": {
+      "vi": [
+        {
+          "heading": "Bộ thu phải phân biệt nhiều mức sáng",
+          "paragraphs": [
+            "Để chuyển dữ liệu bằng ánh sáng, bộ phát thay đổi biên độ tín hiệu; ở đầu kia, linh kiện thu quang đổi biến thiên ánh sáng thành tín hiệu điện. Khi gán nhiều mức cho tín hiệu, mỗi ký hiệu có thể mang thêm thông tin, nhưng bộ thu cũng khó phân biệt giữa các mức hơn."
+          ]
+        },
+        {
+          "heading": "Đo trên cùng một bước sóng",
+          "paragraphs": [
+            "Bài báo công bố ngày 16/12 trên Nature mô tả linh kiện germanium trên silicon của nhóm GlobalFoundries. Nhóm đạt 448 gigabit mỗi giây với điều chế bốn mức và tới 520 gigabit mỗi giây với điều chế sáu mức, trên một bước sóng. Thiết bị thuộc nền tảng quang tử silicon có thể chế tạo trên tấm 300 mm."
+          ]
+        },
+        {
+          "heading": "Nhanh trong phòng thử chưa đủ",
+          "paragraphs": [
+            "Phép đo dùng thiết bị ngoài và chưa tích hợp bộ khuếch đại chuyển dòng thành điện áp. Cần thêm dữ liệu về tỷ lệ lỗi bit, năng lượng mỗi bit và độ tin cậy của bộ thu phát hoàn chỉnh trước khi suy ra tốc độ hay hiệu quả của một sản phẩm trung tâm dữ liệu."
+          ]
+        },
+        {
+          "heading": "Nguồn gốc",
+          "paragraphs": [
+            "https://www.nature.com/articles/s41586-026-11314-9 | https://doi.org/10.1038/s41586-026-11314-9"
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "The receiver has to tell levels apart",
+          "paragraphs": [
+            "An optical transmitter varies the signal amplitude to carry data. The detector turns those light changes back into an electrical signal. Using more amplitude levels can carry more information per symbol, but makes the levels harder to distinguish at the receiver."
+          ]
+        },
+        {
+          "heading": "The rate is on one wavelength",
+          "paragraphs": [
+            "In Nature on 16 December, GlobalFoundries reported a germanium-on-silicon detector reaching 448 gigabits per second with four-level modulation and up to 520 with six-level modulation on a single wavelength. It was made on a 300 mm silicon-photonics platform."
+          ]
+        },
+        {
+          "heading": "A device test is not a complete transceiver",
+          "paragraphs": [
+            "The measurements used external instrumentation without an integrated transimpedance amplifier. A complete link still has to demonstrate error rates, energy per bit and reliability before the lab result can be translated into data-centre product performance."
+          ]
+        },
+        {
+          "heading": "Primary source",
+          "paragraphs": [
+            "https://www.nature.com/articles/s41586-026-11314-9 | https://doi.org/10.1038/s41586-026-11314-9"
+          ]
+        }
+      ]
+    },
+    "languages": [
+      "vi",
+      "en"
+    ],
+    "post_id": "927870153743820_122158733967188514",
+    "sync": {
+      "credit": "Sơ đồ biên tập Verti; không phải cảnh sự kiện hoặc ảnh của nghiên cứu / Original Verti explanatory graphics, not event or research footage. ASL keyword only where shown."
+    }
+  },
+  {
+    "slug": "robot-chuyen-mang-ban-dan-hai-chieu",
+    "status": "published",
+    "date": "2026-12-18",
+    "category": "frontier-tech",
+    "title": {
+      "vi": "Robot nhấc một màng mỏng cấp nguyên tử khỏi tấm nền thế nào?",
+      "en": "How does a robot pick up an atomically thin film?"
+    },
+    "summary": {
+      "vi": "Nhóm Đại học Đông Nam và các đối tác ở Trung Quốc dùng robot để chuyển màng bán dẫn sang tấm nền khác mà không làm hỏng bề mặt. Hơn 95% trong bộ 720 linh kiện molypden disulfua đạt tiêu chí của thí nghiệm.",
+      "en": "Researchers led by Southeast University used a robot to move semiconductor films between substrates without damaging the interface. More than 95% of the 720 molybdenum disulfide devices passed in the reported test."
+    },
+    "source": {
+      "name": "Đại học Đông Nam và Nature Electronics",
+      "url": "https://physics.seu.edu.cn/2026/1217/c23138a594701/pagem.htm"
+    },
+    "images": [
+      {
+        "src": "/images/robot-chuyen-mang-ban-dan-hai-chieu.jpg",
+        "alt": {
+          "vi": "Sơ đồ Verti: Robot nhấc một màng mỏng cấp nguyên tử khỏi tấm nền thế nào?",
+          "en": "Verti editorial illustration: How does a robot pick up an atomically thin film?"
+        },
+        "credit": "Minh họa biên tập / Editorial illustration: VERTI"
+      }
+    ],
+    "body": {
+      "vi": [
+        {
+          "heading": "Bài toán là nhấc lên và đặt xuống mà không làm nhăn",
+          "paragraphs": [
+            "Ngày 17/12, Đại học Đông Nam tại Nam Kinh cùng Đại học Công nghệ Đại Liên, Phòng thí nghiệm Vật liệu Liêu Ninh và Đại học Bách khoa Hồng Kông công bố một hệ thống chuyển khô. Màng bán dẫn mỏng dễ rách, nhăn hoặc bám bẩn khi được đưa từ nền tạo màng sang nền làm linh kiện."
+          ]
+        },
+        {
+          "heading": "Cánh tay robot căn lực thay cho thao tác tay",
+          "paragraphs": [
+            "Cánh tay robot nhấc màng qua lớp tiếp xúc tạm, sau đó đặt và nhả màng bằng cách kiểm soát lực và độ bám. Nhóm báo cáo bề mặt tiếp giáp có độ nhám dưới 0,2 nanomet trên tấm hai inch, và trình diễn xếp tối đa 20 lớp. Đại học Đông Nam nói thao tác chuyển hiệu quả hơn khoảng mười lần so với làm tay trong phép so sánh của họ."
+          ]
+        },
+        {
+          "heading": "Tỷ lệ đạt là của linh kiện thử",
+          "paragraphs": [
+            "Trong thử nghiệm 720 linh kiện molypden disulfua đơn lớp, tỷ lệ đạt vượt 95%. Con số này không phải tỷ lệ đạt ở dây chuyền sản xuất tấm 300 mm, và không cho biết một bộ xử lý hoàn chỉnh sẽ chạy ra sao. Bước sau là thử độ lặp lại và mức nhiễm bẩn ở quy mô lớn hơn."
+          ]
+        },
+        {
+          "heading": "Nguồn gốc",
+          "paragraphs": [
+            "https://physics.seu.edu.cn/2026/1217/c23138a594701/pagem.htm | https://www.nature.com/articles/s41928-026-01747-5"
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "The hard part is moving the film intact",
+          "paragraphs": [
+            "On 17 December, Southeast University in Nanjing and collaborators at Dalian University of Technology, Liaoning Academy of Materials and Hong Kong Polytechnic University reported a dry-transfer platform. Atomically thin films can wrinkle, tear or collect contamination when moved from the surface where they are grown to a device substrate."
+          ]
+        },
+        {
+          "heading": "A robot controls the force",
+          "paragraphs": [
+            "The platform uses a temporary contact layer to pick up and release the film while controlling adhesion and force. The researchers report interface roughness below 0.2 nanometres over two-inch wafers, and demonstrate stacking up to 20 layers. The university reported roughly tenfold higher transfer efficiency than manual handling in its comparison."
+          ]
+        },
+        {
+          "heading": "Device yield is not factory yield",
+          "paragraphs": [
+            "Over 95% of the 720 single-layer molybdenum disulfide devices met the experimental criteria. This does not establish yield on a 300 mm production line or the performance of a finished processor. Larger substrates, contamination and repeatability are the next questions."
+          ]
+        },
+        {
+          "heading": "Primary source",
+          "paragraphs": [
+            "https://physics.seu.edu.cn/2026/1217/c23138a594701/pagem.htm | https://www.nature.com/articles/s41928-026-01747-5"
+          ]
+        }
+      ]
+    },
+    "languages": [
+      "vi",
+      "en"
+    ],
+    "post_id": "927870153743820_122158733859188514",
+    "sync": {
+      "credit": "Sơ đồ biên tập Verti; không phải cảnh sự kiện hoặc ảnh của nghiên cứu / Original Verti explanatory graphics, not event or research footage. ASL keyword only where shown."
+    }
+  },
+  {
+    "slug": "samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd",
+    "status": "published",
+    "date": "2026-12-18",
+    "category": "frontier-tech",
+    "title": {
+      "vi": "Samsung tính nâng đầu tư chip ở Texas lên 133 tỷ USD: Nhà máy nào đã chạy?",
+      "en": "Samsung plans up to $133 billion in Texas chip investment. Which fab is running?"
+    },
+    "summary": {
+      "vi": "Samsung nâng trần kế hoạch đầu tư bán dẫn tại Texas lên 133 tỷ USD, với khoảng 75 tỷ USD dành cho ba cơ sở chế tạo bổ sung ở Taylor. Con số lũy kế không phải vốn đã chi hay công suất đã đưa vào sản xuất.",
+      "en": "Samsung plans to raise cumulative semiconductor investment in Texas to as much as $133 billion, including about $75 billion for three additional Taylor fabs. The figure is a plan, not money already spent or production capacity in service."
+    },
+    "source": {
+      "name": "Samsung Semiconductor",
+      "url": "https://semiconductor.samsung.com/sas/local-news/samsung-electronics-to-expand-advanced-semiconductor-manufacturing-investment-in-texas-to-us133-billion/"
+    },
+    "images": [
+      {
+        "src": "/images/samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd.jpg",
+        "alt": {
+          "vi": "Sơ đồ Verti: Samsung tính nâng đầu tư chip ở Texas lên 133 tỷ USD: Nhà máy nào đã chạy?",
+          "en": "Verti editorial illustration: Samsung plans up to $133 billion in Texas chip investment. Which fab is running?"
+        },
+        "credit": "Minh họa biên tập / Editorial illustration: VERTI"
+      }
+    ],
+    "body": {
+      "vi": [
+        {
+          "heading": "Ba cơ sở mới để làm gì?",
+          "paragraphs": [
+            "Samsung Electronics của Hàn Quốc công bố qua Samsung Austin Semiconductor kế hoạch mở rộng tại Austin và Taylor, bang Texas, Hoa Kỳ. Hãng dự kiến dành khoảng 75 tỷ USD cho ba cơ sở chế tạo bổ sung ở Taylor. Các cơ sở này hướng tới chip logic dùng tiến trình 2 nanomet hoặc nhỏ hơn, chẳng hạn đế logic cho bộ nhớ băng thông cao, và hỗ trợ đóng gói tiên tiến."
+          ]
+        },
+        {
+          "heading": "Đang vận hành không đồng nghĩa sản xuất hàng loạt",
+          "paragraphs": [
+            "Samsung cho biết nhà máy Taylor đầu tiên đang vận hành và đặt mục tiêu sản xuất hàng loạt năm 2027. Nhà máy thứ hai đang xây, với mục tiêu bắt đầu sản xuất năm 2030. Con số tối đa 133 tỷ USD lấy kế hoạch trước hơn 37 tỷ USD làm điểm xuất phát, không phải một khoản tăng thêm 133 tỷ USD. Công bố không nói cả ba cơ sở bổ sung đã xây xong."
+          ]
+        },
+        {
+          "heading": "Nên nhìn vào sản lượng cụ thể",
+          "paragraphs": [
+            "Với phía cung ứng, đơn hàng thiết bị, lịch thẩm định dây chuyền và sản lượng đạt chuẩn là những tín hiệu đáng theo dõi. Mốc doanh nghiệp đặt ra không tự xác nhận công suất, khách hàng hay đơn hàng của từng nhà máy."
+          ]
+        },
+        {
+          "heading": "Nguồn gốc",
+          "paragraphs": [
+            "https://semiconductor.samsung.com/sas/local-news/samsung-electronics-to-expand-advanced-semiconductor-manufacturing-investment-in-texas-to-us133-billion/"
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "What are the additional fabs for?",
+          "paragraphs": [
+            "South Korea’s Samsung Electronics announced plans through Samsung Austin Semiconductor to expand its operations in Austin and Taylor, Texas. It earmarked about $75 billion for three additional Taylor fabrication facilities to make chips on 2-nanometre and smaller logic processes, including base dies for high-bandwidth memory, and to support advanced packaging."
+          ]
+        },
+        {
+          "heading": "Operating is not the same as producing at scale",
+          "paragraphs": [
+            "Samsung says its first Taylor fab is operating and targets mass production in 2027. It says the second is under construction with production targeted for 2030. The up-to-$133 billion figure builds on a previous plan of more than $37 billion; it is not an extra $133 billion or confirmation that the three additional plants are complete."
+          ]
+        },
+        {
+          "heading": "What would signal actual capacity?",
+          "paragraphs": [
+            "Equipment orders, line qualification and qualified output are stronger indicators than an investment ceiling. Corporate targets do not by themselves establish output, customers or orders for an individual facility."
+          ]
+        },
+        {
+          "heading": "Primary source",
+          "paragraphs": [
+            "https://semiconductor.samsung.com/sas/local-news/samsung-electronics-to-expand-advanced-semiconductor-manufacturing-investment-in-texas-to-us133-billion/"
+          ]
+        }
+      ]
+    },
+    "languages": [
+      "vi",
+      "en"
+    ],
+    "post_id": "927870153743820_122158734051188514",
+    "sync": {
+      "credit": "Sơ đồ biên tập Verti; không phải cảnh sự kiện hoặc ảnh của nghiên cứu / Original Verti explanatory graphics, not event or research footage. ASL keyword only where shown."
+    }
+  },
+  {
+    "slug": "pin-kem-chat-dien-phan-dac-van-dan-ion",
+    "status": "published",
+    "date": "2026-12-18",
+    "category": "frontier-tech",
+    "title": {
+      "vi": "Vì sao chất điện phân đặc hơn vẫn có thể giúp ion kẽm di chuyển?",
+      "en": "How can a thicker electrolyte still help zinc ions move?"
+    },
+    "summary": {
+      "vi": "Nhóm Đại học Sơn Đông và Đại học Khoa học và Công nghệ Duy Phường thử chất điện phân nước chứa silica và sorbitol. Điện phân có độ nhớt cao hơn, nhưng theo nhóm, đường dẫn vi mô vẫn hỗ trợ ion kẽm trong mẫu pin thí nghiệm.",
+      "en": "Shandong University and Weifang University of Science and Technology researchers tested a water-based electrolyte with silica and sorbitol. It was more viscous, yet microscopic pathways still supported zinc-ion transport in their laboratory cells."
+    },
+    "source": {
+      "name": "Nature Communications",
+      "url": "https://www.nature.com/articles/s41467-026-79955-y"
+    },
+    "images": [
+      {
+        "src": "/images/pin-kem-chat-dien-phan-dac-van-dan-ion.jpg",
+        "alt": {
+          "vi": "Sơ đồ minh họa đường đi của ion kẽm trong chất điện phân, không phải ảnh cấu trúc thật.",
+          "en": "Editorial diagram of possible zinc-ion pathways; not a micrograph."
+        },
+        "credit": "Minh họa biên tập / Editorial illustration: Verti"
+      }
+    ],
+    "body": {
+      "vi": [
+        {
+          "heading": "Nhìn vào đường đi của ion, không chỉ độ đặc",
+          "paragraphs": [
+            "Nghiên cứu của các tác giả ở Trung Quốc, đăng ngày 17/12/2026, xem xét chất điện phân dạng keo. Nhóm giải thích rằng các hạt silica giúp môi trường bền hơn và tạo đường dẫn vi mô; sorbitol giảm bám silica không đều trên điện cực âm. Vì vậy, trong mẫu này, độ nhớt tăng không đồng nghĩa ion kẽm di chuyển chậm hơn."
+          ]
+        },
+        {
+          "heading": "Hai phép thử riêng",
+          "paragraphs": [
+            "Nhóm báo cáo mẫu pin dạng túi giữ 82,3% dung lượng ban đầu sau 30 ngày lưu trữ. Một phép thử sạc–xả riêng ở 60°C và 5 mA/cm² ghi 104,9% so với dung lượng ban đầu sau 130 chu kỳ. Con số sau phụ thuộc mốc so sánh và điều kiện đo; đó không phải hiệu suất năng lượng trên 100%."
+          ]
+        },
+        {
+          "heading": "Chưa thể suy ra tuổi thọ thương mại",
+          "paragraphs": [
+            "Kết quả là tín hiệu về cách thiết kế đường dẫn ion ngay trong chất điện phân. Để biết liệu công nghệ có hợp cho lưu trữ điện lưới không, vẫn cần dữ liệu chu kỳ dài, suy giảm theo thời gian, mật độ năng lượng và chi phí ở quy mô lớn."
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "Look at pathways, not just viscosity",
+          "paragraphs": [
+            "The researchers in China reported the accepted study on 17 December 2026. They attribute the result to microscopic pathways in a silica-containing colloid, while sorbitol reduced uneven silica adsorption on the negative electrode. In this formulation, a thicker electrolyte did not mean slower zinc-ion transport."
+          ]
+        },
+        {
+          "heading": "Two separate tests",
+          "paragraphs": [
+            "The team reported pouch cells retaining 82.3% of their starting capacity after 30 days in storage. A separate cycling test at 60°C and 5 mA/cm² recorded 104.9% of starting capacity after 130 cycles. This is relative to the chosen baseline under specified conditions, not energy efficiency above 100%."
+          ]
+        },
+        {
+          "heading": "What would make it practical?",
+          "paragraphs": [
+            "The work suggests a way to help ions travel through the electrolyte. Commercial grid storage would still need evidence about long-cycle and calendar ageing, energy density and cost at scale."
+          ]
+        }
+      ]
+    },
+    "languages": [
+      "vi",
+      "en"
+    ],
+    "post_id": "927870153743820_122158735647188514",
+    "sync": {
+      "credit": "Sơ đồ biên tập Verti; không phải cảnh sự kiện hoặc ảnh của nghiên cứu / Original Verti explanatory graphics, not event or research footage. ASL keyword only where shown."
+    }
+  },
+  {
+    "slug": "my-lay-y-kien-thue-muc-301-viet-nam-thuy-si",
+    "status": "published",
+    "date": "2026-12-18",
+    "category": "cooperation",
+    "title": {
+      "vi": "Mỹ lấy ý kiến về thuế Mục 301 đối với hàng Việt Nam và Thụy Sĩ đến 5/1",
+      "en": "US seeks comments by 5 January on separate Vietnam and Switzerland tariff proposals"
+    },
+    "summary": {
+      "vi": "Cơ quan Đại diện Thương mại Mỹ (USTR) công bố ngày 3/12 tại Washington hai đề xuất riêng về thuế bổ sung, sau các cuộc điều tra Mục 301 liên quan đến tình trạng dư thừa công suất sản xuất mang tính cơ cấu. Theo hai thông báo, hạn nộp ý kiến bằng văn bản và đăng ký phát biểu kèm tóm tắt là ngày 5/1/2027. Phiên điều trần bắt đầu lúc 10:00 Washington ngày 25/1, tức 16:00 Genève và 22:00 Việt Nam. Đây chưa phải thay đổi thuế có hiệu lực.",
+      "en": "On 3 December, the Office of the United States Trade Representative (USTR) published two separate proposed actions in Washington after Section 301 investigations into structural excess capacity and production in manufacturing. Written comments and requests to testify, with a testimony summary, are due 5 January 2027 under both notices. The hearings begin on 25 January at 10:00 Washington time, 16:00 Geneva and 22:00 Viet Nam. These notices do not bring new duties into force."
+    },
+    "source": {
+      "name": "U.S. Trade Representative / Federal Register",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/html/2026-24545.htm"
+    },
+    "body": {
+      "vi": [
+        {
+          "heading": "Đọc theo xuất xứ và mã hàng, không chỉ nhìn mức thuế",
+          "paragraphs": [
+            "Hai hồ sơ có công thức và danh mục ngoại lệ riêng. Trong bản công bố chính thức của hồ sơ Việt Nam, ví dụ được đề xuất ngoại lệ gồm cà phê chưa rang, chưa khử caffeine (0901.11.00), cà phê hòa tan không hương liệu (2101.11.21), và các chiết xuất, tinh chất, chế phẩm cô đặc khác thuộc 2101.11.29. Bảng còn có cà phê rang và một số chế phẩm thuộc mã 2101.12.90. Các ví dụ này không bảo đảm mọi hỗn hợp cà phê được ngoại lệ, cũng không loại trừ sắc thuế khác. Doanh nghiệp nên đối chiếu mã HTSUS tám số, xuất xứ và cột giới hạn phạm vi của đúng phụ lục; không dùng danh mục Việt Nam cho hàng Thụy Sĩ."
+          ]
+        },
+        {
+          "heading": "Góp ý ở đâu?",
+          "paragraphs": [
+            "Hồ sơ ý kiến viết: Việt Nam USTR-2026-0740, Thụy Sĩ USTR-2026-0737. Thông báo Thụy Sĩ ghi USTR-2026-0741 cho đăng ký phát biểu; thông báo Việt Nam ghi hai mã khác nhau ở phần đầu và Mục VIII. Nếu đăng ký phát biểu về Việt Nam, đối chiếu tên hồ sơ theo quốc gia trên cổng USTR thay vì dựa vào một mã chưa thống nhất. Hạn lấy ý kiến không phải ngày bắt đầu áp thuế."
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "Read the annex by origin and tariff code",
+          "paragraphs": [
+            "The treatment depends on the origin, the eight-digit US tariff code and the scope column in the relevant annex. The published Viet Nam annex includes proposed exceptions for non-decaffeinated unroasted coffee (0901.11.00), unflavoured instant coffee (2101.11.21), other coffee extracts or concentrates covered by 2101.11.29, and certain preparations under 2101.12.90. The list also includes roasted coffee. That does not mean all blends qualify or that other duties disappear. Switzerland has a separate annex."
+          ]
+        },
+        {
+          "heading": "Where should comments go?",
+          "paragraphs": [
+            "The written-comment dockets are USTR-2026-0740 for Viet Nam and USTR-2026-0737 for Switzerland. Switzerland’s hearing-request docket is USTR-2026-0741. The Viet Nam notice gives inconsistent hearing-request numbers in its front matter and Section VIII, so verify the country-specific docket title in USTR’s portal rather than relying on a disputed number. The comment deadline is not the date a duty begins."
+          ]
+        }
+      ]
+    },
+    "references": [
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/html/2026-24547.htm",
+        "label": {
+          "vi": "Thông báo riêng về hàng Thụy Sĩ",
+          "en": "Separate notice for Swiss goods"
+        }
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/pdf/2026-24545.pdf#page=12",
+        "label": {
+          "vi": "Phụ lục hàng Việt Nam (cà phê hạt)",
+          "en": "Viet Nam annex (coffee beans)"
+        }
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/pdf/2026-24545.pdf#page=17",
+        "label": {
+          "vi": "Phụ lục hàng Việt Nam (cà phê hòa tan)",
+          "en": "Viet Nam annex (instant coffee)"
+        }
+      },
+      {
+        "url": "https://comments.ustr.gov/s/",
+        "label": {
+          "vi": "Cổng góp ý USTR",
+          "en": "USTR comment portal"
+        }
+      }
+    ],
+    "images": [
+      {
+        "src": "/images/my-lay-y-kien-thue-muc-301-viet-nam-thuy-si.png",
+        "alt": {
+          "vi": "Đồ họa nêu hai ví dụ mã cà phê trong danh mục ngoại lệ dự kiến và hạn góp ý",
+          "en": "Graphic showing two example coffee codes in the proposed exceptions and the comment deadline"
+        },
+        "credit": "Minh họa biên tập / Editorial illustration: Verti"
+      }
+    ],
+    "languages": [
+      "vi",
+      "en"
+    ],
+    "post_id": "927870153743820_122158736355188514",
+    "sync": {
+      "credit": "Sơ đồ biên tập Verti; không phải cảnh sự kiện hoặc ảnh của nghiên cứu / Original Verti explanatory graphics, not event or research footage. ASL keyword only where shown."
+    }
+  },
+  {
+    "slug": "cam-bien-tu-kim-cuong-buong-cong-huong-laser",
+    "status": "published",
+    "date": "2026-12-18",
+    "category": "frontier-tech",
+    "title": {
+      "vi": "Vì sao cho ánh sáng đi nhiều lượt giúp kim cương đo từ trường?",
+      "en": "Why can repeated passes of light help diamond sense a magnetic field?"
+    },
+    "summary": {
+      "vi": "Một nhóm nghiên cứu ở Đức đặt kim cương trong buồng cộng hưởng laser. So với phép đo cho ánh sáng đi qua một lần, độ nhạy từ cải thiện 180 lần trong bố trí thí nghiệm; mốc femtotesla vẫn là mô phỏng.",
+      "en": "A German research team placed diamond inside a laser cavity. Its setup improved magnetic sensitivity 180-fold against a single-pass reference; femtotesla performance remains simulated."
+    },
+    "source": {
+      "name": "Nature Communications",
+      "url": "https://www.nature.com/articles/s41467-026-80051-4"
+    },
+    "images": [
+      {
+        "src": "/images/cam-bien-tu-kim-cuong-buong-cong-huong-laser.jpg",
+        "alt": {
+          "vi": "Minh họa biên tập: ánh sáng phản xạ qua một mẫu kim cương giữa hai gương, không phải ảnh thí nghiệm.",
+          "en": "Editorial diagram of light passing a diamond sample between two mirrors; not a laboratory photograph."
+        },
+        "credit": "Minh họa biên tập / Editorial illustration: Verti"
+      }
+    ],
+    "body": {
+      "vi": [
+        {
+          "heading": "Đức thử đo từ trường bằng tín hiệu ánh sáng",
+          "paragraphs": [
+            "Nhóm Đại học Humboldt Berlin, Viện Ferdinand-Braun và Viện Leibniz về biến đổi bề mặt công bố kết quả đã qua phản biện trên Nature Communications ngày 17/12/2026. Cảm biến dùng các tâm khuyết tật nitơ–lỗ trống trong kim cương. Sự thay đổi trạng thái của các tâm này theo từ trường được chuyển thành thay đổi tín hiệu ánh sáng."
+          ]
+        },
+        {
+          "heading": "Hai con số có hai ý nghĩa",
+          "paragraphs": [
+            "Trong buồng cộng hưởng, ánh sáng tương tác nhiều lần với mẫu thay vì chỉ đi qua một lượt. Gần ngưỡng bắt đầu phát laser, nhóm ghi nhận độ tương phản quang lớn hơn 475 lần và độ nhạy từ tốt hơn 180 lần so với chính bố trí một lượt dùng làm đối chứng. Đó không phải mức tăng so với mọi cảm biến từ trên thị trường."
+          ]
+        },
+        {
+          "heading": "Điều vẫn phải đo",
+          "paragraphs": [
+            "Mức pico­tesla theo căn bậc hai của hertz là dự báo giới hạn nhiễu photon rút ra từ dữ liệu. Mức femtotesla là mô phỏng với cải tiến thiết bị, không phải độ nhạy đo trực tiếp. Công trình đã có bản thảo từ 31/12/2025; điểm mới của ngày 17/12/2026 là công bố qua phản biện. Việc kiểm chứng độ nhạy tuyệt đối và nhiễu môi trường sẽ quan trọng hơn việc chỉ so hệ số cải thiện."
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "Reading a magnetic field through light",
+          "paragraphs": [
+            "Researchers from Humboldt University of Berlin, the Ferdinand-Braun-Institut and the Leibniz Institute of Surface Modification in Germany published the peer-reviewed accepted work in Nature Communications on 17 December 2026. Nitrogen-vacancy centres in diamond respond to changes in magnetic fields, and the sensor reads that response optically."
+          ]
+        },
+        {
+          "heading": "Two gains, two different meanings",
+          "paragraphs": [
+            "Inside a laser cavity the light interacts with the material repeatedly, rather than passing through once. Close to the onset of lasing, the researchers reported 475 times the optical contrast and 180 times the magnetic sensitivity of their single-pass reference. These are gains against one setup, not against every commercial magnetometer."
+          ]
+        },
+        {
+          "heading": "What has yet to be measured",
+          "paragraphs": [
+            "The picotesla-scale shot-noise limit was projected from measurements. Femtotesla sensitivity was simulated with device improvements, not measured directly. The first preprint appeared on 31 December 2025; 17 December 2026 marks peer-reviewed publication, not a new invention. The next useful comparisons are absolute sensitivity and performance under environmental noise."
+          ]
+        }
+      ]
+    },
+    "languages": [
+      "vi",
+      "en"
+    ],
+    "post_id": "927870153743820_122158734567188514",
+    "sync": {
+      "credit": "Sơ đồ biên tập Verti; không phải cảnh sự kiện hoặc ảnh của nghiên cứu / Original Verti explanatory graphics, not event or research footage. ASL keyword only where shown."
+    }
+  },
+  {
+    "slug": "robot-dung-mo-hinh-video-khong-tao-khung-hinh",
+    "status": "published",
+    "date": "2026-12-18",
+    "category": "frontier-tech",
+    "title": {
+      "vi": "Robot có thể học từ mô hình video mà không phải tạo video không?",
+      "en": "Can a robot learn from a video model without generating a video?"
+    },
+    "summary": {
+      "vi": "Nhóm NVIDIA, Đại học Công nghệ Nanyang và Đại học Bắc Kinh thử cho robot dùng tín hiệu nội bộ của mô hình video thay vì dựng từng khung hình tương lai. Bản thảo báo cáo 81% thành công trung bình trong năm tác vụ vật lý.",
+      "en": "Researchers from NVIDIA, Nanyang Technological University and Peking University tested whether robots could act from a video model’s internal signals without rendering future frames. Their preprint reports 81% average success across five physical tasks."
+    },
+    "source": {
+      "name": "arXiv; Cosmos-Latent-Policy",
+      "url": "https://arxiv.org/abs/2612.23913"
+    },
+    "images": [
+      {
+        "src": "/images/robot-dung-mo-hinh-video-khong-tao-khung-hinh.jpg",
+        "alt": {
+          "vi": "Minh họa biên tập: tín hiệu từ camera chuyển thành lệnh cho cánh tay robot, không phải khung từ thử nghiệm.",
+          "en": "Editorial diagram of camera signals driving a robot arm; not a frame from the experiment."
+        },
+        "credit": "Minh họa biên tập / Editorial illustration: Verti"
+      }
+    ],
+    "body": {
+      "vi": [
+        {
+          "heading": "Từ dự đoán hình ảnh đến hành động",
+          "paragraphs": [
+            "Bản thảo Cosmos-Latent-Policy đăng lên arXiv ngày 15/12/2026. Ý tưởng là dùng thông tin về chuyển động vốn có trong mô hình video để điều khiển robot. Khi chạy điều khiển, cách làm này không cần tạo thành một đoạn phim hoàn chỉnh rồi mới ra lệnh."
+          ]
+        },
+        {
+          "heading": "Năm tác vụ trên robot thật",
+          "paragraphs": [
+            "Theo trang của tác giả, thử nghiệm dùng một cánh tay UR7e trên năm tác vụ, mỗi tác vụ 40 lượt. Nhóm báo cáo trung bình 81,0%, so với 54,5% của phương pháp đối chứng đạt kết quả cao nhất họ đã thử. Tác giả cũng báo độ trễ mỗi nhóm lệnh hành động thấp hơn tới năm lần so với mô hình nền; đó không phải thời gian hoàn tất tác vụ giảm năm lần."
+          ]
+        },
+        {
+          "heading": "Robot đa dụng vẫn là câu hỏi mở",
+          "paragraphs": [
+            "Đây là bản thảo chưa qua phản biện. Năm tác vụ trong một thiết lập hẹp không chứng minh robot làm tốt mọi công việc hay hoạt động an toàn trong sản xuất. Những phép thử độc lập với đồ vật, điều kiện ánh sáng và robot khác nhau mới giúp làm rõ mức độ khái quát."
+          ]
+        }
+      ],
+      "en": [
+        {
+          "heading": "From predicting images to acting",
+          "paragraphs": [
+            "The Cosmos-Latent-Policy preprint was posted to arXiv on 15 December 2026. Its idea is to reuse motion information already present inside a video model. At control time, it does not have to render a finished sequence of future frames before issuing an action."
+          ]
+        },
+        {
+          "heading": "Five tasks on a physical robot",
+          "paragraphs": [
+            "The authors’ project page identifies a UR7e arm and 40 trials per task. They report 81.0% average success, compared with 54.5% for their best tested comparator. Action-chunk latency was up to five times lower than their base model; that is not a fivefold reduction in the time needed to finish the task."
+          ]
+        },
+        {
+          "heading": "General-purpose performance is still open",
+          "paragraphs": [
+            "The evidence is from a non-peer-reviewed preprint. Five tasks under a limited setup do not establish general robot competence or production safety. Independent tests with different objects, lighting and hardware would show how well it transfers."
+          ]
+        }
+      ]
+    },
+    "languages": [
+      "vi",
+      "en"
+    ],
+    "post_id": "927870153743820_122158735779188514",
+    "sync": {
+      "credit": "Sơ đồ biên tập Verti; không phải cảnh sự kiện hoặc ảnh của nghiên cứu / Original Verti explanatory graphics, not event or research footage. ASL keyword only where shown."
+    }
+  }
+]
