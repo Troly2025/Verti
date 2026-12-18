@@ -1,6 +1,252 @@
 {
   "articles": [
     {
+      "slug": "wipo-nice-tim-kiem-theo-ngu-nghia",
+      "status": "published",
+      "date": "2026-12-18",
+      "category": "wipo-news",
+      "title": {
+        "vi": "Tìm nhóm hàng cho nhãn hiệu: WIPO bổ sung tìm kiếm theo ngữ nghĩa",
+        "en": "WIPO’s Nice tool adds semantic search for goods and services"
+      },
+      "summary": {
+        "vi": "Ngày 16/12, WIPO thông báo NCLPUB có chế độ tìm kiếm theo ngữ nghĩa. Có thể dùng để tìm cách mô tả hàng hóa, dịch vụ, nhưng không thay thế việc xác nhận với cơ quan nhận đơn.",
+        "en": "WIPO announced a semantic search option for NCLPUB on 16 December. It is a discovery tool for goods and services terminology, not a substitute for filing-office requirements."
+      },
+      "source": {
+        "name": "WIPO",
+        "url": "https://www.wipo.int/en/web/classification-nice/w/news/2026/a-new-semantic-search-function-is-now-available-in-nclpub."
+      },
+      "images": [
+        {
+          "src": "/images/wipo-nice-tim-kiem-theo-ngu-nghia.jpg",
+          "alt": {
+            "vi": "Sơ đồ biên tập do Verti tự dựng, không phải ảnh sự kiện.",
+            "en": "Original Verti editorial diagram, not a photograph of the event."
+          },
+          "credit": "Minh họa biên tập / Editorial illustration: Verti"
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Hai cửa tìm trên cùng một công cụ",
+            "paragraphs": [
+              "WIPO thông báo ngày 16/12/2026 trên trang Phân loại Nice rằng NCLPUB có thêm chức năng tìm kiếm theo ngữ nghĩa. Giao diện NCLPUB hiển thị mục Semantic Search bên cạnh Search. Phân loại Nice sắp xếp hàng hóa và dịch vụ dùng trong hồ sơ nhãn hiệu."
+            ]
+          },
+          {
+            "heading": "Dùng để tìm ứng viên, không đoán kết quả hồ sơ",
+            "paragraphs": [
+              "Khi mô tả hàng hoặc dịch vụ bằng từ thông dụng, mục tìm theo ngữ nghĩa là một lối thử thêm. Sau khi tìm được ứng viên, kiểm tra tên mục, nhóm, phiên bản phân loại và chú giải; dùng mô tả phản ánh hàng hoặc dịch vụ thực tế. Thông báo không công bố độ chính xác hay khẳng định mọi kết quả được chấp nhận."
+            ]
+          },
+          {
+            "heading": "Đừng nhầm phân nhóm với tra cứu xung đột",
+            "paragraphs": [
+              "Hai nhãn cùng nhóm không tự động xung đột; tra cứu nhóm để mô tả phạm vi đơn là việc khác với tra cứu nhãn hiệu có trước. Công cụ: https://nclpub.wipo.int/enfr/"
+            ]
+          },
+          {
+            "heading": "Nguồn gốc",
+            "paragraphs": [
+              "https://www.wipo.int/en/web/classification-nice/w/news/2026/a-new-semantic-search-function-is-now-available-in-nclpub. (Trích nguồn WIPO)"
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Two search routes in one tool",
+            "paragraphs": [
+              "On 16 December 2026, WIPO announced that NCLPUB had added semantic search. Its interface lists Semantic Search alongside ordinary Search. The Nice Classification organizes categories of goods and services for trademark applications."
+            ]
+          },
+          {
+            "heading": "Use it to discover candidates",
+            "paragraphs": [
+              "Start with a plain description of the goods or services. After finding a candidate term, check the exact wording, class, version and explanatory notes. The announcement gives no benchmark or assurance that every suggested result will be accepted by a filing office."
+            ]
+          },
+          {
+            "heading": "Classification is not trademark clearance",
+            "paragraphs": [
+              "Finding a goods or services class does not clear a proposed mark against earlier rights. Those are separate checks. Tool: https://nclpub.wipo.int/enfr/"
+            ]
+          },
+          {
+            "heading": "Primary source",
+            "paragraphs": [
+              "https://www.wipo.int/en/web/classification-nice/w/news/2026/a-new-semantic-search-function-is-now-available-in-nclpub. (Source: WIPO)"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "wipo-brazil-nhan-hieu-kieu-dang-ngon-ngu-de-hieu",
+      "status": "published",
+      "date": "2026-12-18",
+      "category": "wipo-news",
+      "title": {
+        "vi": "Brazil viết lại hướng dẫn nhãn hiệu để người đọc dễ dùng hơn",
+        "en": "Brazil makes trademark and design guides easier to use"
+      },
+      "summary": {
+        "vi": "WIPO giới thiệu lại dự án phối hợp tại Brazil dành cho doanh nhân khuyết tật trí tuệ. Cơ quan sở hữu công nghiệp Brazil có năm cẩm nang bằng tiếng Bồ Đào Nha: ba về nhãn hiệu, hai về kiểu dáng.",
+        "en": "WIPO highlighted a Brazilian project for entrepreneurs with intellectual disabilities. Brazil’s industrial property office lists five Portuguese plain-language booklets, three on trademarks and two on industrial designs."
+      },
+      "source": {
+        "name": "WIPO",
+        "url": "https://www.wipo.int/en/web/office-brazil/w/news/2026/wipo-promotes-new-guides-on-trademarks-and-industrial-designs-in-simple-language-for-entrepreneurs-with-intellectual-disabilities"
+      },
+      "images": [
+        {
+          "src": "/images/wipo-brazil-nhan-hieu-kieu-dang-ngon-ngu-de-hieu.jpg",
+          "alt": {
+            "vi": "Sơ đồ biên tập do Verti tự dựng, không phải ảnh sự kiện.",
+            "en": "Original Verti editorial diagram, not a photograph of the event."
+          },
+          "credit": "Minh họa biên tập / Editorial illustration: Verti"
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Ai làm và làm gì?",
+            "paragraphs": [
+              "WIPO và Viện Sở hữu công nghiệp quốc gia Brazil (INPI) phối hợp với các đối tác địa phương trong giai đoạn 2025–2026. Theo bản tin WIPO ngày 16/12, dự án có hai buổi tập huấn vào 18 và 20/5/2026 cho người có thể hướng dẫn lại cho cộng đồng. Cơ quan Brazil công bố năm cẩm nang gồm ba về nhãn hiệu và hai về kiểu dáng."
+            ]
+          },
+          {
+            "heading": "Dễ đọc không có nghĩa là giản lược quyền",
+            "paragraphs": [
+              "Mục tiêu là giúp doanh nhân, trong đó có người khuyết tật trí tuệ, hiểu sự khác nhau giữa dấu hiệu nhận diện hàng hoặc dịch vụ và hình dáng bên ngoài của sản phẩm. Đây là tài liệu hướng dẫn của Brazil, không chuyển nguyên quy trình sang Việt Nam và không thay luật."
+            ]
+          },
+          {
+            "heading": "Xem bản gốc",
+            "paragraphs": [
+              "Trang INPI bằng tiếng Bồ Đào Nha: https://www.gov.br/inpi/pt-br/servicos/a-academia/publicacoes-academicas/arquivos/cartilhas-marcas-e-di-em-linguagem-simples/cartilhas-marcas-e-di-em-linguagem-simples"
+            ]
+          },
+          {
+            "heading": "Nguồn gốc",
+            "paragraphs": [
+              "https://www.wipo.int/en/web/office-brazil/w/news/2026/wipo-promotes-new-guides-on-trademarks-and-industrial-designs-in-simple-language-for-entrepreneurs-with-intellectual-disabilities (Trích nguồn WIPO)"
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Who did what?",
+            "paragraphs": [
+              "WIPO and Brazil’s industrial property office INPI worked with local partners in 2025–2026. WIPO’s 16 December account puts two train-the-trainer meetings on 18 and 20 May. INPI published five Portuguese booklets: three on trademarks and two on industrial designs."
+            ]
+          },
+          {
+            "heading": "Accessibility need not simplify the rights themselves",
+            "paragraphs": [
+              "The project helps entrepreneurs, including people with intellectual disabilities, understand the difference between a commercial identifier and a product’s appearance. These guides concern Brazil; they are not filing rules for Viet Nam or a substitute for law."
+            ]
+          },
+          {
+            "heading": "Read the booklets",
+            "paragraphs": [
+              "Portuguese originals from INPI: https://www.gov.br/inpi/pt-br/servicos/a-academia/publicacoes-academicas/arquivos/cartilhas-marcas-e-di-em-linguagem-simples/cartilhas-marcas-e-di-em-linguagem-simples"
+            ]
+          },
+          {
+            "heading": "Primary source",
+            "paragraphs": [
+              "https://www.wipo.int/en/web/office-brazil/w/news/2026/wipo-promotes-new-guides-on-trademarks-and-industrial-designs-in-simple-language-for-entrepreneurs-with-intellectual-disabilities (Source: WIPO)"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "wipo-tajikistan-armenia-dao-tao-tham-phan-so-huu-tri-tue",
+      "status": "published",
+      "date": "2026-12-18",
+      "category": "wipo-news",
+      "title": {
+        "vi": "WIPO và hai đối tác tư pháp xây khung đào tạo sở hữu trí tuệ",
+        "en": "WIPO and two judicial partners set a framework for IP training"
+      },
+      "summary": {
+        "vi": "Tại Genève, WIPO ký hai biên bản ghi nhớ với Tòa án Tối cao Tajikistan và Học viện Tư pháp Armenia. Phần chung là đào tạo và trao đổi kinh nghiệm xét xử; thỏa thuận Tajikistan còn đề cập giải quyết tranh chấp thay thế.",
+        "en": "WIPO signed separate memoranda in Geneva with Tajikistan’s Supreme Court and Armenia’s Academy of Justice. Both address training and judicial exchange; the Tajikistan agreement also covers alternative dispute resolution."
+      },
+      "source": {
+        "name": "WIPO",
+        "url": "https://www.wipo.int/en/web/judiciaries/w/news/2026/wipo-deepens-judicial-cooperation-with-tajikistan-and-armenia-on-ip-adjudication"
+      },
+      "images": [
+        {
+          "src": "/images/wipo-tajikistan-armenia-dao-tao-tham-phan-so-huu-tri-tue.jpg",
+          "alt": {
+            "vi": "Sơ đồ biên tập do Verti tự dựng, không phải ảnh sự kiện.",
+            "en": "Original Verti editorial diagram, not a photograph of the event."
+          },
+          "credit": "Minh họa biên tập / Editorial illustration: Verti"
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Hai đối tác, hai mốc ký",
+            "paragraphs": [
+              "Theo thông báo WIPO ngày 16/12, hai văn kiện được ký bên lề Diễn đàn Thẩm phán Sở hữu trí tuệ tại Genève. Phó Tổng giám đốc Pascal Faure ký với Tòa án Tối cao Tajikistan ngày 13/10 và Học viện Tư pháp Armenia ngày 15/10/2026."
+            ]
+          },
+          {
+            "heading": "Phần chung và phần riêng",
+            "paragraphs": [
+              "Đào tạo thường xuyên cho thẩm phán, chia sẻ quyết định và kinh nghiệm, và nghiên cứu vấn đề sở hữu trí tuệ mới là các hướng chung. Riêng văn kiện Tajikistan đề cập phát triển năng lực hòa giải và trọng tài. Không gán nội dung bổ sung này cho phía Armenia nếu không có văn bản tương ứng."
+            ]
+          },
+          {
+            "heading": "Khung hợp tác chưa phải hoạt động đã hoàn tất",
+            "paragraphs": [
+              "WIPO mô tả đây là nền tảng để phát triển chương trình dài hạn, không phải thông báo về một lớp đã mở, quy tắc xét xử mới hay phán quyết mới. Có thể theo dõi kế hoạch đào tạo và bộ tài liệu công khai khi được công bố."
+            ]
+          },
+          {
+            "heading": "Nguồn gốc",
+            "paragraphs": [
+              "https://www.wipo.int/en/web/judiciaries/w/news/2026/wipo-deepens-judicial-cooperation-with-tajikistan-and-armenia-on-ip-adjudication (Trích nguồn WIPO)"
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Two partners, two dates",
+            "paragraphs": [
+              "WIPO’s 16 December notice says Deputy Director General Pascal Faure signed both instruments on the margins of the WIPO IP Judges Forum in Geneva. The agreement with Tajikistan’s Supreme Court was signed on 13 October and the agreement with Armenia’s Academy of Justice on 15 October 2026."
+            ]
+          },
+          {
+            "heading": "The common and separate elements",
+            "paragraphs": [
+              "Continuing judicial education, experience and decision sharing, and research into emerging intellectual property issues are common themes. WIPO also describes mediation and arbitration capacity under the Tajikistan text specifically."
+            ]
+          },
+          {
+            "heading": "A cooperation framework, not an outcome",
+            "paragraphs": [
+              "These memoranda are a basis for longer-term work, not a launch announcement for a completed class or a change of procedural rules. The next observable steps would be an announced programme or published materials."
+            ]
+          },
+          {
+            "heading": "Primary source",
+            "paragraphs": [
+              "https://www.wipo.int/en/web/judiciaries/w/news/2026/wipo-deepens-judicial-cooperation-with-tajikistan-and-armenia-on-ip-adjudication (Source: WIPO)"
+            ]
+          }
+        ]
+      }
+    },
+    {
       "slug": "atlas-dau-vet-instanton-chan-khong",
       "status": "published",
       "date": "2026-12-18",
