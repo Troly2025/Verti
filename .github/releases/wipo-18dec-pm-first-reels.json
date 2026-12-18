@@ -1,0 +1,38 @@
+{
+  "files": {
+    "wipo-18dec-pm-first-reels/thuy-si-stretto-5-ca-phe-bao-bi-bisphenol/vi-00.b64": "03fce4600eb54e1d88a25ecb4dad7122a3ee1916ad4c01c30ec86a9e058d9154",
+    "wipo-18dec-pm-first-reels/thuy-si-stretto-5-ca-phe-bao-bi-bisphenol/vi-01.b64": "93020d2ab3745d1e4fd3f61ca29781e4a628a3bbbdf5643869e989e52c7df647",
+    "wipo-18dec-pm-first-reels/thuy-si-stretto-5-ca-phe-bao-bi-bisphenol/vi-02.b64": "c9c9aece2dcda958f5399989159ae4105ff7d142e722c231c5ef6a990d6710e7",
+    "wipo-18dec-pm-first-reels/thuy-si-stretto-5-ca-phe-bao-bi-bisphenol/vi-03.b64": "ada88d53f594a51c731738ee9822fcbe7151753a0e0fe9b9921ba1c905acd0d6",
+    "wipo-18dec-pm-first-reels/thuy-si-stretto-5-ca-phe-bao-bi-bisphenol/en-00.b64": "221ae048a3fa9dbf92dca5dd6bee568fdf0135f865784c361e63cc8a761fe4d1",
+    "wipo-18dec-pm-first-reels/thuy-si-stretto-5-ca-phe-bao-bi-bisphenol/en-01.b64": "814cc4d0d1c0e5a9585137b7028520bd46d136eff4668dd8d86be2c8d6f31490",
+    "wipo-18dec-pm-first-reels/thuy-si-stretto-5-ca-phe-bao-bi-bisphenol/en-02.b64": "14f3bb69c316293620b5fa3d5ea2bc7e22677556f7d1b400de75bfc8fe9547c2",
+    "wipo-18dec-pm-first-reels/thuy-si-stretto-5-ca-phe-bao-bi-bisphenol/en-03.b64": "37bd53ac3430de6a4140ceb95803ae9c83d6a26b9c13ecc088390958e8656013",
+    "wipo-18dec-pm-first-reels/batch.json": "14fbbcf794fba525dcb738dbb08ff4087c0a26320b0cfede93c44465d47c976b",
+    "scripts/wipo-18dec-pm-first-reels.py": "e288c4a8618dd1a95cdc7090c7c84d3247e2949633da01799759fb0334aed131"
+  },
+  "videos": {
+    "thuy-si-stretto-5-ca-phe-bao-bi-bisphenol/vi.mp4": {
+      "parts": [
+        "wipo-18dec-pm-first-reels/thuy-si-stretto-5-ca-phe-bao-bi-bisphenol/vi-00.b64",
+        "wipo-18dec-pm-first-reels/thuy-si-stretto-5-ca-phe-bao-bi-bisphenol/vi-01.b64",
+        "wipo-18dec-pm-first-reels/thuy-si-stretto-5-ca-phe-bao-bi-bisphenol/vi-02.b64",
+        "wipo-18dec-pm-first-reels/thuy-si-stretto-5-ca-phe-bao-bi-bisphenol/vi-03.b64"
+      ],
+      "sha": "152534a56346ba38b20f1fbe238cca8c666de234e7d923e3b52ec031aa6f0c5a"
+    },
+    "thuy-si-stretto-5-ca-phe-bao-bi-bisphenol/en.mp4": {
+      "parts": [
+        "wipo-18dec-pm-first-reels/thuy-si-stretto-5-ca-phe-bao-bi-bisphenol/en-00.b64",
+        "wipo-18dec-pm-first-reels/thuy-si-stretto-5-ca-phe-bao-bi-bisphenol/en-01.b64",
+        "wipo-18dec-pm-first-reels/thuy-si-stretto-5-ca-phe-bao-bi-bisphenol/en-02.b64",
+        "wipo-18dec-pm-first-reels/thuy-si-stretto-5-ca-phe-bao-bi-bisphenol/en-03.b64"
+      ],
+      "sha": "a260ddfa8fc45948319571147beec12bd576921516ff9b49f1073498e1bdd15b"
+    }
+  },
+  "website": {
+    "articles/thuy-si-stretto-5-ca-phe-bao-bi-bisphenol/": "5090a4b5922ed5a657171d879f1b6f4bb0f73f2d86802a41307209f87dee33c3",
+    "en/articles/thuy-si-stretto-5-ca-phe-bao-bi-bisphenol/": "ae855db9cdb2c18fd8ae6f26e859589bb6af0ba3b4bad9c7999fe200112cf8f0"
+  }
+}
