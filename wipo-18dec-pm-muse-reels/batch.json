@@ -1,0 +1,25 @@
+[
+  {
+    "slug": "meta-muse-tro-ly-giong-noi-khong-ngat-mach",
+    "title": {
+      "vi": "Vì sao trợ lý AI vẫn trò chuyện khi đang tra cứu?",
+      "en": "How can a voice assistant keep talking during a lookup?"
+    },
+    "summary": {
+      "vi": "Ngày 17/12, Meta mở Muse Realtime Voice cho lập trình viên qua giao diện lập trình mô hình. Lớp giọng nói có thể tiếp tục cuộc trò chuyện trong khi một hệ thống khác tra cứu. Tiếng Việt chưa nằm trong 11 ngôn ngữ Meta đã kiểm chứng kỹ.",
+      "en": "On 17 December, Meta opened Muse Realtime Voice to developers through its Model API. Its voice layer can keep the conversation going while another system runs a lookup. Vietnamese is not among the 11 languages Meta validated extensively."
+    },
+    "source": {
+      "name": "Meta AI Research",
+      "url": "https://research.meta.ai/blog/muse-realtime-voice"
+    },
+    "languages": [
+      "vi",
+      "en"
+    ],
+    "post_id": "927870153743820_122158785573188514",
+    "sync": {
+      "credit": "Illustrative footage / Cảnh minh họa • Pexels; not an official Meta demo."
+    }
+  }
+]

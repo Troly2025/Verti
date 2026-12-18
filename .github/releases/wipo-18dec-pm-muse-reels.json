@@ -1,0 +1,30 @@
+{
+  "files": {
+    "wipo-18dec-pm-muse-reels/meta-muse-tro-ly-giong-noi-khong-ngat-mach/vi-00.b64": "2cf7601bcce506737df45ce0261120d49686bc74cc1097f6da35ac47e49ea421",
+    "wipo-18dec-pm-muse-reels/meta-muse-tro-ly-giong-noi-khong-ngat-mach/vi-01.b64": "92d9e10689fcec428399a564796ec48783dfb278018562163c3c70d645b0a848",
+    "wipo-18dec-pm-muse-reels/meta-muse-tro-ly-giong-noi-khong-ngat-mach/en-00.b64": "e62a1a22c2899836e66ff19bb3245f014ca0f48b97181cea62785318ece0ddbf",
+    "wipo-18dec-pm-muse-reels/meta-muse-tro-ly-giong-noi-khong-ngat-mach/en-01.b64": "a825e91d41045b8883d6d979d18f5f85a7fd54dddb6fda530e7273d1844811cf",
+    "wipo-18dec-pm-muse-reels/batch.json": "0f1b70e896334a2931c3f5cc07081646d488ca7be4f4c9593fa664dfae0ed4c2",
+    "scripts/wipo-18dec-pm-muse-reels.py": "07add98ddbc05faa6e9509d67186cdf0202a2aa4be1103d1478b963c1966a6e9"
+  },
+  "videos": {
+    "meta-muse-tro-ly-giong-noi-khong-ngat-mach/vi.mp4": {
+      "parts": [
+        "wipo-18dec-pm-muse-reels/meta-muse-tro-ly-giong-noi-khong-ngat-mach/vi-00.b64",
+        "wipo-18dec-pm-muse-reels/meta-muse-tro-ly-giong-noi-khong-ngat-mach/vi-01.b64"
+      ],
+      "sha": "bf097ca301d18869bd1363b092444c9b851ae2b535a2a5e91da8d9733e81f8eb"
+    },
+    "meta-muse-tro-ly-giong-noi-khong-ngat-mach/en.mp4": {
+      "parts": [
+        "wipo-18dec-pm-muse-reels/meta-muse-tro-ly-giong-noi-khong-ngat-mach/en-00.b64",
+        "wipo-18dec-pm-muse-reels/meta-muse-tro-ly-giong-noi-khong-ngat-mach/en-01.b64"
+      ],
+      "sha": "2d478b308f103648ea060405c568324e2a7390302a82578c17cba9db0e5436d9"
+    }
+  },
+  "website": {
+    "articles/meta-muse-tro-ly-giong-noi-khong-ngat-mach/": "10deab324bcf7de386d0202e691b1fe477252200ac15091c8c751bb3fecd414c",
+    "en/articles/meta-muse-tro-ly-giong-noi-khong-ngat-mach/": "0f9542d3732fca95360972f9529ac36a0a8ac2859211f99951e7a4466fe505ac"
+  }
+}
