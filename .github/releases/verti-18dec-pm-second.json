@@ -1,0 +1,18 @@
+{
+  "edition": "2026-12-18 14:00 Europe/Zurich",
+  "base": "6b03fd362afff6e68511ab39382a2e5455d87e15",
+  "pages": [
+    "articles/wipo-cong-nghe-xanh-phuc-hoi-he-sinh-thai/",
+    "en/articles/wipo-cong-nghe-xanh-phuc-hoi-he-sinh-thai/",
+    "articles/meta-muse-tro-ly-giong-noi-khong-ngat-mach/",
+    "en/articles/meta-muse-tro-ly-giong-noi-khong-ngat-mach/",
+    "articles/mistral-nvidia-mo-hinh-ai-chi-bat-mot-phan/",
+    "en/articles/mistral-nvidia-mo-hinh-ai-chi-bat-mot-phan/",
+    "images/wipo-green-mangrove.jpg",
+    "images/wipo-green-fieldwork.jpg",
+    "images/wipo-green-satellite.jpg",
+    "images/muse-phone.jpg",
+    "images/muse-ringing.jpg",
+    "images/mistral-rack.jpg"
+  ]
+}
