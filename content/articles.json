@@ -1,6 +1,240 @@
 {
   "articles": [
     {
+      "slug": "wipo-ipc-2027-tim-sang-che",
+      "status": "published",
+      "date": "2026-12-19",
+      "category": "wipo-news",
+      "title": {
+        "vi": "Vì sao tìm sáng chế không chỉ gõ từ khóa?",
+        "en": "Why patent searches need more than keywords"
+      },
+      "summary": {
+        "vi": "Ngày 18/12, WIPO công bố bản Phân loại sáng chế quốc tế 2027.01 bằng tiếng Anh và tiếng Pháp. Bản mới có hiệu lực từ 1/1/2027.",
+        "en": "On 18 December, WIPO released the 2027.01 edition of the International Patent Classification in English and French. It takes effect on 1 January 2027."
+      },
+      "source": {
+        "name": "WIPO",
+        "url": "https://www.wipo.int/web/classification-ipc/w/news/2026/new-version-of-the-ipc-2027.01"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Tìm theo kỹ thuật, không chỉ theo tên",
+            "paragraphs": [
+              "Hai hồ sơ có thể mô tả cơ cấu giống nhau bằng từ khác nhau. Mã phân loại giúp tìm theo nhóm công nghệ thay vì phụ thuộc vào đúng cách tác giả đặt tên."
+            ]
+          },
+          {
+            "heading": "Dùng mã và từ khóa cùng nhau",
+            "paragraphs": [
+              "Hãy lấy một vài hồ sơ sát đề tài, xem các nhóm IPC mà chúng được gán, rồi tìm thêm bằng cả mã và từ khóa đồng nghĩa. Với dữ liệu nhiều năm, kiểm tra các phiên bản phân loại có liên quan."
+            ]
+          },
+          {
+            "heading": "Mã không phải kết luận pháp lý",
+            "paragraphs": [
+              "Tìm thấy hồ sơ cùng nhóm không có nghĩa là hai sáng chế giống nhau hoặc một sản phẩm xâm phạm quyền. Cần đọc yêu cầu bảo hộ và kiểm tra tình trạng pháp lý ở thị trường liên quan."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Search by technology, not just wording",
+            "paragraphs": [
+              "Two patent documents can describe similar mechanisms in different words. Classification lets you search by technical group instead of relying on an exact phrase."
+            ]
+          },
+          {
+            "heading": "Combine classification and keywords",
+            "paragraphs": [
+              "Start with a few close documents, inspect the IPC groups assigned to them, then search using both those groups and alternate terms. Check the classification editions when working with records spanning multiple years."
+            ]
+          },
+          {
+            "heading": "A code is not a legal conclusion",
+            "paragraphs": [
+              "Finding documents in the same group does not make their inventions identical or establish infringement. Read the claims and check legal status in the relevant jurisdiction."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/19dec-wipo-ipc-2027-tim-sang-che-cover.png",
+          "alt": {
+            "vi": "TÌM SÁNG CHẾ — sơ đồ minh họa",
+            "en": "PATENT SEARCH — editorial diagram"
+          },
+          "credit": "Sơ đồ do Verti biên tập / Original Verti editorial diagram."
+        },
+        {
+          "src": "/images/19dec-wipo-ipc-2027-tim-sang-che-explainer.png",
+          "alt": {
+            "vi": "TÌM SÁNG CHẾ — sơ đồ minh họa",
+            "en": "PATENT SEARCH — editorial diagram"
+          },
+          "credit": "Sơ đồ do Verti biên tập / Original Verti editorial diagram."
+        }
+      ]
+    },
+    {
+      "slug": "wipo-iceland-3000-kieu-dang",
+      "status": "published",
+      "date": "2026-12-19",
+      "category": "wipo-news",
+      "title": {
+        "vi": "Iceland thêm hơn 3.000 kiểu dáng vào kho tra cứu WIPO",
+        "en": "Iceland adds more than 3,000 designs to WIPO’s search database"
+      },
+      "summary": {
+        "vi": "Ngày 18/12, WIPO thông báo đã tích hợp bộ sưu tập quốc gia Iceland vào Cơ sở dữ liệu kiểu dáng toàn cầu, nâng số cơ quan có dữ liệu trong công cụ lên 44.",
+        "en": "On 18 December, WIPO announced that Iceland’s national collection was now available in its Global Design Database, bringing the number of participating national or regional offices with available data to 44."
+      },
+      "source": {
+        "name": "WIPO",
+        "url": "https://www.wipo.int/web/global-design-database/w/news/2026/designs-of-iceland-added-to-the-global-design-database"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Thêm gì vào công cụ?",
+            "paragraphs": [
+              "Bộ sưu tập quốc gia Iceland bổ sung hơn 3.000 mẫu kiểu dáng. Người thiết kế có thêm một nguồn để đối chiếu hình dáng sản phẩm trước khi đi sâu vào hồ sơ của từng thị trường."
+            ]
+          },
+          {
+            "heading": "Tra cứu không cấp quyền",
+            "paragraphs": [
+              "Cơ sở dữ liệu tổng hợp thông tin từ nhiều cơ quan. Việc thấy một mẫu trong kết quả tìm kiếm không có nghĩa mẫu được bảo hộ ở tất cả các nước có dữ liệu trong công cụ."
+            ]
+          },
+          {
+            "heading": "Bước tiếp theo cho người thiết kế",
+            "paragraphs": [
+              "Lưu lại số hồ sơ và cơ quan liên quan; nếu cần kết luận về hiệu lực, kiểm tra sổ chính thức và thông tin hiện hành tại thị trường đó."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What has changed?",
+            "paragraphs": [
+              "Iceland’s collection contributes more than 3,000 design models, giving designers another source to consult before looking up individual records in a target market."
+            ]
+          },
+          {
+            "heading": "A search result does not grant protection",
+            "paragraphs": [
+              "The database aggregates records from multiple offices. A result does not mean the design is protected in every country represented in the database."
+            ]
+          },
+          {
+            "heading": "What designers should check next",
+            "paragraphs": [
+              "Record the filing number and the relevant office. For questions about enforceability, consult the office’s official register and current information for that market."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/19dec-wipo-iceland-3000-kieu-dang-cover.png",
+          "alt": {
+            "vi": "TRA CỨU KIỂU DÁNG — sơ đồ minh họa",
+            "en": "DESIGN DATABASE — editorial diagram"
+          },
+          "credit": "Sơ đồ do Verti biên tập / Original Verti editorial diagram."
+        },
+        {
+          "src": "/images/19dec-wipo-iceland-3000-kieu-dang-explainer.png",
+          "alt": {
+            "vi": "TRA CỨU KIỂU DÁNG — sơ đồ minh họa",
+            "en": "DESIGN DATABASE — editorial diagram"
+          },
+          "credit": "Sơ đồ do Verti biên tập / Original Verti editorial diagram."
+        }
+      ]
+    },
+    {
+      "slug": "wipo-lisbon-eu-bao-ho-mot-phan",
+      "status": "published",
+      "date": "2026-12-19",
+      "category": "publications",
+      "title": {
+        "vi": "Một chỉ dẫn địa lý có thể được bảo hộ một phần ra sao?",
+        "en": "What does partial protection mean for a geographical indication?"
+      },
+      "summary": {
+        "vi": "WIPO công bố ngày 18/12 đề xuất mới của EU về Quy chế chung Hệ thống Lisbon, trong đó có cách ghi nhận bảo hộ một phần. Đây là văn bản để thảo luận, chưa phải quy định đã thay đổi.",
+        "en": "On 18 December, WIPO published the EU’s revised proposal for the Lisbon System’s Common Regulations, including how partial protection would be recorded. It is a discussion document, not a rule change in force."
+      },
+      "source": {
+        "name": "WIPO",
+        "url": "https://www.wipo.int/edocs/mdocs/mdocs/en/li_wg_dev_sys_8/li_wg_dev_sys_8_2.pdf"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Đọc tình trạng bảo hộ từ sổ đăng ký",
+            "paragraphs": [
+              "Một mục ghi ‘từ chối một phần’ không nhất thiết có nghĩa cả tên gọi bị từ chối. EU đề xuất gộp ba cách ghi cho cùng kết quả vào một nhãn ‘bảo hộ một phần’, để người đọc dễ hiểu tình trạng hơn."
+            ]
+          },
+          {
+            "heading": "Còn những thay đổi nào?",
+            "paragraphs": [
+              "Một nhóm sửa đổi khác xử lý trường hợp chưa nộp phí riêng hoặc chưa cung cấp thông tin bổ sung. Cần tách những tình huống thủ tục này khỏi quyết định về phạm vi được bảo hộ."
+            ]
+          },
+          {
+            "heading": "Khi nào được bàn?",
+            "paragraphs": [
+              "Ủy ban châu Âu gửi đề xuất ngày 15/12. Văn bản thay hai bản trước của EU và được đưa ra cho kỳ họp nhóm công tác dự kiến tại Genève từ 9 đến 11/2/2027."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Reading the register",
+            "paragraphs": [
+              "A label indicating partial refusal does not necessarily mean the entire name was refused. The EU proposes bringing three labels that can describe the same outcome under a single partial-protection heading."
+            ]
+          },
+          {
+            "heading": "What else is proposed?",
+            "paragraphs": [
+              "A separate group of amendments addresses cases where an individual fee has not been paid or additional particulars have not been supplied. Those procedural cases are distinct from decisions about the scope of protection."
+            ]
+          },
+          {
+            "heading": "When will it be discussed?",
+            "paragraphs": [
+              "The European Commission transmitted the proposal on 15 December. It replaces two earlier EU submissions and is on the table for the working group session scheduled in Geneva on 9–11 February 2027."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/19dec-wipo-lisbon-eu-bao-ho-mot-phan-cover.png",
+          "alt": {
+            "vi": "BẢO HỘ MỘT PHẦN — sơ đồ minh họa",
+            "en": "PARTIAL PROTECTION — editorial diagram"
+          },
+          "credit": "Sơ đồ do Verti biên tập / Original Verti editorial diagram."
+        },
+        {
+          "src": "/images/19dec-wipo-lisbon-eu-bao-ho-mot-phan-explainer.png",
+          "alt": {
+            "vi": "BẢO HỘ MỘT PHẦN — sơ đồ minh họa",
+            "en": "PARTIAL PROTECTION — editorial diagram"
+          },
+          "credit": "Sơ đồ do Verti biên tập / Original Verti editorial diagram."
+        }
+      ]
+    },
+    {
       "slug": "wipo-cong-nghe-xanh-phuc-hoi-he-sinh-thai",
       "status": "published",
       "date": "2026-12-18",
