@@ -1,6 +1,523 @@
 {
   "articles": [
     {
+      "slug": "wipo-thai-lan-growth-connect-nhan-hieu",
+      "status": "published",
+      "date": "2026-12-19",
+      "category": "wipo-news",
+      "title": {
+        "vi": "Thái Lan: Nên bảo hộ nhãn hiệu ở đâu trước khi xuất khẩu?",
+        "en": "Thailand: Where should exporters protect their trademarks first?"
+      },
+      "summary": {
+        "vi": "Hai mươi doanh nghiệp Thái Lan trong lĩnh vực y tế và chăm sóc sức khỏe tham gia Growth Connect tại Bangkok từ 8 đến 11/12/2026. Văn phòng Singapore của Tổ chức Sở hữu trí tuệ thế giới (WIPO) và Cơ quan Đổi mới quốc gia Thái Lan tổ chức chương trình, với sự hỗ trợ của Cục Sở hữu trí tuệ Thái Lan. Mục tiêu là đưa việc bảo hộ nhãn hiệu vào kế hoạch bán hàng quốc tế ngay từ khi doanh nghiệp xác định thị trường.",
+        "en": "Twenty Thai healthcare and wellness businesses joined Growth Connect in Bangkok from December 8–11, 2026. The World Intellectual Property Organization’s (WIPO) Singapore Office and Thailand’s National Innovation Agency organized the program with support from Thailand’s Department of Intellectual Property. Its aim was to bring trademark protection into market-entry planning early, rather than treat it as paperwork to address after launch."
+      },
+      "source": {
+        "name": "WIPO",
+        "url": "https://www.wipo.int/en/web/office-singapore/w/news/2026/wipo-and-nia-help-thai-innovators-prepare-their-brands-for-international-growth"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Không bắt đầu bằng mẫu đơn",
+            "paragraphs": [
+              "Tại diễn đàn ngày 9/12, chuyên gia WIPO dùng ví dụ một thiết bị y tế để giải thích hai con đường: nộp trực tiếp tại thị trường mục tiêu hoặc sử dụng Hệ thống Madrid. Các doanh nghiệp được yêu cầu xác định nhãn hiệu ưu tiên, nước dự định bán, thời điểm ra mắt và đối tác. Từ đó mới rà chủ sở hữu nhãn hiệu, hồ sơ đang có, nhóm hàng hóa hoặc dịch vụ, cùng chi phí nộp và duy trì.",
+              "Một doanh nghiệp sản xuất linh kiện cho nhãn hàng khác cũng có thể cần xây dựng nhãn hiệu của riêng mình. Trong trường hợp đó, đối tượng cần nhận diện có thể là khách hàng doanh nghiệp chứ không nhất thiết là người mua lẻ. Tuy nhiên, tên doanh nghiệp có trên giấy đăng ký kinh doanh không đồng nghĩa với tên đó đã được bảo hộ như nhãn hiệu ở thị trường xuất khẩu."
+            ]
+          },
+          {
+            "heading": "Từ diễn đàn đến từng hồ sơ",
+            "paragraphs": [
+              "Ngày 11/12, các bên tiếp tục tư vấn chuyên sâu cho một số doanh nghiệp, kiểm tra đơn hoặc đăng ký hiện có tại Thái Lan và các điểm còn thiếu trong danh mục. WIPO cho biết các đối tác đang xem xét hoạt động tiếp nối vào đầu năm 2027. Con số 20 là số doanh nghiệp tham gia, không phải số nhãn hiệu được cấp; chương trình không công bố kết quả đăng ký ở bất kỳ thị trường nào.",
+              "Câu hỏi hữu ích cho doanh nghiệp Việt Nam trước khi nộp hồ sơ: “Ba thị trường nào có kế hoạch bán thật, ai đứng tên nhãn hiệu và tên đó đã được tra cứu ở từng thị trường chưa?” Câu trả lời giúp đặt thứ tự ưu tiên trước khi so phương án nộp."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "The filing form is not the starting point",
+            "paragraphs": [
+              "At the December 9 forum, a WIPO specialist used a medical-device example to compare direct national filings with the Madrid System. Participants mapped priority brands, target markets, launch dates and commercial milestones. They then considered trademark ownership, searches, the classes of goods and services, and filing and maintenance costs.",
+              "Component suppliers can also have reasons to build a brand of their own. The audience may be business buyers rather than shoppers in a store. But registering a company name at home is not the same as protecting that name as a trademark in an export market."
+            ]
+          },
+          {
+            "heading": "From the forum to individual portfolios",
+            "paragraphs": [
+              "On December 11, the organizers held in-depth consultations with selected businesses. They checked existing Thai applications and registrations and identified gaps in the companies’ portfolios. WIPO says the partners are exploring follow-up work in early 2027. The figure of twenty refers to participating firms, not trademarks granted; the announcement does not report a registration outcome in any market.",
+              "A practical starting point for Vietnamese exporters: Which markets have a real sales plan, who owns the mark, and has anyone checked whether the name is already in use or registered there? The answers help set priorities before comparing filing routes."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/19dec-wipo-thai-lan-growth-connect-nhan-hieu-cover.jpg",
+          "alt": {
+            "vi": "Quang cảnh các tòa nhà ở khu Ratchaprasong, Bangkok. Ảnh minh họa, không phải ảnh sự kiện.",
+            "en": "Buildings around Ratchaprasong, Bangkok. Illustrative photo, not a photograph of the event."
+          },
+          "credit": "Bangkok, tháng 7/2026 / Bangkok, July 2026. Ảnh minh họa / Illustrative photo: Gkm563 (Wikimedia Commons, CC0 1.0; đã cắt và ghi nhãn / cropped and labeled)."
+        },
+        {
+          "src": "/images/19dec-wipo-thai-lan-growth-connect-nhan-hieu-explainer.png",
+          "alt": {
+            "vi": "Chọn thị trường trước — sơ đồ minh họa",
+            "en": "Choose markets first — editorial diagram"
+          },
+          "credit": "Sơ đồ do Verti biên tập / Original Verti editorial diagram."
+        }
+      ],
+      "references": [
+        {
+          "label": {
+            "vi": "Ảnh minh họa và giấy phép CC0",
+            "en": "Illustrative photo and CC0 license"
+          },
+          "url": "https://commons.wikimedia.org/wiki/File:Bangkok_high-rise_skyline_near_Ratchaprasong_02.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "wipo-mong-co-cap-phep-tep-3d",
+      "status": "published",
+      "date": "2026-12-19",
+      "category": "wipo-news",
+      "title": {
+        "vi": "Bán tệp 3D có phải bán luôn bản quyền?",
+        "en": "Does selling a 3D file mean selling its copyright?"
+      },
+      "summary": {
+        "vi": "Từ 30/11 đến 2/12/2026 tại Ulaanbaatar, Tổ chức Sở hữu trí tuệ thế giới (WIPO) và Cơ quan Sở hữu trí tuệ Mông Cổ khởi động một dự án giúp các nhà sáng tạo đưa nội dung 3D và nội dung số ra thị trường quốc tế. Hai mươi lăm nhà sáng tạo dự lớp đầu tiên, thực hành đàm phán giấy phép, soạn hợp đồng và chọn nơi bán sản phẩm.",
+        "en": "The World Intellectual Property Organization (WIPO) and the Intellectual Property Office of Mongolia launched a project in Ulaanbaatar from November 30 to December 2, 2026, to help creators take 3D and digital content to international markets. Twenty-five creators joined the opening workshop, practising licensing negotiations, drafting contracts and choosing marketplaces."
+      },
+      "source": {
+        "name": "WIPO",
+        "url": "https://www.wipo.int/fr/web/innovation-creativity-and-development-acceleration-program/w/empowering-mongolian-digital-creators-to-protect-and-commercialize-their-work-globally"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Người mua nhận tệp; hợp đồng xác định được làm gì với tệp",
+            "paragraphs": [
+              "Trả tiền để tải một mô hình không tự nói lên người mua có thể in nó để bán, dùng trong một trò chơi hay phân phối lại tệp. Đó là các cách sử dụng khác nhau. Một giấy phép rõ ràng có thể quy định đối tượng sử dụng, mục đích, thời hạn và quyền sửa đổi hoặc phân phối lại. Các bên cần làm rõ những điều này trước khi giao tệp, thay vì đợi đến khi có tranh chấp.",
+              "Trong các bài thực hành, học viên xử lý tình huống thương lượng bản quyền và soạn điều khoản với khách hàng. Họ cũng học cách so sánh nền tảng bán hàng, gắn từ khóa cho mô hình và đọc dữ liệu của nền tảng để cải thiện cách giới thiệu sản phẩm. Các buổi trao đổi về trí tuệ nhân tạo tạo sinh đặt thêm câu hỏi về bảo hộ khi công cụ AI tham gia vào quá trình sản xuất."
+            ]
+          },
+          {
+            "heading": "Chất liệu văn hóa là điểm khởi đầu, không phải kết quả thương mại",
+            "paragraphs": [
+              "Ngày 2/12, học viên thăm Bảo tàng Cung điện Bogd Khaan và cơ sở thủ công Khaadyn Ger để tìm cảm hứng từ kiến trúc, nghệ thuật trang trí và trò chơi truyền thống. Theo WIPO, bước tiếp theo là phát triển sản phẩm, nhận tư vấn trực tuyến và xây dựng bộ công cụ sở hữu trí tuệ bằng tiếng Mông Cổ. Thông báo chưa cho biết bao nhiêu sản phẩm đã bán, hợp đồng đã ký hay doanh thu đã phát sinh."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "The buyer receives a file; the agreement defines what they can do with it",
+            "paragraphs": [
+              "Paying to download a model does not, by itself, say whether the buyer can sell physical prints, use the model in a game or redistribute the file. Those are distinct uses. Clear licence terms can specify who may use the file, for what purpose and for how long, and whether changes or redistribution are allowed. These questions are easier to settle before handing over the file than after a dispute.",
+              "Workshop exercises covered how to negotiate copyright licences and draft commercial terms. Participants also explored how to select platforms, tag digital assets and use platform data to improve product listings. Sessions on generative artificial intelligence considered protection questions as AI tools enter digital production."
+            ]
+          },
+          {
+            "heading": "Cultural material is a starting point, not a commercial outcome",
+            "paragraphs": [
+              "On December 2, participants visited the Bogd Khaan Palace Museum and the traditional crafts manufacturer Khaadyn Ger, looking at architecture, decorative arts and traditional games for inspiration. WIPO says the next steps include content development, online mentoring and a practical Mongolian-language IP toolkit. Its announcement does not report products sold, contracts signed or revenue earned."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/19dec-wipo-mong-co-cap-phep-tep-3d-cover.jpg",
+          "alt": {
+            "vi": "Quảng trường Sükhbaatar, Ulaanbaatar, năm 2023. Ảnh minh họa, không phải ảnh lớp học.",
+            "en": "Sükhbaatar Square in Ulaanbaatar, 2023. Illustrative photo, not a photograph of the workshop."
+          },
+          "credit": "Ulaanbaatar, năm 2023 / Ulaanbaatar, 2023. Ảnh minh họa / Illustrative photo: Bernard Gagnon (Wikimedia Commons, CC0 1.0; đã cắt và ghi nhãn / cropped and labeled)."
+        },
+        {
+          "src": "/images/19dec-wipo-mong-co-cap-phep-tep-3d-explainer.png",
+          "alt": {
+            "vi": "Nhận tệp, nhận quyền gì? — sơ đồ minh họa",
+            "en": "What rights come with a 3D file? — editorial diagram"
+          },
+          "credit": "Sơ đồ do Verti biên tập / Original Verti editorial diagram."
+        }
+      ],
+      "references": [
+        {
+          "label": {
+            "vi": "Ảnh minh họa và giấy phép CC0",
+            "en": "Illustrative photo and CC0 license"
+          },
+          "url": "https://commons.wikimedia.org/wiki/File:S%C3%BCkhbaatar_Square.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "wipo-slovakia-man-hinh-chu-noi",
+      "status": "published",
+      "date": "2026-12-19",
+      "category": "wipo-news",
+      "title": {
+        "vi": "Vì sao vẫn cần chữ nổi khi máy đã biết đọc thành tiếng?",
+        "en": "Why use braille when a device can read aloud?"
+      },
+      "summary": {
+        "vi": "Đang nghe một người nói trên điện thoại, làm thế nào để đối chiếu một dãy số mà không phải nghe thêm giọng máy? Michal Tkáčik ở Slovakia từng dùng màn hình chữ nổi để giải quyết tình huống đó. Trong bài đăng ngày 18/12 trước Ngày Chữ nổi Thế giới 4/1, Liên minh Sách Tiếp cận do Tổ chức Sở hữu trí tuệ thế giới (WIPO) dẫn dắt nêu câu chuyện của ông để giải thích vì sao hai công nghệ hỗ trợ có thể bổ sung cho nhau.",
+        "en": "How do you check a string of digits while you are already listening to someone on the phone? Michal Tkáčik in Slovakia has used a refreshable braille display for that kind of task. In a feature published on December 18 ahead of World Braille Day on January 4, the Accessible Books Consortium led by the World Intellectual Property Organization (WIPO) uses his experience to show how two forms of assistive technology can complement each other."
+      },
+      "source": {
+        "name": "WIPO",
+        "url": "https://www.wipo.int/web/abc/w/news/2026/world-braille-day-why-braille-still-matters-in-a-changing-world"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Màn hình không sáng, nhưng các chấm chuyển động",
+            "paragraphs": [
+              "Màn hình chữ nổi điện tử có một hàng ô nhỏ. Các chốt trong từng ô nhô lên theo ký hiệu chữ nổi rồi thay đổi khi người dùng chuyển sang phần văn bản tiếp theo. Đầu ngón tay đọc được ký tự mà không cần phát âm thanh. Nhờ vậy, một người đã biết chữ nổi có thể vừa theo dõi nội dung cuộc gọi bằng tai, vừa rà từng ký tự bằng tay.",
+              "Tkáčik từng làm việc trong bộ phận giải quyết khiếu nại của một doanh nghiệp bảo hiểm. Ông hiện được Thư viện Matej Hrebenda dành cho người mù tại Levoča giới thiệu là điều phối viên trưởng của Cơ quan Chữ nổi Slovakia. Ví dụ của ông không có nghĩa mọi người dùng đều thích cùng một định dạng. Công cụ đọc thành tiếng có thể hữu ích khi đọc liên tục; màn hình chữ nổi có thể phù hợp hơn khi cần tra chính tả, đọc lại ở tốc độ riêng hoặc đối chiếu từng chữ số."
+            ]
+          },
+          {
+            "heading": "Có nhiều cách đọc thì người dùng mới có lựa chọn",
+            "paragraphs": [
+              "Tại Slovakia, Tkáčik đã góp phần để thư viện dành cho người mù cung cấp sách chữ nổi dạng số song song với bản in dập nổi. Với hỗ trợ của Bộ Văn hóa Slovakia, ông cũng giúp lập một trung tâm chuyển sách giáo khoa sang chữ nổi. WIPO lưu ý năng lực của trung tâm còn hạn chế; đây chưa phải chương trình đã cung cấp đủ sách cho mọi học sinh.",
+              "Liên minh Sách Tiếp cận hỗ trợ mở rộng nguồn sách ở các định dạng như chữ nổi, âm thanh, văn bản điện tử và chữ in lớn. Bài học cho người làm nội dung số là đừng coi một bản thu âm là cách tiếp cận duy nhất. Khi hệ thống nhận ra văn bản và cho phép thiết bị hỗ trợ đọc tới từng ký tự, người dùng có thể chọn cách phù hợp với công việc đang làm."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "A display reads through touch rather than light",
+            "paragraphs": [
+              "A refreshable braille display uses a row of small cells. Pins rise to form braille characters, then change when the reader moves to the next part of the text. Someone who reads braille can check a character by touch without introducing another voice into the conversation.",
+              "Tkáčik previously worked in an insurance complaints department. The Matej Hrebenda Slovak Library for the Blind in Levoča identifies him as head coordinator of the Braille Authority of Slovakia. His experience does not imply every reader prefers the same format. Speech can work well for continuous reading; braille can make it easier to check spelling, revisit text at one’s own pace or verify digits one at a time."
+            ]
+          },
+          {
+            "heading": "Offer readers a choice",
+            "paragraphs": [
+              "In Slovakia, Tkáčik helped the national library for the blind introduce digital braille books alongside embossed editions. With support from Slovakia’s Ministry of Culture, he also helped set up a centre that transcribes textbooks into braille. WIPO notes that the centre can still produce only a limited number of books.",
+              "The Accessible Books Consortium works to expand access to braille, audio, electronic text and large-print books. For digital publishers, the lesson is not to treat an audio copy as the only route to accessibility. Making the underlying text readable by assistive technology gives people more control over how they work with it."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/19dec-wipo-slovakia-man-hinh-chu-noi-cover.jpg",
+          "alt": {
+            "vi": "Màn hình chữ nổi điện tử với hàng ô chữ nổi. Ảnh thiết bị minh họa, không phải máy của Michal Tkáčik.",
+            "en": "A refreshable braille display with a row of braille cells. Illustrative photo, not Michal Tkáčik’s device."
+          },
+          "credit": "Màn hình chữ nổi điện tử / Refreshable braille display. Ảnh minh họa / Illustrative photo: Eddau (Wikimedia Commons, CC0 1.0; đã cắt và ghi nhãn / cropped and labeled)."
+        },
+        {
+          "src": "/images/19dec-wipo-slovakia-man-hinh-chu-noi-explainer.png",
+          "alt": {
+            "vi": "Một cuộc gọi, hai kênh thông tin — sơ đồ minh họa",
+            "en": "Two ways to follow one call — editorial diagram"
+          },
+          "credit": "Sơ đồ do Verti biên tập / Original Verti editorial diagram."
+        }
+      ],
+      "references": [
+        {
+          "label": {
+            "vi": "Tiểu sử tại thư viện Slovakia",
+            "en": "Biography at the Slovak library"
+          },
+          "url": "https://www.skn.sk/konferencia-sabp-2025/en.html"
+        },
+        {
+          "label": {
+            "vi": "Liên minh Sách Tiếp cận",
+            "en": "Accessible Books Consortium"
+          },
+          "url": "https://www.wipo.int/en/web/abc"
+        },
+        {
+          "label": {
+            "vi": "Ảnh minh họa và giấy phép CC0",
+            "en": "Illustrative photo and CC0 license"
+          },
+          "url": "https://commons.wikimedia.org/wiki/File:Refreshable_Braille_display_2010_0123.JPG"
+        }
+      ]
+    },
+    {
+      "slug": "wto-hoa-ky-ra-soat-thuy-san-ket-luan",
+      "status": "published",
+      "date": "2026-12-19",
+      "category": "wto-news",
+      "title": {
+        "vi": "Hải sản vào Mỹ không chỉ vướng thuế: WTO ghi nhận điều gì?",
+        "en": "US seafood access is about more than tariffs: What did WTO members raise?"
+      },
+      "summary": {
+        "vi": "Tại Genève, các thành viên Tổ chức Thương mại Thế giới (WTO) rà soát chính sách thương mại Hoa Kỳ ngày 16 và 18/12/2026. Trong kết luận, Chủ tọa Nella Pepe Tavita-Levy, Đại diện thường trực Samoa, ghi nhận 67 đoàn phát biểu. Một số thành viên nêu khó khăn khi tiếp cận thị trường thủy sản Mỹ, trong đó có các yêu cầu theo Đạo luật Bảo vệ động vật biển có vú của Hoa Kỳ.",
+        "en": "World Trade Organization (WTO) members reviewed United States trade policy in Geneva on December 16 and 18, 2026. Chair Nella Pepe Tavita-Levy, Samoa’s Permanent Representative, noted that 67 delegations took the floor. Some members raised difficulties accessing the US seafood market, including requirements under the US Marine Mammal Protection Act."
+      },
+      "source": {
+        "name": "WTO",
+        "url": "https://www.wto.org/english/news_e/news_docs/US_Concluding_Remarks.pdf"
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Điều gì được nêu tại cuộc họp?",
+            "paragraphs": [
+              "Các thành viên nêu quan ngại về khả năng tiếp cận thị trường và đề nghị đối thoại, hỗ trợ kỹ thuật. Đây là kết luận của Chủ tọa tóm lược trao đổi tại phiên rà soát, không phải một phán quyết tranh chấp hay thông báo ban hành lệnh cấm mới."
+            ]
+          },
+          {
+            "heading": "Doanh nghiệp có thể đọc kết luận này như thế nào?",
+            "paragraphs": [
+              "Thuế quan và điều kiện được đưa hàng vào thị trường là hai câu hỏi khác nhau. Với lô hàng cụ thể, doanh nghiệp cần tra quy định của cơ quan có thẩm quyền của Mỹ áp dụng tại thời điểm xuất khẩu; không nên suy từ lời kết luận chung rằng một mặt hàng hoặc một nguồn cung đã được chấp thuận hay bị cấm. Đoạn 14 không quy ý kiến này cho Việt Nam, cũng không xác định tình trạng của một sản phẩm Việt Nam cụ thể."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What was raised?",
+            "paragraphs": [
+              "Members voiced market-access concerns and called for dialogue and technical assistance. The chair’s concluding remarks summarize the review discussion; they do not constitute a dispute ruling or announce a new ban."
+            ]
+          },
+          {
+            "heading": "What does this mean for an exporter?",
+            "paragraphs": [
+              "A tariff and a requirement for market entry are two separate questions. For an individual shipment, exporters should check the requirements of the relevant US authority applicable at the time of export, rather than infer approval or exclusion from a general review. Paragraph 14 neither attributes the concern to Viet Nam nor establishes the status of a particular Vietnamese product."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/wto-hoa-ky-ra-soat-thuy-san-ket-luan-cover.jpg",
+          "alt": {
+            "vi": "Trụ sở WTO tại Genève, ảnh tư liệu năm 2020",
+            "en": "WTO headquarters in Geneva, 2020 archive photograph"
+          },
+          "credit": "Guilhem Vellut / Wikimedia Commons, CC BY 2.0 (creativecommons.org/licenses/by/2.0/). Ảnh tư liệu 2020, có cắt khung; không phải ảnh phiên họp / 2020 archive photo, cropped; not a photograph of the meeting."
+        },
+        {
+          "src": "/images/wto-hoa-ky-ra-soat-thuy-san-ket-luan-explainer.png",
+          "alt": {
+            "vi": "Phân biệt thuế quan và điều kiện đưa thủy sản vào thị trường",
+            "en": "Tariffs and seafood market-entry requirements are different questions"
+          },
+          "credit": "Đồ họa do Verti biên tập / Original Verti editorial graphic."
+        }
+      ]
+    },
+    {
+      "slug": "dielsdorf-nhiet-may-chu-suoi-can-ho",
+      "status": "published",
+      "date": "2026-12-19",
+      "originalSourceDate": "2026-11-19",
+      "category": "future-research",
+      "title": {
+        "vi": "Vì sao nhiệt thải từ máy chủ có thể sưởi ấm các căn hộ ở Dielsdorf?",
+        "en": "How can waste heat from servers warm apartments in Dielsdorf?"
+      },
+      "summary": {
+        "vi": "Ngày 19/11/2026, Energie 360° đưa trung tâm năng lượng mới tại cụm trung tâm dữ liệu Green ở Dielsdorf, bang Zürich, vào vận hành. Theo Green, những căn hộ đầu tiên ở Dielsdorf đã được sưởi bằng nhiệt thu hồi từ hệ thống máy chủ. Đây là mốc đưa nguồn nhiệt này tới nhà ở, không phải mốc toàn bộ mạng lưới đi vào hoạt động.",
+        "en": "On 19 November 2026, Energie 360° commissioned a new energy centre at Green’s data-centre campus in Dielsdorf, in the canton of Zurich. Green says the first apartments in Dielsdorf are now being heated with energy recovered from servers. It is a milestone for residential supply, not the completion of the entire district heating network."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Từ phòng máy đến đường ống khu phố",
+            "paragraphs": [
+              "Trong khi vận hành, máy chủ tỏa nhiệt và cần được làm mát. Green thu lượng nhiệt đó, thay vì chỉ thải ra môi trường. Trước khi cấp cho nhà ở, nhiệt thu hồi đã được dùng trong khuôn viên trung tâm dữ liệu và tại một cơ sở công nghiệp lân cận.",
+              "Energie 360° xây trung tâm năng lượng ngay trong khuôn viên và phát triển mạng sưởi khu vực. Bơm nhiệt nâng nhiệt độ của nguồn nhiệt thu hồi để cấp vào mạng đường ống. Công đoạn này giúp nối hai hệ thống có yêu cầu khác nhau: phòng máy cần lấy nhiệt ra, còn tòa nhà cần nhận nhiệt ở mức đủ để sưởi và làm nóng nước."
+            ]
+          },
+          {
+            "heading": "11.500 hộ là quy mô dự kiến",
+            "paragraphs": [
+              "Mạng lưới được mở rộng theo giai đoạn. Green nêu quy mô khi hoàn chỉnh là tối đa 11.500 hộ, cùng các cơ sở công nghiệp và thương mại ở sáu địa phương: Dielsdorf, Niederhasli, Steinmaur, Regensdorf, Buchs và Dällikon. Đây không phải số hộ đang nhận nhiệt. Lịch triển khai của Energie 360° cho thấy đường ống vẫn được thi công trên một số tuyến.",
+              "Mô hình cho thấy vì sao bài toán không chỉ là đặt máy chủ gần khu dân cư. Cần có nơi thu nhiệt, thiết bị nâng nhiệt độ và mạng phân phối tới các tòa nhà. Nếu thiếu một mắt xích, nhiệt thải chưa trở thành nguồn sưởi có thể sử dụng."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "From the server room to the neighbourhood",
+            "paragraphs": [
+              "Servers release heat as they operate and have to be cooled. Green recovers that heat instead of simply releasing it into the environment. Before residential supply began, the recovered heat had already been used on campus and at a nearby industrial site.",
+              "Energie 360° built an energy centre on the campus and is developing the local heating network. A heat pump raises the temperature of the recovered heat before it enters the district network. This links two systems with different needs: the data centre needs to get rid of heat, while buildings need a source warm enough for space heating and hot water."
+            ]
+          },
+          {
+            "heading": "Up to 11,500 households is the planned reach",
+            "paragraphs": [
+              "The network is being built in stages. At full build-out, Green says it could serve up to 11,500 households, along with industrial and commercial premises, across six municipalities: Dielsdorf, Niederhasli, Steinmaur, Regensdorf, Buchs and Dällikon. That is not the number of households connected today. Energie 360°’s construction schedule shows pipework continuing on several stretches.",
+              "The case illustrates why putting a data centre near homes is not enough. A workable project needs heat recovery, equipment to raise its temperature and a distribution network to get it into buildings. Without all three, the excess heat is not a usable heating supply."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Green · 19/11/2026",
+        "url": "https://www.green.ch/en/press-release/detail/green-datacenter-liefern-waerme-fuer-die-region-dielsdorf-und-regensdorf"
+      },
+      "references": [
+        {
+          "url": "https://www.energie360.ch/de/verbund/dielsdorf/zeitplan/",
+          "label": {
+            "vi": "Energie 360°: tiến độ thi công và cấp nhiệt",
+            "en": "Energie 360°: construction and supply timetable"
+          }
+        },
+        {
+          "url": "https://www.green.ch/de/blog/detail/page?cHash=8e6ba4ec6465551bab821b6fc87c5c79&tx_news_pi1%5Bnews%5D=955",
+          "label": {
+            "vi": "Green: bơm nhiệt và mạng sưởi hoạt động ra sao",
+            "en": "Green: how the heat pump and district network work"
+          }
+        },
+        {
+          "url": "https://www.presseportal.ch/de/pm/100082222/100943715",
+          "label": {
+            "vi": "Ảnh khai trương: nguồn và quyền sử dụng biên tập",
+            "en": "Inauguration photo: source and editorial-use statement"
+          }
+        },
+        {
+          "url": "https://www.presseportal.ch/de/nutzungsbedingungen",
+          "label": {
+            "vi": "Điều khoản sử dụng ảnh biên tập",
+            "en": "Editorial photo terms"
+          }
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/19dec-dielsdorf-nhiet-may-chu-suoi-can-ho-cover.jpg",
+          "alt": {
+            "vi": "Lễ đưa trung tâm năng lượng Dielsdorf vào vận hành ngày 19/11/2026",
+            "en": "Commissioning of Dielsdorf’s energy centre on 19 November 2026"
+          },
+          "credit": "Lễ khai trương tại Dielsdorf, 19/11/2026 / Dielsdorf inauguration, 19 November 2026. Green / ots – Presseportal.ch. Sử dụng biên tập / Editorial use."
+        },
+        {
+          "src": "/images/19dec-dielsdorf-nhiet-may-chu-suoi-can-ho-explainer.png",
+          "alt": {
+            "vi": "Sơ đồ nhiệt đi từ máy chủ qua bơm nhiệt và mạng ống đến căn hộ",
+            "en": "Diagram of server heat passing through a heat pump and pipe network to apartments"
+          },
+          "credit": "Sơ đồ nguyên lý do Verti biên tập từ thông tin của Green và Energie 360° / Original Verti explainer based on Green and Energie 360°; not a site image."
+        }
+      ]
+    },
+    {
+      "slug": "gesda-thuy-si-ho-tro-den-2032",
+      "status": "published",
+      "date": "2026-12-19",
+      "originalSourceDate": "2026-12-18",
+      "category": "cooperation",
+      "title": {
+        "vi": "Thụy Sĩ tiếp tục hỗ trợ GESDA: Từ dự báo công nghệ đến hợp tác ở Genève",
+        "en": "Switzerland extends support for GESDA: How Geneva turns technology foresight into cooperation"
+      },
+      "summary": {
+        "vi": "Ngày 18/12/2026 tại Bern, Hội đồng Liên bang Thụy Sĩ quyết định tiếp tục hỗ trợ Quỹ Geneva Science and Diplomacy Anticipator (GESDA) từ ngày 1/1/2027 đến ngày 9/9/2032. Trần đóng góp liên bang vẫn là 3 triệu franc Thụy Sĩ mỗi năm, nếu Quốc hội phê duyệt kinh phí. Đây không phải khoản tăng ngân sách, cũng không phải thông báo mở đơn tài trợ.",
+        "en": "On 18 December 2026, the Swiss Federal Council decided in Bern to continue supporting the Geneva Science and Diplomacy Anticipator (GESDA) from 1 January 2027 to 9 September 2032. The federal contribution remains capped at CHF 3 million a year, subject to parliamentary approval. It is neither an increase in the ceiling nor a call for grant applications."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Nhìn xa để quyết định việc cần chuẩn bị ngay",
+            "paragraphs": [
+              "GESDA được thành lập năm 2019 theo sáng kiến của Hội đồng Liên bang và chính quyền bang Genève. Quỹ tập hợp giới nghiên cứu, ngoại giao, doanh nghiệp và các tổ chức tài trợ. Một công cụ là Science Breakthrough Radar, dùng các mốc 5, 10 và 25 năm để thảo luận về các đột phá khoa học có thể xuất hiện. Các mốc này là tầm nhìn để chuẩn bị, không phải ngày công nghệ chắc chắn có mặt.",
+              "Điểm đáng chú ý là dự báo có thể dẫn tới câu hỏi cần giải quyết sớm: ai sẽ được sử dụng một công nghệ mới, tổ chức nào có thể vận hành chương trình chung, và thử nghiệm nào cho thấy nó hữu ích ngoài phòng thí nghiệm?"
+            ]
+          },
+          {
+            "heading": "Một ví dụ: thí điểm tiếp cận điện toán lượng tử",
+            "paragraphs": [
+              "Open Quantum Institute là sáng kiến được GESDA ươm tạo trước khi Trung tâm Nghiên cứu Hạt nhân châu Âu (CERN) khởi động giai đoạn thí điểm vận hành vào tháng 3/2024. CERN công bố thời gian thí điểm tại cơ sở của mình là 2024–2026, với các trường hợp ứng dụng hướng đến Mục tiêu Phát triển Bền vững của Liên Hợp Quốc. Ví dụ này cho thấy cách một đề tài dự báo được chuyển thành chương trình để các bên cùng thử nghiệm. Nó không có nghĩa mọi nhóm nghiên cứu tự động được cấp quyền truy cập máy tính lượng tử.",
+              "Trong giai đoạn đến 2032, Hội đồng Liên bang nêu ba lĩnh vực GESDA sẽ nghiên cứu mô hình quản trị: điện toán lượng tử, giao diện não–máy và các can thiệp công nghệ vào môi trường tự nhiên (geoengineering). Thụy Sĩ dự kiến đánh giá hoạt động của quỹ vào năm 2031 trước khi quyết định bước tiếp theo."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Looking further ahead to decide what to prepare now",
+            "paragraphs": [
+              "GESDA was founded in 2019 at the initiative of the Swiss Federal Council and the cantonal government of Geneva. It brings together researchers, diplomats, businesses and philanthropic funders. Its Science Breakthrough Radar uses five-, ten- and twenty-five-year horizons to discuss potential scientific advances. These are planning horizons, not guaranteed dates for new technologies.",
+              "The point is to raise practical questions early: who will get access to an emerging technology, which organisations could run a shared programme, and what pilot could show whether it is useful outside the laboratory?"
+            ]
+          },
+          {
+            "heading": "One example: a pilot for quantum computing access",
+            "paragraphs": [
+              "GESDA incubated the Open Quantum Institute before CERN, the European Organization for Nuclear Research, launched its operational pilot in March 2024. CERN announced a 2024–2026 pilot at its facilities, supporting use cases related to the United Nations Sustainable Development Goals. The institute illustrates how foresight can lead to a programme in which several organisations can test an idea together. It does not mean any research team automatically gets access to a quantum computer.",
+              "Through 2032, the Federal Council identifies three fields in which GESDA plans to develop governance models: quantum computing, brain–machine interfaces and geoengineering, meaning technological interventions in the natural environment. Switzerland plans to evaluate the foundation in 2031 before deciding what comes next."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Swiss Federal Council · 18/12/2026",
+        "url": "https://www.admin.ch/de/newnsb/M4LpWbWtY8YV"
+      },
+      "references": [
+        {
+          "url": "https://home.cern/open-quantum-institute-launches-its-pilot-phase-cern/",
+          "label": {
+            "vi": "CERN: khởi động giai đoạn thí điểm tháng 3/2024",
+            "en": "CERN: operational pilot launch in March 2024"
+          }
+        },
+        {
+          "url": "https://old.gesda.global/where-we-are",
+          "label": {
+            "vi": "GESDA: cơ sở tại Campus Biotech",
+            "en": "GESDA: Campus Biotech location"
+          }
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:S%C3%A9cheron_Campus_Biotech_2016.jpg",
+          "label": {
+            "vi": "Ảnh gốc: Campus Biotech, Genève (Arkelin)",
+            "en": "Original photograph: Campus Biotech, Geneva (Arkelin)"
+          }
+        },
+        {
+          "url": "https://creativecommons.org/licenses/by/4.0/",
+          "label": {
+            "vi": "Giấy phép ảnh CC BY 4.0",
+            "en": "CC BY 4.0 photograph licence"
+          }
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/19dec-gesda-thuy-si-ho-tro-den-2032-cover.jpg",
+          "alt": {
+            "vi": "Campus Biotech ở Genève, ảnh tư liệu năm 2016; không phải ảnh cuộc họp Hội đồng Liên bang",
+            "en": "Campus Biotech in Geneva, a 2016 archive photo, not an image of the Federal Council meeting"
+          },
+          "credit": "Campus Biotech, Genève (ảnh tư liệu / archive, 2016) — Arkelin / Wikimedia Commons / CC BY 4.0. Thu nhỏ, không cắt / Resized only, not cropped."
+        },
+        {
+          "src": "/images/19dec-gesda-thuy-si-ho-tro-den-2032-explainer.png",
+          "alt": {
+            "vi": "Sơ đồ mốc hỗ trợ GESDA và điều kiện Quốc hội duyệt kinh phí",
+            "en": "Graphic explaining the period of Swiss support for GESDA and the parliamentary funding condition"
+          },
+          "credit": "Sơ đồ do Verti biên tập từ quyết định của Hội đồng Liên bang Thụy Sĩ / Original Verti graphic based on the Swiss Federal Council announcement."
+        }
+      ]
+    },
+    {
       "slug": "wipo-ipc-2027-tim-sang-che",
       "status": "published",
       "date": "2026-12-19",
