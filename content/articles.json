@@ -1,6 +1,528 @@
 {
   "articles": [
     {
+      "slug": "wipo-icann-tam-dung-phan-doi-ten-mien-gtld-moi",
+      "status": "published",
+      "date": "2026-12-19",
+      "originalSourceDate": "2026-12-03",
+      "category": "wipo-news",
+      "title": {
+        "vi": "WIPO tạm ngừng nhận phản đối tên miền cấp cao mới từ 19/12",
+        "en": "WIPO pauses objections to new top-level domains from December 19"
+      },
+      "summary": {
+        "vi": "Từ 02:00 giờ Genève ngày 19/12/2026, Trung tâm Trọng tài và Hòa giải của Tổ chức Sở hữu trí tuệ thế giới (WIPO) tạm ngừng nhận hai loại phản đối đối với tên miền cấp cao dùng chung mới của đợt 2026. Khoảng nghỉ kéo dài đến 17:00 giờ Genève ngày 4/1/2027. Đây là lịch đã được ICANN thông báo, không phải thay đổi hạn chót 16/3/2027.",
+        "en": "From 02:00 Geneva time on December 19, 2026, the World Intellectual Property Organization’s (WIPO) Arbitration and Mediation Center temporarily stops accepting two kinds of objections in the 2026 round of new generic top-level domains. The pause lasts until 17:00 Geneva time on January 4, 2027. ICANN announced the schedule in advance; the March 16, 2027 deadline has not changed."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Tạm ngừng nhận hồ sơ nào?",
+            "paragraphs": [
+              "Tên miền cấp cao là phần sau dấu chấm cuối cùng, chẳng hạn .com. Trong đợt 2026, Trung tâm WIPO tiếp nhận phản đối dựa trên quyền pháp lý, chẳng hạn quyền nhãn hiệu, và phản đối vì chuỗi ký tự được xin đăng ký có khả năng gây nhầm lẫn với một tên miền cấp cao hoặc một chuỗi khác đang được xem xét.",
+              "WIPO nêu rõ không nộp hai loại phản đối trên trong khoảng nghỉ vì hồ sơ sẽ không được tiếp nhận. Đây là thủ tục xem xét các chuỗi xin làm tên miền cấp cao trước khi được đưa vào hệ thống, không phải thông báo tạm dừng xử lý mọi tranh chấp tên miền hiện hữu."
+            ]
+          },
+          {
+            "heading": "Vẫn tra cứu được đơn công khai",
+            "paragraphs": [
+              "Theo Tổ chức Quản lý Tên miền và Số hiệu Internet (ICANN), công chúng vẫn xem được phần công khai của các đơn xin tên miền cấp cao mới trên hệ thống công bố. Diễn đàn bình luận đơn là ngoại lệ: kênh này tạm đóng và sẽ mở lại ngày 4/1.",
+              "ICANN đã tính khoảng nghỉ khi xác định giai đoạn góp ý và phản đối. Hạn 16/3/2027 không đổi. Doanh nghiệp có thể dùng thời gian này để xác định chuỗi mình quan tâm và đối chiếu hướng dẫn về hai thủ tục, thay vì gửi hồ sơ lúc hệ thống tạm ngừng nhận."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Which objections are affected?",
+            "paragraphs": [
+              "A top-level domain is the part after the final dot, such as .com. In the 2026 round, the WIPO Center handles legal rights objections, such as those based on trademark rights, and string confusion objections, which concern possible confusion with an existing top-level domain or another applied-for string.",
+              "WIPO says not to file either type of objection during the pause because submissions will not be accepted. This concerns proposed strings before they enter the domain-name system. It is not an announcement that all disputes over existing domain names have been suspended."
+            ]
+          },
+          {
+            "heading": "The public applications remain available",
+            "paragraphs": [
+              "The Internet Corporation for Assigned Names and Numbers (ICANN) says the public portions of the applications remain accessible in its publication system. The application comment forum is an exception: it is closed during the pause and will reopen on January 4.",
+              "ICANN built the pause into the community input and objections period. The March 16, 2027 deadline is unchanged. The interval can be used to review relevant strings and check WIPO’s guidance on both procedures rather than attempt to submit while intake is paused."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "WIPO Arbitration and Mediation Center",
+        "url": "https://www.wipo.int/en/web/amc/domain-name-disputes/sco/index"
+      },
+      "references": [
+        {
+          "label": {
+            "vi": "WIPO: Phản đối dựa trên quyền pháp lý",
+            "en": "WIPO: Legal Rights Objections"
+          },
+          "url": "https://www.wipo.int/en/web/amc/domain-name-disputes/lro/index"
+        },
+        {
+          "label": {
+            "vi": "ICANN: Thông báo lịch tạm dừng ngày 3/12",
+            "en": "ICANN: December 3 operational-pause announcement"
+          },
+          "url": "https://www.icann.org/en/announcements/details/icann-announces-volume-refunds-operational-pause-more-2026-round-news-03-12-2026-en"
+        },
+        {
+          "label": {
+            "vi": "Ảnh minh họa và giấy phép CC0",
+            "en": "Illustrative photo and CC0 license"
+          },
+          "url": "https://commons.wikimedia.org/wiki/File:Front_of_server_racks_at_NERSC.jpg"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/19dec-pm-icann-gtld-racks.jpg",
+          "alt": {
+            "vi": "Mặt trước các tủ máy chủ tại NERSC. Ảnh tư liệu minh họa, không phải hạ tầng ICANN hoặc WIPO.",
+            "en": "Front of server racks at NERSC. Illustrative archive photo, not ICANN or WIPO infrastructure."
+          },
+          "credit": "Ảnh tư liệu minh họa NERSC / Illustrative archive photo at NERSC: Derrick Coetzee, Wikimedia Commons, CC0 1.0. Không phải hạ tầng ICANN hoặc WIPO / Not ICANN or WIPO infrastructure."
+        },
+        {
+          "src": "/images/19dec-pm-icann-gtld-timeline.png",
+          "alt": {
+            "vi": "Sơ đồ mốc tạm dừng, mở lại và hạn cuối phản đối đợt gTLD mới 2026",
+            "en": "Timeline showing the pause, reopening and unchanged deadline for objections in the 2026 new gTLD round"
+          },
+          "credit": "Sơ đồ biên tập gốc của Verti theo WIPO và ICANN / Original Verti editorial diagram based on WIPO and ICANN."
+        }
+      ]
+    },
+    {
+      "slug": "loihi-2-ai-mo-hinh-ngon-ngu-2-5-watt",
+      "status": "published",
+      "date": "2026-12-19",
+      "originalSourceDate": "2026-12-16",
+      "category": "future-research",
+      "title": {
+        "vi": "Chip mô phỏng não chạy mô hình ngôn ngữ với 2,5 watt: con số này đo gì?",
+        "en": "A brain-inspired chip runs a language model at 2.5 watts. What does that measure?"
+      },
+      "summary": {
+        "vi": "Các nhà nghiên cứu tại Đại học California, Santa Cruz (Hoa Kỳ), cùng Intel đã chạy thử một mô hình ngôn ngữ trên nền tảng chip nghiên cứu Loihi 2. Công trình của Rui-Jie Zhu và cộng sự đăng ngày 16/12/2026 trên Nature Computational Science; ngày 18/12, trường công bố tốc độ khoảng 100 token mỗi giây ở mức công suất 2,5 watt trong cấu hình thử nghiệm.",
+        "en": "Researchers at the University of California, Santa Cruz, worked with Intel to run an experimental language model on Loihi 2 research hardware. The study by Rui-Jie Zhu and colleagues appeared in Nature Computational Science on 16 December 2026. Two days later, the university reported about 100 tokens per second at 2.5 watts in the test setup."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Thay cách tính, không chỉ thay con chip",
+            "paragraphs": [
+              "Các mô hình ngôn ngữ thường thực hiện nhiều phép nhân ma trận khi tạo token tiếp theo. Nhóm do Jason Eshraghian dẫn dắt tìm cách thay phần phép tính chủ chốt bằng các thao tác nhẹ hơn, đồng thời giảm lượng dữ liệu cần lưu và di chuyển. Họ phối hợp với Intel để đưa mô hình này lên nền tảng Loihi 2, một loại phần cứng được thiết kế để xử lý theo sự kiện."
+            ]
+          },
+          {
+            "heading": "2,5 watt không phải hóa đơn điện của cả hệ thống",
+            "paragraphs": [
+              "Kết quả mô tả một phép thử tạo văn bản sau khi mô hình đã được huấn luyện. Token là một đơn vị văn bản do bộ tách từ xác định, có thể chỉ là một phần từ. Công suất 2,5 watt và tốc độ khoảng 100 token mỗi giây cần được đọc cùng nhau và gắn với cấu hình thử nghiệm. Đó không phải số điện huấn luyện, cũng không đủ để suy ra điện tiêu thụ toàn hệ thống khi chạy một dịch vụ thực tế.",
+              "Nhóm báo cáo ba kích cỡ mô hình khác nhau. Không nên gán tốc độ và công suất công bố cho cả ba hoặc so trực tiếp với dịch vụ AI thương mại nếu chưa biết kích cỡ mô hình được đo, phạm vi đo, chất lượng đầu ra và điều kiện chạy đối chứng."
+            ]
+          },
+          {
+            "heading": "Bước tiếp theo: so cùng bài, cùng chất lượng",
+            "paragraphs": [
+              "Muốn biết mức tiết kiệm có giữ được khi đưa ra ngoài phòng thí nghiệm, cần so các hệ thống trên cùng bài kiểm tra, cùng yêu cầu chất lượng, cùng dữ liệu vào và cùng phạm vi đo, từ bộ xử lý tới bộ nhớ, máy chủ điều khiển và các thành phần liên quan. Kết quả mở thêm một hướng nghiên cứu cho suy luận tiết kiệm điện; chưa phải bằng chứng điện thoại hiện nay đã chạy được cấu hình đó."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Changing the maths, not just the chip",
+            "paragraphs": [
+              "Language models typically perform many matrix multiplications to generate their next token. The team led by Jason Eshraghian designed a model that replaces key calculations with simpler operations and reduces the amount of data it has to store and move. The researchers worked with Intel to run it on Loihi 2 hardware, which is designed to process information as events arrive."
+            ]
+          },
+          {
+            "heading": "2.5 watts is not the power bill for a whole system",
+            "paragraphs": [
+              "The result describes a text-generation test after training. A token is a unit of text defined by the tokenizer; it may be only part of a word. The reported 2.5 watts and roughly 100 tokens per second must be read together and tied to the reported setup. They do not capture the energy used for training or establish what a complete deployed service would draw.",
+              "The researchers report three model sizes. Do not apply the published power and speed figures to all three or use them to compare with commercial AI services without knowing the tested model size, measurement boundaries, output quality and conditions."
+            ]
+          },
+          {
+            "heading": "What to test next: the same job at the same quality",
+            "paragraphs": [
+              "To see whether the gains carry over beyond the laboratory, compare systems on the same tasks, with equivalent output quality and input data, and with the same measurement boundaries for processors, memory, host systems and related components. This is a promising route for lower-power inference, not evidence that today’s phones can already run the setup."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Nature Computational Science · 16/12/2026",
+        "url": "https://www.nature.com/articles/s43588-026-01089-4"
+      },
+      "references": [
+        {
+          "url": "https://news.ucsc.edu/2026/12/worlds-most-energy-efficient-llm-uses-brain-inspired-chips/",
+          "label": {
+            "vi": "UC Santa Cruz: cấu hình thử nghiệm và con số công bố ngày 18/12",
+            "en": "UC Santa Cruz: test setup and figures announced on 18 December"
+          }
+        },
+        {
+          "url": "https://github.com/ridgerchu/matmulfreellm/releases",
+          "label": {
+            "vi": "Kho mã của nhóm nghiên cứu",
+            "en": "The researchers’ code archive"
+          }
+        },
+        {
+          "url": "https://www.pexels.com/video/printed-circuit-board-close-up-6754820/",
+          "label": {
+            "vi": "Nguồn cảnh bo mạch minh họa",
+            "en": "Illustrative circuit-board footage"
+          }
+        },
+        {
+          "url": "https://www.pexels.com/license/",
+          "label": {
+            "vi": "Giấy phép Pexels",
+            "en": "Pexels licence"
+          }
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/19dec-loihi-2-ai-mo-hinh-ngon-ngu-2-5-watt-cover.jpg",
+          "alt": {
+            "vi": "Cận cảnh bo mạch điện tử minh họa; không phải Loihi 2 hay thiết lập thử nghiệm của UC Santa Cruz",
+            "en": "Illustrative close-up of a circuit board, not Loihi 2 or the UC Santa Cruz test rig"
+          },
+          "credit": "Ảnh trích từ cảnh thật minh họa / Frame from real illustrative footage: Tima Miroshnichenko / Pexels. Không phải chip Loihi 2 / Not Loihi 2."
+        }
+      ]
+    },
+    {
+      "slug": "an-do-horizon-europe-hop-tac-nghien-cuu",
+      "status": "published",
+      "date": "2026-12-19",
+      "originalSourceDate": "2026-12-16",
+      "category": "cooperation",
+      "title": {
+        "vi": "Ấn Độ ký tham gia Horizon Europe: nhóm nghiên cứu được thêm quyền gì?",
+        "en": "India signs up for Horizon Europe. What changes for research teams?"
+      },
+      "summary": {
+        "vi": "Tại Bruxelles ngày 16/12/2026, Liên minh châu Âu và Ấn Độ ký thỏa thuận liên kết Ấn Độ với Horizon Europe. Phái đoàn EU cho biết phạm vi là Trụ cột II, dành cho các thách thức toàn cầu và năng lực cạnh tranh công nghiệp, và mốc dự kiến áp dụng là 1/1/2027 sau khi hoàn tất thủ tục cần thiết.",
+        "en": "The European Union and India signed an agreement to associate India with Horizon Europe in Brussels on 16 December 2026. The EU Delegation says the agreement covers Pillar II, which addresses global challenges and industrial competitiveness, and is expected to take effect on 1 January 2027 once the required procedures are complete."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Từ hợp tác theo đề tài tới tham gia một phần chương trình",
+            "paragraphs": [
+              "EU và Ấn Độ đã có thỏa thuận hợp tác khoa học và công nghệ từ năm 2001, được gia hạn tới năm 2030. Thỏa thuận liên kết lần này đưa thêm một cơ chế: trong phạm vi được bao phủ, tổ chức của nước liên kết có thể tham gia và cạnh tranh tài trợ trên điều kiện nhìn chung tương tự các tổ chức EU, đổi lại có đóng góp tài chính cho chương trình.",
+              "Quyền tiếp cận không đồng nghĩa với một suất tài trợ. Nhóm nghiên cứu vẫn phải tìm đợt kêu gọi phù hợp, lập liên danh theo yêu cầu và qua đánh giá cạnh tranh. Những điều kiện riêng về chủ thể, vai trò trong liên danh hoặc lĩnh vực hạn chế vẫn phải xem trong từng hồ sơ."
+            ]
+          },
+          {
+            "heading": "Vì sao Trụ cột II quan trọng",
+            "paragraphs": [
+              "Trụ cột II hỗ trợ nghiên cứu hợp tác về những vấn đề chung như công nghệ số, công nghiệp, khí hậu, năng lượng và giao thông. Điểm đáng chú ý của cơ chế liên kết là có khuôn khổ dùng chung để nhiều đối tác cùng cạnh tranh theo đề tài, thay vì phải đàm phán một chương trình mới cho mỗi dự án.",
+              "Con số 93,5 tỷ euro của Ủy ban châu Âu là ngân sách Horizon Europe giai đoạn 2021–2027, không phải khoản dành riêng cho Ấn Độ. Ngày 1/1 là mốc dự kiến nêu trong thông báo của Phái đoàn EU; tuyên bố chung xác nhận đã ký, không xác nhận việc hoàn tất tất cả thủ tục."
+            ]
+          },
+          {
+            "heading": "Bài học cho các nhóm muốn tìm đối tác quốc tế",
+            "paragraphs": [
+              "Trường hợp Ấn Độ cho thấy cần tách ba câu hỏi: chương trình mở đến đâu, nhóm nào đủ điều kiện vào liên danh và chi phí của từng đối tác do ai tài trợ. Việt Nam không tự động có quyền theo thỏa thuận này. Với một đề tài cụ thể, hãy xem điều kiện theo quốc gia của đợt kêu gọi và trao đổi với đầu mối liên danh trước khi lên ngân sách."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "From project-by-project links to programme association",
+            "paragraphs": [
+              "The EU and India have had a science and technology cooperation agreement since 2001, renewed through 2030. Association adds a different mechanism: in areas covered by the agreement, organisations from an associated country can participate and compete for funding on broadly similar terms to EU organisations, in return for a financial contribution to the programme.",
+              "Access does not guarantee a grant. Teams still need to find a suitable call, form a consortium where required and compete through the normal evaluation. Eligibility, possible roles and any restrictions remain a matter for each call."
+            ]
+          },
+          {
+            "heading": "Why Pillar II matters",
+            "paragraphs": [
+              "Pillar II supports collaborative research on common challenges, including digital technologies, industry, climate, energy and mobility. Association gives participants a shared framework for competing on specific calls rather than negotiating a separate programme for each project.",
+              "The European Commission’s €93.5 billion figure is the overall budget for Horizon Europe in 2021–2027, not funding reserved for India. The EU Delegation gave 1 January as an expected start. The joint statement confirms the agreement was signed, not that every necessary step has been completed."
+            ]
+          },
+          {
+            "heading": "What research teams can take from the example",
+            "paragraphs": [
+              "India’s case highlights three questions: which parts of a programme are covered, who can join a consortium, and who pays for each partner’s work. Viet Nam does not acquire eligibility under this agreement. For a particular project, check the call’s country rules and discuss funding with the prospective consortium before drafting a budget."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "European Commission / India–EU leaders’ joint statement · 16/12/2026",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2859"
+      },
+      "references": [
+        {
+          "url": "https://www.eeas.europa.eu/delegations/india/european-research-day-2026-indian-researchers-and-innovators-get-ready-horizon-europe_en",
+          "label": {
+            "vi": "Phái đoàn EU tại Ấn Độ: Trụ cột II và mốc dự kiến",
+            "en": "EU Delegation in India: Pillar II and expected timing"
+          }
+        },
+        {
+          "url": "https://research-and-innovation.ec.europa.eu/strategy/strategy-research-and-innovation/europe-world/international-cooperation/bilateral-cooperation-science-and-technology-agreements-non-eu-countries/india_en",
+          "label": {
+            "vi": "Ủy ban châu Âu: hợp tác nghiên cứu với Ấn Độ và quy mô toàn chương trình",
+            "en": "European Commission: cooperation with India and overall programme budget"
+          }
+        },
+        {
+          "url": "https://audiovisual.ec.europa.eu/en/media/photo/P-071276",
+          "label": {
+            "vi": "Nguồn ảnh chuyến thăm Bruxelles ngày 16/12",
+            "en": "Photographs of the visit to Brussels on 16 December"
+          }
+        },
+        {
+          "url": "https://creativecommons.org/licenses/by/4.0/",
+          "label": {
+            "vi": "Giấy phép ảnh CC BY 4.0",
+            "en": "CC BY 4.0 photo licence"
+          }
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/19dec-an-do-horizon-europe-hop-tac-nghien-cuu-cover.jpg",
+          "alt": {
+            "vi": "Ảnh nhóm trong chuyến thăm trụ sở Ủy ban châu Âu ở Bruxelles, ngày 16/12/2026",
+            "en": "Group photograph from the visit to the European Commission in Brussels, 16 December 2026"
+          },
+          "credit": "Ảnh tư liệu sự kiện / Event photograph: Xavier Lejeune / © European Union, 2026 / CC BY 4.0. Thu nhỏ, không cắt / Resized, not cropped."
+        }
+      ]
+    },
+    {
+      "slug": "ha-tinh-linxon-luoi-dien-zurich",
+      "status": "published",
+      "date": "2026-12-19",
+      "category": "cooperation",
+      "title": {
+        "vi": "Tại Zürich, Hà Tĩnh và Linxon trao đổi về hạ tầng lưới điện",
+        "en": "In Zurich, Ha Tinh and Linxon discuss power-grid infrastructure"
+      },
+      "summary": {
+        "vi": "Ngày 17/12/2026 ở Zürich, đoàn tỉnh Hà Tĩnh gặp Linxon để tìm hiểu khả năng hợp tác về truyền tải điện, trạm biến áp và các công trình năng lượng. Hai bên thống nhất duy trì trao đổi chuyên môn; chưa công bố hợp đồng hay gói thầu.",
+        "en": "On 17 December 2026 in Zurich, a delegation from Viet Nam’s Ha Tinh province met Linxon to explore cooperation on power transmission, substations and energy infrastructure. The two sides agreed to keep technical discussions going; no contract or tender was announced."
+      },
+      "source": {
+        "name": "Cổng Thông tin điện tử tỉnh Hà Tĩnh",
+        "url": "https://hatinh.gov.vn/vi/bai-viet/ha-tinh-ket-noi-doanh-nghiep-thuy-si-mo-rong-co-hoi-hop-tac-dau-tu"
+      },
+      "references": [
+        {
+          "url": "https://songoaivu.hatinh.gov.vn/bi-thu-tinh-uy-ha-tinh-thamlam-viec-voi-dai-su-quan-viet-nam-tai-thuy-si-1797671546.html",
+          "label": {
+            "vi": "Sở Ngoại vụ Hà Tĩnh: bước tiếp theo với Đại sứ quán",
+            "en": "Ha Tinh Department of Foreign Affairs: follow-up with the Embassy"
+          }
+        },
+        {
+          "url": "https://vietnam.vnanet.vn/english/tin-tuc/vietnam-switzerland-step-up-business-ties-tap-opportunities-from-vietnam-efta-trade-deal-482914.html",
+          "label": {
+            "vi": "TTXVN: diễn đàn tại Zürich",
+            "en": "Viet Nam News Agency: Zurich business forum recap"
+          }
+        },
+        {
+          "url": "https://www.efta.int/trade-relations/free-trade-network/viet-nam",
+          "label": {
+            "vi": "EFTA: tình trạng hiệu lực hiệp định",
+            "en": "EFTA: agreement’s entry-into-force status"
+          }
+        },
+        {
+          "url": "https://linxon.com/about/",
+          "label": {
+            "vi": "Linxon: lĩnh vực hoạt động",
+            "en": "Linxon: areas of work"
+          }
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Zurich_city_center.jpg",
+          "label": {
+            "vi": "Nguồn ảnh Zürich: Lovasoa, CC0",
+            "en": "Zurich archive photo source: Lovasoa, CC0"
+          }
+        },
+        {
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "label": {
+            "vi": "Giấy phép CC0 của ảnh",
+            "en": "Photograph’s CC0 dedication"
+          }
+        }
+      ],
+      "body": {
+        "vi": [
+          {
+            "heading": "Ai trao đổi với ai?",
+            "paragraphs": [
+              "Cuộc gặp diễn ra bên lề sự kiện Triển vọng Kinh doanh và Đầu tư Việt Nam 2027 do Diễn đàn Kinh tế Thụy Sĩ–Việt Nam (SVEF), Đại sứ quán và Thương vụ Việt Nam tại Thụy Sĩ phối hợp tổ chức. Bí thư Tỉnh ủy Nguyễn Duy Lâm dẫn đoàn Hà Tĩnh; phía Linxon có ông Thomas Rechsteiner, lãnh đạo khu vực của tập đoàn.",
+              "Hà Tĩnh giới thiệu vai trò của Khu kinh tế Vũng Áng và đề nghị Linxon tìm hiểu nhu cầu về truyền tải điện, trạm biến áp và công trình năng lượng. Linxon bày tỏ quan tâm tới quy hoạch và danh mục dự án của tỉnh. Theo công bố của tỉnh, hai bên thống nhất tiếp tục trao đổi thông tin và kết nối đầu mối chuyên môn."
+            ]
+          },
+          {
+            "heading": "Kết nối hai chiều, chưa có hồ sơ mời thầu",
+            "paragraphs": [
+              "Ngày 18/12, đoàn làm việc với Đại sứ quán Việt Nam tại Thụy Sĩ. Theo Sở Ngoại vụ Hà Tĩnh, tỉnh sẽ rà soát danh mục dự án và xác định nhu cầu để cung cấp cho cơ quan đại diện và đối tác. Theo chiều ngược lại, tỉnh đề nghị hỗ trợ kết nối hàng dệt may, chè, sản phẩm gỗ và nông sản chế biến với các nhà nhập khẩu, hệ thống phân phối Thụy Sĩ.",
+              "Đây là đề nghị kết nối và bước chuẩn bị, chưa phải danh sách người mua, lời mời dự thầu hay quyết định đầu tư. Bước xác minh tiếp theo là xem bên phụ trách có công bố dự án cụ thể, phạm vi công việc, điều kiện tham gia và thời hạn hay không."
+            ]
+          },
+          {
+            "heading": "Ký hiệp định chưa đồng nghĩa được hưởng ưu đãi",
+            "paragraphs": [
+              "Hiệp định thương mại tự do Việt Nam–Hiệp hội Mậu dịch Tự do châu Âu (EFTA) được ký ngày 18/10/2026. EFTA vẫn ghi tình trạng hiệu lực là chưa có hiệu lực. Doanh nghiệp có thể chuẩn bị về quy tắc xuất xứ và tiêu chuẩn, nhưng không nên định giá đơn hàng như thể ưu đãi mới đã được áp dụng."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Who met whom?",
+            "paragraphs": [
+              "The meeting took place on the sidelines of Vietnam Business & Investment Outlook 2027, co-organised by the Swiss-Viet Economic Forum (SVEF), the Vietnamese Embassy in Switzerland and its Trade Office. Provincial Party Secretary Nguyen Duy Lam led the Ha Tinh delegation. Linxon was represented by regional executive Thomas Rechsteiner.",
+              "The province outlined the role of the Vung Ang Economic Zone and asked Linxon to look into local needs in transmission, substations and energy infrastructure. Linxon expressed interest in the province’s plans and project list. According to the province, the two sides agreed to keep exchanging information and connect their technical teams."
+            ]
+          },
+          {
+            "heading": "Two-way connections, not a tender",
+            "paragraphs": [
+              "The delegation met the Vietnamese Embassy in Switzerland on 18 December. Ha Tinh’s Department of Foreign Affairs says the province will review its project list and specify its cooperation needs for the Embassy and potential partners. In the other direction, the province asked for help connecting its textiles, tea, wood products and processed agricultural goods with Swiss importers and distributors.",
+              "These are requests for introductions and preparatory steps, not a buyer list, an invitation to bid or an investment decision. The next thing to verify is whether the responsible body publishes a named project, scope of work, eligibility rules and a deadline."
+            ]
+          },
+          {
+            "heading": "The trade agreement is signed, not yet in force",
+            "paragraphs": [
+              "Viet Nam and the European Free Trade Association (EFTA) signed their free trade agreement on 18 October 2026. EFTA still lists entry into force as pending. Companies can prepare for rules of origin and standards, but should not price orders as if preferences under the new agreement already apply."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/19dec-pm-ha-tinh-linxon-luoi-dien-zurich-cover.jpg",
+          "alt": {
+            "vi": "Trung tâm Zürich, ảnh tư liệu năm 2020; không phải ảnh cuộc họp",
+            "en": "Zurich city centre in 2020, archival illustration; not a photo of the meeting"
+          },
+          "credit": "Zürich, ảnh tư liệu / archive (2020); Lovasoa / Wikimedia Commons / CC0 1.0. Thu nhỏ; không cắt / Resized, not cropped."
+        },
+        {
+          "src": "/images/19dec-pm-ha-tinh-linxon-luoi-dien-zurich-explainer.png",
+          "alt": {
+            "vi": "Sơ đồ ba bước từ cuộc gặp đến việc tỉnh rà danh mục dự án",
+            "en": "Diagram from the meeting to the province’s planned project review"
+          },
+          "credit": "Sơ đồ biên tập Verti, dựa trên công bố của Hà Tĩnh / Original editorial graphic based on Ha Tinh’s releases."
+        }
+      ]
+    },
+    {
+      "slug": "wipo-pct-ho-tro-ky-thuat-2026-viet-nam",
+      "status": "published",
+      "date": "2026-12-19",
+      "originalSourceDate": "2026-12-18",
+      "category": "publications",
+      "title": {
+        "vi": "WIPO hỗ trợ gì để các nước dùng hệ thống nộp đơn sáng chế quốc tế?",
+        "en": "How does WIPO help countries use the international patent filing system?"
+      },
+      "summary": {
+        "vi": "Ngày 18/12/2026, Văn phòng Quốc tế của Tổ chức Sở hữu trí tuệ thế giới (WIPO) công bố báo cáo cập nhật về hỗ trợ kỹ thuật theo Hiệp ước Hợp tác về Sáng chế (PCT). Năm 2026, WIPO ghi nhận hơn 65 hoạt động, hơn 80 nước thuộc diện được giảm phí PCT và hơn 7.500 người tham dự. Việt Nam có tên trong một hoạt động khu vực tại Thái Lan vào tháng 11.",
+        "en": "On December 18, 2026, the International Bureau of the World Intellectual Property Organization (WIPO) published an updated report on technical assistance under the Patent Cooperation Treaty (PCT). It reports more than 65 activities in 2026, reaching more than 80 countries eligible for PCT fee reductions and attracting over 7,500 participants. Viet Nam is listed in a regional activity held in Thailand in November."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Từ thao tác nộp hồ sơ đến năng lực thẩm định",
+            "paragraphs": [
+              "Báo cáo nêu các dạng hỗ trợ như hướng dẫn người nộp đơn dùng ePCT, đào tạo cán bộ xử lý đơn tại cơ quan nhận đơn và bồi dưỡng năng lực thẩm định. WIPO tổ chức trực tiếp và trực tuyến với tỷ trọng gần ngang nhau trong năm 2026.",
+              "Năm 2025, báo cáo ghi nhận hơn 50 hoạt động, tiếp cận hơn 65 nước thuộc diện giảm phí và thu hút hơn 5.000 người tham dự. Đây là các mốc quy mô của hoạt động hỗ trợ, không phải số bằng sáng chế được cấp, số đơn nộp hoặc số người nhận giảm phí."
+            ]
+          },
+          {
+            "heading": "Việt Nam góp mặt ở hoạt động nào?",
+            "paragraphs": [
+              "Phụ lục II, trang 6, ghi Việt Nam trong danh sách các nước có đại diện tại hội thảo PCT khu vực ASEAN và hoạt động tiếp cận Future Growth tại Thái Lan vào tháng 11/2026. Chương trình gồm các chuyến thăm doanh nghiệp và tham gia hội thảo. Con số 22 là tổng số người được ghi cho hoạt động, không phải số đại biểu Việt Nam; báo cáo không tách số riêng của Việt Nam.",
+              "Phụ lục năm 2025 cũng ghi Việt Nam tại một đợt đào tạo trực tuyến tháng 10 và một đợt tiếp nối tại Singapore tháng 11. Báo cáo cập nhật được trình để nhóm công tác ghi nhận. Phiên họp tiếp nối của nhóm dự kiến diễn ra từ 26 đến 28/1/2027 tại Genève; tài liệu không công bố đợt trợ cấp mới hay thay đổi quy định PCT."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "From electronic filing to examination skills",
+            "paragraphs": [
+              "The report covers training for ePCT users, support for officers handling applications at receiving offices, and initiatives to build patent examination capacity. In-person and online delivery were nearly evenly split in 2026.",
+              "For 2025, WIPO reports more than 50 activities, more than 65 countries eligible for fee reductions and over 5,000 participants. These figures describe the scale of technical assistance. They do not count patent grants, filed applications or individuals receiving fee reductions."
+            ]
+          },
+          {
+            "heading": "Where does Viet Nam appear in the report?",
+            "paragraphs": [
+              "Annex II, page 6, lists Viet Nam among the origins of participants in the ASEAN regional PCT seminar and Future Growth outreach in Thailand in November 2026. The activity included company visits and seminar participation. The figure of 22 is the total for that activity, not a Viet Nam headcount; the report gives no separate figure for Viet Nam.",
+              "The 2025 annex also lists Viet Nam in online training in October and a second phase held in Singapore in November. The Working Group is invited to note the revised report. Its resumed meeting is scheduled for January 26–28, 2027, in Geneva. The report does not announce a new grant round or a change to PCT rules."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "WIPO · PCT/WG/19/9 Rev.",
+        "url": "https://www.wipo.int/edocs/mdocs/pct/en/pct_wg_19/pct_wg_19_9_rev.pdf"
+      },
+      "references": [
+        {
+          "url": "https://www.wipo.int/meetings/en/doc_details.jsp?doc_id=667824",
+          "label": {
+            "vi": "Mục lục tài liệu WIPO, ngày công bố 18/12",
+            "en": "WIPO document record, published December 18"
+          }
+        },
+        {
+          "url": "https://www.wipo.int/meetings/en/details.jsp?meeting_id=95029",
+          "label": {
+            "vi": "Lịch phiên họp tiếp nối 26–28/1/2027",
+            "en": "Resumed meeting schedule, January 26–28, 2027"
+          }
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:070_World_Intellectual_Property_Organization_WIPO_in_Geneva,_Switzerland_-_HDR.jpg",
+          "label": {
+            "vi": "Ảnh lưu trữ và giấy phép CC BY 3.0",
+            "en": "Archive photo and CC BY 3.0 licence"
+          }
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/19dec-pm-pct-wipo-geneva.jpg",
+          "alt": {
+            "vi": "Trụ sở WIPO tại Genève, ảnh tư liệu minh họa, không phải hội thảo tại Thái Lan.",
+            "en": "WIPO headquarters in Geneva, illustrative archive photo, not the seminar in Thailand."
+          },
+          "credit": "Trụ sở WIPO, Genève, ảnh lưu trữ minh họa / WIPO headquarters, Geneva, illustrative archive photo: Marek Ślusarczyk (Tupungato), Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/); cắt và ghi nhãn / cropped and labeled."
+        },
+        {
+          "src": "/images/19dec-pm-pct-technical-assistance-totals.png",
+          "alt": {
+            "vi": "Sơ đồ đối chiếu quy mô hoạt động hỗ trợ, phạm vi nước và người tham dự năm 2025 và 2026.",
+            "en": "Diagram comparing technical assistance activities, countries reached and attendance in 2025 and 2026."
+          },
+          "credit": "Sơ đồ gốc của Verti từ đoạn 5, tài liệu PCT/WG/19/9 Rev. / Original Verti chart based on paragraph 5, PCT/WG/19/9 Rev."
+        }
+      ]
+    },
+    {
       "slug": "wipo-thai-lan-growth-connect-nhan-hieu",
       "status": "published",
       "date": "2026-12-19",
