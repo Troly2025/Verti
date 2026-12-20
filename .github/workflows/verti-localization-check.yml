@@ -26,7 +26,7 @@ jobs:
           npm run build
           cmp dist/index.html dist/vi/index.html
           for lang in fr de it; do
-            expected="$(jq -r --arg lang "$lang" '.translationCounts[$lang]' .github/releases/verti-locales-batch-2.json)"
+            expected="$(jq -r --arg lang "$lang" '.translationCounts[$lang]' .github/releases/verti-flags.json)"
             test "$(find "dist/$lang/articles" -name index.html | wc -l)" -eq "$expected"
           done
           for f in dist/index.html dist/en/index.html; do
@@ -34,7 +34,7 @@ jobs:
             test "$(grep -Fo '+41 76543 5869' "$f" | wc -l)" -eq 2
             test "$(grep -Fo '+84 91 78910 56' "$f" | wc -l)" -eq 2
           done
-      - name: Verify banner and locale selector in Chromium at 320, 375, and 1280 pixels
+      - name: Verify bright unobstructed locale flags in Chromium at 320, 375, and 1280 pixels
         shell: bash
         run: |
           set -euo pipefail
@@ -49,3 +49,16 @@ jobs:
             grep '<body' /tmp/verti-layout.html || true
             exit 1
           fi
+          mkdir -p /tmp/verti-flag-screens
+          for width in 320 375 1280; do
+            google-chrome --headless --no-sandbox --disable-dev-shm-usage --window-size="$((width + 80)),710" \
+              --virtual-time-budget=5000 --screenshot="/tmp/verti-flag-screens/verti-$width.png" \
+              "http://127.0.0.1:8765/home-layout-test.html?capture=$width"
+          done
+      - name: Save rendered flag review
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: Verti flags 320 375 1280px
+          path: /tmp/verti-flag-screens/*.png
+          if-no-files-found: error
+          retention-days: 7

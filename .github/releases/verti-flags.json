@@ -1,0 +1,21 @@
+{
+  "base": "ae04d611c0e62878abb584ef08d3b43863458baa",
+  "translationCounts": {
+    "fr": 107,
+    "de": 107,
+    "it": 107
+  },
+  "pages": [
+    "vi/",
+    "en/",
+    "fr/",
+    "de/",
+    "it/",
+    "articles/wto-tro-cap-nghe-ca-bay-tuan-dam-phan-2027/",
+    "en/articles/wto-tro-cap-nghe-ca-bay-tuan-dam-phan-2027/",
+    "de/articles/dune-neutrino-1300-km/",
+    "fr/articles/dune-neutrino-1300-km/",
+    "it/articles/dune-neutrino-1300-km/",
+    "style.css"
+  ]
+}
