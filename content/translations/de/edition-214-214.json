@@ -1,0 +1,36 @@
+{
+  "oecd-viet-nam-thu-nghiem-chip": {
+    "title": "Die OECD empfiehlt breiteren Zugang zum Chip-Prototyping in Vietnam",
+    "summary": "Ein am 25. November veröffentlichter OECD-Bericht beschreibt Vietnams etablierte Halbleitermontage, das Testen und das Packaging. Für mehr forschungsintensive Fähigkeiten empfiehlt er einen besseren Zugang zu Prototypen, stärkere Verbindungen zwischen Hochschulen und Industrie sowie eine Stärkung der Patentprüfung.",
+    "body": [
+      {
+        "heading": "Vietnams Stellung in der Wertschöpfungskette",
+        "paragraphs": [
+          "Der Bericht beschreibt ein etabliertes Segment für Montage, Testen und Packaging mit langjährigen ausländischen Investitionen. Die OECD schätzt, dass die halbleiterbezogenen Exporte von rund 3,2 Milliarden US-Dollar im Jahr 2012 auf 28 Milliarden US-Dollar im Jahr 2024 stiegen, zu konstanten Preisen von 2010. Exporte allein messen nicht die inländische Wertschöpfung."
+        ]
+      },
+      {
+        "heading": "Eine Möglichkeit, die Kosten von Designtests zu senken",
+        "paragraphs": [
+          "Bei einem Multi-Project-Wafer-Lauf werden mehrere Entwürfe auf einem Wafer platziert, der Halbleiterscheibe zur Fertigung von Chips. Die Teams teilen sich einen Fertigungslauf, statt je einen ganzen Wafer zu kaufen. Laut OECD verfügt Vietnam bereits über eine entsprechende Einrichtung im Land. Den Zugang auszubauen ist nicht dasselbe wie bei null zu beginnen. Ergebnisse hängen von der Kompatibilität der Verfahren, der Zeitplanung und dem Zugang zu Prüfungen nach der Fertigung ab."
+        ]
+      },
+      {
+        "heading": "Wie die Patentkennzahl zu lesen ist",
+        "paragraphs": [
+          "Abbildung 2.39 verwendet internationale Patentfamilien mit Bezug zu den fünf grossen Ämtern für geistiges Eigentum (IP5) sowie Anmeldungen nach dem Patentzusammenarbeitsvertrag (PCT), anteilig gezählt nach OECD-Methodik. Sie erfasst nicht alle inländischen Erfindungen. Der Bericht empfiehlt auch, auf Halbleiter spezialisierte Patentprüferinnen und -prüfer auszubilden und die Forschungszusammenarbeit von Hochschulen und Unternehmen zu stärken."
+        ]
+      },
+      {
+        "heading": "Mehr als die Teilnahme an Kursen messen",
+        "paragraphs": [
+          "Ein Programm liesse sich etwa an prüfbaren Prototypen, Zeit und Kosten vom Entwurf bis zur Messung und der Zahl der von Unternehmen weiter getesteten Prototypen bewerten. Dies ist ein Vorschlag zur Evaluation, keine OECD-Prognose und keine Investitionszusage."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration: Eine Fachperson prüft Entwürfe von Prototypen auf einem Wafer im Labor."
+    ],
+    "referenceLabels": []
+  }
+}

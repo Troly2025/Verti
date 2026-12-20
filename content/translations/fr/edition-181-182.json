@@ -1,0 +1,58 @@
+{
+  "drbench-pro-ai-nghien-cuu-bo-sot": {
+    "title": "Les agents de recherche approfondie peuvent avoir les bons faits et manquer l’essentiel",
+    "summary": "Le meilleur des 16 outils testés sur DRBench Pro a obtenu 57,04 % selon l’indicateur de couverture des connaissances des auteurs. Cet indicateur mesure les thèmes traités, pas la fréquence des erreurs factuelles.",
+    "body": [
+      {
+        "heading": "Un rapport fluide peut passer à côté d’un axe entier",
+        "paragraphs": [
+          "Dans une prépublication du 25 novembre 2026, des chercheurs de l’université du Zhejiang et de Tencent, en Chine, ont construit 144 cas dans 24 domaines avec 44 102 critères d’évaluation. Ils ont créé des arbres de référence à partir d’articles connexes de Wikipédia et transmis les questions aux agents sans dévoiler la grille d’évaluation."
+        ]
+      },
+      {
+        "heading": "Que mesure le score de 57,04 % ?",
+        "paragraphs": [
+          "Les auteurs évaluent séparément l’étendue, c’est-à-dire les principaux axes abordés, et la profondeur, c’est-à-dire jusqu’où chaque chaîne d’éléments connexes a été suivie. Le score global est la moyenne géométrique des deux. Le meilleur des 16 agents testés a atteint 57,04 %. Cela ne signifie ni que 42,96 % de ses phrases étaient erronées ni que ce score vaut pour tout sujet de recherche."
+        ]
+      },
+      {
+        "heading": "Comment utiliser un rapport d’IA sans présumer qu’il est complet",
+        "paragraphs": [
+          "Demandez à l’outil d’énumérer les axes traités, les sources primaires essentielles et les lacunes qu’il n’a pas pu combler. Pour un travail de politique publique ou sur les brevets, comparez cette liste avec des bases spécialisées. C’est une recommandation éditoriale pratique, pas un effet démontré dans cette prépublication : le banc d’essai utilise des arbres de connaissances issus de Wikipédia et n’a pas établi qu’une méthode convenait à toute demande."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration éditoriale : une personne compare un document à une carte des connaissances sur ordinateur."
+    ],
+    "referenceLabels": []
+  },
+  "acap-robot-hai-tay-phoi-hop": {
+    "title": "Un robot, plusieurs contrôleurs : ACAP réduit l’attente lors d’essais en laboratoire",
+    "summary": "Deux bras de robot peuvent travailler en parallèle s’ils n’ont pas besoin de s’attendre. La prépublication sur ACAP fait état d’une réduction de 28,2 % d’un indicateur de temps par rapport à un contrôleur unique dans les essais des auteurs.",
+    "body": [
+      {
+        "heading": "Deux bras n’ont pas toujours besoin de s’attendre",
+        "paragraphs": [
+          "Dans une prépublication du 23 novembre 2026, des chercheurs de la Nanyang Technological University, de l’université d’Oxford et d’ACE Robotics ont réparti la commande d’un robot entre plusieurs agents logiciels. Quand les deux bras ont des tâches distinctes, l’un peut avancer sans attendre l’agent qui pilote l’autre. Pour soulever un objet à deux, un coordinateur peut réattribuer la commande afin que les bras agissent de concert."
+        ]
+      },
+      {
+        "heading": "D’où vient le chiffre de 28,2 % ?",
+        "paragraphs": [
+          "L’équipe rapporte 72 essais sur des robots physiques, dans 25 combinaisons de tâches et de configurations. Selon son indicateur de temps équilibré par tâche, ACAP a réduit le coût en temps de 28,2 % par rapport à un agent unique commandant le robot. Cela ne démontre ni un gain de productivité en usine ni le temps économisé pour chaque tâche."
+        ]
+      },
+      {
+        "heading": "De la démonstration à la chaîne de production",
+        "paragraphs": [
+          "Les auteurs précisent qu’il n’existe pas de couche distincte de vérification des collisions au niveau des mouvements. Montrer que les bras se coordonnent ne démontre donc pas que le robot peut travailler en toute sécurité près des opérateurs. Des essais en usine devraient également mesurer les erreurs, le temps de reprise et la supervision humaine sur plusieurs postes de travail. Ce sont des questions à étudier, pas des résultats démontrés."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration éditoriale : deux bras robotisés manipulent un morceau de tissu."
+    ],
+    "referenceLabels": []
+  }
+}

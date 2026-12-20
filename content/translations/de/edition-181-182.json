@@ -1,0 +1,58 @@
+{
+  "drbench-pro-ai-nghien-cuu-bo-sot": {
+    "title": "Deep-Research-Agenten können die Fakten korrekt wiedergeben und trotzdem das Wesentliche übersehen",
+    "summary": "Das beste der 16 mit DRBench Pro geprüften Werkzeuge erzielte beim Wissensabdeckungswert der Autoren 57,04 %. Dieser Wert misst, was ein Bericht behandelt, nicht wie oft seine Aussagen falsch sind.",
+    "body": [
+      {
+        "heading": "Ein flüssiger Bericht kann einen ganzen Untersuchungsstrang übersehen",
+        "paragraphs": [
+          "In einem Preprint vom 25. November 2026 beschrieben Forschende der Zhejiang University und von Tencent in China 144 Fälle in 24 Fachgebieten mit 44 102 Bewertungskriterien. Sie erstellten Referenzbäume aus verwandten Wikipedia-Einträgen und gaben den Agenten die Forschungsfragen, ohne die Bewertungsliste offenzulegen."
+        ]
+      },
+      {
+        "heading": "Was messen 57,04 %?",
+        "paragraphs": [
+          "Die Autoren bewerten Breite und Tiefe getrennt: welche Hauptfragen ein Bericht behandelt und wie weit er jeweils den verknüpften Belegen folgt. Der Gesamtwert ist das geometrische Mittel der beiden Werte. Der beste der 16 getesteten Agenten erreichte 57,04 %. Das bedeutet weder, dass 42,96 % seiner Sätze falsch waren, noch dass der Wert für jedes Forschungsthema gilt."
+        ]
+      },
+      {
+        "heading": "So lässt sich ein KI-Bericht nutzen, ohne seine Vollständigkeit vorauszusetzen",
+        "paragraphs": [
+          "Lassen Sie das Werkzeug die behandelten Untersuchungsstränge, die wichtigsten Primärquellen und die offenen Lücken auflisten. Gleichen Sie diese Liste bei Politik- oder Patentrecherchen mit Fachdatenbanken ab. Das ist eine praktische redaktionelle Empfehlung und kein im Preprint belegter Effekt. Der Benchmark verwendet aus Wikipedia abgeleitete Wissensbäume und zeigt nicht, dass ein Ansatz für jeden Rechercheauftrag funktioniert."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionelle Illustration: Eine forschende Person vergleicht am Computer ein Dokument mit einer Wissenskarte."
+    ],
+    "referenceLabels": []
+  },
+  "acap-robot-hai-tay-phoi-hop": {
+    "title": "Ein Roboter, mehrere Steuerungen: ACAP verkürzt die Wartezeit in Labortests",
+    "summary": "Müssen zwei Roboterarme nicht aufeinander warten, können sie parallel arbeiten. Der ACAP-Preprint meldet in den Tests der Autoren einen um 28,2 % geringeren Messwert für die Bearbeitungszeit gegenüber einer einzigen Steuerung.",
+    "body": [
+      {
+        "heading": "Zwei Arme müssen nicht immer aufeinander warten",
+        "paragraphs": [
+          "In einem Preprint vom 23. November 2026 teilten Forschende der Nanyang Technological University, der Universität Oxford und von ACE Robotics die Steuerung eines Roboters unter mehreren Softwareagenten auf. Bei getrennten Aufgaben kann ein Arm fortfahren, ohne auf den Agenten des anderen Arms zu warten. Zum gemeinsamen Anheben eines Gegenstands kann eine Koordinationseinheit die Kontrolle neu zuweisen, damit beide Arme zusammenarbeiten."
+        ]
+      },
+      {
+        "heading": "Worauf beziehen sich die 28,2 %?",
+        "paragraphs": [
+          "Das Team berichtet von 72 Tests an realen Robotern mit 25 Kombinationen aus Aufgabe und Aufbau. In der über Aufgaben ausgewogenen Zeitmetrik verringerte ACAP den Zeitaufwand gegenüber einem einzelnen Steuerungsagenten um 28,2 %. Das belegt weder einen Produktivitätszuwachs in einer Fabrik noch eine bestimmte Zeitersparnis für jede Aufgabe."
+        ]
+      },
+      {
+        "heading": "Zwischen Vorführung und Produktionslinie",
+        "paragraphs": [
+          "Die Autoren weisen darauf hin, dass es keine separate Kollisionsprüfung auf Bewegungsebene gibt. Eine Vorführung der Koordination belegt daher nicht, dass der Roboter in der Nähe von Beschäftigten sicher ist. In einem Werk wären zudem Fehler, Wiederanlaufzeiten und der Bedarf an menschlicher Aufsicht über mehrere Schichten hinweg zu messen. Das sind offene Prüffragen und keine nachgewiesenen Ergebnisse."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionelle Illustration: Zwei Roboterarme handhaben ein Stück Stoff."
+    ],
+    "referenceLabels": []
+  }
+}

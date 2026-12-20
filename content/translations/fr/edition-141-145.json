@@ -1,0 +1,148 @@
+{
+  "pin-the-ran-duong-ion-92-phan-tram": {
+    "title": "Batteries tout-solide : préserver le passage des ions avec 92 % de matière active",
+    "summary": "Une équipe sud-coréenne a utilisé trois populations de particules pour maintenir le passage des ions dans une cathode riche en matière active. Les résultats sur la charge surfacique, le cyclage et la cellule souple proviennent d’essais distincts.",
+    "body": [
+      {
+        "heading": "Le point de blocage dans la cathode",
+        "paragraphs": [
+          "Augmenter la part du matériau qui stocke l’énergie peut interrompre les chemins de l’électrolyte solide qui transportent les ions. Seung Woo Nam, Yejin Shim et leurs collègues ont utilisé des modèles d’empilement et trois populations de particules pour préserver ces chemins avec 92 % de matière active en masse."
+        ]
+      },
+      {
+        "heading": "Trois essais, trois conditions différentes",
+        "paragraphs": [
+          "Un essai de cathode à forte charge surfacique a atteint 10,3 mAh/cm². Un essai de cyclage distinct avec du titanate de lithium a conservé 80,5 % après 2 000 cycles à 2,9 mAh/cm² et 8,7 mA/cm². Dans un autre essai, une cellule souple a conservé 87,3 % de sa capacité du deuxième cycle après 100 cycles à 4 MPa. Ce ne sont pas les spécifications d’une seule cellule."
+        ]
+      },
+      {
+        "heading": "Ce qui reste à vérifier pour la fabrication",
+        "paragraphs": [
+          "Les travaux suggèrent que l’agencement des particules peut aider à préserver le transport ionique en complément du choix des matériaux. Des électrodes plus grandes, la répétabilité d’un lot de fabrication à l’autre et une pression de fonctionnement plus faible restent des questions importantes avant toute conclusion commerciale."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration éditoriale : batteries tout-solide, préserver le passage des ions avec 92 % de matière active"
+    ],
+    "referenceLabels": []
+  },
+  "crashtral-mo-phong-va-cham-o-to": {
+    "title": "Crashtral : jusqu’où l’IA peut-elle accélérer la simulation d’accidents automobiles ?",
+    "summary": "Mistral AI a entraîné un modèle sur 40 000 simulations numériques pour prédire la déformation lors de chocs frontaux. Les résultats laissent entrevoir un tri plus rapide des concepts, pas un remplacement des essais de sécurité.",
+    "body": [
+      {
+        "heading": "De la simulation à la prédiction",
+        "paragraphs": [
+          "La prépublication du 2 décembre 2026 décrit une variante maximale de 1,5 milliard de paramètres, préentraînée sur des simulations de huit conceptions de véhicules. Le modèle prédit les déformations sur le maillage de simulation ; selon les auteurs, l’inférence prend quelques secondes."
+        ]
+      },
+      {
+        "heading": "Que signifie le facteur 18 ?",
+        "paragraphs": [
+          "Les auteurs ont mesuré un besoin d’environ 18 fois moins de données d’adaptation dans un essai à maillage plus fin. Cela ne signifie pas une division générale des coûts, des délais ou du volume des données. La comparaison utilisait des simulations numériques, pas des essais de collision physiques."
+        ]
+      },
+      {
+        "heading": "Ce qui rendrait le résultat utile",
+        "paragraphs": [
+          "Un premier usage raisonnable serait de classer des concepts avant les simulations complètes. Des essais indépendants devraient porter sur des véhicules nouveaux pour le modèle, d’autres types de chocs et les erreurs dans les zones de déformation critiques pour la sécurité. La publication des poids est prévue en janvier 2027, sans date précise. Annonce : https://mistral.ai/news/mistral-crash-dynamics/."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration éditoriale : Crashtral, jusqu’où l’IA peut-elle accélérer la simulation d’accidents automobiles ?"
+    ],
+    "referenceLabels": []
+  },
+  "sccr49-be-mac-phat-song-ba-moc-gop-y": {
+    "title": "La 49e session du SCCR s’achève sur un blocage en radiodiffusion et trois demandes de contributions pour février",
+    "summary": "À la clôture à Genève le 4 décembre, la présidence par intérim a présenté la suite des travaux sur le traité relatif à la radiodiffusion et trois demandes de contributions pour le 15 février 2027. La prochaine session est annoncée du 26 au 30 avril 2027.",
+    "body": [
+      {
+        "heading": "Radiodiffusion : les travaux se poursuivent sans texte convenu",
+        "paragraphs": [
+          "Le résumé de la présidence par intérim constate l’absence d’accord sur les articles 3.6, 4, 6.2, 7, 8, 10 et 11 du projet SCCR/49/3. La présidence et les facilitateurs actualiseront le document d’options SCCR/49/4. Les points en suspens portent notamment sur la protection de la transmission de signaux uniquement en ligne, le traitement des titulaires de droits étrangers, les droits de fixation et la protection des signaux utilisés pour mettre à disposition des programmes enregistrés. Supprimer les articles 7 et 8 fait partie des options à débattre, pas des résultats convenus."
+        ]
+      },
+      {
+        "heading": "Trois demandes de contributions pour le 15 février 2027",
+        "paragraphs": [
+          "Cette date concerne les contributions sur les limitations et exceptions dans SCCR/49/5, les propositions de travaux futurs sur les nouvelles questions de droit d’auteur et les observations complémentaires sur l’étude consacrée à l’entraînement de l’IA, SCCR/49/6. Il faut la distinguer du 15 janvier 2027, date annoncée le 3 décembre par le Secrétariat pour les corrections ou ajouts factuels à cette même étude. Le résumé de clôture ne dit pas que cette première échéance a été annulée."
+        ]
+      },
+      {
+        "heading": "Normes techniques : un questionnaire distinct",
+        "paragraphs": [
+          "Le Secrétariat distribuera par l’intermédiaire des coordonnateurs de groupe un questionnaire volontaire sur les normes techniques incorporées dans la législation. Le résumé demande des réponses dans un délai de trois mois. On ne peut pas en déduire une date calendaire avant la diffusion. L’étude n’a pas conclu que ces normes devaient être librement accessibles."
+        ]
+      },
+      {
+        "heading": "À suivre avant la 50e session",
+        "paragraphs": [
+          "Les organismes de radiodiffusion, bibliothèques et établissements de recherche ont des documents de travail différents à suivre. Le Comité a pris note du résumé de la présidence par intérim ; celui-ci ne lui a pas été soumis pour approbation. Aucun nouveau traité n’a été adopté."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration éditoriale de documents de travail, d’un microphone et de marqueurs"
+    ],
+    "referenceLabels": []
+  },
+  "hawaexpo-2027-noi-that-viet-nguoi-mua-thuy-si-pefc": {
+    "title": "HawaExpo 2027 : trouver des fournisseurs et rencontrer le PEFC au sujet de la traçabilité du bois",
+    "summary": "Le salon du meuble de Hô Chi Minh-Ville a ouvert les inscriptions visiteurs pour les 3 à 6 mars 2027. Les importateurs peuvent y chercher des fournisseurs, et les entreprises vietnamiennes discuter des justificatifs de chaîne de contrôle avec un exposant établi à Genève.",
+    "body": [
+      {
+        "heading": "Comment participer ?",
+        "paragraphs": [
+          "HawaExpo se déroule en présentiel au SECC, 799 Nguyen Van Linh, quartier de Tan My, Hô Chi Minh-Ville, de 9 h à 17 h, heure locale, chaque jour du 3 au 6 mars. Utilisez le formulaire officiel des visiteurs. Un programme distinct sélectionne des acheteurs internationaux aux besoins d’approvisionnement précis. Les acheteurs retenus peuvent bénéficier de mises en relation, de visites d’usine et de deux nuits d’hôtel, avec une présence minimale de deux jours. L’inscription comme visiteur ne confirme pas l’admission à ce programme."
+        ]
+      },
+      {
+        "heading": "Ce que les entreprises suisses peuvent préparer",
+        "paragraphs": [
+          "Préparez un cahier des besoins avec caractéristiques des produits, matériaux, volumes indicatifs, prix cibles et marché visé. Avant de fixer des rendez-vous, renseignez-vous auprès des exposants sur les délais et les documents propres aux produits. Aucune commande ni participation d’un importateur suisse précis n’a été vérifiée."
+        ]
+      },
+      {
+        "heading": "Quelles questions poser au stand B16 ?",
+        "paragraphs": [
+          "PEFC International, établi à Genève, est annoncé au hall B1, stand B16. Apportez un exemple de meuble et demandez comment relier un envoi à l’essence de bois, à l’origine de la récolte et aux justificatifs de la chaîne de contrôle. PEFC est un interlocuteur pour la certification, pas un acheteur. Pour les produits du bois couverts par les règles suisses, la diligence relative à la légalité reste à la charge du premier opérateur qui les met sur le marché suisse."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration de meubles en bois et d’une forêt"
+    ],
+    "referenceLabels": []
+  },
+  "sccr49-nghien-cuu-huan-luyen-ai-gop-y-15-01": {
+    "title": "L’OMPI reçoit jusqu’au 15 janvier les corrections factuelles à son étude sur le droit d’auteur et l’entraînement de l’IA",
+    "summary": "Lors de la plénière de la 49e session du SCCR, le 3 décembre à Genève, le Secrétariat de l’OMPI a annoncé une échéance pour corriger les faits de l’étude SCCR/49/6. C’est une relecture factuelle, pas une consultation sur un traité.",
+    "body": [
+      {
+        "heading": "Quels retours l’OMPI demande-t-elle ?",
+        "paragraphs": [
+          "En présentant l’étude en plénière, le Secrétariat a précisé que les corrections et amendements factuels pouvaient être envoyés à copyright.mail@wipo.int jusqu’au 15 janvier 2027. L’invitation intervient environ 22 minutes après le début de l’enregistrement. La présentation plénière était distincte de la séance ultérieure de partage d’informations entre États membres."
+        ]
+      },
+      {
+        "heading": "Que vaut-il la peine de vérifier ?",
+        "paragraphs": [
+          "L’étude cartographie les questions de droit d’auteur liées à l’utilisation de données d’entraînement. Une correction utile indique la page, le paragraphe, le texte juridique ou l’exemple précis, donne la date pertinente et renvoie à la source. L’autorisation de consulter une œuvre ou d’y accéder doit être distinguée de l’autorisation de l’utiliser pour l’entraînement."
+        ]
+      },
+      {
+        "heading": "Ce qui n’a pas été décidé",
+        "paragraphs": [
+          "L’échéance ne crée aucune exception nouvelle, ne signifie pas qu’un accord a été trouvé sur les licences et ne relève pas d’une consultation sur un traité. Utilisez la transcription automatique pour repérer l’échange, puis l’enregistrement original pour vérifier les termes exacts."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration d’un livre ouvert et de flux de données à analyser"
+    ],
+    "referenceLabels": []
+  }
+}

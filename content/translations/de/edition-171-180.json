@@ -1,0 +1,301 @@
+{
+  "eu-tap-huan-eudr-8-10-thang-12": {
+    "title": "EU kündigt zwei Schulungen zum Einreichen von Sorgfaltserklärungen gegen Entwaldung an",
+    "summary": "Die Europäische Kommission bietet Live-Demonstrationen für Marktteilnehmer an, die Erklärungen einreichen. Vietnamesische Lieferanten können Flächen- und Versanddaten mit Importeuren vorbereiten.",
+    "body": [
+      {
+        "heading": "Zwei Termine, derselbe Schwerpunkt",
+        "paragraphs": [
+          "Die Kommission hat zwei Online-Demonstrationen für vorgelagerte Marktteilnehmer angesetzt, die Sorgfaltserklärungen nach der EU-Entwaldungsverordnung (EUDR) einreichen. Beide beginnen entweder am 8. oder am 10. Dezember 2026 um 14 Uhr in Genf beziehungsweise um 20 Uhr in Vietnam. Für jeden Termin gibt es einen eigenen Anmeldelink. Ob noch Plätze frei sind, wurde nicht überprüft."
+        ]
+      },
+      {
+        "heading": "Was sich mit einem Importeur testen lässt",
+        "paragraphs": [
+          "Der separate ACCEPTANCE-Server dient zu Übungszwecken; dort eingereichte Meldungen haben keine Rechtswirkung. Testen Sie zuerst die Flächendatei im GeoJSON-Format und gleichen Sie danach Kaufbelege, Bestände und Versandchargenkennungen getrennt ab. Gültige Koordinaten belegen nicht, dass mehrere Käufer zusammen nicht mehr als die tatsächliche Ernte beansprucht haben. Das vietnamesische Landwirtschafts- und Umweltministerium nannte einen Produzenten, der zehn Tonnen Kaffee aus seiner Ernte an verschiedene Käufer verkauft."
+        ]
+      },
+      {
+        "heading": "Was die Schulung nicht leistet",
+        "paragraphs": [
+          "Die Termine zeigen den Umgang mit der Software. Sie bescheinigen weder die Konformität eines Unternehmens, noch ersetzen sie Herkunftsnachweise oder das Gespräch zwischen europäischen Importeuren und vietnamesischen Lieferanten."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Kaffeebaum in Đắk Lắk",
+      "Robusta-Kaffeeblüten in Đắk Lắk"
+    ],
+    "referenceLabels": []
+  },
+  "semicon-japan-2026-dong-goi-chip-thuy-si": {
+    "title": "SEMICON Japan, 9.–11. Dezember: fortgeschrittenes Packaging und Schweizer Aussteller",
+    "summary": "SEMI organisiert die Fachmesse im Tokyo Big Sight. Das Programm umfasst eine Konferenz zur Automatisierung im Backend. Swissmem und Switzerland Global Enterprise teilen sich einen Stand.",
+    "body": [
+      {
+        "heading": "Wann, wo und wie teilnehmen?",
+        "paragraphs": [
+          "Die SEMICON Japan findet vom 9. bis 11. Dezember im Tokyo Big Sight statt. Der SATAS-Gipfel zur Backend-Automatisierung und zu Standards ist am 9. Dezember von 13.30 bis 15.00 Uhr japanischer Zeit (5.30–7.00 Uhr Genf, 11.30–13.00 Uhr Vietnam) im TechSTAGE SAKURA in den Räumen 605–606 des Conference Tower vorgesehen. Besucher registrieren sich über die offizielle Website. Freie Plätze bei der Sitzung wurden nicht überprüft."
+        ]
+      },
+      {
+        "heading": "Wer ist im Hallenplan verzeichnet?",
+        "paragraphs": [
+          "SEMI führt Swissmem und Switzerland Global Enterprise am Stand E7990 und Evatec am Stand E3808 auf. Das Verzeichnis ist ein Ausgangspunkt für Gespräche über Anlagen, Datenschnittstellen und Anlagenqualifizierung. Es ist kein Beleg für ein neues Geschäft oder eine vietnamesische Teilnahme."
+        ]
+      },
+      {
+        "heading": "Welche Fragen sind für Anbieter sinnvoll?",
+        "paragraphs": [
+          "Ein Packaging-Team kann fragen, welche Schnittstellen und Chargenprotokolle die Anlage unterstützt, wie die Wiederholbarkeit nachgewiesen wird und wo sie mit Kundenmustern getestet werden kann. Auf der Messe helfen diese Fragen mehr als die blosse Frage nach der Verfügbarkeit."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Conference Tower von Tokyo Big Sight in Ariake"
+    ],
+    "referenceLabels": []
+  },
+  "mem-ttt-robot-hai-tay-bo-nho": {
+    "title": "Mem-TTT hilft einem zweiarmigen Roboter in vier Tests, sich an seine Aktionen zu erinnern",
+    "summary": "Im Preprint steigt der Mittelwert über vier Aufgaben an einem physischen Roboter von 33,5 % auf 77,8 %. Das ist weder die Erfolgsquote über alle Versuche noch ein Beleg für Zuverlässigkeit im Produktionsbetrieb.",
+    "body": [
+      {
+        "heading": "Sich an nicht mehr Sichtbares erinnern",
+        "paragraphs": [
+          "Mingzhe Ye und Kollegen ergänzten eine bild- und sprachbasierte Robotersteuerung um ein Gedächtnismodul. Das System speichert Informationen aus visuellen Beobachtungen und Handlungen. In Tests sollte es sich unter anderem merken, welcher Gegenstand vor dem Schliessen eines Deckels sichtbar war, wie oft eine Taste gedrückt wurde und welcher Teil einer später verdeckten Schüssel bereits gewischt war."
+        ]
+      },
+      {
+        "heading": "Zwei Arten, die Resultate zu zählen",
+        "paragraphs": [
+          "Der ungewichtete Durchschnitt über vier Zweiarm-Aufgaben stieg im Preprint von 33,5 % auf 77,8 %. Fasst man alle 105 Versuche pro Methode zusammen, ergeben sich 29 von 105 gegenüber 75 von 105, also 27,6 % und 71,4 %. Die Zahlen unterscheiden sich, weil nicht alle Aufgaben gleich viele Versuche beitragen."
+        ]
+      },
+      {
+        "heading": "Was als Nächstes geprüft werden sollte",
+        "paragraphs": [
+          "Gedächtnis könnte bei mehrstufigen Aufgaben helfen, wenn eine Kamera einen ursprünglichen Hinweis nicht mehr sieht. Die vier Tests belegen keine Zuverlässigkeit an anderen Robotern oder in Fabriken. Sinnvolle Folgeversuche wären andere Objekte, längere Aufgaben und ungewohnte Beleuchtung."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Mittlerer Aufgabenerfolg vor und nach dem Hinzufügen des Gedächtnisses"
+    ],
+    "referenceLabels": []
+  },
+  "wto-g90-tham-van-can-can-thanh-toan-tri-gia-hai-quan": {
+    "title": "WTO-Vorsitz plant Anfang 2027 Gespräche über zwei Vorschläge der G-90",
+    "summary": "Am 30. November in Genf kündigte die Vorsitzende der WTO-Verhandlungen über Handel und Entwicklung Konsultationen für Anfang 2027 an. Es geht um Zahlungsbilanzverfahren und den Zollwert für die am wenigsten entwickelten Länder. Neue Regeln wurden nicht vereinbart.",
+    "body": [
+      {
+        "heading": "Was sich seit dem Gespräch vom 26. November geändert hat",
+        "paragraphs": [
+          "Beim Handelsverhandlungsausschuss der WTO erklärte die Botschafterin Dschibutis, Kadra Ahmed Hassan, am 30. November, sie wolle Anfang 2027 informelle Konsultationen mit interessierten Mitgliedern führen, um konkrete Arbeitsfelder zu bestimmen. Die G-90 hatte ihren Ansatz am 26. November vorgestellt; einige Mitglieder wünschten mehr Prüfzeit. Die WTO nannte kein konkretes Konsultationsdatum."
+        ]
+      },
+      {
+        "heading": "Zwei verschiedene Fragen",
+        "paragraphs": [
+          "Die erste betrifft einfachere Verfahren für vorübergehende Zahlungsbilanzmassnahmen, die berechtigte Entwicklungsländer nach Artikel XVIII:B des GATT einsetzen können. Die zweite betrifft Spielräume bei der Zollwertermittlung für die am wenigsten entwickelten Länder. Der Bericht vom 30. November erwähnt einen Vorschlag zur Mindestbewertung. Der Zollwert bestimmt die Berechnungsgrundlage der Abgabe, nicht den Zollsatz."
+        ]
+      },
+      {
+        "heading": "Was Vietnam beobachten sollte",
+        "paragraphs": [
+          "Als Entwicklungsland in der WTO kann Vietnam den ersten Strang verfolgen. Der beschriebene Spielraum beim Zollwert richtet sich an die am wenigsten entwickelten Länder, nicht an Vietnam. Nächste Hinweise sind der Umfang der Konsultationen und öffentlich zugängliche Texte zur Frage, wer und was erfasst würde. Unternehmen sollten wegen der Konsultation keine Zollanmeldungen oder Annahmen zu Importkosten ändern."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "WTO-Hauptsitz vom Parc William Rappard aus in Genf"
+    ],
+    "referenceLabels": []
+  },
+  "pocketrl-hau-huan-luyen-ai-mot-rtx-5090": {
+    "title": "PocketRL testet das Nachtraining eines KI-Modells mit sieben Milliarden Parametern auf einer RTX 5090",
+    "summary": "DualverseAI meldet einen ausgewählten Nachtrainingslauf von weniger als acht Stunden und schätzt die GPU-Miete auf 4,71 US-Dollar. Das sind keine Kosten für das Training von Grund auf; das Ergebnis wurde noch nicht unabhängig reproduziert.",
+    "body": [
+      {
+        "heading": "Ein Experiment, nicht die Kosten eines Basismodells",
+        "paragraphs": [
+          "In ihrem Preprint vom 27. November beschreiben Stephen Chung und Wenyu Du einen Nachtrainingslauf für ein bestehendes Sprachmodell mit sieben Milliarden Parametern. Sie nutzten verstärkendes Lernen mit überprüfbaren Belohnungen auf einer einzelnen RTX 5090, ohne Rechenarbeit auf die CPU auszulagern. Für die getestete Konfiguration berichten sie 84 % weniger Trainingsspeicherbedarf."
+        ]
+      },
+      {
+        "heading": "Was die Mietschätzung umfasst",
+        "paragraphs": [
+          "Die Autoren schätzen die GPU-Miete für einen Lauf unter acht Stunden auf 4,71 US-Dollar. Der Betrag hängt von ihren Mietannahmen ab und schliesst Forschung, Daten und Hardware aus. Vergleiche mit ähnlich grossen Modellläufen in der Studie zeigen keine gleich grossen Einsparungen für jedes Modell oder jede Aufgabe."
+        ]
+      },
+      {
+        "heading": "Wie Speicher gespart wird und was noch zu prüfen ist",
+        "paragraphs": [
+          "Der Ansatz komprimiert die Informationen, mit denen die einzelnen Schichten aktualisiert werden, und behält einen Rundungsrest, damit kleine Gewichtsänderungen nicht verloren gehen. Falls sich das Ergebnis reproduzieren lässt, könnten kleinere Labore einige Nachtrainingsversuche mit leicht verfügbarer Hardware ausführen. Die Versuche betreffen mathematisches Schlussfolgern; die Übertragbarkeit auf andere Aufgaben, Stabilität und Kosten in anderen Konfigurationen sind offen."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Palit GeForce RTX 5090 Gamerock, Grafikkarte von oben"
+    ],
+    "referenceLabels": []
+  },
+  "gian-hang-thuy-si-vietwater-2027": {
+    "title": "Schweizer Pavillon öffnet die Ausstelleranmeldung für Vietwater 2027 in Ho-Chi-Minh-Stadt",
+    "summary": "Swissenviro nimmt bis zum 6. August 2027 Bewerbungen für seinen Pavillon für Wasser- und Umwelttechnik in Ho-Chi-Minh-Stadt an. Das eröffnet Kontakte zu Vertriebs- und Integrationspartnern, ist aber kein Beschaffungsauftrag.",
+    "body": [
+      {
+        "heading": "Anmeldefrist und veröffentlichte Preise",
+        "paragraphs": [
+          "Swissenviro plant seinen Pavillon an der Vietwater & WETV Expo vom 3. bis 5. November 2027 im Saigon Exhibition and Convention Center (SECC). Der Eintrag nennt den 6. August 2027 als Anmeldefrist. Vietwater-Veranstalter Informa bestätigt Datum und Veranstaltungsort, einige Einträge auf seiner Website betreffen jedoch frühere Ausgaben.",
+          "Das Formular für 2027 nennt CHF 2 950 für ein Start-up-Angebot von rund 2 m², CHF 6 450 für einen Stand von 6 m² und CHF 500 für das Auslegen von Broschüren. Hinzu kommt laut Formular eine separat aufgeführte Anmeldegebühr von CHF 850 mit Ausnahmen für bestimmte Mitgliedergruppen. Ob sie auch bei reiner Broschürenpräsentation anfällt, ist offen. Gesamtkosten, Steuern, Teilnahmebedingungen und Platzverfügbarkeit bei Swissenviro bestätigen. Als Kontakt ist Urs Heutschi, urs.heutschi@swissenviro.ch, genannt."
+        ]
+      },
+      {
+        "heading": "Was Unternehmen auf beiden Seiten tun können",
+        "paragraphs": [
+          "Schweizer Anbieter von Wasserüberwachung, Industriepumpen oder Aufbereitungssystemen können Vertriebspartner, Systemintegratoren und lokale Wartungspartner suchen. Vereinbarungen zu Kalibrierung, Wartung und Datenintegration sind genauso wichtig wie der Vergleich technischer Gerätespezifikationen.",
+          "Vietnamesische Firmen können Technologien vergleichen und Umsetzungspartner für Vietnam finden. Die Mitteilung bestätigt kein besonderes Vermittlungsprogramm für 2027, keine Liste Schweizer Teilnehmender und keine Verkaufschance in der Schweiz."
+        ]
+      },
+      {
+        "heading": "Ein separates politisches Signal im Norden Vietnams",
+        "paragraphs": [
+          "Der Beschluss 2317/QĐ-TTg vom 25. November 2026 genehmigt einen Sanierungsplan für Bắc Hưng Hải, Nhuệ–Đáy und Ngũ Huyện Khê. Abschnitt III.3 sieht eine kontinuierliche automatisierte Überwachung mit Anbindung an das nationale Datensystem vor und nennt unter anderem Tân Lang, Cầu Giẽ und die Brücke Đình Tràng. Das ist ein Hinweis auf Bedarf an Geräten und Datenintegration; eine offene Ausschreibung, ein bestimmter Käufer oder eine Verbindung zur Messe sind nicht bestätigt."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration: Zwei Ingenieure neben Pumpen auf einer Wassertechnikmesse"
+    ],
+    "referenceLabels": []
+  },
+  "viet-nam-han-quoc-vkist-giai-doan-hai": {
+    "title": "Vietnam und Südkorea tauschen Unterlagen für die nächste VKIST-Phase aus",
+    "summary": "Die beiden Länder tauschten am 26. November in Seoul Genehmigungs- und Förderunterlagen aus. Das Programm 2026–2033 soll Forschung und Industrie vernetzen. Der Austausch belegt keine Auszahlung und keine offene Ausschreibung für Unternehmen.",
+    "body": [
+      {
+        "heading": "Von der Planung zu offiziellen Projektunterlagen",
+        "paragraphs": [
+          "Laut dem Viet Nam–Korea Institute of Science and Technology (VKIST) fand der Austausch am 26. November in Seoul bei einem Treffen mit der Korea International Cooperation Agency (KOICA) statt. Das VKIST nennt 39 Milliarden Won an nicht rückzahlbarer Hilfe, zum Projektreferenzkurs rund 30 Millionen US-Dollar. Das ist der angekündigte Förderumfang, kein bereits ausgezahlter Betrag."
+        ]
+      },
+      {
+        "heading": "Ein Industrieproblem kann die Forschung bestimmen",
+        "paragraphs": [
+          "Ein früheres Beispiel ist die gemeinsame Arbeit von VKIST und Korea Institute of Science and Technology (KIST) bei Hyundai Aluminum Vina. Laut vietnamesischem Wissenschaftsministerium entwickelte das Team ein System, um Aluminium aus Anodisierabwasser für die Herstellung von Alaun zurückzugewinnen, und meldete ein Patent an. Das Ministerium berichtete weder von einem Transfervertrag noch von Verkäufen oder einem dauerhaften kommerziellen Betrieb.",
+          "Das Beispiel geht von einem realen Abwasserstrom in einem benannten Werk aus. Die kommerzielle Nutzung hinge weiterhin von Betriebskosten, Zuverlässigkeit, Produktqualität, der Finanzierung des Versuchs und der Zuteilung der Rechte an den Ergebnissen ab."
+        ]
+      },
+      {
+        "heading": "Was 2027 zu beobachten ist",
+        "paragraphs": [
+          "Das vietnamesische Wissenschaftsministerium verlangte einen konkreten Arbeitsplan für 2027 und bat das KIST, Unterstützung für den Industrietechnologie-Inkubator in Cần Thơ zu prüfen. Es handelt sich nicht um eine bestätigte Zuteilung an die Stadt in Phase zwei. Ein öffentlicher Umsetzungsplan, eine Projektliste oder ein Verfahren, mit dem Unternehmen Probleme für Pilotversuche einreichen können, wären aussagekräftige nächste Schritte."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration zu Forschung an der Flüssigkeitsaufbereitung im Pilotlinien-Labor"
+    ],
+    "referenceLabels": []
+  },
+  "co2-tu-khong-khi-dien-phan-1000-gio": {
+    "title": "Aus abgeschiedenem CO₂ wird CO: Was ein 1 000-Stunden-Test zeigt",
+    "summary": "Ein US-südkoreanisches Team leitete seine CO₂-Abscheideflüssigkeit direkt in einen Elektrolyseur. Die Testzelle lief 1 000 Stunden stabil. Die 22 GJ je Tonne CO sind ein modellierter Energiebedarf, keine Messung an einer Anlage.",
+    "body": [
+      {
+        "heading": "Kein separater Strom aus gereinigtem CO₂",
+        "paragraphs": [
+          "Am 27. November 2026 beschrieben Hengzhou Liu und Kollegen in Nature Energy einen Weg, direkte Luftabscheidung und Elektrolyse zu verbinden. Statt zunächst reines Kohlendioxid aus der Abscheideflüssigkeit freizusetzen und es danach in ein eigenes Gerät zu leiten, speisten sie die beladene Flüssigkeit in eine elektrochemische Zelle ein. Diese erzeugte Kohlenmonoxid (CO), einen chemischen Grundstoff.",
+          "Wesentlich ist die Steuerung des Protonentransports durch die Membran. Protonen setzen vor Ort CO₂ aus gelösten Stoffen der Abscheidung frei. Zu viele Protonen können dagegen die konkurrierende Wasserstoffbildung fördern. Wasserstoff an der Gegenelektrode liefert die Protonen, das Gerät arbeitet also nicht allein mit Luft und Strom."
+        ]
+      },
+      {
+        "heading": "Gemessene Haltbarkeit, modellierter Energiebedarf",
+        "paragraphs": [
+          "Das Team berichtet von etwa 1 000 Stunden Dauerprüfung bei 100 mA/cm² und rund 1 V. Die CO₂-Nutzung von mehr als 90 % betrifft die Versuchskonfiguration; sie bezeichnet nicht den Anteil des atmosphärischen CO₂, der aus dem durch einen Kontaktor geleiteten Luftstrom entfernt wurde.",
+          "Das Modell im Anhang beziffert den gesamten Prozess auf rund 22 GJ pro Tonne CO. Allein die Erzeugung der angenommenen 72 kg Wasserstoff macht im Modell rund 11,52 GJ pro Tonne aus, bei angenommener Effizienz der Wasserelektrolyse von 75 % bezogen auf den unteren Heizwert. Die Zellspannung steht deshalb nicht für den gesamten Energieverbrauch einer Anlage."
+        ]
+      },
+      {
+        "heading": "Was noch offen ist",
+        "paragraphs": [
+          "Der Versuch zeigt einen Weg, einen Verarbeitungsschritt zwischen Abscheidung und Chemikalienherstellung zu streichen. Die Wirtschaftlichkeit hängt weiter von Strompreis und Versorgung, Wiederverwertung der Abscheideflüssigkeit, Haltbarkeit im grösseren Massstab und Gasreinigung ab. Eine Nettoentnahme von Kohlenstoff ist nicht belegt. Dafür zählen die Energieemissionen und ob der Kohlenstoff gespeichert bleibt oder bei Verwendung des Produkts wieder in die Atmosphäre gelangt."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration eines Ingenieurs neben elektrochemischen Geräten im Labor"
+    ],
+    "referenceLabels": []
+  },
+  "wipo-khoa-soan-don-sang-che-2027": {
+    "title": "WIPO öffnet die Bewerbungen für den Kurs zur Patentausarbeitung 2027",
+    "summary": "Der englischsprachige Kurs hat drei Phasen, darunter eine Präsenzwoche in Genf. Bewerbungsschluss ist der 15. Januar 2027; Reise und Unterkunft sind nicht inbegriffen.",
+    "body": [
+      {
+        "heading": "Von der Beschreibung der Erfindung zu den Patentansprüchen",
+        "paragraphs": [
+          "Am 30. November 2026 öffnete die WIPO Academy die Bewerbungen für ihr sechstes internationales Ausbildungsprogramm zur Patentausarbeitung, das sie mit der International Federation of Intellectual Property Attorneys (FICPI) anbietet. Der englischsprachige Kurs behandelt Erfindungsanalyse, Patentbeschreibungen und Ansprüche. Die WIPO ermutigt Patentfachleute, Mitarbeitende im Technologietransfer, Personen mit Kontakt zu Erfindenden und Forschende zur Bewerbung."
+        ]
+      },
+      {
+        "heading": "Termine und Zulassungsvoraussetzungen",
+        "paragraphs": [
+          "Die Bewerbungsfrist endet am 15. Januar 2027. Die Online-Grundlagen laufen vom 13. April bis 12. Juni, gefolgt vom Genfer Workshop vom 21. bis 25. Juni und Online-Mentoring vom 27. Juli bis 29. Oktober. Wer das Programm abschliesst und die Abschlussprüfung besteht, erhält ein WIPO-Zertifikat. Die Zoom-Informationsveranstaltung ist am Dienstag, 15. Dezember 2026 um 15.30 Uhr Genfer Zeit (21.30 Uhr in Vietnam). Der Link steht bei den Quellen. Die Registrierung zur Veranstaltung ist keine Kursbewerbung.",
+          "Sowohl die WIPO Academy als auch das Bewerbungsportal nennen einen Bachelorabschluss in Rechtswissenschaften, Naturwissenschaften oder Technik oder mindestens ein Jahr einschlägige Berufs- oder Forschungserfahrung bei der Patentausarbeitung bzw. in Patentanmeldeverfahren. Vorausgesetzt sind zudem schriftliches und mündliches Englisch sowie Kenntnisse in geistigem Eigentum und Patenten auf dem Niveau des WIPO-Kurses DL-301."
+        ]
+      },
+      {
+        "heading": "Die Gebühr deckt die Reise nach Genf nicht ab",
+        "paragraphs": [
+          "Das Portal nennt USD 1 200 als Standardgebühr für Berufstätige und Nichtstudierende aus Industrieländern, USD 600 für Bewerbende aus Entwicklungs- und Transformationsländern sowie USD 400 für am wenigsten entwickelte Länder. Stipendien sind begrenzt; bitte die Tarifkategorie bestätigen, bevor Sie mit Nachlass oder Zuschuss rechnen. Reise, Transport und Unterkunft für den Genfer Workshop sind nicht eingeschlossen.",
+          "Forschungsteams und Hochschulen können lernen, einen Prototyp klar offenzulegen und präzise Ansprüche zu formulieren. Das Zertifikat ersetzt keine berufliche Zulassung nach dem Recht des jeweiligen Landes."
+        ]
+      },
+      {
+        "heading": "Vor der Bewerbung das Handbuch lesen",
+        "paragraphs": [
+          "Die englische zweite Ausgabe des WIPO-Handbuchs ist über die Quellen kostenlos zugänglich, getrennt vom kostenpflichtigen Kurs."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration zweier Personen im Gespräch über einen mechanischen Prototyp und Zeichnungen"
+    ],
+    "referenceLabels": [
+      "Zoom-Anmeldung: 15. Dezember, 15.30 Uhr Genfer Zeit",
+      "Bewerbungsportal, Frist 15. Januar 2027",
+      "Kostenloses WIPO-Handbuch zur Patentausarbeitung, Englisch, zweite Ausgabe"
+    ]
+  },
+  "hydro-nuoc-bien-xuc-tac-9000-gio": {
+    "title": "9 000 Stunden Wasserstoff aus Meerwasser: eine wichtige Einschränkung",
+    "summary": "Ein Team in China berichtet über einen 9 000 Stunden langen Katalysatortest mit Meerwasser und zugesetzter Lauge. Das ist weder die Betriebsdauer eines vollständigen Geräts noch ein Ergebnis für natürliches Meerwasser ohne Laugenzusatz.",
+    "body": [
+      {
+        "heading": "Ein Haltbarkeitstest des Katalysators, kein Ergebnis im Anlagenmassstab",
+        "paragraphs": [
+          "Die am 27. November 2026 in Nature Synthesis veröffentlichte Studie von Bai Xu und Kollegen, darunter Forschende der Beihang University und der Soochow University, prüfte Ni@Mo-CoOₓ an einer wasserstofferzeugenden Elektrode. Chloridionen im Meerwasser können Materialien schädigen. Das Team beschreibt eine amorphe Schicht, die sowohl Korrosion hemmt als auch die Reaktion unterstützt."
+        ]
+      },
+      {
+        "heading": "9 000 Stunden, 1 000 Stunden und etwa 20 Stunden sind unterschiedliche Versuche",
+        "paragraphs": [
+          "Ergänzungstabelle 2 nennt einen 9 000-Stunden-Katalysatortest bei 1 A/cm² in der Kategorie Meerwasserelektrolyte mit zugesetzter Lauge. Ergänzungsabbildung 30c zeigt getrennt davon einen rund 20-stündigen Versuch mit natürlichem Meerwasser bei etwa 1 A/cm². Die 9 000 Stunden gelten nicht für diesen Versuch.",
+          "Die Autoren berichten separat, dass ein vollständiger edelmetallfreier Anionenaustauschmembran-Elektrolyseur 1 000 Stunden bei 1 A/cm², 1,81 V und 60 °C lief. Das war eine andere Konfiguration und ein anderer Versuch."
+        ]
+      },
+      {
+        "heading": "Was für die Produktion an der Küste wichtig wäre",
+        "paragraphs": [
+          "Das Haltbarkeitsergebnis betrifft eine Hürde, bestimmt aber nicht die Wasserstoffkosten einer Küstenanlage. Ein Vergleich mit Wasseraufbereitung erfordert Messungen zu Laugenverbrauch und Abfallbehandlung sowie zur Haltbarkeit mehrerer Module bei wechselndem Zulauf. Das sind offene Fragen und keine Resultate der Studie."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionelle Illustration einer kleinen elektrochemischen Zelle in einem Küstenlabor"
+    ],
+    "referenceLabels": []
+  }
+}

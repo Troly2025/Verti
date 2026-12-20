@@ -1,0 +1,42 @@
+{
+  "base": "8a5fde09823014f9ddd2296d2f3230dc0b391188",
+  "translationCounts": {
+    "fr": 241,
+    "de": 241,
+    "it": 241
+  },
+  "pages": [
+    "vi/",
+    "en/",
+    "fr/",
+    "de/",
+    "it/",
+    "fr/archive/",
+    "de/archive/",
+    "it/archive/",
+    "articles/wto-tro-cap-nghe-ca-bay-tuan-dam-phan-2027/",
+    "en/articles/wto-tro-cap-nghe-ca-bay-tuan-dam-phan-2027/",
+    "style.css",
+    "fr/articles/wto-tro-cap-nghe-ca-bay-tuan-dam-phan-2027/",
+    "fr/articles/wto-chi-so-thuong-mai-hang-hoa-103-2/",
+    "fr/articles/rut-nuoc-phong-phan-ung-co2-methanol/",
+    "fr/articles/wto-nhua-hai-quan-hs-2028-chai-lo/",
+    "fr/articles/wto-brazil-de-nghi-ban-hoi-tham-ds646/",
+    "fr/articles/wto-amis-gia-gao-ngu-coc-2026/",
+    "de/articles/wto-tro-cap-nghe-ca-bay-tuan-dam-phan-2027/",
+    "de/articles/wto-chi-so-thuong-mai-hang-hoa-103-2/",
+    "de/articles/rut-nuoc-phong-phan-ung-co2-methanol/",
+    "de/articles/wto-nhua-hai-quan-hs-2028-chai-lo/",
+    "de/articles/wto-brazil-de-nghi-ban-hoi-tham-ds646/",
+    "de/articles/wto-amis-gia-gao-ngu-coc-2026/",
+    "it/articles/wto-tro-cap-nghe-ca-bay-tuan-dam-phan-2027/",
+    "it/articles/wto-chi-so-thuong-mai-hang-hoa-103-2/",
+    "it/articles/rut-nuoc-phong-phan-ung-co2-methanol/",
+    "it/articles/wto-nhua-hai-quan-hs-2028-chai-lo/",
+    "it/articles/wto-brazil-de-nghi-ban-hoi-tham-ds646/",
+    "it/articles/wto-amis-gia-gao-ngu-coc-2026/"
+  ],
+  "untranslatedSlugs": [
+    "cobifive-chip-dao-dong-toi-uu"
+  ]
+}

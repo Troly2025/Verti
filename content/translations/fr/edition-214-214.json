@@ -1,0 +1,36 @@
+{
+  "oecd-viet-nam-thu-nghiem-chip": {
+    "title": "L’OCDE recommande d’élargir l’accès au prototypage de puces au Viet Nam",
+    "summary": "Un rapport de l’OCDE paru le 25 novembre décrit la filière vietnamienne bien établie d’assemblage, de test et d’encapsulation des semi-conducteurs. Pour renforcer les activités nécessitant davantage de recherche, il recommande de faciliter le prototypage, de rapprocher universités et entreprises et de renforcer l’examen des brevets.",
+    "body": [
+      {
+        "heading": "La place du Viet Nam dans la chaîne",
+        "paragraphs": [
+          "Le rapport décrit un segment bien établi d’assemblage, de test et d’encapsulation bénéficiant de longue date d’investissements étrangers. L’OCDE estime que les exportations liées aux semi-conducteurs sont passées d’environ 3,2 milliards de dollars en 2012 à 28 milliards en 2024, aux prix constants de 2010. Les exportations ne mesurent pas à elles seules la valeur ajoutée nationale."
+        ]
+      },
+      {
+        "heading": "Une manière de réduire le coût des tests de conception",
+        "paragraphs": [
+          "Une fabrication sur plaquette multiprojets regroupe plusieurs conceptions sur une même plaquette, la tranche de semi-conducteur utilisée pour produire des puces. Les équipes partagent un cycle de fabrication plutôt que d’acheter chacune une plaquette entière. L’OCDE indique que le Viet Nam dispose déjà d’une installation nationale de ce type. Élargir l’accès ne revient pas à partir de zéro. Les résultats dépendent de la compatibilité des procédés, de la planification et de l’accès aux essais après fabrication."
+        ]
+      },
+      {
+        "heading": "Comment lire l’indicateur sur les brevets",
+        "paragraphs": [
+          "La figure 2.39 s’appuie sur les familles internationales liées aux cinq grands offices de propriété intellectuelle (IP5) et sur les demandes au titre du Traité de coopération en matière de brevets (PCT), avec un comptage fractionnaire conforme à la méthodologie de l’OCDE. Elle ne couvre pas toutes les inventions nationales. Le rapport recommande aussi de former des examinateurs de brevets spécialisés en semi-conducteurs et de renforcer les liens de recherche entre universités et entreprises."
+        ]
+      },
+      {
+        "heading": "Une mesure qui ne se limite pas à la participation aux formations",
+        "paragraphs": [
+          "On pourrait évaluer un programme en suivant le nombre de prototypes testables, le temps et le coût entre la conception et les mesures, et le nombre de prototypes repris par les entreprises pour des essais. C’est une piste d’évaluation, pas une prévision de l’OCDE ni un engagement d’investissement."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration : une personne vérifie des prototypes de conception sur une plaquette en laboratoire."
+    ],
+    "referenceLabels": []
+  }
+}

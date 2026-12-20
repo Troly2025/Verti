@@ -1,0 +1,46 @@
+{
+  "canada-nop-don-pct-qua-epct": {
+    "title": "Le Canada acceptera le dépôt direct des demandes PCT via ePCT dès le 18 janvier 2027",
+    "summary": "Les déposants n’auront plus à télécharger un dossier depuis ePCT, puis à le téléverser sur le portail canadien. L’Office de la propriété intellectuelle du Canada reste l’office récepteur.",
+    "body": [
+      {
+        "heading": "Ce qui change",
+        "paragraphs": [
+          "Selon l’Organisation mondiale de la propriété intellectuelle (OMPI), les déposants qui choisissent le Canada comme office récepteur pourront préparer et soumettre directement dans ePCT leurs demandes au titre du Traité de coopération en matière de brevets (PCT). Le Canada a reçu 1 787 demandes PCT en 2025 ; selon l’OMPI, 99 % ont utilisé ePCT."
+        ]
+      },
+      {
+        "heading": "Ce qui ne change pas",
+        "paragraphs": [
+          "Les taxes restent dues à l’office canadien selon les moyens de paiement qu’il accepte, et les exigences de dépôt ne changent pas. L’OMPI et le Canada ont annoncé des webinaires en français et en anglais avant la transition."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Dépôt direct via ePCT"
+    ],
+    "referenceLabels": []
+  },
+  "wipo-2026-3-9-trieu-don-sang-che": {
+    "title": "L’OMPI recense plus de 3,9 millions de demandes de brevet en 2025",
+    "summary": "Les Indicateurs mondiaux relatifs à la propriété intellectuelle 2026 font état d’une hausse de 6 % sur un an, dont une grande partie est concentrée dans quelques économies d’Asie.",
+    "body": [
+      {
+        "heading": "D’où vient la hausse ?",
+        "paragraphs": [
+          "Le nombre mondial de dépôts a augmenté d’environ 224 000 demandes par rapport à 2024. La Chine représente plus de la moitié de cette hausse avec 113 693 demandes supplémentaires, suivie, en augmentation absolue, du Japon, de l’Inde et de la République de Corée."
+        ]
+      },
+      {
+        "heading": "Ce que mesurent les chiffres",
+        "paragraphs": [
+          "Il s’agit de demandes, non de brevets délivrés ni d’inventions commercialisées. Toute comparaison entre pays doit distinguer l’office qui a reçu la demande du lieu de résidence du déposant."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Plus de 3,9 millions de dépôts"
+    ],
+    "referenceLabels": []
+  }
+}

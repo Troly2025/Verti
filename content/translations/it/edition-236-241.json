@@ -1,0 +1,164 @@
+{
+  "wipo-nha-sang-che-nu-chien-luoc-ip": {
+    "title": "Sette innovatrici spiegano agli investitori come la proprietà intellettuale può sostenere un’impresa",
+    "summary": "Il 24 novembre l’OMPI ha dato notizia della tavola rotonda finale con gli investitori di Scale Up Your IP. Le sette innovatrici avevano cinque minuti ciascuna per presentare la tecnologia, gli accordi sulla titolarità e il percorso verso il mercato.",
+    "body": [
+      {
+        "heading": "Dalla formazione alla presentazione agli investitori",
+        "paragraphs": [
+          "La tavola rotonda di ottobre è seguita a sei moduli frequentati da oltre 100 innovatrici, ricercatrici e imprenditrici. Investitori ed esperti hanno commentato modelli di business, opportunità di mercato, preparazione alla raccolta di fondi e strategie di proprietà intellettuale. Il resoconto non annuncia investimenti conclusi."
+        ]
+      },
+      {
+        "heading": "Un’invenzione, ruoli diversi",
+        "paragraphs": [
+          "Favourite Technologies ha presentato un contenitore che limita umidità e odori nei rifiuti all’aperto senza elettricità di rete. L’inventrice è titolare dell’invenzione e la concede in licenza all’impresa, che può farla produrre da terzi e intende vendere contenitori e sacchetti di ricambio. L’esempio distingue titolarità, produzione e ricavi; non dimostra la redditività."
+        ]
+      },
+      {
+        "heading": "Che cosa possono ricavarne le giovani imprese vietnamite",
+        "paragraphs": [
+          "Prima di cercare capitali, un’impresa può chiarire chi possiede la tecnologia, che cosa l’azienda è autorizzata a fare, quali attività affida a terzi e per che cosa pagano i clienti. Un brevetto può aiutare a chiarire un vantaggio, ma non sostituisce la prova della domanda."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione redazionale: sette innovatrici"
+    ],
+    "referenceLabels": []
+  },
+  "wipo-trinidad-tobago-kinh-te-sang-tao": {
+    "title": "Trinidad e Tobago istituisce un gruppo interistituzionale per valutare l’economia creativa",
+    "summary": "Il 24 novembre l’OMPI ha riferito che il gruppo si era riunito per la prima volta a Port of Spain il 29 ottobre. Il gruppo intende raccogliere dati per valutare l’ecosistema creativo, andando oltre le attività legate al Carnevale.",
+    "body": [
+      {
+        "heading": "Chi partecipa",
+        "paragraphs": [
+          "Il ministero del Commercio, degli investimenti e del turismo e l’ufficio nazionale della proprietà intellettuale copresiedono il gruppo. Vi partecipano responsabili delle politiche pubbliche, produttori di dati, soggetti che promuovono il settore e rappresentanti dei creatori. Altri enti pertinenti potranno unirsi con il proseguire dei lavori."
+        ]
+      },
+      {
+        "heading": "Che cosa dovrebbero dire i dati",
+        "paragraphs": [
+          "La prima riunione ha discusso dei dati a livello settoriale e del ruolo della proprietà intellettuale nella generazione di reddito e nell’accesso ai finanziamenti. Il riesame è previsto per il primo semestre del 2027; l’annuncio non contiene nuove misurazioni."
+        ]
+      },
+      {
+        "heading": "Che cosa seguire",
+        "paragraphs": [
+          "Il lavoro tra enti potrebbe aiutare a rilevare attività creative che non rientrano nei settori più facili da misurare. L’utilità dipenderà dalla coerenza delle definizioni, dalla copertura dei dati e dall’uso dei risultati nelle decisioni di finanziamento e investimento."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione redazionale: misurare l’attività creativa"
+    ],
+    "referenceLabels": []
+  },
+  "google-lean-mach-luong-tu-2026": {
+    "title": "Google usa IA e verifica formale per ridurre le risorse stimate delle simulazioni quantistiche",
+    "summary": "Il 23 novembre Google DeepMind e Google Quantum AI hanno descritto l’uso di gruppi di agenti Gemini 4 per migliorare circuiti quantistici. Per un calcolo relativo alla fusione, il costo computazionale stimato è sceso di un fattore 11,8. Non è un aumento di velocità misurato sull’hardware.",
+    "body": [
+      {
+        "heading": "Che cosa cercano gli agenti e che cosa verifica Lean",
+        "paragraphs": [
+          "I gruppi hanno proposto circuiti alternativi e controllato con Lean correttezza matematica e risorse necessarie prima di condividere le idee che funzionavano. I gruppi si scambiavano idee ogni quattro ore. Nel caso della fusione, il costo combina il fabbisogno di qubit e operazioni: non è una bolletta elettrica né un costo di esercizio."
+        ]
+      },
+      {
+        "heading": "Servono ancora oltre quattromila qubit con correzione degli errori",
+        "paragraphs": [
+          "Per il problema della fusione, la memoria stimata è scesa da 5.650 a 4.338 qubit con correzione degli errori. Gli autori riportano inoltre un miglioramento di un fattore otto per un problema di fotochimica. I fattori non sono direttamente confrontabili se compiti o metriche di costo sono diversi."
+        ]
+      },
+      {
+        "heading": "Implicazioni e limiti",
+        "paragraphs": [
+          "L’approccio potrebbe consentire ai gruppi di ricerca di esplorare più circuiti, mantenendo i controlli formali. Il valore sperimentale dipende ancora dalla scala delle macchine, dalla correzione degli errori e dall’esecuzione della simulazione completa. Gli autori precisano che i compiti richiedono ancora più risorse di quelle previste per le prime macchine con correzione degli errori."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione redazionale: riduzione di un fattore 11,8"
+    ],
+    "referenceLabels": []
+  },
+  "esa-rome-huong-nghien-cuu-tham-hiem": {
+    "title": "L’ESA cerca priorità di ricerca dall’orbita terrestre bassa a Marte",
+    "summary": "L’Agenzia spaziale europea (ESA) e l’Agenzia spaziale italiana organizzano a Roma, dal 24 al 26 novembre, un seminario sulla scienza dell’esplorazione. Il programma esamina Explore2040 e raccoglie contributi sulle priorità future.",
+    "body": [
+      {
+        "heading": "Dalle domande scientifiche agli strumenti",
+        "paragraphs": [
+          "Alcune presentazioni riguardano il trattamento robotico dei campioni in situ, la caratterizzazione delle sostanze volatili lunari prima dell’allunaggio e la stima dell’esposizione alle radiazioni per definire le schermature. Sono temi di ricerca in programma, non risultati convalidati dall’ESA."
+        ]
+      },
+      {
+        "heading": "Perché raccogliere indicazioni in anticipo?",
+        "paragraphs": [
+          "Siti di campionamento, misure necessarie e manipolazione dei campioni incidono sulla progettazione degli strumenti ben prima del volo. I contributi scientifici possono quindi orientare le priorità di sviluppo. Una raccomandazione del seminario non impegna fondi né stabilisce un calendario di lancio."
+        ]
+      },
+      {
+        "heading": "Come prosegue il lavoro",
+        "paragraphs": [
+          "Il programma comprende una discussione con la comunità scientifica nel terzo giorno. Le iscrizioni sono chiuse, ma l’ESA indica come seguire online. I prossimi segnali utili saranno le raccomandazioni dopo il seminario e i bandi di ricerca ufficiali."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione redazionale: dall’orbita a Marte"
+    ],
+    "referenceLabels": []
+  },
+  "anh-thuy-si-dong-tai-tro-rd-2026": {
+    "title": "Come Regno Unito e Svizzera finanziano insieme l’innovazione",
+    "summary": "Per il bando congiunto Innosuisse e Innovate UK, la comunicazione delle decisioni ai candidati è prevista il 30 novembre. Le agenzie usano una graduatoria comune, ma ciascuna finanzia i costi ammissibili nel proprio Paese.",
+    "body": [
+      {
+        "heading": "Una proposta, due fonti di finanziamento",
+        "paragraphs": [
+          "Il bando riguarda semiconduttori, scienze della vita e biologia ingegnerizzata. La dotazione complessiva è fino a 3 milioni di sterline dal Regno Unito e 3 milioni di franchi dalla Svizzera, non per progetto. I progetti durano da 18 a 36 mesi e ciascun Paese deve contribuire al 30–70% del totale dei mesi-persona."
+        ]
+      },
+      {
+        "heading": "Inserire la proprietà intellettuale nella proposta",
+        "paragraphs": [
+          "La struttura ordinaria comprende un’impresa di ciascun Paese e almeno un istituto di ricerca, con un’eccezione condizionata per le startup svizzere non ancora sul mercato. I candidati presentano una bozza di accordo consortile che affronta i diritti di proprietà intellettuale. Le linee guida non consentono il finanziamento transfrontaliero dei costi."
+        ]
+      },
+      {
+        "heading": "Un modello da studiare, non un invito al Vietnam",
+        "paragraphs": [
+          "Una graduatoria comune può ridurre il rischio che le agenzie scelgano elenchi diversi, ma devono comunque coordinare cicli di bilancio e norme nazionali. Il Vietnam potrebbe studiare il modello per un programma bilaterale distinto. Il bando era riservato ai partner britannici e svizzeri e si è chiuso il 3 settembre."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione redazionale: un progetto, due bilanci"
+    ],
+    "referenceLabels": []
+  },
+  "wto-amis-gia-gao-ngu-coc-2026": {
+    "title": "OMC: in ottobre il riso è rincarato mentre frumento, mais e soia sono scesi",
+    "summary": "Nella riunione del 23 e 24 novembre a Ginevra, il gruppo d’informazione sui mercati alimentari mondiali ha rilevato un’offerta relativamente abbondante, ma condizioni meteorologiche, trasporti marittimi e politiche rendevano incerte le prospettive.",
+    "body": [
+      {
+        "heading": "Quattro prodotti, due andamenti dei prezzi",
+        "paragraphs": [
+          "Il G20 ha avviato nel 2011 l’Agricultural Market Information System (AMIS) per migliorare la trasparenza. Secondo il resoconto OMC della trentesima riunione del gruppo, in ottobre i prezzi internazionali di frumento, mais e soia sono scesi mentre quelli del riso sono saliti. Le condizioni colturali erano generalmente favorevoli, ma l’intensificarsi di El Niño accresceva i rischi."
+        ]
+      },
+      {
+        "heading": "Che cosa possono monitorare gli esportatori",
+        "paragraphs": [
+          "Il rapporto ha segnalato anche rischi legati a trasporti, assicurazioni e politiche. Per chi esporta riso, il rincaro può essere uno spunto per rivedere i contratti e i costi di consegna, ma non indica che i prezzi continueranno a salire. Il monitoraggio mensile di AMIS permette di seguire l’evoluzione."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione redazionale: le quotazioni del riso vanno controcorrente"
+    ],
+    "referenceLabels": []
+  }
+}

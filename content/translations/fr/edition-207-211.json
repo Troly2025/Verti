@@ -1,0 +1,153 @@
+{
+  "dhqghn-vsv-uom-tao-spin-off": {
+    "title": "VNU Hanoi et Vietnam Silicon Valley testent un modèle d’entreprise issue de l’université",
+    "summary": "Le pilote lancé le 23 novembre vise au moins dix équipes. Les 500 millions de dôngs par projet retenu représentent la valeur des services d’incubation et non une subvention en espèces. L’accord d’incubation engage les équipes à attribuer 10 % de leur capital à VNU Hanoi. Un investissement ultérieur fait l’objet d’une décision distincte.",
+    "body": [
+      {
+        "heading": "Comment les partenaires se complètent",
+        "paragraphs": [
+          "Le parc des hautes technologies et de l’innovation de VNU Hanoi et Vietnam Silicon Valley prévoient d’accompagner des équipes de recherche et des fondateurs dans un pilote de décembre 2026 à mars 2027. L’appui couvre la prospection de clients, le développement du produit, le modèle économique, la propriété intellectuelle et les contacts avec les entreprises et investisseurs. Au lancement, au moins dix projets ont été fixés comme objectif et non comme nombre déjà sélectionné."
+        ]
+      },
+      {
+        "heading": "Deux décisions distinctes",
+        "paragraphs": [
+          "L’aide en nature valorise à 500 millions de dôngs par projet retenu la formation, le mentorat, le développement du produit et l’accès au marché. L’engagement d’attribuer 10 % du capital à VNU Hanoi découle de l’accord d’incubation, indépendamment d’un éventuel investissement ultérieur de VNU Fund. Tout financement suivant a ses propres conditions et fait l’objet d’une vérification préalable."
+        ]
+      },
+      {
+        "heading": "Clarifier les droits avant de signer",
+        "paragraphs": [
+          "Les équipes qui exploitent des travaux ou des actifs intellectuels d’un établissement doivent clarifier la propriété et les droits d’exploitation et de transfert avant de signer la convention d’incubation. C’est une question distincte de la liberté d’exploiter un produit sans porter atteinte aux droits de tiers. L’OMPI indique que le centre de transfert de VNU propose des recherches et des conseils en matière de licences. Les droits restent du ressort des parties concernées."
+        ]
+      },
+      {
+        "heading": "Mesurer les résultats plutôt que les séances",
+        "paragraphs": [
+          "Une évaluation utile recenserait les litiges de propriété résolus, les équipes qui procèdent à de véritables essais chez des clients, les licences ou transferts signés et les premières utilisations payantes. Elle devrait aussi examiner les droits liés à la participation au capital et qui supporte le coût des négociations prolongées. Ce sont des questions d’évaluation, pas des résultats annoncés."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration d’une équipe de recherche présentant un prototype à un partenaire",
+      "Illustration de deux personnes examinant ensemble un prototype"
+    ],
+    "referenceLabels": []
+  },
+  "epo-hoan-phi-tra-cuu-pct": {
+    "title": "L’OEB élargit les remboursements de taxe de recherche pour certaines demandes PCT",
+    "summary": "La lettre d’information PCT du 25 novembre de l’OMPI signale qu’une recherche antérieure peut réduire le coût réel si l’Office européen des brevets (OEB) réutilise son rapport lors de la recherche internationale. C’est un remboursement sous conditions, pas une remise générale au dépôt.",
+    "body": [
+      {
+        "heading": "Dans quels cas la décision s’applique-t-elle ?",
+        "paragraphs": [
+          "La décision du 2 novembre 2026 s’applique aux rapports de recherche internationale établis à compter de cette date lorsque l’OEB agit comme administration chargée de la recherche internationale au titre du Traité de coopération en matière de brevets (PCT). L’OEB doit avoir établi un rapport antérieur pour une demande dont la priorité est revendiquée et l’avoir utilisé pour la recherche internationale."
+        ]
+      },
+      {
+        "heading": "Toutes les recherches antérieures ne donnent pas le même remboursement",
+        "paragraphs": [
+          "La décision élargit les catégories de recherches antérieures potentiellement admissibles. L’OMPI signale l’ajout de l’Irlande, du Monténégro et de la Suisse à la liste des recherches nationales que l’OEB a menées pour un office national et qui peuvent être prises en compte. Le remboursement dépend du type de rapport, de l’existence d’une opinion écrite et de la réutilisation totale ou partielle du rapport. Tous les dossiers ne donnent pas droit à un remboursement intégral."
+        ]
+      },
+      {
+        "heading": "Que vérifier avant d’établir le budget ?",
+        "paragraphs": [
+          "Les équipes qui disposent d’une recherche antérieure devraient vérifier qui l’a effectuée, quelle demande sert de base à la priorité et si l’OEB peut utiliser les résultats. Avoir commandé une recherche ne suffit pas pour escompter un remboursement. La mise à jour ne modifie pas les administrations de recherche compétentes pour une demande donnée."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration d’un spécialiste des brevets comparant des dessins d’ingénierie",
+      "Une recherche antérieure peut-elle donner lieu à un remboursement ?"
+    ],
+    "referenceLabels": []
+  },
+  "slic-toi-uu-mach-tuong-tu": {
+    "title": "SLIC : un petit modèle d’IA améliore des circuits analogiques, une simulation à la fois",
+    "summary": "Dans une prépublication de novembre, une équipe dirigée par le MIT et ses partenaires ont entraîné un modèle de quatre milliards de paramètres à ajuster les circuits et à lire les résultats des simulations. Les performances sont moindres sur les topologies qu’il ne connaît pas.",
+    "body": [
+      {
+        "heading": "Le modèle propose, le simulateur vérifie",
+        "paragraphs": [
+          "Un amplificateur analogique doit atteindre plusieurs objectifs simultanément. Ajuster le courant, les dimensions des composants ou les points de fonctionnement pour accroître le gain peut dégrader un autre paramètre. SLIC reçoit une cible, modifie les paramètres, lance une simulation et s’appuie sur son résultat pour choisir l’ajustement suivant. Le banc d’essai ouvert couvre 41 topologies d’amplificateurs."
+        ]
+      },
+      {
+        "heading": "Trois chiffres, trois conditions d’essai",
+        "paragraphs": [
+          "En huit interactions au plus, SLIC–Random a satisfait les quatre spécifications dès la première tentative dans 87,1 % des essais issus de la même distribution que l’entraînement. Sur des topologies mises de côté pour l’évaluation, SLIC–Softmax a atteint 72,6 %. En utilisant un kit de conception industriel pour le procédé TSMC 65 nm, SLIC–Random a obtenu 49,9 % sur les topologies mises de côté. Ces chiffres ne portent pas sur une seule variante et un seul jeu d’essai."
+        ]
+      },
+      {
+        "heading": "L’inférence locale est utile, sans remplacer la vérification",
+        "paragraphs": [
+          "Exécuter le modèle en local peut aider les équipes qui ne peuvent pas envoyer leurs kits de conception propriétaires à un prestataire d’IA. Mais un taux de réussite en simulation n’est pas un rendement sur des puces fabriquées. L’étude n’établit pas les performances sur le silicium produit et ne supprime pas les contrôles d’ingénierie."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration de sondes et d’une puce sur un banc d’essai, et non d’un prototype SLIC",
+      "L’IA ajuste le circuit : qui contrôle le résultat ?"
+    ],
+    "referenceLabels": []
+  },
+  "cern-iris-thu-ai-ha-tang-nghien-cuu": {
+    "title": "Le CERN inscrit l’énergie, l’eau et les matériaux à l’ordre du jour des infrastructures de recherche",
+    "summary": "Le CERN a annoncé le 25 novembre qu’iRIS testerait des outils d’IA et des méthodes de mesure des impacts environnementaux dans de grandes installations de recherche. L’UE fournit environ 5 millions d’euros sur quatre ans : c’est un financement, pas une économie réalisée.",
+    "body": [
+      {
+        "heading": "De grandes installations comme bancs d’essai",
+        "paragraphs": [
+          "La phase financée par l’UE avait commencé au CERN avant l’annonce du 25 novembre. Selon le projet, le CERN coordonne 24 organismes d’Europe et du Japon. Les accélérateurs de particules et les observatoires d’ondes gravitationnelles constituent des terrains d’essai utiles, car ils fonctionnent pendant des décennies et doivent concilier l’usage de sols, d’électricité et d’eau de refroidissement avec leurs exigences scientifiques."
+        ]
+      },
+      {
+        "heading": "Au-delà de la facture d’électricité",
+        "paragraphs": [
+          "L’équipe prévoit de tester le suivi de charge pour améliorer l’efficacité énergétique. D’autres volets portent sur la préparation des matériaux de construction et de démolition en vue de leur réemploi et sur la restauration des sols. Elle compte aussi développer des évaluations, des données partagées et des modèles réutilisables pour comparer les choix de conception et d’exploitation."
+        ]
+      },
+      {
+        "heading": "Comparer avec le fonctionnement antérieur",
+        "paragraphs": [
+          "Pour évaluer les résultats, on pourrait comparer les consommations avant et après dans des conditions de fonctionnement analogues, plutôt que de mesurer uniquement la précision des prédictions de l’IA. Les tunnels, usines et centres de données pourront peut-être s’inspirer du projet, mais l’annonce ne quantifie aucune économie d’électricité, d’eau ni de matériaux."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration d’une ingénieure en environnement à l’entrée d’un tunnel technique",
+      "Un accélérateur peut-il aider à tester des façons de réduire le gaspillage ?"
+    ],
+    "referenceLabels": []
+  },
+  "thuy-si-an-do-quy-thu-nghiem-explore": {
+    "title": "La Suisse et l’Inde ouvrent les financements Explore pour tester des idées de recherche communes",
+    "summary": "Les deux pays ont ouvert le 25 novembre un appel pour des projets de recherche fondamentale de neuf à douze mois. Chaque dossier comprend un candidat dans chaque pays. Les bailleurs examinent les projets ensemble mais financent les travaux dans leurs pays respectifs.",
+    "body": [
+      {
+        "heading": "Des moyens pour savoir si une idée mérite d’être poursuivie",
+        "paragraphs": [
+          "Le Fonds national suisse de la recherche scientifique (FNS) et le Département indien de la science et de la technologie (DST) ont fait d’Explore le premier appel du nouveau cadre de recherche indo-suisse. Il couvre toutes les disciplines de la recherche fondamentale. Le projet permet aux équipes de tester la faisabilité, de convenir de méthodes ou de préparer des données partagées sans s’engager d’emblée pour plusieurs années."
+        ]
+      },
+      {
+        "heading": "Un dossier, deux budgets",
+        "paragraphs": [
+          "Chaque proposition nécessite un responsable admissible en Suisse et un en Inde. Les deux budgets sont déposés sur le portail du FNS, mais le FNS finance le côté suisse et le DST le côté indien. Le budget suisse est compris entre 50 000 et 100 000 CHF ; le budget indien est plafonné à 1,5 million de roupies. Des évaluations indépendantes et un comité commun précèdent les décisions. Jusqu’à 20 projets pourront être financés. Le dépôt ferme le 26 février 2027 à 17 h, heure suisse."
+        ]
+      },
+      {
+        "heading": "L’objectif est de limiter le risque de la première étape",
+        "paragraphs": [
+          "Deux équipes pourraient convenir d’une méthode de mesure puis l’appliquer aux mêmes échantillons afin de vérifier si les résultats concordent entre laboratoires. Dans le cas contraire, elles sauraient quoi corriger avant de demander un financement plus important. C’est un bénéfice possible du dispositif ; aucun résultat sur des projets de suivi n’est encore disponible. Explore ne garantit pas de future subvention. Une équipe établie uniquement au Viet Nam n’est pas admissible."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration éditoriale de deux chercheurs testant un instrument optique en laboratoire",
+      "Schéma de deux budgets distincts, d’un dossier et d’une évaluation commune"
+    ],
+    "referenceLabels": []
+  }
+}

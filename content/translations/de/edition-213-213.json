@@ -1,0 +1,37 @@
+{
+  "pin-the-ran-giam-khe-ho-khi-xa": {
+    "title": "Eine profilierte Grenzfläche erlaubt einer Festkörperzelle im Labor höhere Entladeströme",
+    "summary": "In einer am 23. November in Nature Energy veröffentlichten Studie gab ein von Oxford geleitetes Team der Grenzfläche zwischen Lithiummetall und keramischem Elektrolyten ein mikroskopisches Relief. Bei 30 °C und einem Stapeldruck von 2 MPa stieg die Entladestromdichte beim Einsetzen der Hohlraumbildung von 0,2 auf 2 mA/cm². Das ist ein im Labor bestimmter Schwellenwert und keine Verzehnfachung der Leistung einer Fahrzeugbatterie.",
+    "body": [
+      {
+        "heading": "Warum der Kontakt entscheidend ist",
+        "paragraphs": [
+          "Beim Entladen verlässt Lithium die negative Elektrode. Wenn es sich nicht schnell genug bewegt, um den frei werdenden Platz an der Grenzfläche aufzufüllen, können Hohlräume entstehen. Über die verbleibende Kontaktfläche fliesst ein grösserer Anteil des Stroms, und die Spannung kann stärker abfallen. Mit 3D-gedruckten Schablonen gaben die Forschenden dem keramischen Elektrolyten Li₆PS₅Cl ein abgerundetes, an einen Eierkarton erinnerndes Relief."
+        ]
+      },
+      {
+        "heading": "Bilder und Schwellenwert stammen aus verschiedenen Versuchen",
+        "paragraphs": [
+          "Die Röntgenquerschnitte in Abbildung 1a vergleichen drei Oberflächenformen. Sie belegen den Faktor zehn nicht direkt: Die Schwelle bei 2 MPa und 30 °C steht separat in Abbildung 3. Das Team setzte den Beginn der Hohlraumbildung dort an, wo die Spannungspolarisation beim Lithiumabtrag um 2 mV gestiegen war."
+        ]
+      },
+      {
+        "heading": "Simuliertes Fahrprofil, keine Strassenerprobung",
+        "paragraphs": [
+          "In einem separaten Versuch kam ein aus dem WLTP-Verfahren für leichte Fahrzeuge abgeleitetes Stromprofil mit Spitzen von etwa 9 mA/cm² zum Einsatz. Bei 2 MPa und 60 °C hielt eine profilierte Drei-Elektroden-Zelle der Sequenz stand, während die flache Kontrollzelle eine starke Polarisation zeigte. Protokoll und Temperatur unterschieden sich vom Schwellenvergleich bei 30 °C; das Profil wurde an eine Laborzelle angelegt."
+        ]
+      },
+      {
+        "heading": "Was für die Skalierung noch zu zeigen wäre",
+        "paragraphs": [
+          "Das Relief verzögerte die Entstehung von Hohlräumen und hemmte ihr Wachstum in den Versuchen, beseitigte Lücken aber nicht. Zu prüfen sind die Gleichmässigkeit und die Kosten der Strukturierung grösserer Flächen, die Leistung bei geringerem Stapeldruck sowie die Haltbarkeit kompletter Zellen über viele Zyklen. Für kommerzielle Massstäbe beantworten die Ergebnisse diese Fragen noch nicht."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrativer Querschnitt: Lithiummetall im Kontakt mit einer profilierten Keramikoberfläche.",
+      "Drei Querschnitte aus der Röntgentomografie vergleichen die Oberflächengeometrien, in der Mitte das abgerundete Profil. Keine Aufnahme des Schwellentests bei 2 MPa."
+    ],
+    "referenceLabels": []
+  }
+}

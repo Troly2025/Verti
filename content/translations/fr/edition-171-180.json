@@ -1,0 +1,301 @@
+{
+  "eu-tap-huan-eudr-8-10-thang-12": {
+    "title": "L’UE programme deux séances sur le dépôt des déclarations de diligence raisonnée liées à la déforestation",
+    "summary": "La Commission européenne propose des démonstrations en ligne pour les opérateurs qui déposent des déclarations. Les fournisseurs vietnamiens peuvent préparer avec les importateurs les données relatives aux parcelles et aux expéditions.",
+    "body": [
+      {
+        "heading": "Deux dates, un seul thème",
+        "paragraphs": [
+          "La Commission a annoncé deux démonstrations en ligne pour les opérateurs en amont qui déposent des déclarations de diligence raisonnée au titre du règlement de l’UE sur la déforestation (RDUE, ou EUDR). Elles commencent toutes deux à 14 h à Genève et à 20 h au Viet Nam, le 8 ou le 10 décembre 2026. Il existe deux liens d’inscription distincts. Le nombre de places disponibles n’a pas été vérifié."
+        ]
+      },
+      {
+        "heading": "Ce qu’il faut tester avec un importateur",
+        "paragraphs": [
+          "Le serveur distinct ACCEPTANCE est réservé aux essais ; les dépôts sur ce serveur n’ont aucun effet juridique. Tester d’abord le fichier des parcelles au format GeoJSON, puis rapprocher séparément les registres d’achats, les stocks et les identifiants de lots expédiés. Des coordonnées valides ne prouvent pas que plusieurs acheteurs n’ont pas revendiqué, au total, plus que la récolte effective. Le ministère vietnamien de l’Agriculture et de l’Environnement a donné l’exemple d’un producteur qui vend une récolte de dix tonnes de café à plusieurs acheteurs."
+        ]
+      },
+      {
+        "heading": "Ce que la formation ne fait pas",
+        "paragraphs": [
+          "Les séances présentent le logiciel. Elles ne certifient pas la conformité d’une entreprise, ne remplacent pas la preuve d’origine et ne se substituent pas au dialogue entre les importateurs européens et les fournisseurs vietnamiens."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Caféier dans la province de Đắk Lắk",
+      "Fleurs de caféier robusta à Đắk Lắk"
+    ],
+    "referenceLabels": []
+  },
+  "semicon-japan-2026-dong-goi-chip-thuy-si": {
+    "title": "SEMICON Japan, du 9 au 11 décembre : encapsulation avancée et exposants suisses",
+    "summary": "SEMI organise son salon à Tokyo Big Sight. Le programme inclut un sommet sur l’automatisation des étapes finales ; Swissmem et Switzerland Global Enterprise partagent un stand.",
+    "body": [
+      {
+        "heading": "Quand, où et comment participer ?",
+        "paragraphs": [
+          "SEMICON Japan se tient du 9 au 11 décembre à Tokyo Big Sight. Le sommet SATAS sur l’automatisation et les normes des étapes finales est prévu le 9 décembre de 13 h 30 à 15 h, heure du Japon (5 h 30–7 h à Genève, 11 h 30–13 h au Viet Nam), au TechSTAGE SAKURA, dans les salles 605–606 de la Conference Tower. Les visiteurs s’inscrivent sur le site officiel ; la disponibilité pour la session n’a pas été vérifiée."
+        ]
+      },
+      {
+        "heading": "Qui figure sur le plan ?",
+        "paragraphs": [
+          "SEMI indique Swissmem et Switzerland Global Enterprise au stand E7990, et Evatec au stand E3808. L’annuaire donne un point de départ pour parler d’équipements, d’interfaces de données et de qualification des machines. Il ne constitue ni une preuve d’accord commercial ni une preuve de participation vietnamienne."
+        ]
+      },
+      {
+        "heading": "Quelles questions poser aux fournisseurs ?",
+        "paragraphs": [
+          "Une équipe d’encapsulation peut demander quelles interfaces et quels enregistrements de lots la machine prend en charge, comment la répétabilité est démontrée et où elle peut être testée sur des échantillons du client. Au salon, ces questions sont plus utiles que de demander simplement si elle est disponible."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Conference Tower du Tokyo Big Sight à Ariake"
+    ],
+    "referenceLabels": []
+  },
+  "mem-ttt-robot-hai-tay-bo-nho": {
+    "title": "Mem-TTT aide un robot à deux bras à se souvenir de ses gestes lors de quatre essais",
+    "summary": "La prépublication indique que la moyenne sur quatre tâches est passée de 33,5 % à 77,8 % sur un robot physique. Ce n’est ni le taux de réussite de l’ensemble des essais ni une preuve de fiabilité en production.",
+    "body": [
+      {
+        "heading": "Se souvenir de ce qui n’est plus visible",
+        "paragraphs": [
+          "Mingzhe Ye et ses collègues ont ajouté un module de mémoire à une stratégie de commande robotique fondée sur l’image et le langage. Le système stocke des informations sur ses observations visuelles et ses actions. Les essais lui demandent notamment de se rappeler l’objet vu avant la fermeture d’un couvercle, le nombre d’appuis sur un bouton et la zone déjà essuyée d’un bol après occultation."
+        ]
+      },
+      {
+        "heading": "Deux façons de compter les résultats",
+        "paragraphs": [
+          "Dans la prépublication, la moyenne non pondérée des quatre tâches à deux bras passe de 33,5 % à 77,8 %. En réunissant plutôt les 105 essais par méthode, on obtient 29/105 contre 75/105, soit 27,6 % et 71,4 %. L’écart s’explique par le nombre différent d’essais pour chaque tâche."
+        ]
+      },
+      {
+        "heading": "Quels essais ensuite ?",
+        "paragraphs": [
+          "La mémoire peut aider dans des tâches en plusieurs étapes lorsque la caméra ne voit plus le signal initial. Les auteurs ont testé quatre tâches : cela ne démontre pas une fiabilité sur d’autres robots ou en usine. Des essais avec des objets différents, des tâches plus longues et un éclairage inhabituel seraient utiles."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Réussite moyenne par tâche avant et après l’ajout de la mémoire"
+    ],
+    "referenceLabels": []
+  },
+  "wto-g90-tham-van-can-can-thanh-toan-tri-gia-hai-quan": {
+    "title": "L’OMC prévoit des consultations début 2027 sur deux propositions du G-90",
+    "summary": "Le 30 novembre à Genève, la présidente des négociations sur le commerce et le développement à l’OMC a indiqué vouloir consulter les membres début 2027 sur les procédures de balance des paiements et l’évaluation en douane pour les pays les moins avancés. Aucune nouvelle règle n’a été adoptée.",
+    "body": [
+      {
+        "heading": "Après la discussion du 26 novembre",
+        "paragraphs": [
+          "Le 30 novembre, au Comité des négociations commerciales de l’OMC, l’ambassadrice de Djibouti Kadra Ahmed Hassan a annoncé son intention de consulter de manière informelle les membres intéressés début 2027 afin de définir des axes de travail concrets. Le G-90 avait exposé son approche le 26 novembre ; certains membres ont demandé plus de temps pour l’examiner. L’OMC n’a pas communiqué de date précise."
+        ]
+      },
+      {
+        "heading": "Deux questions distinctes",
+        "paragraphs": [
+          "La première concerne la simplification des procédures pour les mesures temporaires de balance des paiements que les membres en développement admissibles peuvent prendre au titre de l’article XVIII:B du GATT. La seconde concerne des flexibilités d’évaluation en douane destinées aux pays les moins avancés ; le compte rendu du 30 novembre mentionne une proposition de valeur minimale. L’évaluation en douane détermine l’assiette du droit, pas son taux."
+        ]
+      },
+      {
+        "heading": "Ce que le Viet Nam peut suivre",
+        "paragraphs": [
+          "En tant que membre en développement de l’OMC, le Viet Nam peut suivre le premier volet. La flexibilité d’évaluation décrite concerne les pays les moins avancés et non le Viet Nam. Les prochains éléments utiles seront le périmètre des consultations et d’éventuels textes publics précisant les bénéficiaires et les mesures couvertes. Une consultation ne justifie pas de changer les déclarations en douane ni les hypothèses de coûts d’importation."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Siège de l’OMC vu depuis le parc William Rappard à Genève"
+    ],
+    "referenceLabels": []
+  },
+  "pocketrl-hau-huan-luyen-ai-mot-rtx-5090": {
+    "title": "PocketRL teste le post-entraînement d’un modèle d’IA de sept milliards de paramètres sur une seule RTX 5090",
+    "summary": "DualverseAI signale une exécution sélectionnée de moins de huit heures, avec une location de GPU estimée à 4,71 dollars. Ce n’est pas le coût d’un entraînement à partir de zéro, et le résultat n’a pas encore été reproduit de façon indépendante.",
+    "body": [
+      {
+        "heading": "Un essai, pas le coût d’un modèle de fondation",
+        "paragraphs": [
+          "Dans leur prépublication du 27 novembre, Stephen Chung et Wenyu Du décrivent une exécution de post-entraînement d’un modèle de langage existant de sept milliards de paramètres. Ils ont utilisé un apprentissage par renforcement à récompenses vérifiables sur une RTX 5090, sans transférer le calcul vers le processeur central. Ils rapportent une baisse de 84 % de la mémoire d’entraînement dans la configuration testée."
+        ]
+      },
+      {
+        "heading": "Ce que couvre l’estimation de location",
+        "paragraphs": [
+          "Les auteurs estiment à 4,71 dollars la location du GPU pour une exécution de moins de huit heures. Ce montant dépend de leurs hypothèses de location et exclut les coûts de recherche, de données et de matériel. Les comparaisons avec d’autres modèles de taille similaire dans l’étude ne démontrent pas d’économies équivalentes pour chaque modèle ou tâche."
+        ]
+      },
+      {
+        "heading": "Comment la méthode réduit la mémoire et que tester ensuite ?",
+        "paragraphs": [
+          "L’approche compresse l’information servant à mettre à jour chaque couche et conserve un reste d’arrondi afin de ne pas perdre les petites variations de poids. Si l’on reproduit ce résultat, de petits laboratoires pourraient réaliser certains essais de post-entraînement sur du matériel facilement disponible. Les tests portent sur le raisonnement mathématique ; le transfert à d’autres tâches, la stabilité et les coûts sur d’autres configurations restent à établir."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Carte graphique Palit GeForce RTX 5090 Gamerock vue du dessus"
+    ],
+    "referenceLabels": []
+  },
+  "gian-hang-thuy-si-vietwater-2027": {
+    "title": "Le pavillon suisse ouvre les inscriptions des exposants au Vietwater 2027 à Hô Chi Minh-Ville",
+    "summary": "Swissenviro reçoit les candidatures à son pavillon des technologies de l’eau et de l’environnement jusqu’au 6 août 2027. C’est un moyen de rencontrer des partenaires de distribution ou d’intégration, pas un marché public.",
+    "body": [
+      {
+        "heading": "Date limite et tarifs affichés",
+        "paragraphs": [
+          "Swissenviro prévoit de tenir son pavillon à Vietwater & WETV Expo du 3 au 5 novembre 2027 au Saigon Exhibition and Convention Center (SECC). Sa fiche fixe la date limite de candidature au 6 août 2027. Informa, l’organisateur de Vietwater, confirme les dates et le lieu, mais certaines rubriques de son site renvoient encore à des éditions précédentes.",
+          "Le formulaire 2027 indique 2 950 CHF pour une formule start-up d’environ 2 m², 6 450 CHF pour un stand de 6 m² et 500 CHF pour exposer des brochures. Il prévoit séparément 850 CHF de frais d’inscription, avec des exemptions pour certains groupes d’adhérents. L’application de ces frais à la seule présentation de brochures n’est pas claire. Vérifiez le coût total, la fiscalité, l’éligibilité et l’espace disponible auprès de Swissenviro. Son contact public est Urs Heutschi, urs.heutschi@swissenviro.ch."
+        ]
+      },
+      {
+        "heading": "Ce que peuvent faire les entreprises des deux pays",
+        "paragraphs": [
+          "Les fournisseurs suisses d’équipements de surveillance de l’eau, de pompes industrielles ou de systèmes de traitement peuvent chercher des distributeurs, intégrateurs et partenaires locaux de maintenance. Il leur sera aussi important de s’accorder sur l’étalonnage, l’entretien et l’intégration des données que de comparer les caractéristiques des machines.",
+          "Les entreprises vietnamiennes peuvent y évaluer les technologies et identifier des partenaires pour les déployer au Viet Nam. L’annonce ne confirme ni un dispositif de rencontres dédié en 2027, ni la liste des participants suisses, ni une opportunité de vendre en Suisse."
+        ]
+      },
+      {
+        "heading": "Un signal distinct dans le nord du Viet Nam",
+        "paragraphs": [
+          "La décision 2317/QĐ-TTg du 25 novembre 2026 approuve un plan de restauration des systèmes du Bắc Hưng Hải, du Nhuệ–Đáy et du Ngũ Huyện Khê. La section III.3 prévoit une surveillance automatisée en continu connectée au système national de données et nomme notamment Tân Lang, Cầu Giẽ et le pont Đình Tràng. C’est un signal utile pour les équipements et l’intégration des données, mais aucun appel d’offres ouvert, acheteur précis ni lien avec le salon n’a été vérifié."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration de deux ingénieurs devant des pompes exposées dans un salon des technologies de l’eau"
+    ],
+    "referenceLabels": []
+  },
+  "viet-nam-han-quoc-vkist-giai-doan-hai": {
+    "title": "Le Viet Nam et la Corée du Sud échangent les documents de la prochaine phase du VKIST",
+    "summary": "Les deux pays ont échangé à Séoul le 26 novembre les documents relatifs à l’approbation du projet et à l’aide. Le programme 2026–2033 vise à rapprocher recherche et industrie, mais cet échange n’atteste ni un versement ni un appel ouvert aux entreprises.",
+    "body": [
+      {
+        "heading": "Du projet aux documents officiels",
+        "paragraphs": [
+          "Selon l’Institut vietnamo-coréen des sciences et technologies (VKIST), l’échange du 26 novembre à Séoul a eu lieu lors d’une réunion avec l’Agence coréenne de coopération internationale (KOICA). Le VKIST fait état d’une aide non remboursable de 39 milliards de wons, soit environ 30 millions de dollars américains au taux de référence du projet. Il s’agit du montant annoncé, pas d’une somme déjà versée."
+        ]
+      },
+      {
+        "heading": "Un problème industriel peut orienter la recherche",
+        "paragraphs": [
+          "Un exemple antérieur est le travail conjoint du VKIST et de l’Institut coréen des sciences et technologies (KIST) chez Hyundai Aluminum Vina. Selon le ministère vietnamien des Sciences, l’équipe a conçu un dispositif pour récupérer l’aluminium des eaux usées d’anodisation et fabriquer de l’alun, puis déposé une demande de brevet. Le ministère n’a signalé ni contrat de transfert, ni ventes, ni exploitation commerciale durable.",
+          "Ce cas est utile car il part d’un flux réel d’eaux usées dans une usine identifiée. Un usage commercial dépend encore des coûts d’exploitation, de la fiabilité, de la qualité du produit, du financement de l’essai et de la répartition des droits sur les résultats."
+        ]
+      },
+      {
+        "heading": "Ce qu’il faut suivre en 2027",
+        "paragraphs": [
+          "Le ministère vietnamien a demandé un programme de travail concret pour 2027 et invité le KIST à étudier un soutien à l’incubateur de technologies industrielles de Cần Thơ. Ce n’est pas une enveloppe confirmée pour la ville au titre de la phase 2. Un plan public de mise en œuvre, une liste de projets ou un moyen pour les entreprises de proposer des problèmes à tester seraient des étapes significatives."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration de travaux sur le traitement de fluides dans un laboratoire pilote"
+    ],
+    "referenceLabels": []
+  },
+  "co2-tu-khong-khi-dien-phan-1000-gio": {
+    "title": "Transformer le CO₂ capté en CO : ce que montre un essai de 1 000 heures",
+    "summary": "Une équipe américano-sud-coréenne a alimenté un électrolyseur directement avec le liquide de captage du CO₂. La cellule d’essai a fonctionné de manière stable pendant 1 000 heures. Les 22 GJ par tonne de CO sont une estimation modélisée, pas une mesure en usine.",
+    "body": [
+      {
+        "heading": "Éviter la production préalable d’un flux de CO₂ purifié",
+        "paragraphs": [
+          "Le 27 novembre 2026, Hengzhou Liu et ses collègues ont publié dans Nature Energy une façon de combiner le captage direct dans l’air et l’électrolyse. Au lieu d’extraire du liquide de captage un flux purifié de dioxyde de carbone pour l’envoyer dans un dispositif distinct, ils ont alimenté une cellule électrochimique avec le liquide chargé pour obtenir du monoxyde de carbone (CO), une matière première chimique industrielle.",
+          "Le point clé est de contrôler le passage des protons dans la membrane. Ils aident à libérer localement le CO₂ à partir des espèces dissoutes issues du captage, mais en trop grand nombre ils peuvent favoriser la production concurrente d’hydrogène. L’hydrogène fourni à l’électrode opposée apporte ces protons : le dispositif ne fonctionne donc pas avec de l’air et de l’électricité seulement."
+        ]
+      },
+      {
+        "heading": "Durabilité mesurée, énergie modélisée",
+        "paragraphs": [
+          "L’équipe indique un essai de durabilité d’environ 1 000 heures à 100 mA/cm² et près de 1 V. L’utilisation du CO₂ annoncée à plus de 90 % concerne la configuration expérimentale. Ce n’est pas la proportion du CO₂ de l’air captée dans le flux qui traverse un contacteur.",
+          "Le modèle complémentaire évalue l’énergie totale à environ 22 GJ par tonne de CO. Produire les 72 kg d’hydrogène retenus dans le modèle représente à lui seul environ 11,52 GJ par tonne, en supposant un électrolyseur à eau ayant un rendement de 75 % sur la base du pouvoir calorifique inférieur. La tension de la cellule ne résume donc pas la consommation d’une usine entière."
+        ]
+      },
+      {
+        "heading": "Ce qui reste à déterminer",
+        "paragraphs": [
+          "L’essai montre une piste pour supprimer une étape entre captage et production chimique. La compétitivité dépend encore du prix et de l’approvisionnement de l’électricité, du recyclage du liquide de captage, de la durabilité à grande échelle et de la purification du gaz. L’étude ne démontre pas un retrait net de carbone : celui-ci dépend des émissions liées à l’énergie et du stockage durable du carbone plutôt que de son retour dans l’atmosphère lors de l’utilisation du produit."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration d’un ingénieur près d’un équipement électrochimique en laboratoire"
+    ],
+    "referenceLabels": []
+  },
+  "wipo-khoa-soan-don-sang-che-2027": {
+    "title": "L’OMPI ouvre les candidatures à sa formation 2027 en rédaction de brevets",
+    "summary": "La formation en anglais se déroule en trois phases, dont une semaine en présentiel à Genève. Les candidatures ferment le 15 janvier 2027. Les frais ne couvrent ni le trajet ni le logement.",
+    "body": [
+      {
+        "heading": "De la description de l’invention à la définition des revendications",
+        "paragraphs": [
+          "Le 30 novembre 2026, l’Académie de l’OMPI a ouvert les candidatures à la sixième édition de son programme international de formation à la rédaction de brevets, organisé avec la Fédération internationale des conseils en propriété intellectuelle (FICPI). En anglais, il couvre l’analyse de l’invention, la description et les revendications. L’OMPI invite à candidater les conseils en brevets, les agents de transfert de technologie, les personnes travaillant avec des inventeurs et les chercheurs."
+        ]
+      },
+      {
+        "heading": "Dates et admissibilité à vérifier",
+        "paragraphs": [
+          "Les candidatures ferment le 15 janvier 2027. Les bases sont étudiées en ligne du 13 avril au 12 juin, puis un atelier a lieu à Genève du 21 au 25 juin et un mentorat en ligne du 27 juillet au 29 octobre. Les participants qui terminent le programme et réussissent l’évaluation finale reçoivent un certificat de l’OMPI. La séance d’information Zoom est prévue le mardi 15 décembre 2026 à 15 h 30 à Genève (21 h 30 au Viet Nam). Utilisez le lien en Sources. S’y inscrire ne vaut pas candidature à la formation.",
+          "L’annonce de l’Académie et le portail de candidature précisent tous deux qu’il faut un diplôme universitaire de premier cycle en droit, en sciences ou en technologie, ou au moins une année d’expérience professionnelle ou de recherche en rédaction de brevets ou en traitement de demandes. Il faut aussi maîtriser l’anglais à l’écrit et à l’oral et avoir des connaissances en propriété intellectuelle et en brevets équivalentes au cours DL-301 de l’OMPI."
+        ]
+      },
+      {
+        "heading": "Le tarif ne couvre pas le séjour à Genève",
+        "paragraphs": [
+          "Le portail indique un tarif ordinaire de 1 200 USD pour les professionnels et non-étudiants des pays développés, de 600 USD pour les candidats des pays en développement et des économies en transition, et de 400 USD pour les pays les moins avancés. Les bourses sont limitées ; confirmez votre catégorie avant de compter sur un tarif réduit ou une aide. Voyage, transport et hébergement pour l’atelier genevois ne sont pas compris.",
+          "Pour une équipe de recherche ou une université, l’utilité pratique peut être d’apprendre à décrire clairement un prototype et à formuler des revendications adaptées. Le certificat ne remplace pas les conditions d’accréditation professionnelle de la juridiction concernée."
+        ]
+      },
+      {
+        "heading": "Lire le manuel avant de décider de candidater",
+        "paragraphs": [
+          "La deuxième édition du manuel de l’OMPI, en anglais, est accessible gratuitement dans la rubrique Sources, indépendamment de la formation payante."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration de deux personnes discutant d’un prototype mécanique et de plans"
+    ],
+    "referenceLabels": [
+      "Inscription Zoom : 15 décembre, 15 h 30 à Genève",
+      "Portail de candidature, jusqu’au 15 janvier 2027",
+      "Manuel de rédaction de brevets de l’OMPI, gratuit, deuxième édition en anglais"
+    ]
+  },
+  "hydro-nuoc-bien-xuc-tac-9000-gio": {
+    "title": "Hydrogène d’eau de mer : les 9 000 heures dépendent d’une condition importante",
+    "summary": "Une équipe chinoise rapporte un essai de 9 000 heures d’un catalyseur dans de l’eau de mer additionnée d’une base. Ce n’est ni la durée de vie d’un dispositif complet, ni un résultat obtenu avec de l’eau de mer naturelle sans ajout alcalin.",
+    "body": [
+      {
+        "heading": "Un essai de durabilité du catalyseur, pas un résultat à l’échelle d’une usine",
+        "paragraphs": [
+          "L’étude de Bai Xu et ses collègues, dont des chercheurs des universités de Beihang et de Soochow, a été publiée dans Nature Synthesis le 27 novembre 2026. Elle teste du Ni@Mo-CoOₓ sur une électrode productrice d’hydrogène. Les ions chlorure de l’eau de mer peuvent endommager les matériaux. L’équipe décrit une couche amorphe qui résiste à la corrosion et favorise la réaction."
+        ]
+      },
+      {
+        "heading": "9 000 heures, 1 000 heures et environ 20 heures désignent des essais distincts",
+        "paragraphs": [
+          "Le tableau supplémentaire 2 indique un essai du catalyseur de 9 000 heures à 1 A/cm², dans la catégorie des électrolytes d’eau de mer additionnés d’une base. La figure supplémentaire 30c présente séparément un essai d’environ 20 heures en eau de mer naturelle, à environ 1 A/cm². Les 9 000 heures ne concernent pas ce dernier.",
+          "Les auteurs rapportent séparément qu’un électrolyseur complet à membrane échangeuse d’anions, sans métal noble, a fonctionné pendant 1 000 heures à 1 A/cm², sous 1,81 V et à 60 °C. Le dispositif et le test étaient différents."
+        ]
+      },
+      {
+        "heading": "Ce qui compterait pour une production sur le littoral",
+        "paragraphs": [
+          "Le résultat de durabilité répond à un obstacle mais ne fixe pas le coût de l’hydrogène d’une usine côtière. Une comparaison avec le prétraitement de l’eau nécessiterait de mesurer la consommation de base, le traitement des déchets et la durabilité de plusieurs modules recevant des eaux variables. Ce sont des questions pour la suite, pas des résultats de cette étude."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration éditoriale d’une petite cellule électrochimique dans un laboratoire côtier"
+    ],
+    "referenceLabels": []
+  }
+}

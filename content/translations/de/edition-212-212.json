@@ -1,0 +1,37 @@
+{
+  "eu-de-xuat-dao-luat-luong-tu": {
+    "title": "Die EU schlägt einen Quantum Act für gemeinsame Infrastruktur und den Transfer in den Markt vor",
+    "summary": "Die Europäische Kommission schlug am 25. November in Brüssel einen Rahmen vor, der Forschungsprogramme, Testinfrastruktur und Quantenfertigung verbindet. Zentral ist der gemeinsame Zugang zu Hardware, Software und Anlagen, die sich viele Labore und Firmen allein nicht leisten können. Es handelt sich um einen Vorschlag, nicht um geltendes Recht.",
+    "body": [
+      {
+        "heading": "Es geht um mehr als Quantencomputer",
+        "paragraphs": [
+          "Die Kommission will EU- und nationale Programme von der Forschung über Tests bis zur Fertigung aufeinander abstimmen. Erfasst sind Quantencomputing, -kommunikation, -sensorik und -messtechnik. Eine geplante wissenschaftliche und industrielle Dienstleistungsplattform soll den Zugang zu gemeinsam genutzter Hard- und Software verbessern. Spezialisierte Zentren würden Tests und Skalierung unterstützen."
+        ]
+      },
+      {
+        "heading": "Wo gemeinsam genutzte Anlagen helfen könnten",
+        "paragraphs": [
+          "Auch ein gut aufgestelltes Team kann lange brauchen, um die Funktion eines Entwurfs ausserhalb des eigenen Labors einzuschätzen, wenn Prüfanlagen, geschultes Personal oder ein festes Validierungsverfahren fehlen. Bei transparenten Zugangsregeln, vergleichbaren Messungen und genügend Kapazität könnten gemeinsame Anlagen Tests auf unterschiedlichen Geräten und die Vorbereitung der Fertigung erleichtern. Das ist ein möglicher Vorteil, kein gemessener Effekt."
+        ]
+      },
+      {
+        "heading": "Ein Fondsvorschlag ist keine Förderzusage",
+        "paragraphs": [
+          "Die Kommission schlug auch einen staatlichen Technologie-Eigenkapitalfonds vor, um bestimmte Technologieunternehmen bei Entwicklung und Wachstum zu unterstützen. Das bedeutet nicht, dass der Fonds in Betrieb ist, ein festes Budget hat oder Anträge entgegennimmt. Der Rechtsakt muss noch das EU-Gesetzgebungsverfahren durchlaufen. Die Ankündigung allein schafft keine Zugangsrechte für Teams ausserhalb der EU."
+        ]
+      },
+      {
+        "heading": "Worauf als Nächstes zu achten ist",
+        "paragraphs": [
+          "Drei sinnvolle Anhaltspunkte sind die teilnehmenden Einrichtungen, deren Nutzungsberechtigte und die Wartezeiten für Geräte. Wenn diese Angaben öffentlich sind, lässt sich besser beurteilen, ob das Netz Forschung, Tests und Fertigung tatsächlich miteinander verbindet oder nur auf dem Papier."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionelle Illustration: zwei Forschende und ein Verdünnungskryostat im Quantenlabor.",
+      "Schema von der Forschung über gemeinsam genutzte Prüfinfrastruktur bis zum Ausbau der Fertigung."
+    ],
+    "referenceLabels": []
+  }
+}

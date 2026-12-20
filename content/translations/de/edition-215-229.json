@@ -1,0 +1,372 @@
+{
+  "chip-quang-hyperon-64-to-hop": {
+    "title": "Der Photonikchip HyperON wurde für 64 Kombinationen geprüft, aber nicht gleichzeitig",
+    "summary": "Am 24. November veröffentlichte Nature Communications ein angenommenes Manuskript von Yun-Long Nie und Kollegen über HyperON. Das Team mit Forschenden der Shanghai Jiao Tong University prüfte vier Wellenlängen auf 16 Verarbeitungseinheiten. Die Messungen decken die Kombinationen ab, keinen gleichzeitigen Betrieb des gesamten Arrays.",
+    "body": [
+      {
+        "heading": "Wie Licht multipliziert",
+        "paragraphs": [
+          "Modulatoren verändern die Intensität optischer Signale, um Eingaben und Gewichtungen darzustellen. Zwei Arten der Aufteilung greifen ineinander: Mehrere Wellenlängen können eine Einheit durchlaufen, mehrere physische Einheiten teilen sich einen Chip. Elektronik bleibt beteiligt, etwa beim Aufsummieren im Bildfilterversuch."
+        ]
+      },
+      {
+        "heading": "64 Kombinationen bedeuten keine 64 zugleich aktiven Kanäle",
+        "paragraphs": [
+          "Im Test aus Abbildung 4e speiste das Team vier Wellenlängen gleichzeitig in eine Einheit ein und prüfte die 16 Einheiten nacheinander. Eine separate Bildfilter-Demonstration lief bei 64 GBaud mit einer Wellenlänge und einer Einheit. GBaud bezeichnet die Symbolrate, weder Bitrate noch Rechenoperationen pro Sekunde."
+        ]
+      },
+      {
+        "heading": "Beim Zifferntest lief nur die letzte Schicht auf dem Chip",
+        "paragraphs": [
+          "Der Test klassifizierte 500 Bilder handgeschriebener Ziffern mit 91,8 % Genauigkeit, gegenüber 96,2 % in der Simulation. Auf dem Photonikchip lief nur die letzte vollständig verknüpfte Schicht; die vorherigen waren elektronisch. Das zeigt keinen rein optischen Betrieb des Netzes."
+        ]
+      },
+      {
+        "heading": "Was ein grösserer Test messen müsste",
+        "paragraphs": [
+          "Die Kombinationen derselben Architektur lassen sich auf Genauigkeit prüfen. Ein Vergleich mit elektronischen Beschleunigern erfordert gleichzeitigen Betrieb und Messungen von Geschwindigkeit, Energie und Genauigkeit des Gesamtsystems einschliesslich Lichtquellen und Signalwandlung. Die Spitzenschätzungen der Autoren ersetzen den Versuch nicht."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration eines Forschers, der farbiges Licht auf einem Photonikchip führt"
+    ],
+    "referenceLabels": []
+  },
+  "pin-kem-70000-chu-ky-phong-thi-nghiem": {
+    "title": "Eine Zinkzelle erreichte im Labor 70.000 Hochstromzyklen: Was zeigt die Zahl?",
+    "summary": "Ein Team aus Singapur prüfte für wässrige Zinkbatterien eine positive Elektrode aus fluoriertem amorphem Vanadiumoxid. Das angenommene Manuskript in Nature Communications berichtet 70.000 Zyklen im Hochstrom-Laborversuch. Das belegt Haltbarkeit im Labor, keine nachgewiesene Nutzungsdauer kommerzieller Batterien.",
+    "body": [
+      {
+        "heading": "Was die Forschenden geändert haben",
+        "paragraphs": [
+          "Haobin Song und Kollegen von der National University of Singapore und der Singapore University of Technology and Design brachten Fluor in das amorphe Vanadiumoxid der positiven Elektrode ein. Vanadium-Fluor-Bindungen vermindern laut Autoren die Auflösung im wässrigen Elektrolyten und erhalten Wege für Zinkionen. Der Verlag machte das angenommene Manuskript am 23. November 2026 öffentlich."
+        ]
+      },
+      {
+        "heading": "Wie die 70.000 Zyklen gemessen wurden",
+        "paragraphs": [
+          "Bei einem spezifischen Strom von 100 A/g erreichte die Zelle nach 70.000 Zyklen 138,1 mAh/g, nahe der Anfangskapazität desselben Versuchs. Eine getrennte Prüfung bei variierter Stromstärke ergab 155,6 mAh/g bei 200 A/g. Beide Angaben beziehen sich auf das Aktivmaterial der positiven Elektrode, nicht das Gesamtgewicht der Batterie."
+        ]
+      },
+      {
+        "heading": "In etwa sechs Monaten gab es sechs Wechsel auf der Zinkseite",
+        "paragraphs": [
+          "Ein weiterer Versuch mit höherer Beladung der positiven Elektrode von 20 mg/cm² bei 0,1 A/g lief 500 Zyklen über etwa sechs Monate. Laut Methode wurden negative Zinkelektrode und benachbarte Membran wegen Korrosion und Dendriten sechsmal ersetzt; dabei wurde jeweils etwas Elektrolyt nachgefüllt. Die positive Elektrode blieb unverändert. Es waren keine 500 Zyklen ohne Teilewechsel."
+        ]
+      },
+      {
+        "heading": "Was der grössere Prototyp zeigt und was nicht",
+        "paragraphs": [
+          "Ein separater Stapelprototyp erreichte im 16. Zyklus maximal 1,41 Ah und über rund 190 Zyklen im Durchschnitt etwa 1,09 Ah. Die Befunde stützen eine höhere Haltbarkeit der positiven Elektrode unter den Testbedingungen; Korrosion auf der Zinkseite bleibt eine Herausforderung. Vor Aussagen zur Nutzungsdauer müsste eine komplette, unveränderte Batterie unter den vorgesehenen Lasten und Einsatzzyklen geprüft werden."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration eines Technikers, der eine Zinkzelle und ihre Elektrodenschichten im Labor prüft"
+    ],
+    "referenceLabels": []
+  },
+  "bepicolombo-hop-tac-chau-au-nhat-ban": {
+    "title": "BepiColombo erreicht den Merkurorbit: Wie Europa und Japan die Arbeit aufteilen",
+    "summary": "Nach acht Jahren Reise trat BepiColombo trotz eines vorzeitig beendeten Triebwerksmanövers in eine Merkurumlaufbahn ein. Die Europäische Weltraumorganisation (ESA) und die japanische Raumfahrtagentur JAXA bestätigten, dass die Sonde sicher war. Die Trennung der beiden Forschungsorbiter ist in Deutschland weiterhin am 9. Dezember und in Japan am 10. Dezember vorgesehen.",
+    "body": [
+      {
+        "heading": "Eine Reise, zwei Wissenschaftsmissionen",
+        "paragraphs": [
+          "Die MPO-Sonde der ESA untersucht den Planeten von der Oberfläche bis zum Inneren. JAXAs Mio konzentriert sich auf die Magnetosphäre. Die Partner teilten die interplanetare Reise und werden nach der Trennung getrennte Orbiter betreiben. Die Daten zum Planeten und seiner Umgebung können sich ergänzen."
+        ]
+      },
+      {
+        "heading": "Die Anomalie zeigte eine gemeinsame Abhängigkeit",
+        "paragraphs": [
+          "Laut ESA lieferte das Manöver vom 21. November rund 77 % der geplanten Geschwindigkeitsänderung. Die erste Umlaufperiode betrug 75 statt 58 Stunden. Das Kontrollteam passte die restlichen Manöver an. Den Informationen vom 23.–24. November zufolge blieb Mios Trennungstermin unverändert. Beide Missionen nutzen unterschiedliche Expertise, hängen aber vor der Trennung von gemeinsamen Operationen ab."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration einer Raumsonde und zweier Umlaufbahnen um Merkur"
+    ],
+    "referenceLabels": []
+  },
+  "euclid-quasar-vu-tru-som": {
+    "title": "Euclid entdeckt einen Quasar aus der Zeit, als das Universum nur 630 Millionen Jahre alt war",
+    "summary": "Am 24. November meldete die Europäische Weltraumorganisation (ESA) den Quasar J1504+6252. Das James-Webb-Weltraumteleskop half, die Masse seines zentralen Schwarzen Lochs auf rund 360 Millionen Sonnenmassen zu schätzen. Ein so massereiches Objekt zu so früher Zeit wirft Fragen zum Wachstum der ersten Schwarzen Löcher auf.",
+    "body": [
+      {
+        "heading": "Erst grossflächig suchen, dann genau beobachten",
+        "paragraphs": [
+          "Euclid nutzte grossflächige Infrarotdaten für die Suche nach seltenen Kandidaten. Nachbeobachtungen mit Bodenteleskopen sowie Hubble und Webb klärten die Natur der Quelle. Die Rotverschiebung von 8,13 entspricht einem Blick rund 13,1 Milliarden Jahre zurück. Die 630 Millionen Jahre sind das Alter des Universums bei Aussendung des Lichts, nicht das Alter des Schwarzen Lochs."
+        ]
+      },
+      {
+        "heading": "Ein Fall als Ausgangspunkt für Forschung",
+        "paragraphs": [
+          "Der Quasar nahm zur beobachteten Zeit verhältnismässig langsam Materie auf. Daraus folgt nicht direkt, wie er früher wuchs. Fände man weitere seltene Quasare und vergliche ihre Akkretionsraten, liesse sich zwischen Modellen besser unterscheiden, ohne sich auf ein einzelnes Objekt zu stützen."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration eines Quasars mit heller Akkretionsscheibe vor einem Sternfeld"
+    ],
+    "referenceLabels": []
+  },
+  "kiem-chung-ban-chung-minh-riemann-lean": {
+    "title": "Vorgeschlagener Beweis der Riemannschen Vermutung besteht mehrere Maschinenprüfungen",
+    "summary": "In einem Bericht vom 24. November meldete MIT-Mathematiker Andrew Sutherland unabhängige Prüfungen eines formalen Beweises der Riemannschen Vermutung. Das ist ein wichtiger Meilenstein, keine Entscheidung über die Vergabe des Millennium-Preises.",
+    "body": [
+      {
+        "heading": "Was wurde geprüft?",
+        "paragraphs": [
+          "Die Prüfer kompilierten 175.187 Lean-Module und liessen alle durch den Beweiskern überprüfen. Zwei unabhängig geschriebene Kerne akzeptierten den vollständigen Export ebenfalls. Geprüft wurden die beabsichtigten Aussagen der fünf Hauptsätze, einschliesslich der Riemannschen Vermutung nach Mathlib, und nicht bloss die Ausführbarkeit des Codes."
+        ]
+      },
+      {
+        "heading": "Ein genau begrenzter Umfang",
+        "paragraphs": [
+          "Die geprüften verallgemeinerten Aussagen betreffen Dirichlet-L-Funktionen, nicht alle Verallgemeinerungen. Die öffentlichen Dateien ermöglichen Nachprüfung und Wiederholung; die Anzahl der Module verrät nicht, welche mathematische Idee ausschlaggebend war."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration eines Mathematikers an der Tafel und zweier Rechner bei der Beweisprüfung"
+    ],
+    "referenceLabels": []
+  },
+  "eu-dieu-tra-vat-lieu-composite": {
+    "title": "EU eröffnet Schutzmassnahmenuntersuchung zu bestimmten Verbundwerkstoff-Vorprodukten",
+    "summary": "Am 23. November teilte die Europäische Union (EU) der Welthandelsorganisation (WTO) die gleichentags eröffnete Schutzmassnahmenuntersuchung zu Einfuhren bestimmter Verbundwerkstoff-Vorprodukte mit. Für Unternehmen gelten zwei Fristen ab Eröffnung.",
+    "body": [
+      {
+        "heading": "Fünfzehn Tage für die Kontaktaufnahme",
+        "paragraphs": [
+          "Laut Notifizierung G/SG/N/6/EU/6 können sich Beteiligte möglichst bald und spätestens 15 Tage nach Eröffnung bei der Europäischen Kommission melden. Die Kommission bevorzugt E-Mail. Die Eröffnungsbekanntmachung legt Produktumfang und Einreichungsverfahren dar."
+        ]
+      },
+      {
+        "heading": "Einundzwanzig Tage für Angaben oder Antrag auf Anhörung",
+        "paragraphs": [
+          "Fragebogenantworten, schriftliche Stellungnahmen und Belege sind innerhalb von 21 Tagen ab Eröffnung einzureichen. Innerhalb derselben Frist kann eine Anhörung beantragt werden. Untersucht wird, ob steigende Einfuhren die heimische Industrie ernsthaft schädigen oder bedrohen. Die WTO-Meldung betrifft die Verfahrenseröffnung und kündigt keinen Zoll und keine Quote an."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration von Fachkräften in einer Fabrik bei der Prüfung einer Materialprobe"
+    ],
+    "referenceLabels": []
+  },
+  "g20-thuong-mai": {
+    "title": "G20-Wirtschaften öffnen Märkte und errichten im selben Halbjahr neue Hürden",
+    "summary": "Die G20-Mitglieder führten im ersten Halbjahr 2026 282 handelserleichternde Massnahmen ein, mehr als im ganzen Jahr 2025. Auf der Einfuhrseite erfassten neue beschränkende und sonstige nicht erleichternde Massnahmen laut WTO-Bericht vom 23. November aber einen wesentlich höheren Handelswert.",
+    "body": [
+      {
+        "heading": "Mehr Aktivität in beide Richtungen",
+        "paragraphs": [
+          "Die WTO zählte 206 neue beschränkende oder sonstige nicht erleichternde Massnahmen gegenüber 194 im ganzen Jahr 2025. Bei Erleichterungen waren es 282 gegenüber 225. Die Berichtsperioden sind verschieden lang. Eine Massnahme kann ein Produkt oder mehrere Branchen erfassen. Die reine Anzahl verrät Exporteuren wenig über den Gesamteffekt auf ihr Geschäft."
+        ]
+      },
+      {
+        "heading": "Der Wert der betroffenen Einfuhren",
+        "paragraphs": [
+          "Neue nicht erleichternde Einfuhrmassnahmen betrafen im ersten Halbjahr 2026 rund zwei Billionen US-Dollar oder 12,9 % der G20-Importe; neue Einfuhrerleichterungen etwa 977 Milliarden oder 6,4 %. Seit 2009 eingeführte beschränkende oder sonstige nicht erleichternde Einfuhrmassnahmen, die am 30. Juni noch galten, erfassten 29,6 % der G20-Einfuhren, gegenüber 27,9 % Ende 2025. Gemessen wird der betroffene Handel, nicht die von Firmen gezahlten Zölle."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration eines Frachtschiffs, von Kränen und eines Arbeiters im Containerhafen"
+    ],
+    "referenceLabels": []
+  },
+  "drovid-nhan-hieu": {
+    "title": "Von Patagonien auf 57 Märkte: Drovid bringt eine chilenische Marke ins Ausland",
+    "summary": "Nach einer Wanderung 2014 fragte sich Cristian León Ibarra, ob man Waldbrandgefahren früher erkennen könnte. Als seine Firma Drovid einen Abnehmer für ihre Technik fand, stand sie vor einer weiteren Aufgabe: Markenschutz auf den Zielmärkten.",
+    "body": [
+      {
+        "heading": "Von Signalen aus der Luft zur Kaufzusage",
+        "paragraphs": [
+          "Im Nationalpark Torres del Paine sah Ibarra die Folgen eines früheren Waldbrands. Sein Team entwickelte später Software, die Daten an Bord von Drohnen verarbeitet und Rauch, Feuer und Risikofaktoren erkennt. Ein kommerzieller Pilotversuch in 2.500 Hektar Mischwald in Chile führte zur Kaufzusage eines Forstunternehmens. Das zeigt Kundeninteresse, aber keine Erkennungsrate über verschiedene Landschaften."
+        ]
+      },
+      {
+        "heading": "Eine internationale Anmeldung, getrennte Schutzentscheidungen",
+        "paragraphs": [
+          "Ibarra registrierte die Marke 2020 in Chile und schloss 2021 eine Vereinbarung über die Hauptdomain. Im August 2025 nutzte Drovid den chilenischen Eintrag, um über das von der WIPO verwaltete Madrider System Schutz zu beantragen. Von 57 benannten Märkten hatten 33 bei Veröffentlichung des WIPO-Berichts Schutz gewährt. China, Neuseeland, die Ukraine und die USA hatten vorläufige Zurückweisungen erlassen. Benannte Märkte und bestätigter Schutz sind für Exporteure verschiedene Kennzahlen."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration einer Drohne, die Rauch über einem bewaldeten Tal in Patagonien überwacht"
+    ],
+    "referenceLabels": []
+  },
+  "panama-ita-ii-2026": {
+    "title": "Panama beantragt Teilnahme an der ITA-Erweiterung und bereitet Zollzugeständnisse vor",
+    "summary": "Am 19. November 2026 wurden die WTO-Mitglieder über Panamas Antrag auf Teilnahme an der Erweiterung des Informationstechnologieabkommens von 2015 (ITA II) informiert. Damit beginnen die Arbeiten an Verpflichtungen. Das ist weder der vollzogene Beitritt noch ein sofortiger Zollabbau für alle zusätzlichen Produkte.",
+    "body": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Am 19. November 2026 wurden die WTO-Mitglieder über Panamas Antrag auf Teilnahme an der Erweiterung des Informationstechnologieabkommens von 2015 (ITA II) informiert. Damit beginnen die Arbeiten an Verpflichtungen. Das ist weder der vollzogene Beitritt noch ein sofortiger Zollabbau für alle zusätzlichen Produkte."
+        ]
+      },
+      {
+        "heading": "Entwurf einer Zollzugeständnisliste",
+        "paragraphs": [
+          "Panama übermittelte seine diplomatische Note am 26. Oktober. Eine behördenübergreifende Arbeitsgruppe soll eine Zollzugeständnisliste entwerfen. Botschafter Alfredo Suescum verband das Vorhaben mit einer wissensbasierten, innovativen und technologisch fortgeschrittenen Wirtschaft. Die Mitglieder begrüssten den Antrag und sehen der Prüfung des Entwurfs entgegen."
+        ]
+      },
+      {
+        "heading": "Was die Erweiterung bedeutet",
+        "paragraphs": [
+          "Panama nimmt am ursprünglichen ITA teil. ITA II ergänzt 201 Produkte, darunter Touchscreens, Navigationsgeräte und bestimmte medizinische Ausrüstungen. ITA-Zollzugeständnisse gelten nach dem Meistbegünstigungsprinzip und kommen auch anderen Ländern zugute.",
+          "Laut WTO beantragte Vietnam bereits früher 2026 die Teilnahme an ITA II. Ein Antrag ist kein vollzogener Beitritt."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "wto-101-students-2026": {
+    "title": "Mehr als 200 Studierende diskutieren Handelsregeln und WTO-Reform",
+    "summary": "«WTO 101: Trade Rules!» brachte am 18. November 2026 in Genf mehr als 200 Studierenden grundlegende Handelsthemen näher. Zwei Podien verbanden geltende Regeln mit Fragen zur Zukunft des Systems.",
+    "body": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "«WTO 101: Trade Rules!» brachte am 18. November 2026 in Genf mehr als 200 Studierenden grundlegende Handelsthemen näher. Zwei Podien verbanden geltende Regeln mit Fragen zur Zukunft des Systems."
+        ]
+      },
+      {
+        "heading": "Regeln und Reform",
+        "paragraphs": [
+          "Der WTO-Bericht vom 19. November schildert das erste Podium zum Rahmen für offenen, fairen und berechenbaren Handel für Unternehmen und Verbraucher. Das zweite befasste sich mit Politik und Praxis, die die Bedeutung der WTO erhalten sollen. Die Gespräche auf der Veranstaltung des Sekretariats sind kein verabschiedetes Reformpaket."
+        ]
+      },
+      {
+        "heading": "Ein verständliches Lernformat",
+        "paragraphs": [
+          "Sechs Young Professionals der WTO erklärten Themen in zugänglicher Sprache und gaben Einblicke aus dem Berufsalltag. Die stellvertretende Generaldirektorin Johanna Hill ermutigte am Schluss zu kritischem Denken und Ideen für zukünftige Handelspolitik. Ein vom Weltverband der Sportartikelindustrie unterstützter Empfang zum Netzwerken schloss das Treffen ab."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "wipo-wto-senior-officials-2027": {
+    "title": "WIPO und WTO nehmen Bewerbungen zum Programm für hohe Beamte im Bereich geistiges Eigentum an",
+    "summary": "WIPO und WTO nehmen Bewerbungen für ein Programm vom 1. bis 12. Februar 2027 in Genf entgegen. Es gibt zwanzig Plätze für qualifizierte Bewerber aus Empfängern technischer Hilfe. Die Frist endet am 30. November 2026, laut öffentlicher WIPO-Mitteilung um 23.59 Uhr mitteleuropäischer Zeit.",
+    "body": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "WIPO und WTO nehmen Bewerbungen für ein Programm vom 1. bis 12. Februar 2027 in Genf entgegen. Es gibt zwanzig Plätze für qualifizierte Bewerber aus Empfängern technischer Hilfe. Die Frist endet am 30. November 2026, laut öffentlicher WIPO-Mitteilung um 23.59 Uhr mitteleuropäischer Zeit."
+        ]
+      },
+      {
+        "heading": "Ein fachübergreifendes Programm",
+        "paragraphs": [
+          "Die Themen umfassen geistiges Eigentum und Digitalhandel; Patente, Innovation und Technologietransfer; sowie geistiges Eigentum, Handel und Gesundheit. Das Programm verbindet Lernen und fachlichen Austausch bei beiden Organisationen."
+        ]
+      },
+      {
+        "heading": "Teilnahme und Auswahl",
+        "paragraphs": [
+          "Gesucht sind hohe Beamte mit Verantwortung für geistiges Eigentum oder verwandte Politik, grosser Praxiserfahrung, ausgezeichnetem Englisch und einer Nominierung durch ihre Regierung. Die WTO verlangt den Online-Kurs zu handelsbezogenen Aspekten der Rechte des geistigen Eigentums (TRIPS) oder nachgewiesene gleichwertige Kenntnisse oder Berufserfahrung.",
+          "Berechtigung und Bewerbung garantieren keine Auswahl. Die zwanzig Plätze sind die Programmkapazität, keine nationale Quote."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "accessible-books-kazakhstan-2026": {
+    "title": "Barrierefreie Lehrbücher und digitale Fähigkeiten eröffnen in Kasachstan neue Lernmöglichkeiten",
+    "summary": "Ein Projekt verbindet Hochschullehrbücher mit Lesetechnik und unterstützt in Kasachstan selbstständigeres Lernen von Menschen mit Sehbehinderung. Im Bericht vom 3. November 2026 betont die WIPO, wie wichtig neben der Umwandlung der Bücher Schulungen für Produzenten, Lesende und Bibliotheken sind.",
+    "body": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Ein Projekt verbindet Hochschullehrbücher mit Lesetechnik und unterstützt in Kasachstan selbstständigeres Lernen von Menschen mit Sehbehinderung. Im Bericht vom 3. November 2026 betont die WIPO, wie wichtig neben der Umwandlung der Bücher Schulungen für Produzenten, Lesende und Bibliotheken sind."
+        ]
+      },
+      {
+        "heading": "Bücher und Fähigkeiten für ihre Nutzung entwickeln",
+        "paragraphs": [
+          "Die Kasachische Gesellschaft der Blinden setzt das Projekt mit dem von der WIPO geleiteten Accessible Books Consortium (ABC) um. Die Republik Korea finanziert es. Barrierefreie Lehrbücher werden hergestellt, und Studierende, Lehrkräfte und Bibliothekspersonal lernen den Umgang mit Lesegeräten und Anwendungen.",
+          "Ein vom DAISY-Konsortium benannter Spezialist schulte Personal in barrierefreier Produktion. Die Gesellschaft schätzt, dass über 1.000 Studierende mit Sehbehinderung profitieren könnten."
+        ]
+      },
+      {
+        "heading": "Zugang trägt zur beruflichen Entwicklung bei",
+        "paragraphs": [
+          "Die WIPO stellt Anel Akhmetkanova vor, eine Braille-Redakteurin in einem Rehabilitationszentrum in Almaty, die an etwa 50 Büchern mitgearbeitet hat. Im Projekt erlernte sie den Umgang mit zugänglichen digitalen Lehrbüchern und Lesetechnik und bereitete sich zugleich auf ein Studium im Verlagswesen vor.",
+          "Ihre Erfahrung verbindet Lernmaterialien, Fähigkeiten und Selbstständigkeit.",
+          "https://www.wipo.int/en/web/abc/w/news/2026/beyond-the-textbook-building-independent-lives-in-kazakhstan\n(Quelle: WIPO)"
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "cach-doc-tin-tren-verti": {
+    "title": "So lesen Sie die Meldungen auf dieser Seite",
+    "summary": "Diese unabhängige Seite berichtet auf Vietnamesisch und Englisch über Technologie, geistiges Eigentum und Welthandel. Unsere Meldungen stellen drei Fragen: Was ist neu, warum ist es wichtig und was bleibt unklar?",
+    "body": [
+      {
+        "heading": "Über VERTI",
+        "paragraphs": [
+          "Diese unabhängige Seite berichtet auf Vietnamesisch und Englisch über Technologie, geistiges Eigentum und Welthandel. Unsere Meldungen stellen drei Fragen: Was ist neu, warum ist es wichtig und was bleibt unklar?",
+          "Die Seite vertritt weder die Weltorganisation für geistiges Eigentum (WIPO) noch die Welthandelsorganisation (WTO) oder eine staatliche Stelle."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "wipo-co-so-du-lieu-luat-sang-che-2026": {
+    "title": "WIPO startet Datenbank zum Vergleich des Patentrechts verschiedener Rechtsordnungen",
+    "summary": "Dieselbe öffentliche Offenlegung kann sich je nach Rechtsordnung unterschiedlich auf eine Patentanmeldung auswirken. Die neue WIPO-Datenbank macht Unterschiede sichtbar, bevor man die Regeln im Detail liest.",
+    "body": [
+      {
+        "heading": "Vier Themen sind bereits verfügbar",
+        "paragraphs": [
+          "Die Datenbank vereint Informationen der Mitglieder des Ständigen Ausschusses für Patentrecht der WIPO. Suchen und filtern lassen sich Stand der Technik, Neuheit, erfinderische Tätigkeit und unschädliche Offenlegung, zum Beispiel durch Neuheitsschonfristen."
+        ]
+      },
+      {
+        "heading": "Die richtigen Regeln finden und prüfen",
+        "paragraphs": [
+          "Soweit vorhanden verlinkt die WIPO Prüfungsrichtlinien, Handbücher von Patentämtern und Gerichtsentscheidungen. Für eine Anmeldeentscheidung sind die geltenden Gesetze und die Praxis der jeweiligen Rechtsordnung zu prüfen.",
+          "Für 2027 plant die WIPO erste Ergänzungen zur ausreichenden Offenbarung, zum Ausschluss von der Patentierbarkeit sowie zu Ausnahmen und Beschränkungen von Patentrechten. Das sind geplante, derzeit nicht vorhandene Rubriken."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration der vergleichenden Patentrechtsdatenbank der WIPO",
+      "Vier Themen: Stand der Technik, Neuheit, erfinderische Tätigkeit und unschädliche Offenlegung"
+    ],
+    "referenceLabels": []
+  },
+  "wipo-doi-thoai-tai-chinh-tai-san-vo-hinh-2026": {
+    "title": "WIPO-Dialog: Wie Kreditgeber immaterielle Vermögenswerte berücksichtigen können",
+    "summary": "Der Genfer Dialog am 24. November betrachtete die Kreditgeberseite: Neben Bewertung zählen Zahlungsströme, die Qualität der verfügbaren Informationen und der Umgang mit einem notleidenden Kredit.",
+    "body": [
+      {
+        "heading": "Von Pilotprojekten zur Kreditentscheidung",
+        "paragraphs": [
+          "Am Vormittag brachten Unternehmen und Kreditgeber Erfahrungen ein, von der Nutzung von Marken bis zu Pilotfinanzierungen mit geistigem Eigentum als Grundlage. Die WIPO skizzierte Arbeiten zu Bewertungskompetenz, besserer Offenlegung und Pilotprojekten mit Banken."
+        ]
+      },
+      {
+        "heading": "Transparenz braucht vergleichbare Angaben",
+        "paragraphs": [
+          "Am Nachmittag wurde untersucht, wie sich in Abschlüssen nicht vollständig erfasste Vermögenswerte für Kreditgeber und Investoren sichtbarer machen lassen. Freiwillige Angaben können zusätzlichen Nutzen bringen; Vergleichbarkeit und Qualität bleiben Fragen. Zum Schluss wurde das Lernen aus realen Transaktionen betont, statt auf den perfekten Rahmen zu warten."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Originalgrafik zur Finanzierung auf Grundlage geistigen Eigentums"
+    ],
+    "referenceLabels": []
+  }
+}

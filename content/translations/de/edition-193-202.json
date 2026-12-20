@@ -1,0 +1,298 @@
+{
+  "wipo-angola-so-huu-tri-tue-thuong-mai-hoa-nghien-cuu": {
+    "title": "WIPO und Angola unterzeichnen eine Absichtserklärung zum Technologietransfer",
+    "summary": "Die WIPO berichtete am 27. November, Generaldirektor Daren Tang habe bei seinem am 20. November 2026 beendeten Besuch ein Memorandum mit Angolas Ministerium für Wissenschaft und Hochschulen unterzeichnet. Es betrifft die Verwaltung geistigen Eigentums, Technologietransfer und die Verwertung von Forschung an Hochschulen und Forschungsinstituten.",
+    "body": [
+      {
+        "heading": "Zwei Arbeitsbereiche in unterschiedlichem Stadium",
+        "paragraphs": [
+          "Unterzeichnet wurde die Absichtserklärung mit Angolas Ministerium für Hochschulbildung, Wissenschaft, Technologie und Innovation. Im Mittelpunkt stehen laut WIPO Hochschulen und Forschungseinrichtungen. Davon getrennt berichtet die WIPO über die gemeinsame Absicht, im Einklang mit Angola Vision 2050 eine nationale Politik und Strategie für geistiges Eigentum zu erarbeiten. Eine geltende Strategie ist das noch nicht."
+        ]
+      },
+      {
+        "heading": "Wo Forschung und Unternehmen zusammenkommen",
+        "paragraphs": [
+          "Im Technologiepark LuandaTech diskutierten Behördenvertreter, wie Hochschulen mit der Industrie vernetzt und Dienstleistungen zum geistigen Eigentum leichter zugänglich werden können. Bei einem Gespräch mit Angolas Industrie- und Handelskammer ging es ausserdem um geistiges Eigentum für kleine Unternehmen und Start-ups."
+        ]
+      },
+      {
+        "heading": "Von der Unterschrift zu konkreten Vereinbarungen",
+        "paragraphs": [
+          "Für die Bewertung der Wirkung ist entscheidend, welche Institutionen das Memorandum umsetzen und wie viele Projekte von der Klärung des Eigentums zu Pilotversuchen, Lizenzen oder Transferverträgen gelangen. Die Mitteilung nennt weder Budget noch Zeitplan oder abgeschlossene Geschäfte. Dieselben Fragen können Programme zwischen Hochschulen und Industrie in Vietnam bewerten helfen. Sie belegen nicht, dass das Modell in Angola bereits erfolgreich war."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration: WIPO und Angola unterzeichnen eine Absichtserklärung zum Technologietransfer"
+    ],
+    "referenceLabels": []
+  },
+  "phosphate-dien-cuc-dong-nitrate-amoniac": {
+    "title": "Phosphat verbessert an einer Kupferelektrode die Selektivität für Ammoniak aus Nitrat",
+    "summary": "In einer elektrochemischen Studie veränderte Phosphat die Bedingungen an einer Kupferelektrode. Zwei getrennte Vergleiche zeigten eine rund zehnfache Reaktionsrate beziehungsweise etwa die doppelte Elektronenselektivität für Ammoniak und Ammonium. Es war kein Test in einer Abwasseranlage.",
+    "body": [
+      {
+        "heading": "Nitrit ist ein schwieriges Zwischenprodukt",
+        "paragraphs": [
+          "Die online am 23. November 2026 veröffentlichte Studie untersuchte die Nitratreduktion an Kupfer. Nitrit kann erneut in Lösung gehen, bevor es weiter reduziert wird. Operando-Infrarotspektroskopie und Modellierung stützen einen Mechanismus, bei dem an Kupfer adsorbiertes Phosphat die Übertragung von Protonen aus Wasser an das Zwischenprodukt erleichtert."
+        ]
+      },
+      {
+        "heading": "Zwei Zahlen, zwei Vergleiche",
+        "paragraphs": [
+          "In einem Phosphatpuffer mit pH 7 erreichte die Elektrodenoberfläche bei hohen Reaktionsraten etwa pH 13. Bei fester Überspannung unter Berücksichtigung der lokalen Bedingungen lagen die Raten rund eine Grössenordnung über denen in einem Elektrolyten mit pH 13 in der Gesamtlösung. In einem separaten Vergleich führte Phosphat gegenüber einem Versuch ohne Phosphat zu rund doppelter Elektronenselektivität für Ammoniak und Ammonium. Die Werte messen unterschiedliche Ergebnisse gegenüber unterschiedlichen Kontrollen."
+        ]
+      },
+      {
+        "heading": "Kein Versuch in einer Abwasseranlage",
+        "paragraphs": [
+          "Der Befund deutet darauf hin, dass neben der Katalysatorwahl auch der Elektrolyt eine Rolle spielen kann. Für die Anwendung in realem Wasser wären Nachweise zu Haltbarkeit, Energiebedarf pro entfernter Nitratmenge, konkurrierenden Ionen und Rückgewinnung von Ammoniak oder Ammonium erforderlich. Weder die Forschungsmitteilung noch die Fachzusammenfassung belegen die Leistung im Anlagenmassstab."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration: Phosphat verbessert die Selektivität für Ammoniak aus Nitrat an einer Kupferelektrode"
+    ],
+    "referenceLabels": []
+  },
+  "pin-mat-troi-deo-perovskite-cigs-hieu-suat": {
+    "title": "Eine flexible Solarzelle erreichte 27,58 Prozent auf kleiner Fläche. Wie schnitt die grössere Zelle ab?",
+    "summary": "In einer am 27. November erschienenen Studie erreichte ein Team unter Leitung der Westlake University zertifizierte 27,58 Prozent Wirkungsgrad bei einer flexiblen Zelle von 0,0749 cm². Eine Zelle von 1,010 cm² erreichte zertifizierte 25,19 Prozent. Beides waren Laborzellen, keine kommerziellen Module.",
+    "body": [
+      {
+        "heading": "Zwei Absorber, eine schwierige Grenzfläche",
+        "paragraphs": [
+          "Das Design stapelt Perowskit auf einen Kupfer-Indium-Gallium-Diselenid-Absorber (CIGS), damit die Schichten verschiedene Teile des Sonnenspektrums nutzen können. Die raue CIGS-Oberfläche erschwert es, übliche molekulare Kontaktschichten gleichmässig zu schliessen. Zurückbleibende Defekte können den Wirkungsgrad senken.",
+          "Die Autoren entwickelten das starre Molekül Py6 für eine geordnetere Zwischenschicht. Es soll laut Studie einen dichteren Perowskitfilm und eine günstigere energetische Ausrichtung an der Grenzfläche ermöglichen."
+        ]
+      },
+      {
+        "heading": "27,58 und 25,19 Prozent stammen aus unterschiedlichen Zellgrössen",
+        "paragraphs": [
+          "Der beste gemeldete Messwert der 0,0749 cm² grossen Zelle lag bei 28,21 Prozent, der zertifizierte Wert bei 27,58 Prozent. Die 1,010 cm² grosse Zelle erreichte zertifizierte 25,19 Prozent und einen zertifizierten stabilisierten Wirkungsgrad von 25,16 Prozent. Ihre Fläche war rund 13,5-mal grösser und ihr zertifizierter Wirkungsgrad 2,39 Prozentpunkte niedriger. Allein der Vergleich belegt nicht, dass die Fläche den gesamten Unterschied verursachte."
+        ]
+      },
+      {
+        "heading": "Was die Tests nicht belegen",
+        "paragraphs": [
+          "Die Studie meldet 93,8 Prozent des anfänglichen Wirkungsgrads nach 400 Stunden Dauerbetrieb bei einer Sonnenintensität und 94,2 Prozent nach 5’000 Biegezyklen. Das sind separate Labortests, keine Messungen der Lebensdauer im Freien.",
+          "Die nächste Frage ist, ob sich der Kontakt in einem grösseren Modul gleichmässig aufbringen lässt und wie er sich bei Wärme, Feuchte und wiederholtem Biegen im Einsatz verhält. Die vorab verfügbare Studie weist keine Massenfertigung nach."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration einer im Licht gebogenen flexiblen Solarzelle",
+      "Vergleich von Zellflächen und zertifizierten Wirkungsgraden"
+    ],
+    "referenceLabels": []
+  },
+  "wipo-singapore-dao-tao-so-huu-tri-tue-thuc-hanh": {
+    "title": "Schulungsinstitute für geistiges Eigentum tauschen in Singapur Ansätze zur Vermittlung praktischer Fähigkeiten aus",
+    "summary": "Laut WIPO-Bericht vom 27. November 2026 trafen sich vom 19. bis 21. Oktober Schulungsinstitute aus acht Ländern, darunter Vietnam, und das ASEAN-Sekretariat in Singapur. Die WIPO-Akademie und IPOS International brachten 17 Teilnehmende zusammen.",
+    "body": [
+      {
+        "heading": "Vom Bewusstsein zur praktischen Fähigkeit",
+        "paragraphs": [
+          "Die Teilnehmenden verglichen Ansätze zur Ausbildung eines Lehrkräftepools, zur Anpassung von Kursinhalten und zum Ausbau des Online-Lernens. Auf dem Programm standen zwei Workshops und ein Podium zu Partnerschaften. Zur Sprache kamen unter anderem die wirtschaftliche Verwertung und Bewertung von geistigem Eigentum."
+        ]
+      },
+      {
+        "heading": "Was Vietnam erproben könnte",
+        "paragraphs": [
+          "Eine Möglichkeit wären kurze Fallstudien. Neben dem Einreichen einer Patentanmeldung könnte ein Forschungsteam üben, eine Technologiebeschreibung zu formulieren, Partner zu identifizieren und Bewertungsannahmen zu erläutern. Das ist eine Anregung und keine Zusage der vietnamesischen Delegation."
+        ]
+      },
+      {
+        "heading": "Was die Teilnehmenden vereinbarten",
+        "paragraphs": [
+          "Laut WIPO einigten sie sich darauf, in Kontakt zu bleiben und Möglichkeiten zum Austausch von Erfahrungen, Fachleuten und Unterrichtsmaterial zu erkunden. Die Mitteilung beschreibt weder einen gemeinsamen Fonds noch einen bereits offenen Gemeinschaftskurs oder eine verbindliche Vereinbarung."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "KI-Illustration zum Austausch zwischen Lehrenden",
+      "Treffen in Singapur: Termine, Teilnehmende und Themen"
+    ],
+    "referenceLabels": []
+  },
+  "pin-lithium-ion-chat-dien-phan-nhiet-do-thap": {
+    "title": "Lithium-Ionen-Batterien bei Kälte: von Laborzellen zu einem 48-V-Modul",
+    "summary": "Forschende prüften einen neuen Elektrolyten in Knopfzellen bis hin zu einem Modul mit 48 V und 30 Ah. Die Studie meldet elektrochemischen Betrieb bis −50 °C im Experiment; die Strassenfahrt eines Rollers mit dem 48-V-Modul fand bei −10 °C statt.",
+    "body": [
+      {
+        "heading": "Warum Kälte Lithiumionen verlangsamt",
+        "paragraphs": [
+          "In Lithium-Ionen-Batterien bewegen sich Ionen durch den Elektrolyten und streifen ihre umgebenden Moleküle ab, bevor sie in eine Elektrode eintreten. Kälte kann beide Schritte verlangsamen. Jia-Yan Liang und sein Team veränderten das chemische Umfeld der Lithiumionen, damit sie sich leichter bewegen und die Grenzfläche zur Elektrode überqueren können."
+        ]
+      },
+      {
+        "heading": "Von Laborzellen zum Strassentest",
+        "paragraphs": [
+          "Das Team testete Knopfzellen bis hin zu einem Modul mit 48 V und 30 Ah. Die Angabe von −50 °C betrifft den im Experiment gemeldeten elektrochemischen Betrieb. Ein Zusatzvideo dokumentiert einen anderen Versuch: Am 6. Februar 2026 fuhr ein Roller mit dem Modul der zweiten Generation bei −10 °C auf der Strasse. Die Studie zeigt keine Fahrt bei −50 °C."
+        ]
+      },
+      {
+        "heading": "Was noch gemessen werden muss",
+        "paragraphs": [
+          "Ein Modul liegt näher an einem praktischen Gerät als eine Knopfzelle. Eine einzige Testfahrt belegt aber weder Reichweite noch Haltbarkeit über einen Winter. Sinnvolle Folgetests würden verfügbare Energie, sichere Laderaten bei Kälte und Beständigkeit über wiederholte Zyklen messen."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "KI-Illustration eines Batterietests im Winter",
+      "Bedingungen der elektrochemischen Prüfung und des Strassentests"
+    ],
+    "referenceLabels": []
+  },
+  "laser-hong-ngoai-vi-dia-nhiet-do-phong": {
+    "title": "Ein Mikroscheibenlaser sendet bei Raumtemperatur kontinuierlich Infrarotlicht",
+    "summary": "Forschende zeigten einen kontinuierlichen Infrarotlaserbetrieb bei Raumtemperatur mit einer Mikroscheibe von 5,5 µm Durchmesser. Nature Communications veröffentlichte die Arbeit am 27. November.",
+    "body": [
+      {
+        "heading": "Zwei Zahlen mit unterschiedlicher Bedeutung",
+        "paragraphs": [
+          "Haotian Zeng und sein Team meldeten einen kontinuierlichen Einmodenlaserbetrieb bei 2,064 µm und Raumtemperatur. Die freitragende Scheibe mass 5,5 µm im Durchmesser. Das ist nicht die Grösse des gesamten optischen Aufbaus."
+        ]
+      },
+      {
+        "heading": "Was die Quantenpunkte bewirken",
+        "paragraphs": [
+          "Der aktive Bereich nutzt fünf Schichten Indiumarsenid-Quantenpunkte auf Indiumphosphid. Die Punkte halten Ladungsträger im aktiven Bereich zurück, auch wenn sich das Bauelement erwärmt. Das deutet auf kleine Infrarotquellen für photonische Schaltungen hin."
+        ]
+      },
+      {
+        "heading": "Das Ergebnis bei 110 °C wurde gepulst erzielt",
+        "paragraphs": [
+          "Die Forschenden beobachteten Laserbetrieb bis 110 °C bei gepulster Anregung, nicht im Dauerbetrieb. Für praktische optische Sensorik bleiben nutzbare Ausgangsleistung, Kopplung an Wellenleiter und Stabilität nach der Gehäuseintegration zu prüfen."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "KI-Illustration eines Photoniklabors mit Mikroscheibe",
+      "Abmessungen, Wellenlänge und Testtemperatur"
+    ],
+    "referenceLabels": []
+  },
+  "nedo-nhat-ban-thu-nghiem-thu-giu-co2": {
+    "title": "Japan plant zwei Förderwege zur industriellen CO₂-Abscheidung",
+    "summary": "Japans Technologieagentur NEDO kündigte am 27. November 2026 eine Ausschreibung an, die feste Sorptionsmittel und Membransysteme näher an die industrielle Anwendung bringen soll. Der Start wird für Ende Dezember erwartet; Anträge sind noch nicht möglich.",
+    "body": [
+      {
+        "heading": "Zwei Verfahren für industrielle Abgase",
+        "paragraphs": [
+          "NEDO plant je einen Förderweg für feste Sorptionsmittel und für Membransysteme. Erstere binden CO₂ an einem Feststoff, aus dem es später zurückgewonnen werden kann. Membransysteme reichern es auf einer Seite an, wenn Gas durch die Membran strömt. Beide Wege zielen auf Gasströme mit über zehn Prozent CO₂. NEDO nennt Wärmekraftwerke, Chemie, Zement und Stahl als relevante Bereiche."
+        ]
+      },
+      {
+        "heading": "Im Mittelpunkt steht das Gesamtsystem",
+        "paragraphs": [
+          "NEDO will Geräteauslegung und Betriebsbedingungen optimieren, nicht bloss ein einzelnes Material. Bei einem Zementwerk wären etwa der Energieverbrauch je abgeschiedener Tonne, Stabilität bei wechselnden Verunreinigungen und die Einbindung in die Anlage zu prüfen. Das sind mögliche Bewertungskriterien, keine Zusagen der NEDO zur Leistung."
+        ]
+      },
+      {
+        "heading": "Worauf ist als Nächstes zu achten?",
+        "paragraphs": [
+          "Unter Vorbehalt der japanischen Haushalts- und Politikentscheide rechnet NEDO ab dem Geschäftsjahr 2027 mit rund drei Jahren pro Förderweg. Anträge auf Vorabgespräche nimmt sie bis 12 Uhr japanischer Zeit am 22. Dezember entgegen. Die Einzelheiten werden beim Ausschreibungsstart veröffentlicht. Die Mitteilung weist auf eine industrielle Forschungsrichtung hin, klärt aber nicht, ob Firmen ausserhalb Japans antragsberechtigt sind."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration: Eine Fachkraft prüft eine CO₂-Abscheideanlage",
+      "Die beiden Wege zur CO₂-Abscheidung in der NEDO-Mitteilung"
+    ],
+    "referenceLabels": []
+  },
+  "eu-cptpp-canh-bao-som-chuoi-cung-ung-ha-noi": {
+    "title": "EU und CPTPP starten in Hanoi ein Frühwarnnetz für Lieferketten",
+    "summary": "Beim zweiten Handels- und Investitionsdialog am 26. November 2026 starteten die EU und die CPTPP-Mitglieder ein Netzwerk, das frühe Hinweise auf Lieferkettenstörungen erfassen und weitergeben soll. Ein erstes Treffen wird Anfang 2027 erwartet.",
+    "body": [
+      {
+        "heading": "Was das Netzwerk leisten soll",
+        "paragraphs": [
+          "Laut Europäischer Kommission bringt das Netzwerk Behördenvertreter zusammen, um Risiken zu beurteilen, Informationen rascher auszutauschen und Folgeeffekte nach Störungen zu untersuchen. Teilnehmende sollen auch Reaktionsmöglichkeiten austauschen können. Es ist ein Koordinierungsmechanismus, keine Marktzugangszusage, Zollsenkung oder Garantie für den Datenzugang von Unternehmen."
+        ]
+      },
+      {
+        "heading": "Was Vietnam beobachten kann",
+        "paragraphs": [
+          "Der praktische Nutzen hängt davon ab, ob Warnungen rechtzeitig die richtigen Stellen erreichen, damit Lieferungen umgeplant, Routen gewechselt oder alternative Bezugsquellen organisiert werden können. Ist etwa eine Schifffahrtsroute gestört, müssen Exporteure wissen, für welche Route und welche Tage die Warnung gilt. Das illustriert eine mögliche Nutzung, keine beim Start zugesagte Fähigkeit."
+        ]
+      },
+      {
+        "heading": "Was noch offen ist",
+        "paragraphs": [
+          "Die Mitteilung nennt weder Schwellenwerte noch Mindestdatenfelder oder den Informationsweg zu Unternehmen. Der Dialog behandelte daneben digitalen Handel, den Austausch über handelsbezogene Umweltmassnahmen und ein Grundlagendokument über Lieferketten- und Logistikdienstleistungen. Das sind eigene Arbeitsbereiche, keine Bedingungen des Warnnetzes."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "KI-Illustration: Logistikplaner mit Blick auf einen Flusshafen; kein Dokumentarfoto",
+      "Grafik: erkennen, austauschen, koordinieren"
+    ],
+    "referenceLabels": []
+  },
+  "kazakhstan-wto-giay-phep-dich-vu": {
+    "title": "Kasachstan integriert Regeln zur Zulassung von Dienstleistungen in seine WTO-Verpflichtungen",
+    "summary": "Kasachstan teilte der Welthandelsorganisation (WTO) am 25. November mit, dass die Disziplinen zur innerstaatlichen Regulierung von Dienstleistungen am 27. Oktober 2026 für das Land in Kraft getreten seien. Sie betreffen Verfahren und öffnen für sich allein keine neuen Bereiche für ausländische Dienstleister.",
+    "body": [
+      {
+        "heading": "Wo steht die Verpflichtung?",
+        "paragraphs": [
+          "Kasachstan nahm die Disziplinen in seine Liste zum Allgemeinen Abkommen über den Handel mit Dienstleistungen (GATS) auf, Dokument GATS/SC/154/Suppl.1. Das Mitteilungsdatum 25. November ist nicht das Datum des Inkrafttretens. Laut WTO gelten die Disziplinen für 58 Mitglieder. Separat haben 72 Volkswirtschaften zugesagt, sie umzusetzen und nach Zertifizierung in die Listen aufzunehmen."
+        ]
+      },
+      {
+        "heading": "Was ändert sich für Dienstleister?",
+        "paragraphs": [
+          "Erfasst sind unbeabsichtigte Verfahrenshindernisse bei Zulassungen, Qualifikationsanforderungen und -verfahren sowie technischen Normen. Bei einer erfassten Dienstleistung lohnt es sich zuerst, die zuständige Stelle, Anforderungen und Antragswege zu klären. Planbarkeit ist besonders wichtig für kleinere Firmen mit begrenzten Mitteln für komplexe Verfahren."
+        ]
+      },
+      {
+        "heading": "Was sollten vietnamesische Anbieter prüfen?",
+        "paragraphs": [
+          "Laut WTO gelten die Disziplinen nach dem Meistbegünstigungsprinzip und kommen nicht nur den beteiligten Mitgliedern zugute. Vietnamesische Anbieter sollten in Kasachstans GATS-Liste den Sektor und die Erbringungsart prüfen und danach die lokalen Regeln und die zuständige Zulassungsbehörde konsultieren. Verfahrensregeln beseitigen keine Zulassungspflichten pauschal und erweitern nicht automatisch den Marktzugang."
+        ]
+      },
+      {
+        "heading": "127 Milliarden US-Dollar sind eine Schätzung",
+        "paragraphs": [
+          "Die WTO verweist auf eine Studie, die eine mögliche weltweite Senkung der Kosten im Dienstleistungshandel um 127 Milliarden US-Dollar schätzt. Das ist keine beobachtete Einsparung in Kasachstan. Für eine Wirkungsbewertung braucht es Nachweise zu veröffentlichten Leitlinien, Bearbeitungszeiten und Befolgungskosten nach Umsetzung."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionelle Illustration eines Unternehmers bei einer öffentlichen Anlaufstelle in Astana",
+      "Inkrafttreten am 27. Oktober, Mitteilung am 25. November und 58 WTO-Mitglieder"
+    ],
+    "referenceLabels": []
+  },
+  "wipo-furukawa-so-huu-tri-tue-tang-truong": {
+    "title": "WIPO lädt den CEO von Furukawa Electric zum Dialog über geistiges Eigentum und Wachstum ein",
+    "summary": "Das Japan-Büro der Weltorganisation für geistiges Eigentum kündigte für den 18. Dezember einen Online-Dialog mit Hideya Moridaira, Präsident und CEO von Furukawa Electric, an. Es geht darum, wie Firmen immaterielle Vermögenswerte über die Anmeldung und Pflege von Schutzrechten hinaus für Geschäftsentscheide nutzen können.",
+    "body": [
+      {
+        "heading": "Mitwirkende und Termin",
+        "paragraphs": [
+          "Hideya Moridaira arbeitete zuvor im Bereich geistiges Eigentum und Unternehmensplanung. Tomoki Sawai, Direktor des WIPO-Japan-Büros, moderiert. Die kostenlose Sitzung mit dem Code WIPO/WEBINAR/WJO/2026/12 findet laut WIPO am 18. Dezember 2026 von 11 bis 12 Uhr in Tokio (09–10 Uhr in Vietnam) auf Japanisch per Zoom statt. Die Anmeldung ist über die WIPO möglich."
+        ]
+      },
+      {
+        "heading": "Von der Patentlandschaft zum Geschäftsentscheid",
+        "paragraphs": [
+          "Laut integriertem Bericht 2026 kombiniert Furukawa Electric Patent- und Marktinformationen zur Auswahl von Wachstumsfeldern und bindet Entscheidungen über geistiges Eigentum in die Forschungsplanung ein. Das ist die eigene Darstellung des Unternehmens. Bei optischen Verbindungen für Rechenzentren könnten Patenttrends beispielsweise helfen, eigene Entwicklungsfelder, Lücken für Partnerschaften und Gebiete mit vertieftem Prüfbedarf zum Verletzungsrisiko zu erkennen. Das Beispiel erläutert die Vorgehensweise; es berichtet nicht, was im Dialog gesagt wurde."
+        ]
+      },
+      {
+        "heading": "Ein Praxistest für vietnamesische Unternehmen",
+        "paragraphs": [
+          "Produktteams können vor der Suche eine zu treffende Entscheidung benennen: Architektur, technischer Standard, Zielmarkt oder Partner. Danach können sie prüfen, ob die Ergebnisse die Entscheidung oder den Entwicklungsaufwand tatsächlich verändern. Eine Patentlandschaft ersetzt nicht die Prüfung konkreter Rechte Dritter in den betreffenden Märkten. Dies ist eine Veranstaltungsankündigung, kein Bericht über Schlussfolgerungen."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Konzeptioneller Glasfaser-Arbeitsplatz, kein Foto von Furukawa Electric",
+      "Illustration zur Prüfung eines Glasfasersteckers"
+    ],
+    "referenceLabels": []
+  }
+}

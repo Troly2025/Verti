@@ -1,0 +1,46 @@
+{
+  "canada-nop-don-pct-qua-epct": {
+    "title": "Kanada akzeptiert ab 18. Januar 2027 direkte PCT-Anmeldungen über ePCT",
+    "summary": "Anmeldende müssen kein Anmeldepaket aus ePCT mehr herunterladen und im kanadischen Portal hochladen. Das kanadische Amt für geistiges Eigentum bleibt das Anmeldeamt.",
+    "body": [
+      {
+        "heading": "Was sich ändert",
+        "paragraphs": [
+          "Laut der Weltorganisation für geistiges Eigentum (WIPO) werden Anmeldende, die Kanada als Anmeldeamt wählen, internationale Anmeldungen nach dem Patentzusammenarbeitsvertrag (PCT) direkt in ePCT vorbereiten und einreichen können. Kanada erhielt im Jahr 2025 1 787 PCT-Anmeldungen; laut WIPO nutzten 99 % ePCT."
+        ]
+      },
+      {
+        "heading": "Was gleich bleibt",
+        "paragraphs": [
+          "Die Gebühren werden weiterhin mit den akzeptierten Zahlungsmitteln an das kanadische Amt entrichtet, und die Anmeldeanforderungen ändern sich nicht. WIPO und Kanada haben vor der Umstellung Webinare auf Englisch und Französisch angekündigt."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Direkte Einreichung über ePCT"
+    ],
+    "referenceLabels": []
+  },
+  "wipo-2026-3-9-trieu-don-sang-che": {
+    "title": "WIPO zählt 2025 mehr als 3,9 Millionen Patentanmeldungen",
+    "summary": "Die World Intellectual Property Indicators 2026 melden gegenüber dem Vorjahr einen Anstieg um 6 %. Ein grosser Teil des Wachstums konzentriert sich auf wenige asiatische Volkswirtschaften.",
+    "body": [
+      {
+        "heading": "Woher der Anstieg kommt",
+        "paragraphs": [
+          "Gegenüber 2024 nahm die Zahl der weltweiten Anmeldungen um rund 224 000 zu. China trug mit 113 693 zusätzlichen Anmeldungen mehr als die Hälfte des Zuwachses bei. Beim absoluten Anstieg folgten Japan, Indien und die Republik Korea."
+        ]
+      },
+      {
+        "heading": "Was die Zahlen messen",
+        "paragraphs": [
+          "Es geht um Anmeldungen, nicht erteilte Patente oder kommerzialisierte Erfindungen. Bei Ländervergleichen ist zwischen dem Amt, das die Anmeldung entgegennahm, und dem Wohnsitz der anmeldenden Person zu unterscheiden."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Mehr als 3,9 Millionen Anmeldungen"
+    ],
+    "referenceLabels": []
+  }
+}

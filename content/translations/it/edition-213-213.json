@@ -1,0 +1,37 @@
+{
+  "pin-the-ran-giam-khe-ho-khi-xa": {
+    "title": "Un’interfaccia sagomata consente a una batteria allo stato solido da laboratorio di reggere correnti di scarica più alte",
+    "summary": "In uno studio su Nature Energy pubblicato il 23 novembre, un gruppo guidato da Oxford ha dato un profilo microscopico all’interfaccia tra litio metallico e un elettrolita ceramico. A 30 °C e con una pressione dello stack di 2 MPa, la densità di corrente di scarica all’inizio della formazione di vuoti è salita da 0,2 a 2 mA/cm². È una soglia di laboratorio, non un aumento di dieci volte della potenza di una batteria per veicoli.",
+    "body": [
+      {
+        "heading": "Perché il contatto è importante",
+        "paragraphs": [
+          "Durante la scarica il litio lascia l’elettrodo negativo. Se non si muove abbastanza in fretta da riempire lo spazio lasciato all’interfaccia, possono formarsi vuoti. L’area ancora a contatto sostiene una quota maggiore della corrente e la tensione può calare più bruscamente. I ricercatori hanno usato stampi stampati in 3D per dare all’elettrolita ceramico Li₆PS₅Cl un profilo arrotondato simile a un portauova."
+        ]
+      },
+      {
+        "heading": "Immagini e soglia vengono da prove diverse",
+        "paragraphs": [
+          "Le sezioni a raggi X nella figura 1a confrontano tre profili superficiali. Non sono una prova diretta dell’aumento di dieci volte: la soglia a 2 MPa e 30 °C è riportata separatamente nella figura 3. Il gruppo ha identificato l’inizio della formazione dei vuoti quando la polarizzazione della tensione durante la rimozione del litio è aumentata di 2 mV."
+        ]
+      },
+      {
+        "heading": "Una sollecitazione di guida simulata, non una prova su strada",
+        "paragraphs": [
+          "Un altro test ha utilizzato un profilo di corrente derivato dalla procedura WLTP per veicoli leggeri, con picchi di circa 9 mA/cm². A 2 MPa e 60 °C, una cella sagomata a tre elettrodi ha sostenuto la sequenza, mentre il controllo piatto ha mostrato una forte polarizzazione. Il protocollo e la temperatura erano diversi dal confronto della soglia a 30 °C, e il carico è stato applicato a una cella di laboratorio."
+        ]
+      },
+      {
+        "heading": "Che cosa resta da dimostrare su scala maggiore",
+        "paragraphs": [
+          "Nei test la sagomatura ha ritardato la formazione dei vuoti e ne ha limitato la crescita; non li ha eliminati. Restano da verificare l’uniformità e il costo della lavorazione di aree più ampie, le prestazioni a pressioni dello stack più basse e la durata delle celle complete su molti cicli. I risultati attuali non rispondono a queste domande su scala commerciale."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Sezione illustrata del litio metallico a contatto con una superficie ceramica sagomata.",
+      "Tre sezioni di tomografia a raggi X confrontano le geometrie di superficie, con il profilo arrotondato al centro. Non è l’immagine della prova di soglia a 2 MPa."
+    ],
+    "referenceLabels": []
+  }
+}
