@@ -81,14 +81,15 @@ footer{background:var(--navy)}.foot p{margin:0}.footlinks{display:flex;gap:20px}
 @media(max-width:760px){.imoi-banner{grid-template-columns:1fr;margin-bottom:28px}}
 @media(max-width:520px){.imoi-locales{grid-template-columns:1fr}.imoi-locales a{grid-template-columns:24px minmax(0,1fr) auto;align-items:center;min-height:44px}.imoi-locales small{grid-column:auto}}
 
-/* Explicit language codes remain legible over purely decorative muted flags. */
+
+/* Flags and codes have separate space, so the country symbols stay visible. */
 .lang{flex:none;gap:3px}
-.lang .lang-option{position:relative;isolation:isolate;display:grid;place-items:center;width:42px;min-height:44px;border-radius:5px;overflow:hidden;color:#fff;background:#183550;font-size:12px;font-weight:850;letter-spacing:.045em;border:1px solid transparent}
-.lang-flag{position:absolute;z-index:-1;inset:0;width:100%;height:100%;object-fit:cover;opacity:.45;filter:saturate(.52)}
-.lang-code{display:inline-block;border-radius:4px;background:#081322df;padding:1px 4px;line-height:1.35;text-align:center}
-.lang .lang-option.active{border:1px solid var(--gold);box-shadow:inset 0 -3px var(--gold)}
+.lang .lang-option{display:grid;grid-template-rows:23px auto;place-items:center;align-content:center;gap:2px;width:43px;min-height:47px;border-radius:5px;color:#fff;background:#183550;font-size:11px;font-weight:850;letter-spacing:.045em;border:1px solid transparent;padding:3px 0}
+.lang-flag{display:block;width:34px;height:23px;border-radius:3px;opacity:1}
+.lang-code{display:block;line-height:1.15;text-align:center}
+.lang .lang-option.active{border-color:var(--gold);box-shadow:inset 0 -2px var(--gold)}
 .lang a.lang-option:hover,.lang a.lang-option:focus-visible{border-color:#ffd487;color:white}
 .lang a.lang-option:focus-visible{outline:2px solid #ffd487;outline-offset:2px}
-.lang .lang-unavailable .lang-flag{opacity:.17}.lang .lang-unavailable .lang-code{background:#263747;color:#d7dfe7}
+.lang .lang-unavailable .lang-flag{opacity:.4}.lang .lang-unavailable .lang-code{color:#d7dfe7}
 @media(max-width:760px){.header-row{display:grid;grid-template-columns:1fr auto;justify-items:start;align-items:center}.header-row nav{grid-row:2;grid-column:1 / -1;display:flex;margin:0;flex-wrap:wrap;gap:12px}.header-row .lang{justify-self:end}}
 @media(max-width:410px){.header-row{grid-template-columns:1fr}.header-row nav{grid-row:3}.header-row .lang{grid-row:2;justify-self:start}}

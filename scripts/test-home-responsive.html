@@ -2,6 +2,17 @@
 <script>
 document.addEventListener("DOMContentLoaded", async () => {
   try {
+    const capture = Number(new URLSearchParams(location.search).get("capture"));
+    if ([320,375,1280].includes(capture)) {
+      const f = document.createElement("iframe");
+      f.src = "/vi/";
+      f.title = "VERTI "+capture+"px";
+      document.body.style.margin = "0";
+      document.body.style.background = "#f6f8fb";
+      f.style.cssText = "display:block;margin:auto;border:0;width:"+capture+"px;height:700px";
+      document.body.append(f);
+      return;
+    }
     for (const [path, lang] of ["vi", "en", "fr", "de", "it"].map(code=>["/"+code+"/",code])) {
       for (const width of [320, 375, 1280]) {
         const frame = document.createElement("iframe");
@@ -25,6 +36,15 @@ document.addEventListener("DOMContentLoaded", async () => {
         verify(toolbar.every(link=>link.querySelector(".lang-flag") &&
           link.querySelector(".lang-code").textContent===link.hreflang.toUpperCase() &&
           link.getBoundingClientRect().right<=viewport && link.getBoundingClientRect().height>=44),"visible flag tiles and codes");
+        const codeTile = doc.querySelector('.lang a[hreflang="vi"]');
+        const flag = codeTile.querySelector(".lang-flag");
+        const code = codeTile.querySelector(".lang-code");
+        const renderedFlag = flag.getBoundingClientRect();
+        const renderedCode = code.getBoundingClientRect();
+        verify(renderedFlag.height >= 22 && renderedFlag.width >= 33 &&
+          renderedFlag.bottom <= renderedCode.top &&
+          frame.contentWindow.getComputedStyle(flag).opacity === "1", "bright Vietnamese flag and non-overlapping code");
+        verify(toolbar.every(tile => frame.contentWindow.getComputedStyle(tile.querySelector(".lang-flag")).opacity==="1"),"all five flags bright");
         verify(doc.querySelector(".lang .active").getAttribute("hreflang")===lang,"active edition");
         verify(width <= 520 ? boxes[0].bottom <= boxes[1].top && boxes[1].bottom <= boxes[2].top :
           boxes[0].top === boxes[1].top && boxes[1].top === boxes[2].top,"mobile stack or desktop row");
