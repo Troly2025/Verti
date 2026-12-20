@@ -91,3 +91,12 @@ No backend, passwords or API tokens are kept in GitHub. Cloudflare deployment pe
 ## Editorial boundaries
 
 VERTI is independent, not an official WIPO, WTO, or government website. Source attribution and article verification are required. Importing old Facebook posts requires access to their actual full text and rights-cleared media, not headline inference.
+
+## Edition URLs and translation batches
+
+- The default entry remains English on `verti.ch` and Vietnamese on `verti.vn`.
+- Explicit homepages on both domains: `/vi/`, `/en/`, `/fr/`, `/de/` and `/it/`.
+- Existing Vietnamese `/articles/<slug>/` and English `/en/articles/<slug>/` permalinks remain unchanged.
+- An approved French, German or Italian article translation belongs in `content/translations/<lang>/<batch>.json`. Each file is an object keyed by the existing article slug. A translation provides `title`, `summary`, `body` (sections with `heading` and ordered `paragraphs`), `imageAlts` and `referenceLabels`. Keep the English section and paragraph counts and match image/reference order. The date, URLs and source names stay in the original record.
+- The generator does not offer an untranslated article URL as an available edition. It excludes untranslated articles from the new language’s archive, headlines, topics, recommendations, sitemap and article-language alternate tags. If you edit an English source article, recheck any existing translations before release.
+- Run `npm test` for route/content checks; the release workflow verifies the banner and language controls in Chromium at 320, 375 and 1280 pixels.

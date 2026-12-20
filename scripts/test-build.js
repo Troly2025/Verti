@@ -12,6 +12,7 @@ const read = relative => fs.readFileSync(path.join(fixture, relative), "utf8");
 const exists = relative => fs.existsSync(path.join(fixture, relative));
 try {
   fs.cpSync(path.join(root, "content"), path.join(fixture, "content"), {recursive: true});
+  fs.rmSync(path.join(fixture, "content/translations"), {recursive: true, force: true});
   fs.cpSync(path.join(root, "src"), path.join(fixture, "src"), {recursive: true});
   const data = JSON.parse(read("content/articles.json"));
   const original = data.articles.find(article => article.status === "published");
@@ -43,6 +44,16 @@ try {
   const countLabel = (count,lang)=> lang==="vi"?count+" bài đã đăng":count+(count===1?" published story":" published stories");
   const save = () => fs.writeFileSync(path.join(fixture, "content/articles.json"), JSON.stringify(data));
   save();
+  const fixtureTranslation=lang=>({title:"QA "+lang,summary:"QA introduction "+lang,
+    body:story.body.en.map(section=>({heading:section.heading?"QA heading "+lang:"",
+      paragraphs:section.paragraphs.map(()=> "QA paragraph "+lang)})),
+    imageAlts:story.images.map(()=> "QA alternative "+lang),
+    referenceLabels:(story.references||[]).map(()=> "QA ref "+lang)});
+  for (const lang of ["fr","de","it"]) {
+    const dir="content/translations/"+lang;
+    fs.mkdirSync(path.join(fixture,dir), {recursive:true});
+    fs.writeFileSync(path.join(fixture,dir,"fixture.json"), JSON.stringify({[story.slug]:fixtureTranslation(lang)}));
+  }
   execFileSync(process.execPath, [build], {cwd: fixture});
 
   for (const [language, prefix, alt] of [
@@ -90,6 +101,39 @@ try {
     const archiveLinks = [...archive.matchAll(/<article class="story-card"><a href="([^"]+)"/g)].map(x=>x[1]);
     assert.deepEqual(archiveLinks,expectedPublished.map(a=>langPath+"articles/"+a.slug+"/"),"general archive sees all published stories, excluding drafts");
   }
+
+  for (const lang of ["fr","de","it"]) {
+    const root = "dist/"+lang+"/";
+    const homepage = read(root+"index.html");
+    const article = read(root+"articles/regression-image/index.html");
+    const archive = read(root+"archive/index.html");
+    const topic = read(root+"topics/"+story.category+"/index.html");
+    for (const page of [homepage,article,archive,topic]) {
+      assert.ok(page.includes('<html lang="'+lang+'">'));
+      assert.equal((page.match(/class="lang-flag"/g)||[]).length,5);
+      assert.ok(!page.includes('>undefined<'));
+    }
+    assert.ok(homepage.includes('href="/'+lang+'/articles/regression-image/"'));
+    assert.ok(archive.includes('href="/'+lang+'/articles/regression-image/"'));
+    assert.ok(!archive.includes("regression-topic-old"));
+    assert.ok(topic.includes('href="/'+lang+'/articles/regression-image/"'));
+    assert.ok(article.includes("QA paragraph "+lang));
+    assert.ok(article.includes('rel="alternate" hreflang="'+lang+'" href="https://verti.ch/'+lang+'/articles/regression-image/"'));
+    assert.ok(!exists(root+"articles/regression-topic-old/index.html"));
+    const stillEnglish=read("dist/en/articles/regression-topic-old/index.html");
+    assert.ok(!stillEnglish.includes('hreflang="'+lang+'"'));
+    assert.ok(stillEnglish.includes('lang-unavailable'));
+    assert.ok(read("dist/sitemap.xml").includes("https://verti.ch/"+lang+"/articles/regression-image/"));
+    assert.ok(!read("dist/sitemap.xml").includes("https://verti.ch/"+lang+"/articles/regression-topic-old/"));
+  }
+  const bad = fixtureTranslation("de");
+  bad.body[0].paragraphs=[];
+  const brokenPath=path.join(fixture,"content/translations/de/fixture.json");
+  fs.writeFileSync(brokenPath,JSON.stringify({[story.slug]:bad}));
+  const failedEdition = spawnSync(process.execPath, [build], {cwd: fixture, encoding: "utf8"});
+  assert.notEqual(failedEdition.status,0);
+  assert.match(failedEdition.stderr,/Incomplete article translation/);
+  fs.writeFileSync(brokenPath,JSON.stringify({[story.slug]:fixtureTranslation("de")}));
   assert.equal(read("dist/vi/index.html"), read("dist/index.html"), "explicit Vietnamese homepage remains reachable on every domain");
   assert.equal(read("dist/images/test/nested/sample.svg"), bytes);
   assert.ok(!exists("dist/images/draft-only.svg"));

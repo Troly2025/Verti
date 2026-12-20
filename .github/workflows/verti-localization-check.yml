@@ -1,0 +1,47 @@
+name: Verti localization preview checks
+on:
+  push:
+    branches: ['review/verti-five-editions']
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Validate site and exact static bundle
+        run: |
+          test "$(git hash-object content/articles.json)" = bae5108a82daee26c0b7c62d6622dc3e70424ff0
+          npm test
+          bash scripts/test-worker-release.sh
+          npm run build
+          cmp dist/index.html dist/vi/index.html
+          for f in dist/index.html dist/en/index.html; do
+            grep -Fq 'id="contact"' "$f"
+            test "$(grep -Fo '+41 76543 5869' "$f" | wc -l)" -eq 2
+            test "$(grep -Fo '+84 91 78910 56' "$f" | wc -l)" -eq 2
+          done
+      - name: Verify banner and locale selector in Chromium at 320, 375, and 1280 pixels
+        shell: bash
+        run: |
+          set -euo pipefail
+          cp scripts/test-home-responsive.html dist/home-layout-test.html
+          python3 -m http.server 8765 --bind 127.0.0.1 --directory dist > /tmp/verti-layout.log 2>&1 &
+          server=$!
+          trap 'kill "$server" || true; rm -f dist/home-layout-test.html' EXIT
+          for i in 1 2 3; do curl -fsS http://127.0.0.1:8765/home-layout-test.html >/dev/null && break; sleep 1; done
+          google-chrome --headless --no-sandbox --disable-dev-shm-usage --window-size=1420,1000 \
+            --virtual-time-budget=18000 --dump-dom http://127.0.0.1:8765/home-layout-test.html > /tmp/verti-layout.html
+          if ! grep -q '<body data-verified="responsive-imoi">' /tmp/verti-layout.html; then
+            grep '<body' /tmp/verti-layout.html || true
+            exit 1
+          fi

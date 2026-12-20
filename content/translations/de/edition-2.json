@@ -1,0 +1,112 @@
+{
+  "pear-go-robot-hoc-tu-nhiem-vu-nho": {
+    "title": "Warum trainiert man einen Roboter in kleinen Schritten?",
+    "summary": "Ein Team der National University of Singapore stellte in einem Preprint vom 17. Dezember PEAR-Go vor. Das Verfahren zerlegt längere Roboteraufgaben in kleinere, überprüfbare Handlungen. Im Simulator LIBERO meldete das Team eine Erfolgsquote von 76,5 Prozent, gegenüber 73,4 Prozent beim Referenzverfahren.",
+    "body": [
+      {
+        "heading": "Erst die Einzelschritte üben, dann die ganze Aufgabe",
+        "paragraphs": [
+          "Bei einer langen Aufgabe kann jeder einzelne Schritt scheitern. Zählt ein Trainingsversuch nur dann als Erfolg, wenn die gesamte Abfolge klappt, entgeht dem Roboter nützliches Feedback zu den Bewegungen, die bereits richtig waren. Die Forschenden trainieren das System deshalb zunächst mit einfacheren Handlungen und setzen diese später zu längeren Abläufen zusammen."
+        ]
+      },
+      {
+        "heading": "Das Ergebnis stammt aus einer Simulation",
+        "paragraphs": [
+          "Für ihren Versuchsaufbau berichten die Forschenden ausserdem von einem geringeren Ressourcenbedarf beim Training und weniger benötigten Tokens bei der Ausführung. Da beim Trainingsvergleich Grafikprozessoren verschiedener Generationen zum Einsatz kamen, belegen die Stundenangaben allein keine allgemeine Kosteneinsparung. Die Arbeit liegt als Preprint vor und weist dieselbe Erfolgsquote bei physischen Robotern nicht nach."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Warum trainiert man einen Roboter in kleinen Schritten?"
+    ],
+    "referenceLabels": []
+  },
+  "ai-kinh-hien-vi-ban-do-phan-tu-nao-chuot": {
+    "title": "Eine molekulare Karte von rund 370’000 Zellen im Hirngewebe von Mäusen",
+    "summary": "In einer am 18. Dezember veröffentlichten Studie kombinierten Yumin Lian und ein Forschungsteam von HHMI Janelia, Human Technopole und der Johns Hopkins University Mikroskopie und maschinelles Lernen. Sie untersuchten damit Moleküle im Hirngewebe männlicher Mäuse. Die Forschenden erfassten die Profile von rund 370’000 Zellen und bestimmten bis zu 46 Proteine und 79 RNA-Arten.",
+    "body": [
+      {
+        "heading": "Warum die Position im Gewebe zählt",
+        "paragraphs": [
+          "Eine Messung der Gesamtprobe kann zeigen, welche Stoffe darin vorkommen, aber nicht, in welchen Zellen oder an welchen Stellen im Gewebe sie liegen. Bei einer räumlichen Kartierung bleibt diese Information erhalten. So können Forschende vergleichen, wie sich molekulare Merkmale auf verschiedene Zelltypen verteilen."
+        ]
+      },
+      {
+        "heading": "Wofür steht die Zahl 370’000?",
+        "paragraphs": [
+          "Sie gibt an, für wie viele Zellen aus den untersuchten Proben Profile erstellt wurden. Sie bezeichnet nicht die Kartierung eines menschlichen Gehirns. Es handelt sich um Grundlagenforschung an tierischem Gewebe, nicht um ein Diagnose- oder Behandlungsverfahren."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Eine molekulare Karte von rund 370’000 Zellen im Hirngewebe von Mäusen"
+    ],
+    "referenceLabels": []
+  },
+  "ai-nghien-cuu-con-nguoi-giam-sat-quyet-dinh": {
+    "title": "Wenn KI bei der Forschung hilft: Können Verantwortliche ihre Entscheidungen nachvollziehen?",
+    "summary": "OpenAI berichtete am 18. Dezember über eine interne Befragung dazu, wie gut Forschende Entscheidungen ihrer KI-Agenten verstanden. Von den Fragen zu den als besonders wichtig eingestuften Entscheidungen, die die Befragten zu beantworten versuchten, beantworteten sie 51 Prozent richtig. Bei zufälligem Raten wären es 33 Prozent gewesen. Gemessen wurde nicht, ob die KI selbst richtig entschieden hatte.",
+    "body": [
+      {
+        "heading": "Aufsicht bedeutet mehr als die Lektüre des Endergebnisses",
+        "paragraphs": [
+          "Ein KI-Agent kann einen Ansatz wählen, ohne dass die Aufsichtsperson jede Zwischenentscheidung bemerkt. OpenAI befragte Forschende erst im Nachhinein zu ihren jüngsten Sitzungen. Das interne Ergebnis des Unternehmens lässt sich nicht auf alle Organisationen oder Aufgaben übertragen."
+        ]
+      },
+      {
+        "heading": "Eine andere Möglichkeit: Grenzen für delegierte Aufgaben",
+        "paragraphs": [
+          "Ebenfalls am 18. Dezember kündigte Anthropic an, dass das nächste Opus-Modell bei bestimmten Forschungsarbeiten zum Modelltraining nur noch eingeschränkt helfen soll. Das ist eine geplante Änderung der Richtlinien, kein unabhängiger Wirksamkeitsnachweis. Beide Berichte werfen eine praktische Frage zur Aufsicht auf: Weiss die verantwortliche Person vor einem unumkehrbaren Schritt, was das System entschieden hat?"
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Wenn KI bei der Forschung hilft: Können Verantwortliche ihre Entscheidungen nachvollziehen?"
+    ],
+    "referenceLabels": []
+  },
+  "wipo-sach-cong-nghe-xanh-phuc-hoi-he-sinh-thai": {
+    "title": "Ökosysteme wiederherstellen: Was zählt ausser der Zahl gepflanzter Bäume?",
+    "summary": "Am 17. Dezember nahm die Weltorganisation für geistiges Eigentum (WIPO) die Kurzfassung einer Ausgabe ihres Green Technology Book in den Publikationskatalog auf. Sie behandelt die Wiederherstellung von Ökosystemen, die vom Klimawandel betroffen sind, an Land, im Meer, im Süsswasser sowie in Schnee- und Eisregionen. Die Publikation zeigt, wie Technik helfen kann, die Ergebnisse zu verfolgen.",
+    "body": [
+      {
+        "heading": "Bäume zu pflanzen bedeutet noch nicht, ein Ökosystem wiederherzustellen",
+        "paragraphs": [
+          "Ein bepflanztes Gebiet kann grüner aussehen, auch wenn sich Boden, Wasserhaushalt und Artenvielfalt noch nicht erholt haben. Das Buch betrachtet die Funktionen des Ökosystems: Speichert der Boden mehr Wasser? Sind Flüsse wieder mit ihren Auen verbunden? Kehren heimische Arten zurück? Je nach Standort sind andere Indikatoren nötig."
+        ]
+      },
+      {
+        "heading": "Technik hilft beim Messen, belegt aber allein keinen Erfolg",
+        "paragraphs": [
+          "Satellitenbilder erleichtern es, Veränderungen auf grossen Flächen über längere Zeit zu vergleichen. Beobachtungen vor Ort helfen zu prüfen, was sich tatsächlich verändert hat. Wer eine Veränderung bestimmten Wiederherstellungsmassnahmen zuschreiben will, sollte den Ausgangszustand erfassen, ausreichend lange beobachten und die lokalen Bedingungen berücksichtigen. Die Kurzfassung dient als Orientierung. Sie ist weder ein Förderaufruf noch ein Nachweis für den Erfolg eines bestimmten Projekts in Vietnam."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Ökosysteme wiederherstellen: Was zählt ausser der Zahl gepflanzter Bäume?"
+    ],
+    "referenceLabels": []
+  },
+  "micron-marcy-dong-goi-bo-nho-hbm": {
+    "title": "Micron plant für 25 Milliarden US-Dollar einen Standort zur HBM-Montage im Bundesstaat New York",
+    "summary": "Micron kündigte an, 25 Milliarden US-Dollar in einen Standort in Marcy im Bundesstaat New York für die Montage von Hochbandbreitenspeichern (HBM) investieren zu wollen. Die Produktion soll nach den Zielen des Unternehmens 2031 beginnen. Die Kapazität ist geplant, die Anlage noch nicht in Betrieb.",
+    "body": [
+      {
+        "heading": "Warum sollte der Speicher nahe am Prozessor liegen?",
+        "paragraphs": [
+          "KI-Prozessoren rufen laufend Daten aus dem Speicher ab. Bei HBM werden mehrere Speicherchips übereinandergestapelt und nahe am Prozessor angeordnet. Zahlreiche parallele Verbindungen können auf engem Raum mehr Daten gleichzeitig übertragen. Bei der Chipmontage, dem sogenannten Packaging, werden die Bauteile zusammengefügt, elektrisch verbunden und geprüft. Es geht um mehr als ein Gehäuse."
+        ]
+      },
+      {
+        "heading": "Eine Pilotlinie ist noch keine Serienproduktion",
+        "paragraphs": [
+          "Micron will ab 2028 einen Teil von Wolfspeeds bestehendem Reinraum in Marcy für eine Pilotlinie mit kleinen Stückzahlen nutzen. Das soll den Übergang vom Pilotbetrieb zur Produktion vorbereiten. Die Jahreszahlen 2028 und 2031 sind Zielmarken, keine Liefertermine. Aussagekräftiger für den Fortschritt wären Muster und eine von den Kunden qualifizierte Fertigung."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Micron plant für 25 Milliarden US-Dollar einen Standort zur HBM-Montage im Bundesstaat New York"
+    ],
+    "referenceLabels": []
+  }
+}
