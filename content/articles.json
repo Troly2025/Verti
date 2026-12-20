@@ -1,6 +1,311 @@
 {
   "articles": [
     {
+      "slug": "micron-marcy-dong-goi-bo-nho-hbm",
+      "status": "published",
+      "date": "2026-12-20",
+      "originalSourceDate": "2026-12-17",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Micron dự kiến đầu tư 25 tỷ USD để đóng gói bộ nhớ HBM tại New York",
+        "en": "Micron plans a $25 billion HBM packaging site in New York"
+      },
+      "summary": {
+        "vi": "Micron công bố kế hoạch đầu tư 25 tỷ USD tại Marcy, bang New York (Hoa Kỳ), để xây cơ sở đóng gói bộ nhớ băng thông cao. Hãng đặt mục tiêu bắt đầu sản xuất năm 2031; đây là công suất tương lai, không phải nhà máy đã hoạt động.",
+        "en": "Micron announced plans to invest $25 billion in a high-bandwidth memory packaging facility in Marcy, New York. The company targets production beginning in 2031; the project is planned capacity, not an operating plant."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Vì sao phải đặt bộ nhớ sát bộ xử lý?",
+            "paragraphs": [
+              "Bộ xử lý AI phải kéo dữ liệu từ bộ nhớ liên tục. HBM xếp nhiều lớp bộ nhớ và đưa chúng tới gần bộ xử lý. Nhiều đường truyền song song cho phép chuyển nhiều dữ liệu cùng lúc trong diện tích nhỏ. Đóng gói ở đây là công đoạn nối điện, ghép linh kiện và kiểm tra độ tin cậy, không chỉ là bọc vỏ."
+            ]
+          },
+          {
+            "heading": "Dây chuyền thí điểm khác nhà máy sản xuất",
+            "paragraphs": [
+              "Micron dự kiến dùng một phần phòng sạch Wolfspeed tại Marcy để thí điểm từ 2028 trước quá trình đưa công nghệ từ dây chuyền thí điểm sang sản xuất. Hai mốc 2028 và 2031 là mục tiêu, không phải ngày giao hàng. Để đánh giá tiến độ thực, cần theo dõi khi nào xuất hiện sản phẩm mẫu và khi nào dây chuyền đạt yêu cầu kiểm định của khách hàng."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Why keep memory close to the processor?",
+            "paragraphs": [
+              "AI processors continually fetch data from memory. HBM stacks several memory dies close to the processor. Many parallel connections can move more data at once within a small footprint. Packaging means joining, connecting and testing the components, not simply putting them in a case."
+            ]
+          },
+          {
+            "heading": "A pilot line is not volume production",
+            "paragraphs": [
+              "Micron plans to use part of Wolfspeed’s existing Marcy cleanroom for low-volume pilot capability from 2028, as a path from pilot capability to production. The 2028 and 2031 milestones are targets, not delivery dates. Samples and production qualified by customers will be stronger indicators of progress."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Micron Technology",
+        "url": "https://micron.gcs-web.com/node/51301"
+      },
+      "facebookPost": "",
+      "facebookReel": "",
+      "images": [
+        {
+          "src": "/images/20dec-am-micron-marcy-dong-goi-bo-nho-hbm.png",
+          "alt": {
+            "vi": "Micron dự kiến đầu tư 25 tỷ USD để đóng gói bộ nhớ HBM tại New York",
+            "en": "Micron plans a $25 billion HBM packaging site in New York"
+          },
+          "credit": "Đồ họa biên tập gốc của Verti / Original editorial graphic by Verti."
+        }
+      ]
+    },
+    {
+      "slug": "pin-the-ran-vi-sao-can-luc-ep",
+      "status": "published",
+      "date": "2026-12-20",
+      "originalSourceDate": "2026-12-19",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Vì sao pin thể rắn vẫn cần ép các lớp sát nhau?",
+        "en": "Why do solid-state batteries still need pressure?"
+      },
+      "summary": {
+        "vi": "Chaochao Wei và cộng sự, thuộc nhóm nghiên cứu có Đại học Lĩnh Nam, Đại học Khoa học và Công nghệ Hoa Trung và Đại học Oxford, công bố phép thử pin lithium thể rắn ngày 19/12. Mẫu giữ 70,1% dung lượng sau 2.500 chu kỳ ở tốc độ 2C và áp suất ép 2,5 MPa.",
+        "en": "Chaochao Wei and colleagues, from a collaboration including Lingnan University, Huazhong University of Science and Technology and the University of Oxford, reported a solid-state lithium battery test on 19 December. The tested cells retained 70.1% of capacity after 2,500 cycles at 2C under 2.5 MPa of stack pressure."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Tiếp xúc giữa hai lớp rắn không tự liền lại",
+            "paragraphs": [
+              "Khi pin sạc và xả, lithium rời khỏi hoặc bồi trở lại điện cực. Có thể xuất hiện khe nhỏ giữa điện cực và chất điện phân. Lực ép giúp các bề mặt duy trì tiếp xúc. Nhóm nghiên cứu sửa đồng thời chất điện phân và điện cực để giữ mặt tiếp giáp ổn định hơn."
+            ]
+          },
+          {
+            "heading": "Đọc đủ ba điều kiện của phép thử",
+            "paragraphs": [
+              "2.500 chu kỳ đi cùng tốc độ 2C, áp suất ép 2,5 MPa và mức dung lượng còn lại 70,1%. Đây không phải áp suất khí quyển, cũng chưa phải kết quả trên cả bộ pin thương mại. Bước tiếp theo là kiểm tra ở mẫu lớn hơn với lực ép và điều kiện sử dụng thực tế."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Two solid surfaces do not heal a gap on their own",
+            "paragraphs": [
+              "Lithium leaves or deposits on the electrode as a cell charges and discharges. Small gaps can open between the electrode and electrolyte. Pressure supports contact. The team changed the electrolyte and electrode together to make the interface more stable."
+            ]
+          },
+          {
+            "heading": "Read the test conditions together",
+            "paragraphs": [
+              "The 2,500 cycles were measured at 2C and 2.5 MPa of stack pressure, with 70.1% capacity retained. That is not atmospheric pressure or a commercial battery pack result. Larger cells will need their own validation at relevant pressures and operating conditions."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Nature Communications",
+        "url": "https://www.nature.com/articles/s41467-026-81238-5"
+      },
+      "facebookPost": "",
+      "facebookReel": "",
+      "images": [
+        {
+          "src": "/images/20dec-am-pin-the-ran-vi-sao-can-luc-ep.png",
+          "alt": {
+            "vi": "Vì sao pin thể rắn vẫn cần ép các lớp sát nhau?",
+            "en": "Why do solid-state batteries still need pressure?"
+          },
+          "credit": "Đồ họa biên tập gốc của Verti / Original editorial graphic by Verti."
+        }
+      ]
+    },
+    {
+      "slug": "vat-lieu-tu-dien-polyimide-250-do",
+      "status": "published",
+      "date": "2026-12-20",
+      "originalSourceDate": "2026-12-18",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Vật liệu tụ điện chịu nhiệt: đo được gì ở 250°C?",
+        "en": "A capacitor material tested at 250°C: what did researchers measure?"
+      },
+      "summary": {
+        "vi": "Dong-Duan Liu và cộng sự, trong nhóm ở Đại học Hồ Nam và Thanh Hoa (Trung Quốc), công bố thử nghiệm vật liệu cách điện polyimide ngày 18/12. Ở 250°C, mẫu cho mật độ năng lượng phóng điện 4,68 joule mỗi centimet khối, với hiệu suất năng lượng trên 90%.",
+        "en": "Dong-Duan Liu and colleagues, including researchers at Hunan University and Tsinghua University in China, reported tests of a polyimide dielectric on 18 December. At 250°C, the test material discharged 4.68 joules per cubic centimetre at an energy efficiency above 90%."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Vì sao nhiệt làm khó tụ điện?",
+            "paragraphs": [
+              "Tụ điện lưu năng lượng trong điện trường giữa hai điện cực. Vật liệu cách điện ở giữa cần hạn chế dòng rò. Khi nhiệt độ tăng, việc giữ tổn hao thấp khó hơn. Nhóm điều chỉnh cấu trúc chuỗi polymer để hạn chế sự dịch chuyển điện tích gây tổn hao."
+            ]
+          },
+          {
+            "heading": "Một tấm vật liệu chưa phải linh kiện hoàn chỉnh",
+            "paragraphs": [
+              "Nghiên cứu báo cáo 7,30 joule mỗi centimet khối ở 200°C và 4,68 ở 250°C. Giá trị đo được thuộc về vật liệu và cấu hình thử của bài báo. Tụ điện thương mại cần thêm điện cực, đóng gói và kiểm tra độ tin cậy; không thể đọc số đo này như thông số bảo hành của linh kiện."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Why heat is hard on capacitors",
+            "paragraphs": [
+              "A capacitor stores energy in the electric field between electrodes. The dielectric between them must restrict current leakage, which becomes harder at higher temperatures. The researchers tuned the polymer chain structure to limit charge movement that causes losses."
+            ]
+          },
+          {
+            "heading": "A material sample is not a packaged component",
+            "paragraphs": [
+              "The study reports 7.30 joules per cubic centimetre at 200°C and 4.68 at 250°C. Those are material results measured under the paper’s test conditions. A commercial capacitor still needs electrodes, packaging and reliability validation, so these figures are not product ratings."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Nature Communications",
+        "url": "https://www.nature.com/articles/s41467-026-81257-2"
+      },
+      "facebookPost": "",
+      "facebookReel": "",
+      "images": [
+        {
+          "src": "/images/20dec-am-vat-lieu-tu-dien-polyimide-250-do.png",
+          "alt": {
+            "vi": "Vật liệu tụ điện chịu nhiệt: đo được gì ở 250°C?",
+            "en": "A capacitor material tested at 250°C: what did researchers measure?"
+          },
+          "credit": "Đồ họa biên tập gốc của Verti / Original editorial graphic by Verti."
+        }
+      ]
+    },
+    {
+      "slug": "erc-xet-tai-tro-khi-ai-giai-bai-toan",
+      "status": "published",
+      "date": "2026-12-20",
+      "originalSourceDate": "2026-12-18",
+      "category": "future-research",
+      "title": {
+        "vi": "Nếu AI giải bài toán trước khi hồ sơ tài trợ được duyệt thì sao?",
+        "en": "What if AI solves part of a research proposal before the grant decision?"
+      },
+      "summary": {
+        "vi": "Hội đồng Khoa học của Hội đồng Nghiên cứu châu Âu (ERC) ngày 18/12 công bố khuyến nghị cho hội đồng xét duyệt. Khi một mục tiêu trong đề xuất đã đạt trong thời gian xét hồ sơ, hội đồng nên đánh giá phần nội dung còn lại, bất kể lời giải trước đó đến từ AI hay nhà nghiên cứu khác.",
+        "en": "On 18 December, the European Research Council’s Scientific Council issued a recommendation to its panels and reviewers. If a proposal objective is achieved while the application is under review, the panel should assess what remains, whether the earlier solution came from AI or from another researcher."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Không tự động loại toàn bộ hồ sơ",
+            "paragraphs": [
+              "Một đề xuất có thể vẫn đáng tài trợ vì còn câu hỏi chưa giải hoặc vì đưa ra cách tiếp cận mới có giá trị. ERC yêu cầu áp dụng cùng nguyên tắc cho mọi hồ sơ trong một đợt tuyển. Đây không phải quy định cấm dùng AI, cũng không nói mọi lời giải do mô hình tạo ra đều được coi là đã xác thực."
+            ]
+          },
+          {
+            "heading": "Nhóm nghiên cứu nên làm rõ giá trị còn lại",
+            "paragraphs": [
+              "Gợi ý cho người chuẩn bị hồ sơ: tách kết quả dự kiến khỏi phương pháp và đóng góp có thể dùng tiếp. Nếu một mục tiêu đã được giải, người đọc vẫn cần thấy mục tiêu nào còn mở và cách tiếp cận của nhóm khác với kết quả đã công bố ở đâu."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "The entire proposal is not automatically disqualified",
+            "paragraphs": [
+              "A project can still have merit if it tackles other open problems or offers a valuable new approach. The ERC asks reviewers to apply the same principle to every application in a call. The guidance is not a ban on using AI and does not mean every model-generated answer is verified."
+            ]
+          },
+          {
+            "heading": "Make the remaining contribution explicit",
+            "paragraphs": [
+              "Applicants can make the distinction between expected results, methods and reusable contributions clearer. If a result is published first elsewhere, a reviewer still needs to see which questions remain and how the proposed approach differs."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "European Research Council",
+        "url": "https://erc.europa.eu/news-events/news/evaluating-erc-proposals-context-ai-driven-scientific-advances"
+      },
+      "facebookPost": "",
+      "facebookReel": "",
+      "images": [
+        {
+          "src": "/images/20dec-am-erc-xet-tai-tro-khi-ai-giai-bai-toan.png",
+          "alt": {
+            "vi": "Nếu AI giải bài toán trước khi hồ sơ tài trợ được duyệt thì sao?",
+            "en": "What if AI solves part of a research proposal before the grant decision?"
+          },
+          "credit": "Đồ họa biên tập gốc của Verti / Original editorial graphic by Verti."
+        }
+      ]
+    },
+    {
+      "slug": "doe-genesis-20-trieu-ha-tang-ai-khoa-hoc",
+      "status": "published",
+      "date": "2026-12-20",
+      "originalSourceDate": "2026-12-02",
+      "category": "cooperation",
+      "title": {
+        "vi": "Hoa Kỳ mở đợt tài trợ tối đa 20 triệu USD cho hạ tầng AI phục vụ khoa học",
+        "en": "U.S. Energy Department announces up to $20 million for AI infrastructure for science"
+      },
+      "summary": {
+        "vi": "Bộ Năng lượng Hoa Kỳ (DOE) công bố ngày 2/12 đợt tài trợ tối đa 20 triệu USD để phát triển nền tảng Genesis Mission. Trọng tâm là phần mềm, dữ liệu và công cụ dùng chung cho công việc khoa học, không chỉ huấn luyện thêm một mô hình AI.",
+        "en": "The U.S. Department of Energy announced up to $20 million on 2 December in funding to advance the Genesis Mission platform. The focus is software, data and shared tools for scientific work, not simply training another AI model."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Vì sao hạ tầng quan trọng?",
+            "paragraphs": [
+              "Một kết quả nghiên cứu cần truy được dữ liệu, điều kiện đo và các bước xử lý. Nền tảng dùng chung có thể giúp công cụ phân tích làm việc với dữ liệu nhất quán hơn và giúp nhóm khác kiểm tra lại kết quả. Thông báo tài trợ chưa phải danh sách dự án đã trúng."
+            ]
+          },
+          {
+            "heading": "Hạn nộp và điều kiện tham gia",
+            "paragraphs": [
+              "DOE thông báo hạn nộp 15/01/2027 lúc 17:00 giờ miền Đông Hoa Kỳ (EST), tức 23:00 cùng ngày tại Genève. Cơ chế tham gia, vai trò đối tác và điều kiện của từng nhóm phải kiểm trên hồ sơ chương trình; không mặc định đơn vị Việt Nam đủ điều kiện nộp trực tiếp. Hồ sơ phải có một đơn vị chủ trì và ít nhất một đơn vị cộng tác; tổ chức nhận tài trợ phải gia nhập Consortium trước khi được cấp kinh phí."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Why does the infrastructure matter?",
+            "paragraphs": [
+              "A scientific result needs traceable data, measurement conditions and processing steps. Shared infrastructure can help analytical tools use consistent inputs and allow another group to check the result. A funding announcement is not a list of awards."
+            ]
+          },
+          {
+            "heading": "Deadline and eligibility",
+            "paragraphs": [
+              "DOE lists 15 January 2027 at 5:00 p.m. Eastern Standard Time, or 11:00 p.m. in Geneva on the same date. Check the call documents for participation rules and partner roles; do not assume a Vietnamese institution can apply directly. Applications require a lead institution and at least one collaborator; recipients must join the consortium before an award can be made."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "U.S. Department of Energy",
+        "url": "https://www.energy.gov/science/articles/energy-department-announces-20-million-funding-advance-genesis-mission-platform"
+      },
+      "facebookPost": "",
+      "facebookReel": "",
+      "images": [
+        {
+          "src": "/images/20dec-am-doe-genesis-20-trieu-ha-tang-ai-khoa-hoc.png",
+          "alt": {
+            "vi": "Hoa Kỳ mở đợt tài trợ tối đa 20 triệu USD cho hạ tầng AI phục vụ khoa học",
+            "en": "U.S. Energy Department announces up to $20 million for AI infrastructure for science"
+          },
+          "credit": "Đồ họa biên tập gốc của Verti / Original editorial graphic by Verti."
+        }
+      ]
+    },
+    {
       "slug": "wipo-icann-tam-dung-phan-doi-ten-mien-gtld-moi",
       "status": "published",
       "date": "2026-12-19",

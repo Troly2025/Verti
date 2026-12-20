@@ -1,0 +1,21 @@
+{
+  "edition": "2026-12-20 06:00 Europe/Zurich",
+  "base": "76b94e60abd40c289a1c920cdca92a53d028ae78",
+  "pages": [
+    "articles/micron-marcy-dong-goi-bo-nho-hbm/",
+    "articles/pin-the-ran-vi-sao-can-luc-ep/",
+    "articles/vat-lieu-tu-dien-polyimide-250-do/",
+    "articles/erc-xet-tai-tro-khi-ai-giai-bai-toan/",
+    "articles/doe-genesis-20-trieu-ha-tang-ai-khoa-hoc/",
+    "en/articles/micron-marcy-dong-goi-bo-nho-hbm/",
+    "en/articles/pin-the-ran-vi-sao-can-luc-ep/",
+    "en/articles/vat-lieu-tu-dien-polyimide-250-do/",
+    "en/articles/erc-xet-tai-tro-khi-ai-giai-bai-toan/",
+    "en/articles/doe-genesis-20-trieu-ha-tang-ai-khoa-hoc/",
+    "images/20dec-am-micron-marcy-dong-goi-bo-nho-hbm.png",
+    "images/20dec-am-pin-the-ran-vi-sao-can-luc-ep.png",
+    "images/20dec-am-vat-lieu-tu-dien-polyimide-250-do.png",
+    "images/20dec-am-erc-xet-tai-tro-khi-ai-giai-bai-toan.png",
+    "images/20dec-am-doe-genesis-20-trieu-ha-tang-ai-khoa-hoc.png"
+  ]
+}
