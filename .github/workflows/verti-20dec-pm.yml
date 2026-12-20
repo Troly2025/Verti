@@ -1,0 +1,109 @@
+name: 'Verti - 20 December afternoon release'
+on:
+  push:
+    branches: [main]
+    paths: ['.github/releases/verti-20dec-pm.json']
+permissions:
+  contents: read
+jobs:
+  website:
+    outputs:
+      proof: ${{ steps.proof.outputs.pages }}
+    if: github.repository == 'Troly2025/Verti' && github.run_attempt == 1
+    concurrency:
+      group: verti-cloudflare-production-worker
+      cancel-in-progress: false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Validate site and exact static bundle
+        run: |
+          test "$(git rev-parse HEAD~1)" = ca79ae3ac06cd1223dfbe5da98a067d3ce393d21
+          test "$(git hash-object content/articles.json)" = bae5108a82daee26c0b7c62d6622dc3e70424ff0
+          npm test
+          bash scripts/test-worker-release.sh
+          npm run build
+          for prefix in articles en/articles; do
+            for slug in wto-tro-cap-nghe-ca-bay-tuan-dam-phan-2027; do
+              test -s "dist/$prefix/$slug/index.html"
+            done
+          done
+          for f in dist/index.html dist/en/index.html; do
+            grep -Fq 'id="contact"' "$f"
+            test "$(grep -Fo '+41 76543 5869' "$f" | wc -l)" -eq 2
+            test "$(grep -Fo '+84 91 78910 56' "$f" | wc -l)" -eq 2
+          done
+          npm ci --ignore-scripts --no-fund --no-audit
+      - name: Record hashes for the tested output files
+        id: proof
+        run: |
+          python3 - <<'PYPROOF'
+          import hashlib,json,os,xml.etree.ElementTree as ET
+          from pathlib import Path
+          m=json.loads(Path('.github/releases/verti-20dec-pm.json').read_text())
+          out={}
+          for rel in m['pages']:
+              path=Path('dist')/rel/('index.html' if rel.endswith('/') else '')
+              data=path.read_bytes()
+              assert (len(data)>3000 and b'verti.ch' in data) if rel.endswith('/') else (data.startswith(b'\xff\xd8') if rel.endswith('.jpg') else data.startswith(b'\x89PNG\r\n\x1a\n') if rel.endswith('.png') else rel.endswith('.svg') and ET.fromstring(data).tag == '{http://www.w3.org/2000/svg}svg')
+              out[rel]=hashlib.sha256(data).hexdigest()
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f:
+              f.write('pages='+json.dumps(out,separators=(',',':'))+'\n')
+          PYPROOF
+      - name: Stage verified pages
+        id: stage
+        env:
+          CLOUDFLARE_ACCOUNT_ID: d29afda5c9fd5a4bb66ffdab0e1d5ab1
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          VERTI_OPERATION: stage
+          WRANGLER_SEND_METRICS: 'false'
+        run: bash scripts/worker-release.sh
+      - name: Promote only that stage
+        env:
+          CLOUDFLARE_ACCOUNT_ID: d29afda5c9fd5a4bb66ffdab0e1d5ab1
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          VERTI_OPERATION: promote
+          VERTI_VERSION_ID: ${{ steps.stage.outputs.version_id }}
+          VERTI_EXPECTED_ACTIVE_VERSION: ${{ steps.stage.outputs.previous_version }}
+          WRANGLER_SEND_METRICS: 'false'
+        run: |
+          ready=0
+          for delay in 5 10 20; do
+            sleep "$delay"
+            if ./node_modules/.bin/wrangler versions view "$VERTI_VERSION_ID" --name steep-meadow-46e1 --json >/dev/null 2>&1; then
+              ready=1
+              break
+            fi
+          done
+          test "$ready" = 1
+          bash scripts/worker-release.sh
+      - name: Verify exact new pages on both domains
+        env:
+          PAGES: ${{ steps.proof.outputs.pages }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          temp=$(mktemp)
+          trap 'rm -f "$temp"' EXIT
+          for domain in verti.ch verti.vn; do
+            while IFS=$'\t' read -r path want; do
+              confirmed=0
+              for attempt in 1 2 3; do
+                if curl -fLsS --max-time 12 "https://$domain/$path?release=$GITHUB_SHA" -o "$temp" && [[ $(sha256sum "$temp" | cut -d ' ' -f1) == "$want" ]]; then
+                  confirmed=1
+                  break
+                fi
+                sleep 4
+              done
+              test "$confirmed" = 1
+            done < <(jq -r 'to_entries[] | [.key,.value] | @tsv' <<<"$PAGES")
+          done

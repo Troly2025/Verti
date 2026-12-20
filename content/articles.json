@@ -1,6 +1,65 @@
 {
   "articles": [
     {
+      "slug": "wto-tro-cap-nghe-ca-bay-tuan-dam-phan-2027",
+      "status": "published",
+      "date": "2026-12-20",
+      "originalSourceDate": "2026-12-16",
+      "category": "wto-news",
+      "title": {
+        "vi": "Hiệp định đã có, vì sao WTO vẫn đàm phán trợ cấp nghề cá?",
+        "en": "If there is already an agreement, why is the WTO still negotiating fisheries subsidies?"
+      },
+      "summary": {
+        "vi": "Tại Genève, ngày 16/12/2026, Đại sứ Leslie Ramsammy của Guyana, Chủ tọa Nhóm đàm phán về quy tắc của Tổ chức Thương mại Thế giới (WTO), lưu hành bản tổng kết đàm phán trợ cấp nghề cá năm 2026. Kế hoạch tham khảo của Chủ tọa dành 7 tuần họp trong khoảng tháng 3 đến tháng 11/2027. Đây là lịch làm việc dự kiến, không phải ngày có quy định mới.",
+        "en": "On 16 December 2026 in Geneva, Ambassador Leslie Ramsammy of Guyana, chair of the World Trade Organization's Negotiating Group on Rules, circulated a stocktake of the year's fisheries subsidies talks. His indicative plan calls for seven negotiating weeks from March to November 2027. It is a proposed work programme, not a date for new rules."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Các thành viên đang bàn thêm điều gì?",
+            "paragraphs": [
+              "Hiệp định được thông qua năm 2022; phần đang thương lượng nhằm bổ sung kỷ luật đối với trợ cấp góp phần làm đội tàu có công suất quá lớn hoặc làm nguồn lợi bị khai thác quá mức. Chương trình còn đề cập khai thác xa bờ, đối xử đặc biệt và khác biệt dành cho các nền kinh tế đang phát triển và kém phát triển nhất, cũng như minh bạch, thông báo và khả năng rà soát việc vận hành hiệp định."
+            ]
+          },
+          {
+            "heading": "Vì sao phải tách “đang đàm phán” khỏi “đã có nghĩa vụ”?",
+            "paragraphs": [
+              "Các thành viên chưa có kết quả cuối cùng về các nội dung bổ sung. Vì vậy, 7 tuần đàm phán dự kiến không tự động thay đổi điều kiện của một chương trình hỗ trợ. Với cơ quan và doanh nghiệp Việt Nam, câu hỏi đáng theo dõi là: các khoản hỗ trợ được phân loại thế nào, dữ liệu nào phải thông báo, và các ngoại lệ sẽ được viết cho đối tượng nào. Đây là các vấn đề đang bàn, không phải yêu cầu mới đã có hiệu lực."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What is still on the table?",
+            "paragraphs": [
+              "The agreement was adopted in 2022. The additional negotiations concern subsidies that contribute to too much fishing capacity or too much fishing, including issues raised by distant-water fishing. Members are also discussing special and differential treatment for developing and least-developed economies, transparency and notification, and a possible review provision."
+            ]
+          },
+          {
+            "heading": "What does this mean in Viet Nam?",
+            "paragraphs": [
+              "The talks have not produced final additional rules. The planned meetings do not change the treatment of a particular subsidy. For Vietnamese authorities and businesses, the practical questions to watch are which support measures future rules would cover, what information might have to be reported, and how exceptions might apply. None of these is a new obligation in force merely because the chair issued a work plan."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "WTO",
+        "url": "https://www.wto.org/english/news_e/news26_e/fish_16dec26_588_e.htm"
+      },
+      "images": [
+        {
+          "src": "/images/wto-tro-cap-nghe-ca-bay-tuan-dam-phan-2027.svg",
+          "alt": {
+            "vi": "Minh họa: bảy tuần đàm phán trợ cấp nghề cá trong kế hoạch của Chủ tọa WTO, tháng 3 đến tháng 11/2027.",
+            "en": "Illustration: seven fisheries subsidies negotiating weeks in the WTO chair's indicative March–November 2027 plan."
+          },
+          "credit": "Đồ họa do Verti biên tập / Original Verti editorial graphic."
+        }
+      ]
+    },
+    {
       "slug": "nasa-quarc-tin-hieu-luong-tu-may-bay-mat-dat",
       "status": "published",
       "date": "2026-12-20",
