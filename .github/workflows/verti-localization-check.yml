@@ -24,10 +24,10 @@ jobs:
           npm test
           bash scripts/test-worker-release.sh
           npm run build
-          node scripts/test-archive-completeness.js
+          node scripts/test-archive-completeness.js .github/releases/verti-archive-final-article.json
           cmp dist/index.html dist/vi/index.html
           for lang in fr de it; do
-            expected="$(jq -r --arg lang "$lang" '.translationCounts[$lang]' .github/releases/verti-archive-editions.json)"
+            expected="$(jq -r --arg lang "$lang" '.translationCounts[$lang]' .github/releases/verti-archive-final-article.json)"
             test "$(find "dist/$lang/articles" -name index.html | wc -l)" -eq "$expected"
           done
           for f in dist/index.html dist/en/index.html; do

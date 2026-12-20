@@ -1,0 +1,36 @@
+{
+  "cobifive-chip-dao-dong-toi-uu": {
+    "title": "Come può un chip usare le oscillazioni per trovare più rapidamente una buona soluzione?",
+    "summary": "Il chip COBIFIVE del gruppo dell’Università del Minnesota usa cinque nuclei oscillanti per cercare soluzioni a problemi di ottimizzazione. Il tempo di prova, pari a circa 0,3 millisecondi, non significa che ogni esecuzione abbia trovato la soluzione migliore possibile.",
+    "body": [
+      {
+        "heading": "A che cosa servono le oscillazioni?",
+        "paragraphs": [
+          "Presentato il 17 dicembre su Nature Electronics, il chip CMOS a cinque nuclei del gruppo dell’Università del Minnesota, negli Stati Uniti, permette a oscillatori accoppiati di influenzarsi a vicenda. Quando si stabilizzano, i loro stati possono rappresentare una soluzione candidata al problema di ottimizzazione codificato. L’hardware è classico, non un computer quantistico."
+        ]
+      },
+      {
+        "heading": "La velocità e la qualità della soluzione sono misure diverse",
+        "paragraphs": [
+          "Il gruppo ha riportato circa 0,3 millisecondi per un problema con 45 spin, includendo programmazione e lettura del risultato, e circa 24 milliwatt per ogni nucleo, non per l’intero sistema. In un esempio, il 29,8% delle esecuzioni ha trovato l’ottimo esatto, mentre il 99,9% ha rispettato il criterio energetico del 95% adottato dagli autori. I valori si riferiscono a soglie diverse."
+        ]
+      },
+      {
+        "heading": "Per il prossimo confronto servono problemi più grandi",
+        "paragraphs": [
+          "Test su problemi più grandi, misure dell’energia dell’intero sistema e confronti con risolutori classici opportunamente configurati aiuteranno a stabilire dove l’approccio sia utile. È un metodo di ricerca di soluzioni approssimate, non una garanzia di ottimalità globale."
+        ]
+      },
+      {
+        "heading": "Fonte primaria",
+        "paragraphs": [
+          "https://www.nature.com/articles/s41928-026-01744-8 | https://doi.org/10.1038/s41928-026-01744-8"
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione redazionale Verti: come può un chip usare le oscillazioni per trovare più rapidamente una buona soluzione?"
+    ],
+    "referenceLabels": []
+  }
+}

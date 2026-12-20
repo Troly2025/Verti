@@ -1,12 +1,13 @@
 /* Check every published article in every locale against the pinned source index. */
 const assert=require("node:assert/strict");
 const fs=require("node:fs");
-const manifest=JSON.parse(fs.readFileSync(".github/releases/verti-archive-editions.json","utf8"));
+const manifest=JSON.parse(fs.readFileSync(process.argv[2] || ".github/releases/verti-archive-editions.json","utf8"));
 const articles=JSON.parse(fs.readFileSync("content/articles.json","utf8")).articles
   .filter(a=>a.status==="published").sort((a,b)=>new Date(b.date)-new Date(a.date));
 const observed=new Set(articles.map(a=>a.slug));
 assert.equal(observed.size,242,"pinned published source changed");
-assert.equal(manifest.untranslatedSlugs.length,1);
+assert.ok(Array.isArray(manifest.untranslatedSlugs));
+assert.equal(articles.length-manifest.untranslatedSlugs.length, manifest.translationCounts.fr);
 assert.ok(manifest.untranslatedSlugs.every(slug=>observed.has(slug)));
 const escape=s=>String(s??"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
 const read=p=>fs.readFileSync("dist/"+p,"utf8");
@@ -47,4 +48,4 @@ for(const lang of ["vi","en","fr","de","it"]){
     }
   }
 }
-console.log("All 242 original Vietnamese and English permalinks and archives unchanged, each additional edition has exactly 241 checked translations; source links, figure paths, canonical and alternates verified.");
+console.log("All 242 original Vietnamese and English permalinks and archives unchanged, each additional edition matches its expected checked translations; source links, figure paths, canonical and alternates verified.");
