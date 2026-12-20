@@ -1,6 +1,380 @@
 {
   "articles": [
     {
+      "slug": "nasa-quarc-tin-hieu-luong-tu-may-bay-mat-dat",
+      "status": "published",
+      "date": "2026-12-20",
+      "originalSourceDate": "2026-12-18",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "NASA thử truyền tín hiệu lượng tử giữa máy bay và mặt đất",
+        "en": "NASA tests a quantum signal between an aircraft and the ground"
+      },
+      "summary": {
+        "vi": "NASA công bố ngày 18/12 rằng đợt bay đầu tiên của dự án QUARC đã truyền được tín hiệu lượng tử giữa máy bay và trạm mặt đất. Thí nghiệm diễn ra tại Trung tâm Nghiên cứu Glenn của NASA ở Cleveland, bang Ohio, Hoa Kỳ. Đây là bước thử đường truyền, chưa phải một mạng lượng tử đã vận hành.",
+        "en": "NASA reported on 18 December that the first QUARC flight campaign transmitted a quantum signal between an aircraft and a ground station. The tests took place at NASA Glenn Research Center in Cleveland, Ohio. This was a link experiment, not an operational quantum network."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Vì sao phải đưa phép thử lên máy bay?",
+            "paragraphs": [
+              "Trong phòng thí nghiệm, thiết bị phát và thu có thể đứng yên. Khi một đầu ở trên máy bay, khoảng cách và hướng thay đổi trong chuyến bay. Vì thế, làm việc được trong điều kiện thực tế là một cột mốc khác với thử trong phòng."
+            ]
+          },
+          {
+            "heading": "NASA đã làm được gì, và điều gì còn ở phía trước?",
+            "paragraphs": [
+              "NASA cho biết đợt đầu xác nhận tín hiệu có thể truyền qua liên kết máy bay–mặt đất. Các giai đoạn nghiên cứu tiếp theo chưa phải kết quả đã đạt. Công bố này không xác lập tốc độ hay độ tin cậy của một dịch vụ hoàn chỉnh."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Why take the experiment into the air?",
+            "paragraphs": [
+              "In a laboratory, a transmitter and receiver can stay still. Once one end is on an aircraft, the distance and direction change during the flight. A successful link in those conditions is a different milestone from a stationary laboratory test."
+            ]
+          },
+          {
+            "heading": "What has flown, and what comes next?",
+            "paragraphs": [
+              "NASA says the first campaign established that a signal could travel across the aircraft–ground link. Further research phases have yet to demonstrate their goals. This result does not establish the speed or reliability of a complete service."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "NASA",
+        "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/"
+      },
+      "facebookPost": "",
+      "facebookReel": "",
+      "images": [
+        {
+          "src": "/images/20dec-am2-nasa-quarc-aircraft.jpg",
+          "alt": {
+            "vi": "Máy bay của NASA trong đợt thử QUARC tháng 10/2026 ở Cleveland.",
+            "en": "NASA aircraft during the October 2026 QUARC test campaign in Cleveland."
+          },
+          "credit": "NASA/Jef Janis, ảnh sự kiện tháng 10/2026 / October 2026 campaign photo, resized only."
+        },
+        {
+          "src": "/images/20dec-am2-nasa-quarc-tin-hieu-luong-tu-may-bay-mat-dat.png",
+          "alt": {
+            "vi": "NASA thử truyền tín hiệu lượng tử giữa máy bay và mặt đất",
+            "en": "NASA tests a quantum signal between an aircraft and the ground"
+          },
+          "credit": "Đồ họa biên tập gốc của Verti / Original editorial graphic by Verti."
+        }
+      ]
+    },
+    {
+      "slug": "feal-ai-phong-thi-nghiem-phan-biet-phep-do-loi",
+      "status": "published",
+      "date": "2026-12-20",
+      "originalSourceDate": "2026-12-16",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "AI làm thí nghiệm ảo: nhận ra phép đo lỗi khó đến mức nào?",
+        "en": "A virtual lab test asks whether AI can spot a bad measurement"
+      },
+      "summary": {
+        "vi": "Ngày 16/12, Scale Labs ở Hoa Kỳ cùng các đối tác nghiên cứu công bố FEAL, bộ đánh giá cách tác nhân AI xử lý tình huống phòng thí nghiệm ảo. Trong 90 nhóm thí nghiệm, mô hình tốt nhất vượt qua mọi biến thể ở 15 nhóm. Đây không phải tỷ lệ thành công trên từng phép thử.",
+        "en": "On 16 December, US-based Scale Labs and research partners released FEAL, a benchmark for AI agents in virtual laboratory scenarios. Of 90 experiment families, the strongest model passed every variant in 15. That is not a per-trial success rate."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Bài kiểm tra đo cách ra quyết định",
+            "paragraphs": [
+              "Một tín hiệu lạ có thể phản ánh hiện tượng thật, nhưng cũng có thể do thiết bị hoặc điều kiện đo. FEAL kiểm xem mô hình có phân biệt được hai khả năng này và biết khi nào bằng chứng chưa đủ hay không. Các tình huống dựa trên dữ liệu đo đã ghi và được đánh giá trong môi trường ảo."
+            ]
+          },
+          {
+            "heading": "Không suy kết quả sang phòng thí nghiệm thật",
+            "paragraphs": [
+              "Kết quả là so sánh trong bộ đánh giá của nhóm tác giả. Nghiên cứu ở dạng bản thảo trên arXiv. Kết quả chưa cho biết tỷ lệ lỗi trên thiết bị thật hoặc trong mọi ngành; giá trị hiện tại là chỉ rõ quyết định nào cần con người kiểm tra lại."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "The benchmark tests judgment",
+            "paragraphs": [
+              "An unusual reading may be a real finding or a measurement artefact. FEAL tests whether models can distinguish those possibilities and recognise when the evidence is insufficient. The virtual scenarios draw on recorded measurements."
+            ]
+          },
+          {
+            "heading": "What the results do not tell us",
+            "paragraphs": [
+              "The result is a comparison within the authors’ benchmark, described in an arXiv preprint. It does not estimate error rates on actual instruments or across all disciplines. It does flag decisions that are worth having a human review."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Scale Labs",
+        "url": "https://labs.scale.com/blog/feal-the-first-exam-for-agentic-laboratories"
+      },
+      "facebookPost": "",
+      "facebookReel": "",
+      "images": [
+        {
+          "src": "/images/20dec-am2-feal-ai-phong-thi-nghiem-phan-biet-phep-do-loi.png",
+          "alt": {
+            "vi": "AI làm thí nghiệm ảo: nhận ra phép đo lỗi khó đến mức nào?",
+            "en": "A virtual lab test asks whether AI can spot a bad measurement"
+          },
+          "credit": "Đồ họa biên tập gốc của Verti / Original editorial graphic by Verti."
+        }
+      ]
+    },
+    {
+      "slug": "pear-go-robot-hoc-tu-nhiem-vu-nho",
+      "status": "published",
+      "date": "2026-12-20",
+      "originalSourceDate": "2026-12-17",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Robot học xếp đồ: vì sao tập từng động tác nhỏ?",
+        "en": "Why train a robot one small action at a time?"
+      },
+      "summary": {
+        "vi": "Trong bản thảo ngày 17/12, nhóm Đại học Quốc gia Singapore giới thiệu PEAR-Go, cách dạy robot chia một nhiệm vụ dài thành nhiều bước dễ kiểm tra. Trên bộ mô phỏng LIBERO, nhóm báo cáo tỷ lệ thành công 76,5%, so với 73,4% của phương pháp đối chứng trong bài.",
+        "en": "In a 17 December preprint, a team at the National University of Singapore introduced PEAR-Go, a way to break a long robot task into smaller, checkable actions. On the LIBERO simulator, the team reported a 76.5% success rate, compared with 73.4% for its reference method."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Tập từng phần trước khi ghép thành chuỗi",
+            "paragraphs": [
+              "Một thao tác dài có thể thất bại ở bất kỳ bước nào. Nếu lần thử chỉ được tính đúng khi hoàn tất cả chuỗi, robot có thể không nhận được tín hiệu hữu ích dù đã làm đúng vài bước. Chia nhỏ giúp tách chỗ tiến bộ khỏi chỗ còn sai, rồi mới luyện toàn bộ nhiệm vụ."
+            ]
+          },
+          {
+            "heading": "Kết quả thuộc về một bài kiểm tra mô phỏng",
+            "paragraphs": [
+              "Nhóm cũng báo cáo dùng ít tài nguyên huấn luyện và ít token khi chạy trong thiết lập của họ. So sánh huấn luyện sử dụng các thế hệ GPU khác nhau, nên không đọc chênh lệch giờ máy như mức tiết kiệm chi phí chắc chắn. Bài chưa qua phản biện và không chứng minh robot vật lý sẽ đạt tỷ lệ tương tự."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Practice the parts before attempting the whole task",
+            "paragraphs": [
+              "A long task can fail at any step. If a training attempt counts only when the whole sequence works, a robot can miss useful feedback even when its first few moves are right. The authors train on simpler actions first and combine them into longer tasks later."
+            ]
+          },
+          {
+            "heading": "The result belongs to a simulation benchmark",
+            "paragraphs": [
+              "The team also reported using fewer training resources and inference tokens in its setup. Different generations of GPU were used in the training comparison, so hours alone do not establish a universal cost saving. The work is a preprint and does not establish the same success rate on physical robots."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "arXiv | National University of Singapore",
+        "url": "https://arxiv.org/html/2612.29072v1"
+      },
+      "facebookPost": "",
+      "facebookReel": "",
+      "images": [
+        {
+          "src": "/images/20dec-am2-pear-go-robot-hoc-tu-nhiem-vu-nho.png",
+          "alt": {
+            "vi": "Robot học xếp đồ: vì sao tập từng động tác nhỏ?",
+            "en": "Why train a robot one small action at a time?"
+          },
+          "credit": "Đồ họa biên tập gốc của Verti / Original editorial graphic by Verti."
+        }
+      ]
+    },
+    {
+      "slug": "ai-kinh-hien-vi-ban-do-phan-tu-nao-chuot",
+      "status": "published",
+      "date": "2026-12-20",
+      "originalSourceDate": "2026-12-18",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Bản đồ phân tử của khoảng 370.000 tế bào trong mô não chuột",
+        "en": "A molecular map of about 370,000 cells in mouse brain tissue"
+      },
+      "summary": {
+        "vi": "Trong nghiên cứu đăng ngày 18/12, Yumin Lian và cộng sự ở HHMI Janelia, Human Technopole và Đại học Johns Hopkins kết hợp ảnh kính hiển vi với học máy để khảo sát nhiều loại phân tử trong mô não chuột đực. Nhóm phân tích khoảng 370.000 tế bào, khảo sát tới 46 protein và 79 loại phân tử RNA.",
+        "en": "In a study published on 18 December, Yumin Lian and colleagues from HHMI Janelia, Human Technopole and Johns Hopkins University combined microscopy and machine learning to study molecules in male mouse brain tissue. The researchers profiled about 370,000 cells and measured up to 46 proteins and 79 RNA species."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Biết phân tử nằm ở đâu",
+            "paragraphs": [
+              "Một phép đo gộp có thể cho biết mẫu chứa gì, nhưng không cho biết chất đó nằm ở tế bào nào hay ở vị trí nào trong mô. Lập bản đồ giữ lại thông tin không gian. Nhờ đó, nhóm có thể so sánh cách các dấu hiệu phân tử phân bố giữa các loại tế bào."
+            ]
+          },
+          {
+            "heading": "Con số 370.000 có nghĩa gì?",
+            "paragraphs": [
+              "Đó là số tế bào được phân tích trong các mẫu mô của nghiên cứu, không phải số tế bào của một bộ não người đã được lập bản đồ. Kết quả là nghiên cứu cơ bản trên mô động vật, không phải phương pháp chẩn đoán hay điều trị."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Why location matters",
+            "paragraphs": [
+              "A bulk measurement can indicate what is in a sample without showing which cell contains it or where it sits in the tissue. Spatial mapping keeps that location information, allowing researchers to compare the distribution of molecular features among cell types."
+            ]
+          },
+          {
+            "heading": "What does 370,000 mean?",
+            "paragraphs": [
+              "It is the number of cells profiled across the research samples, not the mapping of a human brain. This is basic research in animal tissue, not a diagnostic or treatment method."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Nature Communications",
+        "url": "https://www.nature.com/articles/s41467-026-81144-w"
+      },
+      "facebookPost": "",
+      "facebookReel": "",
+      "images": [
+        {
+          "src": "/images/20dec-am2-ai-kinh-hien-vi-ban-do-phan-tu-nao-chuot.png",
+          "alt": {
+            "vi": "Bản đồ phân tử của khoảng 370.000 tế bào trong mô não chuột",
+            "en": "A molecular map of about 370,000 cells in mouse brain tissue"
+          },
+          "credit": "Đồ họa biên tập gốc của Verti / Original editorial graphic by Verti."
+        }
+      ]
+    },
+    {
+      "slug": "ai-nghien-cuu-con-nguoi-giam-sat-quyet-dinh",
+      "status": "published",
+      "date": "2026-12-20",
+      "originalSourceDate": "2026-12-18",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Khi AI hỗ trợ nghiên cứu, người giám sát hiểu quyết định đến đâu?",
+        "en": "When AI helps with research, can supervisors follow its decisions?"
+      },
+      "summary": {
+        "vi": "Ngày 18/12, OpenAI công bố khảo sát nội bộ về cách các nhà nghiên cứu hiểu quyết định đã được tác nhân AI thực hiện. Với các câu mà họ đã trả lời về những quyết định tự đánh giá là quan trọng nhất, tỷ lệ đúng là 51%, so với mốc 33% nếu chọn ngẫu nhiên. Đây không phải tỷ lệ AI đúng.",
+        "en": "On 18 December, OpenAI reported an internal survey of how researchers understood decisions made by their AI agents. For attempted questions about decisions rated most important, participants answered 51% correctly, versus a 33% chance baseline. This was not a measure of whether the AI’s decisions were correct."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Giám sát không chỉ là đọc kết quả cuối",
+            "paragraphs": [
+              "Một tác nhân có thể tự chọn hướng xử lý mà người giao việc không theo dõi hết. Khảo sát của OpenAI kiểm lại sau phiên làm việc. Báo cáo không suy rộng con số này cho mọi tổ chức hoặc mọi loại nhiệm vụ."
+            ]
+          },
+          {
+            "heading": "Một hướng khác: giới hạn phạm vi được giao",
+            "paragraphs": [
+              "Cũng ngày 18/12, Anthropic thông báo sẽ tăng hạn chế đối với việc dùng phiên bản Opus kế tiếp để hỗ trợ một số nghiên cứu huấn luyện mô hình. Đây là thông báo về một thay đổi dự kiến, không phải kiểm nghiệm độc lập về hiệu quả. Cả hai trường hợp gợi một câu hỏi thực tế: trước bước khó đảo ngược, người phụ trách có biết hệ thống vừa quyết định gì hay không?"
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Oversight is more than reading the final output",
+            "paragraphs": [
+              "An agent can choose an approach without its supervisor noticing every intermediate decision. OpenAI asked researchers about recent sessions, after the work had happened. The company’s internal result should not be generalised to all organisations or tasks."
+            ]
+          },
+          {
+            "heading": "Another response is to limit what can be delegated",
+            "paragraphs": [
+              "Also on 18 December, Anthropic said it plans to restrict the next Opus model’s assistance with certain kinds of model-training research. That is a forthcoming policy change, not independent evidence of effectiveness. Both reports point to a practical governance question: before an irreversible step, does the person responsible know what the system decided?"
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/human-oversight-of-ai-research/"
+      },
+      "facebookPost": "",
+      "facebookReel": "",
+      "images": [
+        {
+          "src": "/images/20dec-am2-ai-nghien-cuu-con-nguoi-giam-sat-quyet-dinh.png",
+          "alt": {
+            "vi": "Khi AI hỗ trợ nghiên cứu, người giám sát hiểu quyết định đến đâu?",
+            "en": "When AI helps with research, can supervisors follow its decisions?"
+          },
+          "credit": "Đồ họa biên tập gốc của Verti / Original editorial graphic by Verti."
+        }
+      ]
+    },
+    {
+      "slug": "wipo-sach-cong-nghe-xanh-phuc-hoi-he-sinh-thai",
+      "status": "published",
+      "date": "2026-12-20",
+      "originalSourceDate": "2026-12-17",
+      "category": "publications",
+      "title": {
+        "vi": "Phục hồi hệ sinh thái: đo điều gì ngoài số cây đã trồng?",
+        "en": "Restoring ecosystems: what should we measure besides the number of trees planted?"
+      },
+      "summary": {
+        "vi": "Ngày 17/12, Tổ chức Sở hữu trí tuệ thế giới (WIPO) đưa bản tóm tắt ấn bản Sách Công nghệ Xanh về phục hồi các hệ sinh thái chịu tác động khí hậu vào danh mục xuất bản. Tài liệu xem xét hệ sinh thái trên đất liền, biển, nước ngọt và vùng băng tuyết, đồng thời nêu vai trò của công nghệ trong theo dõi kết quả.",
+        "en": "On 17 December, the World Intellectual Property Organization (WIPO) listed the executive summary of its Green Technology Book edition on restoring climate-impacted ecosystems. It covers land, oceans, freshwater and the cryosphere, and considers how technology can help track outcomes."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Trồng cây là một hoạt động, chưa hẳn là phục hồi",
+            "paragraphs": [
+              "Một khu đất có thể xanh hơn sau khi trồng cây mà chất lượng đất, dòng nước hoặc đa dạng sinh học chưa phục hồi. WIPO đề nghị nhìn vào chức năng của cả hệ sinh thái: đất có giữ nước tốt hơn không, sông có kết nối lại với vùng ngập không và các loài bản địa có quay lại không? Mỗi nơi cần chọn chỉ số phù hợp, không dùng chung một thước đo cho mọi dự án."
+            ]
+          },
+          {
+            "heading": "Công nghệ giúp đo, không tự xác nhận thành công",
+            "paragraphs": [
+              "Ảnh vệ tinh cho phép so sánh thay đổi qua thời gian trên diện rộng; khảo sát tại chỗ giúp kiểm tra điều gì thực sự thay đổi. Cần chọn mốc ban đầu, theo dõi đủ lâu và đối chiếu với điều kiện tại địa phương trước khi gán kết quả cho biện pháp phục hồi. Tài liệu là nguồn tham khảo, không công bố gói tài trợ hay xác nhận hiệu quả cho một dự án cụ thể tại Việt Nam."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Planting trees is an activity, not necessarily restoration",
+            "paragraphs": [
+              "An area can look greener after planting even if soil, water flows or biodiversity have not recovered. The book looks at ecosystem functions: whether soils retain more water, whether rivers reconnect to floodplains, and whether native species return. Different sites need different indicators."
+            ]
+          },
+          {
+            "heading": "Technology helps measure outcomes; it does not prove success on its own",
+            "paragraphs": [
+              "Satellite imagery makes changes over large areas easier to compare over time, while field observations can check what actually changed. Establish a baseline, monitor over a meaningful period and account for local conditions before attributing an outcome to restoration. The summary is a reference, not a funding call or evidence for a particular project in Viet Nam."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "WIPO Green Technology Book, Executive Summary",
+        "url": "https://www.wipo.int/publications/en/details.jsp?id=4894"
+      },
+      "facebookPost": "",
+      "facebookReel": "",
+      "images": [
+        {
+          "src": "/images/20dec-am2-wipo-sach-cong-nghe-xanh-phuc-hoi-he-sinh-thai.png",
+          "alt": {
+            "vi": "Phục hồi hệ sinh thái: đo điều gì ngoài số cây đã trồng?",
+            "en": "Restoring ecosystems: what should we measure besides the number of trees planted?"
+          },
+          "credit": "Đồ họa biên tập gốc của Verti / Original editorial graphic by Verti."
+        }
+      ]
+    },
+    {
       "slug": "micron-marcy-dong-goi-bo-nho-hbm",
       "status": "published",
       "date": "2026-12-20",
