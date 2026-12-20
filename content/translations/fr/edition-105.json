@@ -1,0 +1,38 @@
+{
+  "india-cumi-infineon-silicon-carbide-200mm": {
+    "title": "Pourquoi le nouveau projet indien de plaquettes de semi-conducteurs a déjà un acheteur",
+    "summary": "Carborundum Universal propose de construire une usine de plaquettes en carbure de silicium en Inde. Infineon apporterait son savoir-faire et achèterait les plaquettes conformes si le projet remplit ses conditions. Le montage de l’opération compte autant que l’investissement envisagé de 141 millions de dollars.",
+    "body": [
+      {
+        "heading": "Un substrat n’est pas une puce",
+        "paragraphs": [
+          "Une plaquette de 200 mm en carbure de silicium (SiC) sert de base matérielle pour fabriquer des composants électroniques de puissance. Ceux-ci commandent et convertissent l’électricité dans les onduleurs des véhicules électriques et les bornes de recharge, par exemple. Produire le substrat ne revient pas à fabriquer le composant fini."
+        ]
+      },
+      {
+        "heading": "Un partenaire, deux rôles",
+        "paragraphs": [
+          "Carborundum Universal (CUMI) prévoit de construire, posséder et exploiter le site. Infineon doit apporter son savoir-faire en croissance cristalline et concéder une licence pour sa technologie de séparation des plaquettes Cold Split. Le groupe a également signé un accord d’achat à long terme portant sur les plaquettes conformes. Dans sa déclaration du 10 décembre, CUMI précise que les droits de licence s’élèvent à 7 millions d’euros, payables par tranches sous réserve de l’approbation du financement, auxquels s’ajoute une redevance liée aux ventes à des tiers."
+        ]
+      },
+      {
+        "heading": "Des accords signés ne font pas une usine opérationnelle",
+        "paragraphs": [
+          "Les quelque 141 millions de dollars correspondent à l’investissement envisagé, pas à un financement public approuvé. La réalisation dépend de l’approbation du financement dans le cadre du programme indien pour les semi-conducteurs et d’autres conditions. Aucune date de mise en production n’a été confirmée. S’engager à acheter des plaquettes conformes ne signifie pas non plus acheter toute la production."
+        ]
+      },
+      {
+        "heading": "Ce que les fabricants vietnamiens peuvent en retenir",
+        "paragraphs": [
+          "Trois questions vont de pair dans une négociation de transfert de technologie : quel procédé le fabricant local apprendra-t-il à exploiter, qui qualifiera le produit et qui l’achètera s’il est conforme ? Un premier client peut aider à transformer les exigences de qualité en objectifs mesurables ; il ne remplace ni les capitaux, ni les ingénieurs, ni la qualification. C’est un modèle à étudier, pas la preuve d’une commande ou d’un projet au Viet Nam."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schéma Verti : le savoir-faire va au fabricant indien et les plaquettes SiC qualifiées vont à Infineon."
+    ],
+    "referenceLabels": [
+      "Déclaration boursière de CUMI, pages 1 à 4"
+    ]
+  }
+}

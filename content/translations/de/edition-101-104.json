@@ -1,0 +1,129 @@
+{
+  "o-nho-mos2-tinh-ngay-trong-bo-nho": {
+    "title": "Warum Rechnen am Speicherort Energie sparen könnte",
+    "summary": "Eine Prototyp-Speicherzelle schaltet in 20 Nanosekunden. Das zeigt einen Weg zu weniger Datenbewegung, keine gemessene Senkung der Leistungsaufnahme des Gesamtsystems.",
+    "body": [
+      {
+        "heading": "Auch Datentransfer kostet Energie",
+        "paragraphs": [
+          "Für eine Multiplikation muss unter Umständen ein Gewicht aus dem Speicher geholt, an einen Prozessor gesendet und das Ergebnis zurückgeschrieben werden. Speichert das Array die Gewichte und führt einen Teil der Rechnung vor Ort aus, müssen weniger Daten bewegt werden. Die tatsächliche Energieeinsparung hängt vom System ab."
+        ]
+      },
+      {
+        "heading": "Was hat das Team gebaut?",
+        "paragraphs": [
+          "Die Forschenden steuerten ein resistives Speicherelement mit einem Molybdändisulfid-Transistor (MoS₂). Gemeldet wurden 20 Nanosekunden Schaltzeit, mehr als 100 000 Zyklen und 0,27 Pikojoule Programmierenergie pro Bit. Das Team stellte ein 10-mal-10-Array her und prüfte einen kombinierten Hardware-Software-Ansatz zum Umgang mit fehlerhaften Zellen."
+        ]
+      },
+      {
+        "heading": "Was fehlt für die Energiebilanz?",
+        "paragraphs": [
+          "Ein Gesamtsystem braucht ausserhalb des Arrays weiterhin Steuerung, Auslesung und Verarbeitung. Die Programmierenergie der einzelnen Zelle schliesst diesen Aufwand nicht ein. Als Nächstes sind grössere Arrays, die Unterschiede zwischen Zellen und die Systemenergie für dieselbe Aufgabe zu vergleichen."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Warum Rechnen am Speicherort Energie sparen könnte — Verti-Grafik"
+    ],
+    "referenceLabels": [
+      "Studie und ergänzende Daten"
+    ]
+  },
+  "robot-hoc-tu-gang-tay-gas": {
+    "title": "Warum einen Roboter mit einem Handschuh trainieren?",
+    "summary": "Die Aufzeichnung menschlicher Handbewegungen kann bei vergleichbarem Erfassungsaufwand mehr Beispiele liefern. Eine Studie prüft, wie sich Roboterbefehle daraus ableiten lassen.",
+    "body": [
+      {
+        "heading": "Eine beobachtete Handbewegung ist noch kein Steuerbefehl",
+        "paragraphs": [
+          "Ein Handschuh zeichnet Bewegungen einer menschlichen Hand auf. Der Roboter hat andere Gelenke, eine andere Geometrie und andere Grenzen. Die Studie erprobt einen Weg, brauchbare Befehle abzuleiten, statt aufgezeichnete menschliche Handstellungen direkt als Roboteraktionen zu behandeln."
+        ]
+      },
+      {
+        "heading": "Zwei Vergleiche, zwei Ergebnisse",
+        "paragraphs": [
+          "Bei vergleichbarem Erfassungsaufwand enthielten die Handschuh-Datensätze mehr Beispiele. Über fünf Laboraufgaben erreichten mit Handschuhdaten und abgeleiteten Aktionen trainierte Steuerstrategien im Mittel 86 % Erfolg, gegenüber 55 % mit Teleoperationsdaten. Bei gleicher Zahl von Versuchsepisoden schnitt die Teleoperation in einem separaten Test bei allen vier verglichenen Aufgaben besser ab."
+        ]
+      },
+      {
+        "heading": "Wann könnte sich ein Versuch lohnen?",
+        "paragraphs": [
+          "Entscheidend ist der Aufwand, um genügend nützliche Beispiele zu sammeln. Der Ansatz kann mehr Demonstrationen von Handbewegungen liefern; die Zuverlässigkeit bei unbekannten Gegenständen oder ausserhalb des Labors ist damit nicht belegt."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Warum einen Roboter mit einem Handschuh trainieren? — Verti-Grafik"
+    ],
+    "referenceLabels": [
+      "DROID: separater Datensatz zur Robotik, nicht das GAS-Experiment"
+    ]
+  },
+  "sic-dong-nai-cong-doan-tam-nen": {
+    "title": "Wo steht Đồng Nai in der Produktionskette für SiC-Wafer?",
+    "summary": "Coherent nennt für Đồng Nai Waferbearbeitung, Reinigung und Inspektion. Kristallwachstum, das Aufbringen einer Epitaxieschicht und das Verpacken eines Chips sind verschiedene Produktionsschritte.",
+    "body": [
+      {
+        "heading": "Vom Kristall zum Substrat",
+        "paragraphs": [
+          "Coherent verortet Waferbearbeitung, Reinigung und Inspektion in seiner Prozessübersicht in Đồng Nai. Kristallwachstum und Epitaxie sind in den USA angesiedelt. «Backend» meint hier die späteren Schritte der Substratherstellung, nicht die Gehäusemontage eines fertigen Chips."
+        ]
+      },
+      {
+        "heading": "Was sagen die öffentlichen Unterlagen?",
+        "paragraphs": [
+          "Das Zertifikat für Qualitätsmanagement in Nhơn Trạch umfasst die Herstellung von SiC-Wafern. Ein Provinzbericht beschreibt ein lokal gefertigtes Muster und eine Vereinbarung über Fachkräfte. Weder das Zertifikat noch der Bericht belegen eine lokale 200-mm-Produktion, kommerzielle Mengen oder eine Kundenqualifizierung."
+        ]
+      },
+      {
+        "heading": "Prüfung vor dem Sägen ist nicht die Prüfung eines fertigen Wafers",
+        "paragraphs": [
+          "Scientific Visual in Renens, Schweiz, bietet einen Scanner zur Erkennung von Defekten in massivem SiC vor dem Sägen an. Das veranschaulicht einen anderen Schritt als die Inspektion des fertigen Substrats. Wir fanden keine Hinweise, dass die Firma den Standort in Đồng Nai oder das CUMI-Projekt in Indien beliefert."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Die Rolle von Đồng Nai in der Produktionskette für SiC-Wafer — Verti-Grafik"
+    ],
+    "referenceLabels": [
+      "Geltungsbereich der Zertifizierung in Nhơn Trạch",
+      "Bericht von Đồng Nai zu lokalem Muster und Ausbildung",
+      "Beispiel für eine Prüfung vor dem Sägen"
+    ]
+  },
+  "kieu-dang-cong-bo-san-pham-truoc-khi-nop-don": {
+    "title": "Kann ein Produktteaser zum Verlust des Designschutzes führen?",
+    "summary": "Ein Produktfoto vor der Anmeldung zu veröffentlichen und beim Amt eine spätere Veröffentlichung der Anmeldung zu beantragen, sind zwei verschiedene Vorgänge. Die Schweizer Vernehmlassung zum Riad-Vertrag zeigt, warum der Zielmarkt zählt.",
+    "body": [
+      {
+        "heading": "Vor der Anmeldung: Das Foto kann als Offenbarung gelten",
+        "paragraphs": [
+          "Ein Studio postet ein Foto einer neuen Lampe, während seine Designanmeldung noch in Vorbereitung ist. Artikel 65 des vietnamesischen Gesetzes über geistiges Eigentum sieht eine bedingte Ausnahme vor: Offenbart die anmeldeberechtigte Person das Design selbst oder jemand, der die Information von ihr erhalten hat, geht die Neuheit nicht verloren, sofern die Anmeldung innerhalb von sechs Monaten erfolgt. Eine Eintragung ist damit nicht garantiert; im Ausland kann die Regel anders sein."
+        ]
+      },
+      {
+        "heading": "Nach der Anmeldung: Das Amt kann später veröffentlichen",
+        "paragraphs": [
+          "Nach Artikel 110 können Anmeldende bei einer nationalen vietnamesischen Designanmeldung schon bei Einreichung einen Aufschub der Veröffentlichung bis zu sieben Monaten ab Anmeldetag beantragen. Das betrifft nur den Zeitpunkt der amtlichen Veröffentlichung. Einen veröffentlichten Teaser macht dies nicht rückgängig, die sechsmonatige Ausnahme wird nicht verlängert und die gesonderten Regeln des Haager Systems werden nicht ersetzt."
+        ]
+      },
+      {
+        "heading": "Die Schweiz konsultiert, sie ratifiziert nicht",
+        "paragraphs": [
+          "Am 11. Dezember eröffnete der Schweizer Bundesrat die Vernehmlassung zum Riad-Vertrag über das Designrecht; sie läuft bis zum 25. März 2027. Der Bericht schlägt Vorbehalte vor zur Schonfrist nach Offenbarung sowie zum Verfahren für die Wiederherstellung der Priorität. Keiner davon ist eine geltende Rechtsänderung oder eine Ratifikationsurkunde. Zum Zeitpunkt der Redaktion führte die WIPO vier Urkunden auf. Für das Inkrafttreten braucht es 15 qualifizierende Hinterlegungen und weitere drei Monate. Wer mehrere Märkte im Blick hat, sollte vor der Veröffentlichung des Produktfotos die jeweiligen Regeln prüfen."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Zwei Zeitachsen: Produktoffenbarung vor und Veröffentlichung der Anmeldung nach der Einreichung"
+    ],
+    "referenceLabels": [
+      "Vietnamesisches Gesetz über geistiges Eigentum, Artikel 110",
+      "Vernehmlassungsmitteilung des Schweizer Bundesrats",
+      "Vernehmlassungsunterlagen auf Fedlex",
+      "Wortlaut des Riad-Vertrags über das Designrecht",
+      "Notifikationen der WIPO als Depositarin",
+      "WIPO: Erklärungen Vietnams zum Haager System"
+    ]
+  }
+}

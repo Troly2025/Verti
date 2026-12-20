@@ -1,0 +1,106 @@
+{
+  "sieu-dan-hydride-ap-suat-hai-trieu-atmosphere": {
+    "title": "Près de la température ambiante, sous une pression immense : que signifient les résultats sur la supraconductivité ?",
+    "summary": "Trois équipes présentent des résultats sur les hydrures de lanthane et de scandium. Le début de la transition et la température à laquelle la résistance devient nulle sont deux mesures distinctes.",
+    "body": [
+      {
+        "heading": "Qu’ont annoncé les trois équipes ?",
+        "paragraphs": [
+          "Le 16 décembre, Nature a publié trois études sur les hydrures de lanthane et de scandium. Une équipe dirigée par l’université de Jilin, en Chine, a observé un début de transition au-dessus de 270 K à des pressions de 195 à 268 GPa. Deux études indépendantes ont rapporté une résistance nulle à environ 236 K et 243 K."
+        ]
+      },
+      {
+        "heading": "Pourquoi 270 K ne dit-il pas tout ?",
+        "paragraphs": [
+          "La résistance peut commencer à diminuer à une température donnée et ne s’annuler qu’après un refroidissement supplémentaire. Une pression de 200 GPa représente près de deux millions d’atmosphères, bien au-delà de ce qu’un câble électrique doit supporter."
+        ]
+      },
+      {
+        "heading": "Que reste-t-il à vérifier ?",
+        "paragraphs": [
+          "Ces résultats renforcent les observations en laboratoire, pas la perspective d’un fonctionnement à pression ordinaire. La reproduction indépendante des résultats, les mesures magnétiques et la confirmation de la structure des échantillons seront déterminantes."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "hydrogel-mong-hut-nuoc-khong-khi": {
+    "title": "Un gel mince capte l’eau de l’air : où a-t-on mesuré 1,16 litre par jour ?",
+    "summary": "Un essai en plein air dans le centre de la Chine a mesuré une production quotidienne d’eau, et non la capacité d’un appareil commercial.",
+    "body": [
+      {
+        "heading": "Une mesure de terrain en hiver",
+        "paragraphs": [
+          "Une équipe réunissant notamment l’université de technologie de Hefei, l’université des sciences et technologies de Huazhong et l’université des sciences et technologies de Chine a testé un gel absorbant en couche mince sur un support poreux. Lors d’un essai hivernal dans le centre de la Chine, à 12,4 °C et 70,4 % d’humidité relative, le dispositif a recueilli 1,16 litre d’eau par jour."
+        ]
+      },
+      {
+        "heading": "Pourquoi une couche de gel mince ?",
+        "paragraphs": [
+          "Le gel capte d’abord la vapeur d’eau, puis la libère lors de sa régénération. Amincir la couche raccourcit la distance que l’eau parcourt à l’entrée et à la sortie du matériau. Les 10,56 litres par kilogramme et par jour correspondent au même essai, rapporté à la masse du gel : ce n’est pas le volume total recueilli."
+        ]
+      },
+      {
+        "heading": "Ce qu’il reste à vérifier avant de produire à grande échelle",
+        "paragraphs": [
+          "La valeur de 33,3 litres par kilogramme et par jour à 30 % d’humidité est théorique. Il reste à mesurer l’énergie consommée par litre, les performances sur plusieurs cycles et la qualité de l’eau."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "membranes-lithium-luu-luong-do-chon-loc": {
+    "title": "Extraction du lithium : une membrane plus sélective est-elle toujours préférable ?",
+    "summary": "Une analyse américano-australienne montre que la réponse dépend de la saumure et des autres étapes du procédé.",
+    "body": [
+      {
+        "heading": "Qui a réexaminé la question ?",
+        "paragraphs": [
+          "Le 16 décembre, des chercheurs de l’université d’État de l’Arizona et de l’université du Queensland ont publié une analyse quantitative de la récupération du lithium par nanofiltration. Ils ont évalué le procédé dans son ensemble plutôt que de chercher uniquement à maximiser la sélectivité de la membrane."
+        ]
+      },
+      {
+        "heading": "Qu’est-ce qui change une fois le seuil atteint ?",
+        "paragraphs": [
+          "Chaque saumure exige une sélectivité suffisante pour limiter le passage des ions concurrents. Au-delà du seuil nécessaire, la perméance au lithium et l’intégration de la membrane aux autres étapes peuvent davantage contribuer à la récupération."
+        ]
+      },
+      {
+        "heading": "Pas un essai en usine",
+        "paragraphs": [
+          "Il s’agit d’un cadre d’analyse, pas de données d’exploitation d’une nouvelle usine commerciale. Pour comparer des membranes, il faut partir de la même saumure, viser la même pureté et tenir compte de l’encrassement sur des durées plus longues."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "imec-transistor-dien-ap-cao-3d-nand": {
+    "title": "Pourquoi la mémoire flash empilée doit encore faire de la place à ses circuits périphériques",
+    "summary": "À l’IEDM de San Francisco, imec a présenté des transistors haute tension compacts pour les circuits périphériques de la mémoire NAND 3D.",
+    "body": [
+      {
+        "heading": "Ce qu’imec a démontré",
+        "paragraphs": [
+          "Le 16 décembre, imec, à Louvain en Belgique, a annoncé les dispositifs présentés à l’International Electron Devices Meeting de San Francisco. En essai, ses FinFET ont supporté plus de 30 V avant claquage à l’état bloqué et fourni environ deux fois le courant par unité de surface des dispositifs planaires de référence."
+        ]
+      },
+      {
+        "heading": "Pourquoi les circuits périphériques comptent",
+        "paragraphs": [
+          "L’empilement des cellules mémoire ne supprime pas les circuits qui sélectionnent les cellules et les alimentent en tension. Des composants haute tension plus compacts pourraient réduire leur emprise tout en conservant la tenue en tension requise."
+        ]
+      },
+      {
+        "heading": "Des dispositifs d’essai, pas un produit",
+        "paragraphs": [
+          "Un autre prototype, constitué de transistors à oxyde empilés, a dépassé 27 V. Aucun de ces chiffres ne suffit à établir la densité, la fiabilité ou la vitesse d’une puce NAND commerciale."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "luoi-dien-du-phat-van-nghen-truyen-tai": {
+    "title": "Pourquoi un réseau disposant d’assez de production peut-il avoir du mal à l’acheminer ?",
+    "summary": "Une ligne peut atteindre sa limite alors que les moyens de production ont encore de la marge. Les simulations de Google DeepMind suggèrent que l’IA peut aider à redistribuer les flux, mais elles ne démontrent pas l’effet sur un réseau en service.",
+    "body": [
+      {
+        "heading": "Produire et acheminer obéissent à des limites différentes",
+        "paragraphs": [
+          "Plusieurs lignes de transport peuvent relier un parc éolien à une ville. La puissance se répartit dans le réseau selon ses propriétés électriques. Si un trajet est déjà à sa limite, produire davantage à proximité peut le surcharger. Les gestionnaires de réseau peuvent alors devoir limiter la production à un endroit alors qu’il existe une demande ailleurs."
+        ]
+      },
+      {
+        "heading": "Que recherche l’IA ?",
+        "paragraphs": [
+          "Google DeepMind a testé deux approches : régler des transformateurs déphaseurs pour modifier la répartition des flux entre les trajets, et changer les lignes en service dans le réseau. Les modèles proposent des réglages, que des calculs de flux de puissance évaluent."
+        ]
+      },
+      {
+        "heading": "Comment interpréter les deux résultats ?",
+        "paragraphs": [
+          "Les chercheurs rapportent des baisses de la surcharge cumulée de 31 % pour le réglage des transformateurs et de 21 % pour la commutation des lignes, dans deux simulations distinctes. Il ne faut ni additionner ces valeurs ni en déduire qu’une plus grande quantité d’électricité a été livrée. L’exploitation d’un réseau réel nécessiterait des essais avec son propre modèle et une vérification des limites de sécurité en cas de défaillance d’un équipement."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schéma de deux trajets entre la production et la demande, dont un atteint sa limite."
+    ],
+    "referenceLabels": [
+      "Prépublication CANOS-PST",
+      "Prépublication CANOS-Switch"
+    ]
+  }
+}

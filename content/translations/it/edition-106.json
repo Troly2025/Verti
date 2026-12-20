@@ -1,0 +1,33 @@
+{
+  "luoi-dien-du-phat-van-nghen-truyen-tai": {
+    "title": "Perché una rete può avere potenza sufficiente ma non riuscire a consegnarla?",
+    "summary": "Una linea può raggiungere il limite anche quando i generatori hanno ancora margine. Le simulazioni di Google DeepMind suggeriscono che l’IA può aiutare a trovare come ridistribuire i flussi, ma non dimostrano l’effetto su una rete in esercizio.",
+    "body": [
+      {
+        "heading": "Generazione e trasmissione hanno limiti diversi",
+        "paragraphs": [
+          "Un impianto eolico e una città possono essere collegati da più linee di trasmissione. La potenza si ripartisce nella rete in base alle sue proprietà elettriche. Se un percorso è già al limite, aumentare la produzione nelle vicinanze può sovraccaricarlo. I gestori potrebbero quindi dover ridurre la produzione in un luogo anche se altrove serve energia."
+        ]
+      },
+      {
+        "heading": "Che cosa cerca l’IA?",
+        "paragraphs": [
+          "Google DeepMind ha provato due approcci: regolare trasformatori sfasatori per cambiare la ripartizione della potenza tra i percorsi e modificare quali linee sono collegate alla rete. I modelli propongono correzioni, che vengono valutate con calcoli dei flussi di potenza."
+        ]
+      },
+      {
+        "heading": "Come leggere i due risultati",
+        "paragraphs": [
+          "In simulazioni separate i ricercatori riportano una riduzione del sovraccarico complessivo del 31% regolando i trasformatori e del 21% commutando le linee. Le percentuali non vanno sommate né interpretate come più elettricità consegnata. Per operare su una rete reale bisognerebbe fare prove con il suo modello e verificare i limiti di sicurezza in caso di guasti alle apparecchiature."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schema di due percorsi dalla generazione alla domanda; uno è al limite."
+    ],
+    "referenceLabels": [
+      "Preprint CANOS-PST",
+      "Preprint CANOS-Switch"
+    ]
+  }
+}

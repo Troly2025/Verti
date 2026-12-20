@@ -1,0 +1,195 @@
+{
+  "cern-hoc-sinh-do-chum-hat": {
+    "title": "Wie können Schülerinnen und Schüler Teilchen in einem CERN-Strahl identifizieren?",
+    "summary": "Ein pakistanisches Schulteam schlug vor, die Zusammensetzung eines CERN-Strahls zu messen. Für Beamline for Schools 2027 können Projekte eingereicht werden. Ein Team in Vietnam kann mit einer Frage beginnen, die sich tatsächlich durch Messungen beantworten lässt.",
+    "body": [
+      {
+        "heading": "Von der Schülerfrage zum Fachartikel",
+        "paragraphs": [
+          "2023 schlug das pakistanische Team Particular Perspective vor, den T10-Sekundärstrahl im CERN-Ostbereich in Genf zu charakterisieren. Forschende erweiterten die Messungen und veröffentlichten 2025 mehrere Methoden zur Identifizierung der Strahlbestandteile. Der Artikel zeigt, wozu eine Schüleridee führte, nicht was von jedem Vorschlag erwartet wird."
+        ]
+      },
+      {
+        "heading": "Wie unterscheidet ein Detektor Teilchen?",
+        "paragraphs": [
+          "Licht breitet sich in einem Gas langsamer aus als im Vakuum. Ein geladenes Teilchen kann Tscherenkow-Licht aussenden, wenn es sich schneller bewegt als das Licht in diesem Gas. Teilchen mit unterschiedlicher Masse haben bei gleichem Impuls unterschiedliche Geschwindigkeiten. Wird die Nachweisschwelle verändert, lässt sich ermitteln, welche Teilchensorten zum Signal beitragen, und ihr Anteil am Strahl abschätzen. Kein Teilchen überschreitet die Lichtgeschwindigkeit im Vakuum."
+        ]
+      },
+      {
+        "heading": "Den Versuch auf die Anlagen von 2027 abstimmen",
+        "paragraphs": [
+          "Beim Wettbewerb 2027 verwendet das CERN den Elektronenbeschleuniger CLEAR anstelle des Protonensynchrotrons. DESY und ELSA an der Universität Bonn verwenden weiterhin ihre eigenen Anlagen. Der alte T10-Versuch ist eine Anregung, keine Bauanleitung. Prüfen Sie, welche Strahlen und Detektoren verfügbar sind. Wählen Sie eine veränderbare Grösse und erläutern Sie, welche Beobachtungen die Vorhersage stützen oder widerlegen würden."
+        ]
+      },
+      {
+        "heading": "Wie ein Team in Vietnam beginnen kann",
+        "paragraphs": [
+          "Bilden Sie ein Team aus mindestens fünf Schülerinnen und Schülern und einer Betreuungsperson. Prüfen Sie Alter und Einverständnis der Eltern, bevor Sie Angaben zu Teilnehmenden eintragen. Reichen Sie den Vorschlag als PDF mit einem Richtwert von höchstens 1’000 Wörtern ein; ein Video ist freiwillig. Einsendeschluss ist am 12. März 2027 um 23:59 Uhr Genfer Zeit beziehungsweise am 13. März um 05:59 Uhr in Vietnam. Der offizielle Antrag ist unter «Quelle» verlinkt.",
+          "Das CERN führt für den 18. Dezember 2026 von 17 bis 18 Uhr Genfer Zeit eine Online-Veranstaltung zu Beschleunigern und Astrophysik auf, entsprechend 23 Uhr bis Mitternacht in Vietnam: https://indico.cern.ch/event/1739948/. T10-Artikel: https://doi.org/10.1016/j.nimb.2025.165907. Teilnahmebedingungen: https://beamlineforschools.cern/terms-and-conditions/."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Teilchenstrahl zum Detektor. Grafik von Verti."
+    ],
+    "referenceLabels": []
+  },
+  "nhiet-thua-may-chu-geneve": {
+    "title": "Server geben Wärme ab. Wer kann sie nutzen?",
+    "summary": "Infomaniak und SIG gewinnen Wärme aus einem Genfer Rechenzentrum für ein Fernwärmenetz zurück. In Vietnam nutzt Arcadyan die Abwärme von Kältemaschinen, um die Luftfeuchtigkeit in einer Fabrik zu regulieren. Beide Beispiele setzen einen Wärmeabnehmer in der Nähe voraus.",
+    "body": [
+      {
+        "heading": "Wohin fliesst die Genfer Serverwärme?",
+        "paragraphs": [
+          "Der Schweizer Cloud-Anbieter Infomaniak, der lokale Versorger Services Industriels de Genève (SIG) und der Kanton präsentierten im Januar 2025 D4 in Plan-les-Ouates. Der grösste Teil des Serverstroms wird zu Wärme. Die Rückgewinnungsanlage überträgt diese Energie auf Wasser und hebt dessen Temperatur für das Fernwärmenetz an. Die Anlage nutzt bereits für Rechenarbeit eingesetzte Energie weiter, statt neuen Strom zu erzeugen."
+        ]
+      },
+      {
+        "heading": "Was die Zahl von 6’000 Haushalten bedeutet",
+        "paragraphs": [
+          "Die Partner veranschlagten bei Volllast rund 1,7 MW Wärmeleistung. Bliebe sie das ganze Jahr konstant, ergäbe das etwa 14,9 GWh. Die Zahl von rund 6’000 Haushalten vergleicht diese Wärme mit dem Bedarf von Minergie-A-Wohnungen. Sie bezeichnet weder angeschlossene Kunden noch gemessene Tageslieferungen. Nachfrage, Temperatur und der zusätzliche Energiebedarf für die Temperaturanhebung bestimmen den nutzbaren Anteil."
+        ]
+      },
+      {
+        "heading": "Eine Fabrik in Vietnam hatte bereits einen Abnehmer vor Ort",
+        "paragraphs": [
+          "Arcadyan gibt an, dass sein vietnamesisches Produktionszentrum seit 2022 Kältemaschinenabwärme zurückgewinnt. Die Wärme liefert Warmwasser zur Unterstützung der Feuchteregelung in der Fabrik. Das ist ein Industriebeispiel, kein vietnamesisches Rechenzentrumsprojekt und keine Partnerschaft mit Infomaniak. Quelle: https://csr.arcadyan.com/en-us/environmental-sustainability/energy-resources-management/."
+        ]
+      },
+      {
+        "heading": "Drei Fragen vor der Übertragung des Modells",
+        "paragraphs": [
+          "Wie weit ist der Kunde oder Prozess entfernt, der die Wärme benötigt? Welche Temperatur braucht er? Passen die Zeiten von Wärmeerzeugung und Nachfrage zusammen? Messen Sie nutzbare Wärme, Stromverbrauch der Wärmepumpe, Leitungsverluste und Nutzungsstunden, bevor Sie aus der Nennleistung Einsparungen ableiten."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Server zu Warmwasser. Grafik von Verti."
+    ],
+    "referenceLabels": []
+  },
+  "na-uy-ho-tro-quy-stdf-thuong-mai-an-toan": {
+    "title": "Norwegen sagt 20 Millionen Kronen für die Einhaltung von Standards im Lebensmittelhandel zu",
+    "summary": "Die Zusage für 2026–2030 unterstützt Kompetenzen in Lebensmittelsicherheit, Tier- und Pflanzengesundheit. In der Ankündigung sind keine Mittel für Vietnam reserviert.",
+    "body": [
+      {
+        "heading": "Wer trägt bei?",
+        "paragraphs": [
+          "Am 14. Dezember 2026 meldete die Welthandelsorganisation (WTO) in Genf eine norwegische Zusage über 20 Millionen NOK, rund 1,7 Millionen Franken, über die norwegische Entwicklungsagentur Norad. Die Mittel für 2026–2030 gehen an die bei der WTO angesiedelte Standards and Trade Development Facility (STDF), nicht an ein bestimmtes Unternehmen oder eigens an Vietnam."
+        ]
+      },
+      {
+        "heading": "Warum sind Nachweise für Lieferungen wichtig?",
+        "paragraphs": [
+          "Einen Käufer zu finden reicht nicht. Exporteure müssen auch belegen können, dass eine Lieferung die Vorgaben des Zielmarkts erfüllt. Die STDF hilft Entwicklungsländern, gesundheitspolizeiliche und pflanzenschutzrechtliche Massnahmen (SPS) umzusetzen. Ihre aktuelle Strategie legt den Schwerpunkt auf die am wenigsten entwickelten Länder, Länder mit niedrigem Einkommen und kleinere Produzenten."
+        ]
+      },
+      {
+        "heading": "Wo beginnen potenzielle Antragsteller?",
+        "paragraphs": [
+          "Ein Branchenverband oder eine zuständige Behörde kann ein klar umrissenes SPS-Hindernis dokumentieren, Partner suchen und die aktuellen STDF-Regeln sowie die Empfängerliste des OECD-Entwicklungsausschusses prüfen. Für Projektvorbereitung und Durchführung bestehen getrennte Förderwege. Die nächste allgemeine Frist ist laut STDF der 1. März 2027, die Prüfung folgt im Juni: https://standardsfacility.org/project/apply. Das ist weder eine besondere norwegische Zuteilung noch eine Fördergarantie."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Agrarprodukte zu Normen. Grafik von Verti."
+    ],
+    "referenceLabels": []
+  },
+  "da-nang-ket-noi-doanh-nghiep-ma": {
+    "title": "Da Nang bringt Unternehmen und Partner zusammen. Wann wird daraus ein Geschäft?",
+    "summary": "Vietnams M&A-Verband schloss Kooperationsvereinbarungen mit lokalen Förderorganisationen. Swiss EP nahm an einer Diskussion zur Kapitalstrategie teil. Der Veranstalter meldete aber weder einen neuen Abschluss noch ein Förderpaket.",
+    "body": [
+      {
+        "heading": "Wer hat wo unterzeichnet?",
+        "paragraphs": [
+          "Am 13. Dezember 2026 veranstaltete der vietnamesische Verband für Fusionen und Übernahmen (VMAA) sein M&A-Forum für Zentralvietnam im The Nalod in Da Nang. Der Bericht vom 15. Dezember nennt über 300 Teilnehmende. Der Verband schloss Vereinbarungen mit dem städtischen Zentrum für Investitionsförderung und -unterstützung, dem örtlichen Verband junger Unternehmer und einem lokalen Förderclub für Unternehmertum. Ziel sind koordinierte Investitionsförderung und Informationsaustausch."
+        ]
+      },
+      {
+        "heading": "Welche Rolle spielte die Schweiz?",
+        "paragraphs": [
+          "Nguyễn Văn Chương, Vietnam-Direktor des Swiss Entrepreneurship Program und stellvertretender Vorsitzender des Da Nanger Verbands junger Unternehmer, diskutierte auf einem Podium über Fusionen, Übernahmen und Kapitalstrategie. Das Schweizer Staatssekretariat für Wirtschaft unterstützt das von Swisscontact und J.E. Austin umgesetzte Programm. Der Bericht führt das Programm nicht als Unterzeichner auf und nennt keine Förderzusage: https://www.seco-cooperation.admin.ch/en/10-years-entrepreneurship-program."
+        ]
+      },
+      {
+        "heading": "Was können vermittelte Kontakte leisten?",
+        "paragraphs": [
+          "Ein Präzisionstechnikunternehmen auf der Suche nach einem neuen Markt braucht womöglich einen Vertriebsvertrag, eine Lizenz oder eine Minderheitsbeteiligung statt eines Verkaufs. Klare Unterlagen zu Finanzen, Qualität und Eigentum erleichtern es, die passende Vereinbarung zu finden. Das ist ein praktisches Beispiel, keine auf dem Forum gemeldete Transaktion."
+        ]
+      },
+      {
+        "heading": "Worauf sollten die Unternehmen achten?",
+        "paragraphs": [
+          "Folgetreffen, ein Förderprogramm mit veröffentlichten Kriterien oder ein von den Beteiligten bestätigtes Projekt wären konkrete Schritte. Der Bericht nennt weder einen Schweizer Käufer noch einen Empfänger von Fördermitteln oder einen Transaktionswert."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Von vermittelten Kontakten zu Abschlüssen. Grafik von Verti."
+    ],
+    "referenceLabels": []
+  },
+  "new-mexico-trung-tam-ung-dung-luong-tu": {
+    "title": "Zuerst 50 logische Qubits beschaffen oder zuerst die Aufgabe wählen?",
+    "summary": "New Mexico, Microsoft und die University of New Mexico kündigten Pläne für ein Anwendungszentrum in Albuquerque an. Software, Hardware und Anwendungsfälle sind getrennte Arbeitsbereiche. Die Zahl der Qubits ist eine Zielgrösse.",
+    "body": [
+      {
+        "heading": "Was wurde angekündigt?",
+        "paragraphs": [
+          "Am 14. Dezember 2026 kündigten der US-Bundesstaat New Mexico, Microsoft und die University of New Mexico Pläne für ein Quantenanwendungszentrum in Albuquerque an; angestrebt wird Mai 2027. Der Bundesstaat nannte eine Investition von 42,5 Millionen US-Dollar. Microsoft ist Softwarepartner; die Hardware soll über ein separates Auswahlverfahren bestimmt werden."
+        ]
+      },
+      {
+        "heading": "Was bietet ein logisches Qubit?",
+        "paragraphs": [
+          "Physische Qubits sind fehleranfällig. Ein logisches Qubit verteilt die codierte Information auf physische Qubits und setzt Fehlerkorrektur ein, um sie zuverlässiger zu erhalten. Neben der Zahl kommt es auf Fehlerraten und die mögliche Tiefe der Quantenschaltkreise an. Die gleiche Zahl bedeutet nicht dieselbe Leistungsfähigkeit."
+        ]
+      },
+      {
+        "heading": "Was ist weiterhin nur ein Ziel?",
+        "paragraphs": [
+          "Der Zugang zu 50 logischen Qubits und zu mehr als 100 bis 2028 ist ein Ziel, weder bereits gelieferte Hardware noch ein Nachweis eines Vorteils gegenüber klassischen Computern. Quelle der Universität: https://news.unm.edu/news/state-announces-unm-microsoft-collaboration-to-advance-quantum-computing-in-new-mexico."
+        ]
+      },
+      {
+        "heading": "Eine praktische Lehre für die Zusammenarbeit",
+        "paragraphs": [
+          "Legen Sie Anwendung, klassischen Vergleichsmassstab und aussagekräftige Kennzahl vor der Geräteauswahl fest. Forschende können schon während der Beschaffung Datenbestände, Simulationen und Schulungen vorbereiten. Getrennte Entscheidungen über Software und Hardware erleichtern die Überprüfung der einzelnen Meilensteine."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Vom physischen zum logischen Qubit. Grafik von Verti."
+    ],
+    "referenceLabels": []
+  },
+  "aalto-thuc-tap-nghien-cuu-he-2027": {
+    "title": "Wie wählt man vor Bewerbungsbeginn ein Sommerforschungsprojekt an der Aalto-Universität?",
+    "summary": "Aalto hat in Finnland mehr als 45 bezahlte Stellen für die Sommerforschung ausgeschrieben. Internationale Interessierte können ihre Fähigkeiten bereits jetzt mit den Projekten abgleichen, bevor das Bewerbungsfenster im Januar öffnet.",
+    "body": [
+      {
+        "heading": "Wer stellt ein?",
+        "paragraphs": [
+          "Das Aalto Science Institute (AScI) der Aalto University hat mehr als 45 Stellen für Forschungsassistenz im Sommer 2027 ausgeschrieben. Die Arbeit dauert rund zwölf Wochen und findet vor Ort in Espoo, Finnland, statt. Hauptzielgruppe sind internationale Bachelor- und Masterstudierende. Doktorierende kommen in Ausnahmefällen infrage."
+        ]
+      },
+      {
+        "heading": "Ein Projekt nach der tatsächlichen Arbeit auswählen",
+        "paragraphs": [
+          "Stellen Sie je Ausschreibung fest, um welche Aufgabe es geht, welche Werkzeuge oder Methoden zum Einsatz kommen und welches Ergebnis erwartet wird. Suchen Sie ein eigenes Studien- oder Forschungsergebnis, das Ihre Eignung dafür zeigt. Prüfen Sie die Anforderungen je Projekt, anstatt von einheitlichen Abschluss- oder Softwarevorgaben auszugehen."
+        ]
+      },
+      {
+        "heading": "Wann ist die Bewerbung möglich, und wie hoch ist der Lohn?",
+        "paragraphs": [
+          "Das Fenster öffnet am 7. Januar 2027 und schliesst am 31. Januar um 23:59 Uhr finnischer Zeit, entsprechend 04:59 Uhr am 1. Februar in Vietnam. Der Monatslohn beginnt bei rund 2’000 Euro und richtet sich nach dem Studienfortschritt. Folgen Sie «How to apply» auf der Aalto-Programmseite. Es sind ausgeschriebene Stellen, keine garantierten Angebote und keine Vietnam-Quote."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Vom Projekt zu den benötigten Fähigkeiten. Grafik von Verti."
+    ],
+    "referenceLabels": []
+  }
+}

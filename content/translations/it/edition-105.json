@@ -1,0 +1,38 @@
+{
+  "india-cumi-infineon-silicon-carbide-200mm": {
+    "title": "Perché il nuovo progetto indiano per i wafer ha già un acquirente",
+    "summary": "Carborundum Universal propone di costruire uno stabilimento di wafer in carburo di silicio in India. Infineon condividerebbe il proprio know-how e comprerebbe i wafer conformi se il progetto rispettasse le condizioni previste. La struttura dell’accordo conta quanto l’investimento proposto di 141 milioni di dollari.",
+    "body": [
+      {
+        "heading": "Un substrato non è un chip",
+        "paragraphs": [
+          "Un wafer da 200 mm in carburo di silicio (SiC) è il materiale di base per fabbricare dispositivi a semiconduttore di potenza. Questi dispositivi controllano e convertono l’elettricità in apparecchi come gli inverter dei veicoli elettrici e le stazioni di ricarica. Produrre il substrato non equivale a fabbricare il dispositivo finito."
+        ]
+      },
+      {
+        "heading": "Un partner svolge due ruoli",
+        "paragraphs": [
+          "Carborundum Universal (CUMI) intende costruire, possedere e gestire lo stabilimento. Infineon dovrebbe fornire competenze sulla crescita dei cristalli e concedere in licenza la tecnologia di separazione dei wafer Cold Split. Ha anche sottoscritto un accordo a lungo termine per l’acquisto dei wafer qualificati. La comunicazione di CUMI del 10 dicembre indica un corrispettivo di licenza di 7 milioni di euro da versare a rate dopo l’approvazione del finanziamento, oltre a una royalty legata alle vendite a terzi."
+        ]
+      },
+      {
+        "heading": "Accordi firmati non significano una fabbrica operativa",
+        "paragraphs": [
+          "I circa 141 milioni di dollari sono l’investimento proposto, non finanziamenti pubblici già approvati. L’attuazione dipende dall’approvazione dei fondi nell’ambito del programma indiano sui semiconduttori e da altre condizioni. Non è stata comunicata una data confermata per l’inizio della produzione. Un contratto per acquistare wafer qualificati non obbliga inoltre a ritirare tutti i wafer prodotti dallo stabilimento."
+        ]
+      },
+      {
+        "heading": "Che cosa possono ricavarne i produttori vietnamiti",
+        "paragraphs": [
+          "In un negoziato per il trasferimento tecnologico vanno considerate insieme tre domande: quale processo imparerà a gestire il produttore locale, chi qualificherà il prodotto e chi lo comprerà se risulterà conforme? Un cliente già nelle prime fasi può aiutare a trasformare i requisiti di qualità in obiettivi misurabili, ma non può sostituire il capitale, gli ingegneri o la qualifica. È un modello da studiare, non la prova di un ordine o di un progetto in Viet Nam."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schema Verti: il know-how passa al produttore indiano e i wafer SiC qualificati vanno a Infineon."
+    ],
+    "referenceLabels": [
+      "Comunicazione di CUMI alla borsa, pagine 1–4"
+    ]
+  }
+}

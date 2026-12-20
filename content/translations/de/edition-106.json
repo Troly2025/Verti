@@ -1,0 +1,33 @@
+{
+  "luoi-dien-du-phat-van-nghen-truyen-tai": {
+    "title": "Warum kann ein Stromnetz genug Leistung haben und sie dennoch nicht problemlos liefern?",
+    "summary": "Eine Leitung kann ihre Belastungsgrenze erreichen, obwohl die Erzeugungsanlagen noch Reserven haben. Simulationen von Google DeepMind deuten darauf hin, dass KI bei der Umverteilung von Leistungsflüssen helfen könnte. Die Wirkung in einem real betriebenen Netz ist damit nicht belegt.",
+    "body": [
+      {
+        "heading": "Erzeugung und Übertragung haben unterschiedliche Grenzen",
+        "paragraphs": [
+          "Mehrere Übertragungsleitungen können einen Windpark mit einer Stadt verbinden. Die Leistung verteilt sich im Netz entsprechend dessen elektrischen Eigenschaften. Ist ein Weg bereits an seiner Grenze, kann zusätzliche Erzeugung in der Nähe diesen überlasten. Netzbetreiber müssen dann unter Umständen die Erzeugung an einem Ort drosseln, obwohl anderswo Leistung benötigt wird."
+        ]
+      },
+      {
+        "heading": "Wonach sucht die KI?",
+        "paragraphs": [
+          "Google DeepMind testete zwei Ansätze: Phasenschiebertransformatoren so einstellen, dass sich der Leistungsfluss anders auf die Wege verteilt, und verändern, welche Leitungen mit dem Netz verbunden sind. Die Modelle schlagen Anpassungen vor, die anschliessend anhand von Lastflussberechnungen bewertet werden."
+        ]
+      },
+      {
+        "heading": "Wie sind die Ergebnisse zu verstehen?",
+        "paragraphs": [
+          "Die Forschenden berichten in getrennten Simulationen von einem Rückgang der gesamten Überlastung um 31 % bei Transformatoranpassungen und um 21 % bei Leitungsschaltungen. Die Werte sind weder zu addieren noch als mehr gelieferter Strom zu interpretieren. Vor dem Einsatz im realen Netz wären Tests mit dessen eigenem Modell und Prüfungen der Sicherheitsgrenzen bei Ausfall von Betriebsmitteln erforderlich."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schema zweier Wege zwischen Erzeugung und Nachfrage. Einer ist an seiner Belastungsgrenze."
+    ],
+    "referenceLabels": [
+      "CANOS-PST: Preprint",
+      "CANOS-Switch: Preprint"
+    ]
+  }
+}

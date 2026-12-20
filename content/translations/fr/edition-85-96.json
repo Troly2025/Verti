@@ -1,0 +1,396 @@
+{
+  "quang-dien-tu-ma-tran-65536": {
+    "title": "Pourquoi 65 536 dispositifs optiques sur une seule plaquette font-ils la différence ?",
+    "summary": "En Chine, une équipe a fabriqué une matrice de 256 × 256 dispositifs sur un substrat de quatre pouces en combinant deux matériaux complémentaires. Cela démontre une intégration à l’échelle de la plaquette, sans fournir les caractéristiques d’un appareil photo commercial.",
+    "body": [
+      {
+        "heading": "Qui a fabriqué la matrice ?",
+        "paragraphs": [
+          "L’étude publiée le 14 décembre 2026 a associé l’université de Jinan à Guangzhou et l’Institut de physique technique de Shanghai de l’Académie chinoise des sciences. L’équipe a formé une hétérostructure de niobate de lithium et de séléniure de bismuth sur quatre pouces, puis a réalisé la matrice de 256 × 256 par photolithographie UV conventionnelle avec alignement."
+        ]
+      },
+      {
+        "heading": "Pourquoi associer deux matériaux ?",
+        "paragraphs": [
+          "Un changement de température peut modifier la polarisation électrique du niobate de lithium et produire un signal. Le séléniure de bismuth est conducteur et facilite le transport des charges. À température ambiante, les auteurs ont observé une réponse de l’ultraviolet à l’infrarouge à ondes longues. L’intérêt tient à la complémentarité des matériaux, pas à la seule taille."
+        ]
+      },
+      {
+        "heading": "65 536 est le nombre d’emplacements dessinés",
+        "paragraphs": [
+          "256 multiplié par 256 donne le nombre de positions prévues. Cela ne démontre ni que chacune fonctionne uniformément à toutes les longueurs d’onde mesurées, ni qu’une caméra est en vente. Les démonstrations d’alerte et d’évitement d’obstacles ne remplacent pas les mesures de rendement, de bruit et d’uniformité sur toute la plaquette."
+        ]
+      },
+      {
+        "heading": "Ce que les équipes vietnamiennes pourraient suivre",
+        "paragraphs": [
+          "Les équipes de photonique peuvent rechercher des mesures au centre et en bordure de la plaquette, dissocier bruit électrique et effets thermiques et vérifier si les résultats se répètent d’un lot à l’autre. Ces détails font souvent la différence entre un détecteur prometteur et une matrice utilisable."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schéma conceptuel original de Verti, pas une image expérimentale : de deux matériaux à une matrice de 256 × 256"
+    ],
+    "referenceLabels": []
+  },
+  "khuyet-selen-lam-toi-anh-sang-luong-tu": {
+    "title": "Retirer un atome : plus ou moins de lumière ?",
+    "summary": "Un atome manquant n’est pas nécessairement une source de lumière. Dans deux semi-conducteurs monocouches, les chercheurs ont observé une émission plus faible près de lacunes isolées et chargées de sélénium.",
+    "body": [
+      {
+        "heading": "Le lieu de mesure change la question",
+        "paragraphs": [
+          "Une mesure sur une grande surface additionne la lumière de plusieurs sites. Une région peut briller même si une catégorie de défauts réduit l’émission à proximité. Une carte optique à résolution spatiale peut séparer la luminosité régionale de la réponse au voisinage d’un défaut identifié."
+        ]
+      },
+      {
+        "heading": "Ce que l’équipe a mesuré",
+        "paragraphs": [
+          "Des chercheurs du Lawrence Berkeley National Laboratory aux États-Unis et leurs partenaires ont publié l’étude dans Nature Nanotechnology le 14 décembre 2026. Ils ont examiné la réponse optique à l’échelle atomique du diséléniure de molybdène (MoSe₂) et du diséléniure de tungstène (WSe₂) en monocouche. Dans les deux matériaux, l’émission diminuait autour des lacunes de sélénium isolées et chargées, sans point lumineux à ces emplacements."
+        ]
+      },
+      {
+        "heading": "Ce que le résultat n’exclut pas",
+        "paragraphs": [
+          "Le résultat réduit le nombre de sites candidats pour l’émission sans exclure tous les défauts. Une lacune associée à d’autres atomes, un autre état de charge ou des conditions d’excitation différentes pourraient donner un autre comportement. Deux matériaux et les conditions testées ne représentent pas tous les semi-conducteurs bidimensionnels."
+        ]
+      },
+      {
+        "heading": "Une leçon pratique pour les laboratoires de matériaux",
+        "paragraphs": [
+          "Au Viet Nam, les équipes qui étudient les sources de photons uniques peuvent d’abord faire correspondre une structure identifiée avec son signal optique, puis vérifier la stabilité de ce signal dans les conditions de mesure retenues. Un échantillon plus lumineux ne suffit pas à établir un mécanisme associé à un défaut précis. Les données de l’étude sont disponibles sur https://doi.org/10.7910/DVN/NHWVAJ."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schéma conceptuel original de Verti, et non image expérimentale : une lacune peut réduire l’émission autour d’elle"
+    ],
+    "referenceLabels": []
+  },
+  "qt-rex-mo-dun-luong-tu-tich-hop": {
+    "title": "Moins de jonctions pourraient-elles simplifier le matériel quantique ?",
+    "summary": "À Ness Ziona, en Israël, QTREX a annoncé une plateforme commerciale qui intègre conducteurs, blindages et diélectriques pour le matériel quantique cryogénique. Le communiqué est une déclaration de l’entreprise, non un essai indépendant.",
+    "body": [
+      {
+        "heading": "Une liaison, deux effets",
+        "paragraphs": [
+          "Une liaison entre étages véhicule un signal électrique, mais permet aussi le passage de chaleur. Quand la capacité frigorifique est limitée, la conductivité des matériaux, le nombre de connecteurs et la qualité des contacts comptent. Raccourcir le trajet du signal n’apporterait rien si cela surchargeait l’étage froid en chaleur."
+        ]
+      },
+      {
+        "heading": "Ce que QTREX a changé",
+        "paragraphs": [
+          "Le 14 décembre 2026 à Ness Ziona, QTREX a annoncé sa Quantum Monolith Platform (QMP). L’entreprise a annexé le communiqué à son formulaire 6-K déposé auprès de la Securities and Exchange Commission (SEC) américaine. La conception réunit conducteurs, blindages et diélectriques cryogéniques en une seule structure, plutôt que d’assembler des cartes et pièces séparées. Elle vise notamment les modules de commande et de lecture, les capteurs quantiques et l’électronique micro-ondes cryogénique."
+        ]
+      },
+      {
+        "heading": "La disponibilité n’est pas une mesure comparative",
+        "paragraphs": [
+          "Le communiqué ne fournit ni mesure indépendante de charge thermique, d’atténuation du signal ou de fiabilité après des cycles de refroidissement, ni donnée indépendante sur les livraisons. Son dépôt auprès de la SEC est une formalité de communication, pas une validation réglementaire des performances annoncées. Une comparaison utile préciserait température, bande de fréquences, assemblage de référence et incertitude."
+        ]
+      },
+      {
+        "heading": "Comment un fournisseur pourrait évaluer l’opportunité",
+        "paragraphs": [
+          "Les équipes vietnamiennes de fabrication de précision et d’électronique peuvent demander à un intégrateur la charge thermique de chaque interconnexion, les pertes dans la bande d’usage et la stabilité après des refroidissements répétés. Ces réponses aident à évaluer l’adéquation d’un composant. Elles ne supposent ni achat par QTREX ni recherche de fournisseurs au Viet Nam."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schéma conceptuel original de Verti, pas une image expérimentale : pourquoi un fil peut-il réchauffer l’étage froid ?"
+    ],
+    "referenceLabels": []
+  },
+  "mot-nen-tang-giai-trinh-tu-ban-do-gen-3d": {
+    "title": "Une seule plateforme de séquençage peut-elle aider à cartographier le génome en 3D ?",
+    "summary": "Une équipe de l’université de Tübingen et ses partenaires ont combiné lectures de séquences et données de contact sur la même plateforme de séquençage par nanopores. Ils ont distingué les copies des chromosomes et cartographié les régions d’ADN qui tendent à être voisines.",
+    "body": [
+      {
+        "heading": "Lire la séquence n’est pas cartographier la proximité",
+        "paragraphs": [
+          "Une séquence indique l’ordre des segments d’ADN. Une carte de contacts indique la fréquence à laquelle des régions éloignées le long de cette séquence se retrouvent proches dans les données. Elle synthétise les contacts mesurés et ne constitue pas une photographie directe d’un chromosome replié."
+        ]
+      },
+      {
+        "heading": "Deux jeux de données, une plateforme de séquençage",
+        "paragraphs": [
+          "L’équipe de Tübingen, en Allemagne, et ses collaborateurs ont utilisé un même type de plateforme à nanopores pour les lectures longues et les données de contact. Les lectures longues ont aidé à assembler la séquence. Les contacts ont servi à attribuer les régions d’ADN aux deux copies du chromosome et à dresser des cartes distinctes. Partager une plateforme ne rend pas les mesures identiques et ne dispense pas de l’analyse informatique."
+        ]
+      },
+      {
+        "heading": "Ce que compte le nombre 360",
+        "paragraphs": [
+          "Sur les échantillons de 23 personnes, les chercheurs ont dénombré 360 assemblages chromosomiques sans lacune. Ce résultat est propre au protocole de l’étude ; il ne veut pas dire que chaque chromosome de chaque personne a été assemblé sans lacune ni qu’une carte de contacts restitue un chromosome à la résolution microscopique. L’étude ne valide ni les coûts à l’échelle d’une population ni les performances diagnostiques."
+        ]
+      },
+      {
+        "heading": "Ce que les chercheurs au Viet Nam pourraient comparer",
+        "paragraphs": [
+          "Pour un usage en recherche, il faut distinguer trois questions : l’exhaustivité de la séquence assemblée, la fiabilité de son attribution à chaque copie et la répétabilité des cartes de contact. Les coûts comprennent la préparation, le séquençage et l’analyse. Une cohorte de 23 personnes ne saurait se substituer à une évaluation dans la population réellement étudiée."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schéma conceptuel original de Verti, pas une image expérimentale : lire la séquence et cartographier ses contacts"
+    ],
+    "referenceLabels": []
+  },
+  "darpa-keu-goi-tu-dong-hoa-phong-thi-nghiem": {
+    "title": "Pourquoi financer la reproductibilité pour elle-même ?",
+    "summary": "La DARPA a publié le calendrier de dépôt des propositions pour UC-RAPIDS, un programme consacré à l’automatisation de la recherche cellulaire. L’avis met utilement l’accent sur la reproductibilité et le transfert entre laboratoires. Il n’annonce aucun contrat ni financement attribué.",
+    "body": [
+      {
+        "heading": "Qui a lancé l’appel ?",
+        "paragraphs": [
+          "La Defense Advanced Research Projects Agency (DARPA) des États-Unis a publié l’avis UC-RAPIDS le 2 décembre 2026. La page du programme indique une ouverture le 6 janvier 2027 et une clôture le 3 février 2027 à midi, heure de l’Est américain. Les candidats potentiels doivent vérifier les conditions et les modifications sur le portail officiel."
+        ]
+      },
+      {
+        "heading": "Automatisation ne veut pas dire reproductibilité",
+        "paragraphs": [
+          "Un dispositif automatisé peut travailler de manière régulière sans qu’une autre équipe puisse reproduire ses résultats. L’évaluation exige encore de documenter le matériel, les versions logicielles, les paramètres maintenus constants, les données exclues et la gestion des écarts. La rapidité ne suffit pas à rendre un procédé transférable."
+        ]
+      },
+      {
+        "heading": "Les objectifs ne sont pas des résultats obtenus",
+        "paragraphs": [
+          "Dates, conditions de candidature et jalons ne prouvent pas qu’une plateforme les a atteints. L’avis cité ne désigne aucun bénéficiaire et n’établit pas qu’un organisme vietnamien peut candidater directement."
+        ]
+      },
+      {
+        "heading": "Une leçon de gestion des données",
+        "paragraphs": [
+          "Les laboratoires au Viet Nam peuvent tester une pratique plus simple : appliquer des conventions claires pour le nommage et les versions des données, consigner chaque motif d’exclusion d’un résultat et faire relire le dossier de preuves par une personne qui n’a pas réalisé l’essai initial. Cette démarche peut être évaluée en interne, sans nouvel équipement ni financement du programme."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schéma conceptuel original de Verti, pas une image expérimentale : l’automatisation ne remplace pas la vérification"
+    ],
+    "referenceLabels": []
+  },
+  "ai-nghien-cuu-nguoi-kiem-tra": {
+    "title": "Si l’IA accélère la recherche, qui sait pourquoi le résultat est juste ?",
+    "summary": "OpenAI dit vouloir évaluer si les chercheurs peuvent encore comprendre, vérifier et diriger leurs travaux lorsqu’ils délèguent davantage à l’IA. La proposition décrit des objectifs et des pratiques de supervision, non une mesure validée.",
+    "body": [
+      {
+        "heading": "Expliquer n’est pas vérifier",
+        "paragraphs": [
+          "Une explication claire donne un point de départ à l’évaluateur, mais ne garantit ni la justesse ni la reproductibilité du résultat. Il doit pouvoir remonter des conclusions assistées par l’IA aux données, hypothèses, conditions de mesure et contrôles. Un résumé soigné produit par le même système peut masquer une erreur."
+        ]
+      },
+      {
+        "heading": "Ce que propose OpenAI",
+        "paragraphs": [
+          "OpenAI, entreprise américaine d’IA, décrit des recherches sur la lisibilité des explications, l’inspection des travaux répartis entre plusieurs agents et les outils qui relient les résultats déclarés aux preuves expérimentales. L’entreprise estime qu’un responsable humain doit présenter les preuves et répondre aux questions techniques avant l’emploi d’une nouvelle méthode pour l’entraînement à grande échelle. C’est la description d’OpenAI, pas un audit indépendant."
+        ]
+      },
+      {
+        "heading": "Ce qui reste ouvert",
+        "paragraphs": [
+          "L’entreprise dit élaborer des mesures quantitatives de la compréhension et de la maîtrise des chercheurs. L’article ne valide ni référentiel commun ni seuil numérique imposant un arrêt du développement. Automatiser certaines expériences dans des limites fixées par l’humain est distinct d’un cycle de développement autonome sans évaluation humaine."
+        ]
+      },
+      {
+        "heading": "Une pratique à essayer dès maintenant",
+        "paragraphs": [
+          "Pour un résultat important, une équipe d’IA vietnamienne peut consigner brièvement l’origine des données, la méthode de référence, l’identité du vérificateur indépendant et les éléments susceptibles de remettre le résultat en cause. Si une autre personne ne peut pas retracer la démonstration, un récit plus long n’aidera pas forcément ; un dossier plus clair et un nouvel essai peuvent être utiles."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schéma conceptuel original de Verti, pas une image expérimentale : l’IA fournit des résultats ; qui vérifie les preuves ?"
+    ],
+    "referenceLabels": []
+  },
+  "opensauce-robot-truyen-ky-nang": {
+    "title": "Un robot peut-il transmettre son savoir-faire de préhension à un autre ?",
+    "summary": "Des chercheurs de l’Institut d’automatisation de l’Académie chinoise des sciences, de l’université Tsinghua à Pékin et de partenaires internationaux ont testé le transfert de compétences d’un robot ARX LIFT3 à un AgileX NERO. Ils ont consigné ce savoir-faire en instructions et en code de référence, adaptés ensuite au robot cible, sans copier ses mouvements. Le manuscrit du 10 décembre n’a pas été évalué par les pairs.",
+    "body": [
+      {
+        "heading": "Transférer la procédure, pas le mouvement",
+        "paragraphs": [
+          "Un robot qui saisit une tasse doit savoir où regarder, comment s’en approcher et comment vérifier sa prise avant de la lever. Avec un autre robot, la position de la caméra, la portée et la pince peuvent différer. Rejouer les anciennes coordonnées peut échouer, même si le principe reste valable.",
+          "OpenSauce regroupe règles, apprentissages tirés des échecs et code de référence sous forme de compétences réutilisables. Un agent de programmation doit toujours examiner la configuration du robot cible, ses caméras et son interface de commande, puis écrire et tester du code adapté. Le robot n’apprend pas en se contentant d’en regarder un autre."
+        ]
+      },
+      {
+        "heading": "Que mesurent 30,0 % et 94,4 % ?",
+        "paragraphs": [
+          "Dans le tableau 2, le taux moyen de réussite pour le transfert entre robots réels passe de 30,0 % quand le même agent de programmation repart de zéro à 94,4 % avec les compétences mises en paquet. Quatre groupes de même poids couvraient la prise et la dépose, la poussée avant une prise, le versement d’eau et la poussée d’un objet en T. Ce n’est pas le taux de réussite d’opérations en usine.",
+          "Les tests réels utilisaient une seule plateforme cible et un bras par expérience. Le manuscrit n’a pas fait l’objet d’une évaluation par les pairs et n’établit pas une fiabilité en ligne de production, avec n’importe quelle pince ou d’une équipe de travail à l’autre."
+        ]
+      },
+      {
+        "heading": "Ce qu’une équipe d’automatisation vietnamienne pourrait tester",
+        "paragraphs": [
+          "En changeant de robot ou de pince, il est possible de séparer les règles générales des réglages propres à la machine. Un projet pilote peut documenter le repérage d’une pièce, la vérification de la prise et le rétablissement après un échec, puis comparer le temps d’intégration et les échecs répétés à un développement de zéro dans les mêmes conditions. Il s’agit d’un essai proposé, non d’un résultat en usine au Viet Nam."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schéma Verti, pas une image expérimentale"
+    ],
+    "referenceLabels": []
+  },
+  "imec-day-dan-cong-chip-18-nanomet": {
+    "title": "Pourquoi des lignes courbes pourraient-elles raccourcir les trajets dans une puce ?",
+    "summary": "Le 14 décembre, imec à Louvain en Belgique, Samsung Electronics et ASML ont annoncé avoir imprimé en une seule exposition des motifs métalliques courbes au pas de 18 nanomètres, par lithographie à ultraviolets extrêmes à grande ouverture numérique. Des lignes d’essai distinctes au même pas ont aussi réussi les tests électriques. Ce résultat porte sur des structures d’essai, non sur un nœud technologique ni sur une preuve de production de masse.",
+    "body": [
+      {
+        "heading": "Pourquoi une interconnexion ferait-elle un détour ?",
+        "paragraphs": [
+          "Les lignes métalliques portent les signaux entre composants d’une puce. Si une couche dense n’accepte que des pistes droites, relier deux pistes voisines peut demander une couche métallique supplémentaire et des connexions verticales appelées vias. Le détour occupe de l’espace et peut ajouter du retard. Une ligne courbe sur la même couche peut offrir un trajet plus direct.",
+          "L’équipe a utilisé la lithographie à ultraviolets extrêmes (EUV) avec une ouverture numérique de 0,55 pour réaliser des motifs courbes dans la première couche métallique. Le pas de 18 nanomètres est la distance entre les axes de deux lignes adjacentes, non leur largeur ni la taille des transistors."
+        ]
+      },
+      {
+        "heading": "Trois résultats à ne pas confondre",
+        "paragraphs": [
+          "Les partenaires ont imprimé les tracés courbes en une seule exposition. Dans un essai électrique séparé, aucune coupure ni aucun court-circuit n’a été détecté dans le lot d’essai de lignes en ruthénium au même pas. Cela ne montre pas que les tracés courbes complets sont validés électriquement ou que toutes les puces de production passeront les tests.",
+          "Dans une étude de conception distincte, les pistes courbes ont libéré 11 % de ressources de routage supplémentaires sur la couche suivante. La conception par bloc a également donné 13 % de vias en moins sur les couches étudiées. Ces valeurs valent pour ce cas, non pour tous les produits. Le rapport accompagne la communication 21-1 à l’International Electron Devices Meeting."
+        ]
+      },
+      {
+        "heading": "Ce que les concepteurs de puces vietnamiens peuvent en tirer",
+        "paragraphs": [
+          "La stratégie vietnamienne des semi-conducteurs, décision 1018/QĐ-TTg, cite la conception aux côtés de la fabrication, du conditionnement et des essais. Les équipes peuvent comparer les routages selon les règles d’une fonderie réelle et examiner les délais de propagation et la fiabilité des vias. Cette étude n’implique ni accès à des outils EUV ni accord de fabrication au Viet Nam."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schéma Verti, pas une image expérimentale"
+    ],
+    "referenceLabels": []
+  },
+  "c4ir-xuong-nho-do-du-lieu-xanh": {
+    "title": "Par où commencer quand les acheteurs réclament des données de durabilité à une petite usine ?",
+    "summary": "Une usine n’a pas besoin d’emblée d’un tableau de bord complet. Suivre l’électricité et la production sur une seule ligne peut aider à mesurer les économies et à constituer des preuves pour les acheteurs. Un atelier gratuit du HCMC C4IR et de l’ICED présentera le 18 décembre la boîte à outils du Forum économique mondial.",
+    "body": [
+      {
+        "heading": "À qui s’adresse l’atelier ?",
+        "paragraphs": [
+          "Le Centre pour la quatrième révolution industrielle de Hô Chi Minh-Ville et l’Institut pour le développement de l’économie circulaire de l’Université nationale du Viet Nam à Hô Chi Minh-Ville organisent sur Zoom un atelier gratuit le 18 décembre 2026, de 14 h à 15 h 30 au Viet Nam (8 h à 9 h 30 à Genève). L’interprétation anglais-vietnamien est disponible. Priorité aux petits fabricants exportateurs, notamment dans le textile, la chaussure, l’électronique et la mécanique."
+        ]
+      },
+      {
+        "heading": "À quoi sert le guide ?",
+        "paragraphs": [
+          "Le Forum économique mondial présentera un questionnaire facultatif de 33 questions sur huit thèmes, dont l’énergie, les émissions, l’eau et les déchets. Schneider Electric Viet Nam, SIHUB et Sedex devraient aborder les améliorations en usine et leur mesure. Selon les organisateurs, les participants recevront la version vietnamienne du guide."
+        ]
+      },
+      {
+        "heading": "Commencer avec une ligne de production",
+        "paragraphs": [
+          "Notez la période, le nombre d’unités produites et la consommation électrique. Comparez les kilowattheures par unité avant et après une modification avec des produits et conditions d’exploitation similaires. Conservez factures ou relevés de compteurs et signalez les valeurs estimées. C’est un exemple de documentation, non une certification, un audit carbone ou une garantie de satisfaire les exigences de chaque acheteur."
+        ]
+      },
+      {
+        "heading": "S’inscrire ou lire le manuel",
+        "paragraphs": [
+          "Inscription officielle : https://c4ir.vn/AMSC26. Les organisateurs transmettront le lien Zoom aux inscrits. Le guide anglais est accessible sans participer : https://initiatives.weforum.org/industry-net-zero-accelerator/sustainability-questionnaire-guidance-manual."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration de la mise en ordre des données d’électricité et de production"
+    ],
+    "referenceLabels": []
+  },
+  "pin-the-ran-hat-lon-dan-ion": {
+    "title": "Pourquoi des particules plus grosses peuvent-elles favoriser le mouvement des ions dans une batterie tout solide ?",
+    "summary": "Une équipe dirigée par l’Institut de technologie de Harbin à Shenzhen a constaté que, dans une cathode composite tout solide donnée, des particules d’environ un micromètre amélioraient le transport ionique par rapport à des particules d’environ 0,2 micromètre. Le résultat porte sur le transport à travers l’électrode, pas seulement sur la diffusion dans un grain.",
+    "body": [
+      {
+        "heading": "Plus petit ne veut pas toujours dire mieux",
+        "paragraphs": [
+          "Des chercheurs de l’Institut de technologie de Harbin à Shenzhen, en Chine, et des partenaires du Guangdong et de Nankin, notamment, ont publié l’étude le 14 décembre 2026. Ils ont comparé des électrodes positives composites contenant des particules monocristallines d’oxyde à base de manganèse et riche en lithium, d’environ 0,2 ou 1 micromètre. Dans ces essais, les plus grosses ont donné de meilleures performances électrochimiques."
+        ]
+      },
+      {
+        "heading": "Les ions ont besoin d’un trajet à travers toute l’électrode",
+        "paragraphs": [
+          "Dans bien des batteries à électrolyte liquide, de petites particules raccourcissent le trajet à l’intérieur d’un grain. Dans une électrode composite tout solide, les ions ont aussi besoin d’un chemin continu entre solides voisins. Dans le matériau testé, les particules micrométriques ont aidé à former des trajets continus plus longs. Le gain dans un grain importe peu si c’est le transport à travers l’électrode qui limite l’ensemble."
+        ]
+      },
+      {
+        "heading": "Ce que 200,2 indique, ou non",
+        "paragraphs": [
+          "L’électrode optimisée a donné une capacité massique en décharge de 200,2 mAh/g à 30 °C et à un courant massique de 10 mA/g. Elle contenait 80 % de matière active en masse, avec une charge surfacique de 15,9 mg/cm². Ce sont des mesures d’électrode en laboratoire, pas une densité d’énergie d’un bloc ni une preuve de charge rapide."
+        ]
+      },
+      {
+        "heading": "Un paramètre de conception, pas une règle universelle",
+        "paragraphs": [
+          "Le résultat dépend des matériaux et de leurs interfaces. Les prochains essais pertinents concernent la durée de vie en cycles sous pression réaliste, le fonctionnement à courant plus élevé et la reproductibilité à plus grande échelle. Pour les laboratoires vietnamiens, il importe de mesurer le transport à travers l’électrode, au lieu de choisir simplement la poudre la plus fine."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Comparaison conceptuelle de deux tailles de particules d’électrode, pas une image expérimentale"
+    ],
+    "referenceLabels": []
+  },
+  "pin-chat-dien-phan-cung-len-khi-va-dap": {
+    "title": "Un électrolyte peut-il se rigidifier quand une batterie subit un choc ?",
+    "summary": "Des chercheurs de l’Université des sciences et technologies de Chine à Hefei, de l’Université de technologie de Sydney et d’établissements partenaires ont testé un électrolyte qui s’épaissit brièvement sous l’effet d’un choc. Les cellules souples et les cellules bouton répondaient à deux questions distinctes : la réaction au choc et la durée de cyclage sous protocole de laboratoire défini.",
+    "body": [
+      {
+        "heading": "Une frontière fragile entre les deux électrodes",
+        "paragraphs": [
+          "Dans une cellule lithium-ion, le séparateur empêche le contact entre les électrodes tout en laissant passer les ions. Une forte déformation peut compromettre le séparateur et provoquer un court-circuit interne. Les chercheurs voulaient réduire l’effort mécanique au moment du choc sans solidifier définitivement l’électrolyte."
+        ]
+      },
+      {
+        "heading": "Plus épais sous contrainte, puis à nouveau fluide",
+        "paragraphs": [
+          "L’équipe a dispersé dans un électrolyte liquide des particules de silice creuses et poreuses aux surfaces modifiées. En conditions normales, les ions circulent. Sous une charge soudaine, interactions et frottements entre particules renforcent la résistance du mélange à la déformation et dissipent une partie de l’énergie. La viscosité redescend après retrait de la charge. La cellule ne gèle pas."
+        ]
+      },
+      {
+        "heading": "Deux protocoles et deux formats de cellule différents",
+        "paragraphs": [
+          "Dans un essai mécanique comparatif sur cellules souples, les auteurs ont signalé une baisse de tension et un échauffement moindres pour leur échantillon dans les conditions testées. Les plus de 5 000 cycles au régime 5C proviennent d’un essai distinct de charge-décharge sur cellule bouton. Une cellule souple ayant subi le choc n’a donc pas nécessairement effectué 5 000 cycles par la suite."
+        ]
+      },
+      {
+        "heading": "Ce qu’un bloc commercial devrait encore démontrer",
+        "paragraphs": [
+          "Ces résultats proviennent du laboratoire. Les véhicules et le stockage nécessiteraient des études de vieillissement, des performances reproductibles à différentes températures et divers états de charge et une fabrication régulière. Les laboratoires d’essais vietnamiens pourraient examiner si le comportement se reproduit dans les formats pertinents. L’article ne signale pas d’adoption au Viet Nam."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schéma des deux états d’un électrolyte réagissant aux chocs"
+    ],
+    "referenceLabels": []
+  },
+  "nuoc-lam-mat-trung-tam-du-lieu-ai": {
+    "title": "Pourquoi un centre de données d’IA doit-il planifier ses besoins en eau ?",
+    "summary": "Le 11 décembre, la National Science Foundation des États-Unis a annoncé plus de 31 millions de dollars pour six projets de sécurité énergétique et hydrique centrés sur le bassin du Colorado. Deux équipes s’attaquent à des enjeux liés aux centres de données et à la fabrication des semi-conducteurs.",
+    "body": [
+      {
+        "heading": "La chaleur vient avant l’eau",
+        "paragraphs": [
+          "Les serveurs transforment en chaleur la majeure partie de l’électricité consommée. Éloigner la chaleur des serveurs ne représente que la moitié du travail : il faut ensuite l’évacuer vers l’extérieur. Une tour de refroidissement évacue de la chaleur par évaporation d’une partie de l’eau. Un circuit fermé à l’intérieur ne fixe pas la consommation totale d’eau, qui dépend aussi du mode de rejet final de la chaleur."
+        ]
+      },
+      {
+        "heading": "Ce que deux équipes vont tester",
+        "paragraphs": [
+          "Dans l’initiative de la National Science Foundation, l’université d’État de l’Utah testera le traitement de l’eau remontée avec le pétrole et le gaz, puis étudiera son emploi possible pour le stockage d’énergie et le refroidissement. L’université de l’Arizona élaborera des méthodes de récupération des ressources et d’utilisation plus efficace de l’eau, notamment pour les centres de données et les fabricants de semi-conducteurs. Les plus de 31 millions financent six projets et ne sont pas réservés au refroidissement de l’IA."
+        ]
+      },
+      {
+        "heading": "Trois chiffres à demander pour chaque site",
+        "paragraphs": [
+          "Pour un projet au Viet Nam, demandez le volume d’eau prélevé, la quantité évaporée ou autrement consommée et la qualité de l’eau rejetée dans le bassin versant. Comparez les chiffres de saison sèche et ceux de l’année, rapportés à la consommation électrique des équipements informatiques. Le refroidissement à sec peut réduire la consommation d’eau sur place, mais comparez l’électricité et les performances par forte chaleur. Les financements concernent la recherche ; ils ne prouvent pas qu’un système est exploité commercialement."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schéma rédactionnel original de Verti"
+    ],
+    "referenceLabels": []
+  }
+}

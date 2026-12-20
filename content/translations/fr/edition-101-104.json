@@ -1,0 +1,129 @@
+{
+  "o-nho-mos2-tinh-ngay-trong-bo-nho": {
+    "title": "Pourquoi calculer là où résident les données pourrait économiser de l’énergie",
+    "summary": "Un prototype de cellule mémoire commute en 20 nanosecondes. Il illustre une façon de réduire les transferts de données, sans mesurer une baisse de la consommation du système entier.",
+    "body": [
+      {
+        "heading": "Déplacer des données coûte aussi de l’énergie",
+        "paragraphs": [
+          "Pour une multiplication, il peut falloir lire un poids en mémoire, l’envoyer au processeur et réécrire le résultat. Si la matrice de mémoire conserve les poids et effectue sur place une partie du calcul, moins de données doivent circuler. L’économie réelle dépend du système."
+        ]
+      },
+      {
+        "heading": "Qu’a réalisé l’équipe ?",
+        "paragraphs": [
+          "Les chercheurs ont utilisé un transistor en disulfure de molybdène (MoS₂) pour commander un élément de mémoire résistive. Ils rapportent une commutation en 20 nanosecondes, plus de 100 000 cycles et 0,27 picojoule d’énergie d’écriture par bit. Ils ont fabriqué une matrice de 10 × 10 et évalué une approche associant matériel et logiciel pour gérer les cellules défectueuses."
+        ]
+      },
+      {
+        "heading": "Que manque-t-il pour évaluer l’économie d’énergie ?",
+        "paragraphs": [
+          "Un système complet exige aussi des commandes, des circuits de lecture et un traitement extérieur à la matrice. L’énergie d’écriture d’une cellule ne tient pas compte de ces coûts. Il reste à comparer des matrices plus grandes, la variation entre cellules et l’énergie consommée par le système entier à tâche égale."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Calculer là où résident les données pour économiser de l’énergie — schéma Verti"
+    ],
+    "referenceLabels": [
+      "Article scientifique et données complémentaires"
+    ]
+  },
+  "robot-hoc-tu-gang-tay-gas": {
+    "title": "Pourquoi entraîner un robot avec un gant ?",
+    "summary": "Enregistrer les gestes d’une main humaine permet de collecter davantage d’exemples pour un effort comparable. Une étude teste comment en déduire les commandes à envoyer au robot.",
+    "body": [
+      {
+        "heading": "Observer un geste n’indique pas la commande à envoyer",
+        "paragraphs": [
+          "Un gant enregistre le déplacement de la main humaine. Un robot possède des articulations, une géométrie et des limites différentes. L’étude teste une méthode pour déduire des commandes utilisables par le robot au lieu d’assimiler les postures humaines enregistrées à ses actions."
+        ]
+      },
+      {
+        "heading": "Deux comparaisons, deux résultats",
+        "paragraphs": [
+          "À effort de collecte comparable, le gant fournit davantage d’exemples. Sur cinq tâches de laboratoire, les stratégies entraînées avec les données du gant et les actions déduites ont réussi en moyenne dans 86 % des cas, contre 55 % avec les données de téléopération. Dans un autre essai, à nombre égal d’épisodes, la téléopération a obtenu de meilleurs résultats sur les quatre tâches comparées."
+        ]
+      },
+      {
+        "heading": "Quand cela vaut-il la peine d’essayer ?",
+        "paragraphs": [
+          "La question pratique est l’effort nécessaire pour obtenir suffisamment d’exemples utiles. La méthode permet d’obtenir davantage de démonstrations de gestes, mais elle ne démontre pas de fiabilité avec des objets inconnus ni hors du laboratoire."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Pourquoi entraîner un robot avec un gant ? — schéma Verti"
+    ],
+    "referenceLabels": [
+      "DROID : jeu de données robotique distinct, pas l’expérience GAS"
+    ]
+  },
+  "sic-dong-nai-cong-doan-tam-nen": {
+    "title": "Où se situe Đồng Nai dans la chaîne des wafers en SiC ?",
+    "summary": "Coherent indique des opérations de traitement, de nettoyage et d’inspection des wafers à Đồng Nai. La croissance du cristal, l’ajout d’une couche épitaxiale et la mise en boîtier d’une puce sont des étapes distinctes.",
+    "body": [
+      {
+        "heading": "Du cristal au substrat",
+        "paragraphs": [
+          "Le schéma de Coherent situe le traitement, le nettoyage et l’inspection des wafers à Đồng Nai. Il situe la croissance du cristal et l’épitaxie aux États-Unis. Le terme « backend » désigne ici les étapes finales de fabrication du substrat, et non la mise en boîtier d’une puce finie."
+        ]
+      },
+      {
+        "heading": "Ce qu’indiquent les documents publics",
+        "paragraphs": [
+          "Le certificat de gestion de la qualité de Nhơn Trạch couvre la fabrication de wafers en SiC. Un rapport provincial mentionne un échantillon fabriqué localement et un accord sur la main-d’œuvre. Ni l’un ni l’autre n’établit une production locale en 200 mm, des volumes commerciaux ou une qualification par des clients."
+        ]
+      },
+      {
+        "heading": "Inspecter le cristal avant sa découpe n’est pas inspecter un wafer fini",
+        "paragraphs": [
+          "Scientific Visual, à Renens en Suisse, propose un scanner qui repère dans le SiC massif des défauts avant découpe. Il illustre une étape différente de l’inspection d’un substrat achevé. Nous n’avons pas trouvé d’éléments montrant que l’entreprise fournit le site de Đồng Nai ou le projet CUMI en Inde."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Place de Đồng Nai dans la chaîne des wafers en SiC — schéma Verti"
+    ],
+    "referenceLabels": [
+      "Périmètre de la certification de Nhơn Trạch",
+      "Rapport de Đồng Nai sur l’échantillon local et la formation",
+      "Exemple d’inspection avant découpe"
+    ]
+  },
+  "kieu-dang-cong-bo-san-pham-truoc-khi-nop-don": {
+    "title": "Une photo teaser peut-elle vous faire perdre la protection d’un design ?",
+    "summary": "Mettre en ligne une photo de produit avant le dépôt et demander à l’office de différer la publication d’une demande sont deux démarches différentes. La consultation suisse sur le traité de Riyad montre pourquoi les marchés visés comptent.",
+    "body": [
+      {
+        "heading": "Avant le dépôt : la photo peut constituer une divulgation",
+        "paragraphs": [
+          "Imaginons un studio qui publie une photo d’une nouvelle lampe alors que la demande de dessin ou modèle est encore en préparation. L’article 65 de la loi vietnamienne sur la propriété intellectuelle prévoit une exception sous conditions : une divulgation par la personne habilitée à déposer, ou par une personne qui tient l’information d’elle, ne détruit pas la nouveauté si la demande est déposée dans les six mois. Cela ne garantit pas l’enregistrement et ne signifie pas que l’exception vaut à l’étranger."
+        ]
+      },
+      {
+        "heading": "Après le dépôt : l’office peut publier la demande plus tard",
+        "paragraphs": [
+          "Selon l’article 110, dans une demande nationale vietnamienne de dessin ou modèle, le demandeur peut demander le report de publication au moment du dépôt, jusqu’à sept mois à compter de cette date. Cette possibilité porte sur le moment de la publication par l’office. Elle n’annule pas une photo teaser déjà diffusée, ne prolonge pas l’exception de six mois et ne remplace pas les règles propres au système de La Haye."
+        ]
+      },
+      {
+        "heading": "En Suisse, une consultation et non une ratification",
+        "paragraphs": [
+          "Le 11 décembre, le Conseil fédéral suisse a ouvert une consultation sur le Traité de Riyad sur le droit des dessins et modèles, jusqu’au 25 mars 2027. Le rapport propose des réserves concernant le délai de grâce en cas de divulgation et la procédure de restauration de la priorité. Aucune n’est une modification du droit en vigueur ni un instrument de ratification. À la date de rédaction, l’OMPI recensait quatre instruments. L’entrée en vigueur nécessite quinze dépôts admissibles et trois mois supplémentaires. Si plusieurs marchés sont importants, vérifiez leurs règles avant de diffuser la photo du produit."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Deux calendriers : divulgation du produit avant le dépôt et publication de la demande après le dépôt"
+    ],
+    "referenceLabels": [
+      "Loi du Viet Nam sur la propriété intellectuelle, article 110",
+      "Avis de consultation du Conseil fédéral suisse",
+      "Dossier de consultation sur Fedlex",
+      "Texte du Traité de Riyad sur le droit des dessins et modèles",
+      "Notifications du dépositaire de l’OMPI",
+      "OMPI : déclarations du Viet Nam dans le cadre du système de La Haye"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "india-cumi-infineon-silicon-carbide-200mm": {
+    "title": "Warum Indiens neues Chipwafer-Projekt bereits einen Abnehmer hat",
+    "summary": "Carborundum Universal schlägt den Bau eines Werks für Siliziumkarbid-Wafer in Indien vor. Infineon würde Know-how beisteuern und qualifizierte Wafer kaufen, wenn das Projekt seine Bedingungen erfüllt. Die Struktur der Vereinbarung ist ebenso wichtig wie die geplante Investition von 141 Millionen US-Dollar.",
+    "body": [
+      {
+        "heading": "Ein Substrat ist kein Chip",
+        "paragraphs": [
+          "Ein 200-mm-Wafer aus Siliziumkarbid (SiC) ist die Materialgrundlage für Leistungshalbleiter. Diese steuern und wandeln Strom um, etwa in Wechselrichtern von Elektrofahrzeugen oder Ladestationen. Die Produktion des Substrats ist nicht mit der Fertigung des fertigen Bauelements gleichzusetzen."
+        ]
+      },
+      {
+        "heading": "Ein Partner mit zwei Rollen",
+        "paragraphs": [
+          "Carborundum Universal (CUMI) plant, das Werk zu bauen, zu besitzen und zu betreiben. Infineon soll Know-how zur Kristallzüchtung beitragen und seine Cold-Split-Technologie zur Wafertrennung lizenzieren. Das Unternehmen unterzeichnete auch eine langfristige Abnahmevereinbarung für qualifizierte Wafer. Laut der Börsenmitteilung von CUMI vom 10. Dezember beträgt die Lizenzgebühr 7 Millionen Euro, zahlbar in Raten nach Genehmigung der Finanzierung. Hinzu kommt eine an Verkäufe an Dritte geknüpfte Lizenzabgabe."
+        ]
+      },
+      {
+        "heading": "Unterzeichnete Verträge sind noch kein laufendes Werk",
+        "paragraphs": [
+          "Die rund 141 Millionen US-Dollar sind als Investition vorgesehen; sie sind keine bewilligte öffentliche Förderung. Die Umsetzung hängt von der Finanzierungsfreigabe über das indische Halbleiterprogramm und weiteren Bedingungen ab. Ein bestätigter Produktionsbeginn wurde nicht bekanntgegeben. Auch verpflichtet eine Abnahmevereinbarung für qualifizierte Wafer nicht zum Kauf jedes im Werk produzierten Wafers."
+        ]
+      },
+      {
+        "heading": "Was vietnamesische Hersteller daraus lernen können",
+        "paragraphs": [
+          "Bei Verhandlungen über Technologietransfer gehören drei Fragen zusammen: Welche Verfahren lernt der lokale Hersteller zu betreiben, wer qualifiziert das Produkt, und wer kauft es nach erfolgreicher Qualifizierung? Ein früher Kunde kann Qualitätsanforderungen in messbare Ziele übersetzen, ersetzt aber weder Kapital noch Fachkräfte oder Qualifizierung. Dies ist ein Modell zur Prüfung und kein Beleg für einen Auftrag oder ein Projekt in Vietnam."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Verti-Grafik: Know-how fliesst zum indischen Hersteller, qualifizierte SiC-Wafer gehen an Infineon."
+    ],
+    "referenceLabels": [
+      "CUMI-Börsenmitteilung, Seiten 1–4"
+    ]
+  }
+}
