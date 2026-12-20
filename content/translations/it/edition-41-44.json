@@ -1,0 +1,114 @@
+{
+  "cam-bien-tu-kim-cuong-buong-cong-huong-laser": {
+    "title": "Perché far passare più volte la luce aiuta il diamante a rilevare un campo magnetico?",
+    "summary": "Un gruppo di ricerca tedesco ha collocato un diamante all’interno di una cavità laser. La configurazione ha aumentato la sensibilità magnetica di 180 volte rispetto a un riferimento a passaggio singolo. Le prestazioni a livello di femtotesla sono ancora frutto di simulazioni.",
+    "body": [
+      {
+        "heading": "Leggere un campo magnetico attraverso la luce",
+        "paragraphs": [
+          "Ricercatori dell’Università Humboldt di Berlino, del Ferdinand-Braun-Institut e dell’Istituto Leibniz per la modifica delle superfici, in Germania, hanno pubblicato il lavoro accettato dopo la revisione paritaria su Nature Communications il 17 dicembre 2026. Nel diamante, i centri azoto-vacanza rispondono alle variazioni del campo magnetico e il sensore legge otticamente tale risposta."
+        ]
+      },
+      {
+        "heading": "Due miglioramenti, due significati diversi",
+        "paragraphs": [
+          "In una cavità laser la luce interagisce più volte con il materiale, anziché attraversarlo una sola volta. Vicino alla soglia di emissione laser, i ricercatori hanno riportato un contrasto ottico 475 volte maggiore e una sensibilità magnetica 180 volte maggiore rispetto al riferimento a singolo passaggio. Si tratta di miglioramenti rispetto a una specifica configurazione, non a tutti i magnetometri in commercio."
+        ]
+      },
+      {
+        "heading": "Che cosa resta da misurare",
+        "paragraphs": [
+          "Il limite dovuto al rumore fotonico, dell’ordine dei picotesla, è stato stimato a partire dalle misurazioni. La sensibilità dell’ordine dei femtotesla è stata simulata ipotizzando miglioramenti del dispositivo, non misurata direttamente. Il primo preprint è uscito il 31 dicembre 2025; il 17 dicembre 2026 è la data della pubblicazione dopo revisione, non di una nuova invenzione. I prossimi confronti utili riguardano la sensibilità assoluta e le prestazioni in presenza di rumore ambientale."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schema redazionale della luce che attraversa un campione di diamante tra due specchi, non una foto di laboratorio."
+    ],
+    "referenceLabels": []
+  },
+  "pin-kem-chat-dien-phan-dac-van-dan-ion": {
+    "title": "Come può un elettrolita più viscoso favorire comunque il movimento degli ioni di zinco?",
+    "summary": "Ricercatori dell’Università dello Shandong e della Weifang University of Science and Technology hanno provato un elettrolita a base d’acqua con silice e sorbitolo. Era più viscoso, ma nelle celle di laboratorio la presenza di percorsi microscopici ha comunque favorito il trasporto degli ioni di zinco.",
+    "body": [
+      {
+        "heading": "Contano i percorsi, non solo la viscosità",
+        "paragraphs": [
+          "I ricercatori in Cina hanno comunicato l’accettazione dello studio il 17 dicembre 2026. Attribuiscono il risultato a percorsi microscopici in un colloide contenente silice; il sorbitolo ha inoltre ridotto l’adsorbimento disomogeneo della silice sull’elettrodo negativo. In questa formulazione un elettrolita più viscoso non ha comportato un trasporto più lento degli ioni di zinco."
+        ]
+      },
+      {
+        "heading": "Due prove distinte",
+        "paragraphs": [
+          "Il gruppo ha riferito che le celle a sacchetto conservavano l’82,3% della capacità iniziale dopo 30 giorni di stoccaggio. In una prova di ciclaggio distinta, a 60 °C e 5 mA/cm², è stato rilevato il 104,9% della capacità iniziale dopo 130 cicli. Il valore è relativo al riferimento scelto e alle condizioni specificate: non indica un’efficienza energetica superiore al 100%."
+        ]
+      },
+      {
+        "heading": "Che cosa servirebbe per un uso pratico?",
+        "paragraphs": [
+          "Il lavoro indica un modo per facilitare il movimento degli ioni nell’elettrolita. Per l’accumulo commerciale su rete elettrica servono ancora dati sull’invecchiamento dopo molti cicli e nel tempo, sulla densità energetica e sui costi su larga scala."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schema redazionale dei possibili percorsi degli ioni di zinco, non una micrografia."
+    ],
+    "referenceLabels": []
+  },
+  "robot-dung-mo-hinh-video-khong-tao-khung-hinh": {
+    "title": "Un robot può apprendere da un modello video senza generare un video?",
+    "summary": "Ricercatori di NVIDIA, Nanyang Technological University e Università di Pechino hanno verificato se un robot potesse agire a partire dai segnali interni di un modello video senza generare fotogrammi futuri. Il loro preprint riporta un tasso medio di successo dell’81% in cinque compiti su un robot fisico.",
+    "body": [
+      {
+        "heading": "Dalla previsione delle immagini all’azione",
+        "paragraphs": [
+          "Il preprint Cosmos-Latent-Policy è stato pubblicato su arXiv il 15 dicembre 2026. L’idea è riutilizzare le informazioni sul movimento già presenti all’interno di un modello video. Quando controlla il robot, non deve generare una sequenza completa di fotogrammi futuri prima di impartire un’azione."
+        ]
+      },
+      {
+        "heading": "Cinque compiti su un robot fisico",
+        "paragraphs": [
+          "La pagina del progetto degli autori indica un braccio UR7e e 40 prove per ciascun compito. Gli autori riportano un successo medio dell’81,0%, contro il 54,5% del miglior metodo di confronto testato. Il tempo di attesa per generare un blocco di azioni era fino a cinque volte minore rispetto al modello di base; non significa che per completare il compito occorresse un quinto del tempo."
+        ]
+      },
+      {
+        "heading": "Le prestazioni generali restano da verificare",
+        "paragraphs": [
+          "Le evidenze provengono da un preprint non sottoposto a revisione paritaria. Cinque compiti eseguiti in condizioni limitate non dimostrano competenze generali del robot né la sicurezza in produzione. Prove indipendenti con oggetti, illuminazione e attrezzature diversi indicherebbero quanto bene il metodo si adatta a nuove condizioni."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schema redazionale di segnali della telecamera che guidano un braccio robotico, non un’immagine dell’esperimento."
+    ],
+    "referenceLabels": []
+  },
+  "nsf-accelphd-cu-nhan-tien-si-sau-nam": {
+    "title": "Gli Stati Uniti sperimentano un percorso di sei anni per conseguire sia il bachelor sia il dottorato",
+    "summary": "La National Science Foundation degli Stati Uniti sperimenta l’avvio anticipato alla ricerca e una maggiore integrazione dei percorsi di studio. Sei anni sono un obiettivo del progetto, non un esito osservato né una garanzia di ammissione.",
+    "body": [
+      {
+        "heading": "Integrare i due percorsi di studio",
+        "paragraphs": [
+          "La National Science Foundation degli Stati Uniti ha annunciato AccelPhD il 7 dicembre 2026. Il programma pilota invita gli atenei a progettare percorsi integrati nelle discipline STEM che consentano di ottenere sia un bachelor sia un dottorato entro sei anni. Prevede ricerca fin dai primi anni, tirocini e tutoraggio, oltre a un piano esplicito per le tappe accademiche e la discussione della tesi."
+        ]
+      },
+      {
+        "heading": "Finanziamenti agli atenei, non domande individuali",
+        "paragraphs": [
+          "La fondazione prevede 50 milioni di dollari l’anno, subordinatamente ai fondi disponibili. I progetti possono richiedere fino a 6 milioni di dollari per un periodo non superiore a sette anni. Le proposte sono presentate da istituti di istruzione superiore accreditati con una sede negli Stati Uniti. Non è una borsa per la quale i singoli studenti internazionali possono fare domanda direttamente alla NSF."
+        ]
+      },
+      {
+        "heading": "Due scadenze per le proposte",
+        "paragraphs": [
+          "Le proposte complete vanno inviate tramite Research.gov entro le ore 17, secondo l’orario locale dell’istituto proponente, il 3 marzo o il 14 settembre 2027. Il webinar informativo si è tenuto il 15 dicembre 2026 e non è stato un nuovo lancio del programma. Le università vietnamite possono valutare come ridurre le ripetizioni tra i percorsi e anticipare l’esperienza di ricerca senza rinunciare agli standard o al sostegno agli studenti."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schema redazionale che collega il bachelor, l’avvio anticipato alla ricerca e il dottorato."
+    ],
+    "referenceLabels": []
+  }
+}

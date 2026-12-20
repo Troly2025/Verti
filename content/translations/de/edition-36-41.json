@@ -1,0 +1,166 @@
+{
+  "intmosaic-dung-dung-48-de-chip": {
+    "title": "Wie lassen sich 48 Chipplättchen ohne Bohrungen durch das Silizium verbinden?",
+    "summary": "Die Universität Tokio und die Japan Science and Technology Agency erprobten IntMOSAIC. Das Konzept verlegt die Verbindungen in ein organisches Trägersubstrat, statt sie durch das Silizium zu führen. Der Prototyp bestätigte die elektrischen Verbindungen, war aber kein vollständiges Speicherprodukt.",
+    "body": [
+      {
+        "heading": "Wo verlaufen die Verbindungen?",
+        "paragraphs": [
+          "Hochbandbreitenspeicher bestehen normalerweise aus übereinandergestapelten Chipplättchen, die vertikal durch das Silizium miteinander verbunden sind. Bei dem am 15. Dezember gemeinsam vorgestellten Konzept stellt das Team der Universität Tokio die Chipplättchen senkrecht auf und verlegt die Leiterbahnen in einen gemeinsamen organischen Zwischenträger darunter."
+        ]
+      },
+      {
+        "heading": "Was zeigte der Prototyp mit 48 Chipplättchen?",
+        "paragraphs": [
+          "Das Team bestätigte die elektrische Durchgängigkeit der gemessenen Pfade und die Signalqualität bis zu 6,4 Gigabit pro Sekunde je Verbindung. Die erwarteten 84 GB Kapazität, 3,1 TB/s Bandbreite und 1,10 Pikojoule pro Bit sind Entwurfswerte, keine Messungen an einem fertigen Speicher."
+        ]
+      },
+      {
+        "heading": "Der nächste Test braucht einen funktionsfähigen Speicher",
+        "paragraphs": [
+          "Die veränderte Leitungsführung könnte einige teure Fertigungsschritte vereinfachen. Speicherfunktion, Kühlung, Ausbeute bei der Montage und Kosten müssen aber erst nachgewiesen werden, bevor Vergleiche mit kommerziellen Hochbandbreitenspeichern sinnvoll sind. Die Arbeit wurde in den USA auf der IEEE IEDM vorgestellt."
+        ]
+      },
+      {
+        "heading": "Primärquellen",
+        "paragraphs": [
+          "https://www.jst.go.jp/pr/announce/20261215/index.html | https://www.t.u-tokyo.ac.jp/press/pr2026-12-15-001"
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionelle Illustration von Verti: Wie lassen sich 48 Chipplättchen ohne Bohrungen durch das Silizium verbinden?"
+    ],
+    "referenceLabels": []
+  },
+  "robot-chuyen-mang-ban-dan-hai-chieu": {
+    "title": "Wie greift ein Roboter einen atomar dünnen Film?",
+    "summary": "Ein Forschungsteam unter Leitung der Southeast University übertrug Halbleiterfilme mit einem Roboter zwischen Substraten, ohne die Grenzfläche zu beschädigen. Mehr als 95 Prozent der 720 Bauelemente aus Molybdändisulfid erfüllten die Kriterien des beschriebenen Tests.",
+    "body": [
+      {
+        "heading": "Die Schwierigkeit liegt in der unbeschädigten Übertragung",
+        "paragraphs": [
+          "Am 17. Dezember stellten die Southeast University in Nanjing und ihre Partner an der Dalian University of Technology, der Liaoning Academy of Materials und der Hong Kong Polytechnic University eine Plattform für den Trockentransfer vor. Beim Übertragen von der Wachstumsoberfläche auf ein Bauelementsubstrat können atomar dünne Filme Falten bilden, reissen oder verunreinigt werden."
+        ]
+      },
+      {
+        "heading": "Ein Roboter dosiert die Kraft",
+        "paragraphs": [
+          "Die Plattform verwendet eine temporäre Kontaktschicht, um den Film mit kontrollierter Haftung und Kraft anzuheben und wieder abzusetzen. Die Forschenden berichten bei Zwei-Zoll-Wafern von einer Grenzflächenrauheit unter 0,2 Nanometern und zeigen Stapel aus bis zu 20 Schichten. Die Universität nennt im eigenen Vergleich eine etwa zehnfach höhere Transfereffizienz als bei manueller Handhabung."
+        ]
+      },
+      {
+        "heading": "Die Ausbeute im Versuch ist keine Fabrikausbeute",
+        "paragraphs": [
+          "Mehr als 95 Prozent der 720 einschichtigen Bauelemente aus Molybdändisulfid erfüllten die Versuchskriterien. Das belegt weder eine entsprechende Ausbeute auf einer 300-mm-Fertigungslinie noch die Leistung eines fertigen Prozessors. Die nächsten Fragen betreffen grössere Substrate, Verunreinigung und Wiederholbarkeit."
+        ]
+      },
+      {
+        "heading": "Primärquellen",
+        "paragraphs": [
+          "https://physics.seu.edu.cn/2026/1217/c23138a594701/pagem.htm | https://www.nature.com/articles/s41928-026-01747-5"
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionelle Illustration von Verti: Wie greift ein Roboter einen atomar dünnen Film?"
+    ],
+    "referenceLabels": []
+  },
+  "bo-thu-quang-germanium-520-gigabit": {
+    "title": "Wie lassen sich mit einer Wellenlänge 520 Gigabit pro Sekunde übertragen?",
+    "summary": "GlobalFoundries demonstrierte in Malta im Bundesstaat New York ein Bauelement, das auf einer 300-mm-Plattform für Siliziumphotonik Licht in elektrische Signale umwandelt. Die 520 Gigabit pro Sekunde wurden im Labor am Bauelement gemessen und geben nicht den Durchsatz eines lieferbaren Produkts an.",
+    "body": [
+      {
+        "heading": "Der Empfänger muss die Signalstufen auseinanderhalten",
+        "paragraphs": [
+          "Ein optischer Sender verändert die Signalamplitude, um Daten zu übertragen. Der Detektor wandelt die Lichtänderungen wieder in ein elektrisches Signal um. Mehr Amplitudenstufen können mehr Information pro Symbol transportieren, erschweren aber die Unterscheidung am Empfänger."
+        ]
+      },
+      {
+        "heading": "Die Datenrate gilt für eine Wellenlänge",
+        "paragraphs": [
+          "In Nature berichtete GlobalFoundries am 16. Dezember über einen Detektor aus Germanium auf Silizium, der auf einer einzigen Wellenlänge mit vier Modulationsstufen 448 Gigabit pro Sekunde und mit sechs Stufen bis zu 520 erreichte. Er wurde auf einer 300-mm-Plattform für Siliziumphotonik gefertigt."
+        ]
+      },
+      {
+        "heading": "Ein getestetes Bauelement ist noch kein kompletter Transceiver",
+        "paragraphs": [
+          "Die Messungen erfolgten mit externen Geräten ohne integrierten Transimpedanzverstärker. Bevor sich das Laborergebnis auf ein Rechenzentrumsprodukt übertragen lässt, muss eine vollständige Verbindung Fehlerrate, Energiebedarf pro Bit und Zuverlässigkeit nachweisen."
+        ]
+      },
+      {
+        "heading": "Primärquelle",
+        "paragraphs": [
+          "https://www.nature.com/articles/s41586-026-11314-9 | https://doi.org/10.1038/s41586-026-11314-9"
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionelle Illustration von Verti: Wie lassen sich mit einer Wellenlänge 520 Gigabit pro Sekunde übertragen?"
+    ],
+    "referenceLabels": []
+  },
+  "samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd": {
+    "title": "Samsung plant bis zu 133 Milliarden US-Dollar für Chips in Texas. Welches Werk läuft schon?",
+    "summary": "Samsung will seine gesamten Halbleiterinvestitionen in Texas auf bis zu 133 Milliarden US-Dollar erhöhen. Darin enthalten sind rund 75 Milliarden für drei weitere Werke in Taylor. Das ist ein Plan, kein bereits ausgegebener Betrag und keine verfügbare Produktionskapazität.",
+    "body": [
+      {
+        "heading": "Wofür sind die zusätzlichen Werke vorgesehen?",
+        "paragraphs": [
+          "Die südkoreanische Samsung Electronics kündigte über Samsung Austin Semiconductor an, ihre Standorte in Austin und Taylor im US-Bundesstaat Texas auszubauen. Rund 75 Milliarden US-Dollar sind für drei weitere Werke in Taylor vorgesehen. Dort sollen Logikchips in 2-Nanometer- und kleineren Prozessen gefertigt werden, darunter Basischips für Hochbandbreitenspeicher. Die Werke sollen auch die fortgeschrittene Chipmontage unterstützen."
+        ]
+      },
+      {
+        "heading": "In Betrieb ist nicht dasselbe wie Serienproduktion",
+        "paragraphs": [
+          "Laut Samsung ist das erste Werk in Taylor in Betrieb; die Massenproduktion ist für 2027 vorgesehen. Das zweite Werk sei im Bau und solle 2030 produzieren. Die bis zu 133 Milliarden US-Dollar bauen auf einem früheren Plan von über 37 Milliarden auf. Es handelt sich weder um zusätzliche 133 Milliarden noch um eine Bestätigung, dass die drei weiteren Werke fertig sind."
+        ]
+      },
+      {
+        "heading": "Woran wäre tatsächliche Kapazität erkennbar?",
+        "paragraphs": [
+          "Anlagenbestellungen, die Qualifizierung der Fertigungslinien und qualifizierter Ausstoss sind aussagekräftiger als eine Investitionsobergrenze. Unternehmensziele allein belegen weder die Produktionsmenge noch Kunden oder Aufträge für ein bestimmtes Werk."
+        ]
+      },
+      {
+        "heading": "Primärquelle",
+        "paragraphs": [
+          "https://semiconductor.samsung.com/sas/local-news/samsung-electronics-to-expand-advanced-semiconductor-manufacturing-investment-in-texas-to-us133-billion/"
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionelle Illustration von Verti: Samsung plant bis zu 133 Milliarden US-Dollar für Chips in Texas. Welches Werk läuft schon?"
+    ],
+    "referenceLabels": []
+  },
+  "cam-bien-tu-kim-cuong-buong-cong-huong-laser": {
+    "title": "Warum hilft es einem Magnetsensor aus Diamant, wenn Licht die Probe mehrfach durchläuft?",
+    "summary": "Ein deutsches Forschungsteam platzierte einen Diamanten in einem Laserresonator. Gegenüber einem Referenzaufbau mit einem Lichtdurchgang war die magnetische Empfindlichkeit 180-mal höher. Werte im Femtotesla-Bereich wurden nur simuliert.",
+    "body": [
+      {
+        "heading": "Ein Magnetfeld mit Licht auslesen",
+        "paragraphs": [
+          "Forschende der Humboldt-Universität zu Berlin, des Ferdinand-Braun-Instituts und des Leibniz-Instituts für Oberflächenmodifizierung veröffentlichten die begutachtete Arbeit am 17. Dezember 2026 in Nature Communications. Stickstoff-Fehlstellen-Zentren im Diamanten reagieren auf Änderungen des Magnetfelds. Der Sensor liest diese Reaktion optisch aus."
+        ]
+      },
+      {
+        "heading": "Zwei Verbesserungen mit unterschiedlicher Bedeutung",
+        "paragraphs": [
+          "Im Laserresonator wechselwirkt das Licht wiederholt mit dem Material, statt es nur einmal zu durchqueren. Nahe der Laserschwelle meldete das Team einen 475-fach höheren optischen Kontrast und eine 180-fach höhere magnetische Empfindlichkeit gegenüber seiner Referenz mit einem Durchgang. Die Verbesserungen gelten gegenüber diesem einen Aufbau, nicht gegenüber allen kommerziellen Magnetometern."
+        ]
+      },
+      {
+        "heading": "Was noch gemessen werden muss",
+        "paragraphs": [
+          "Die durch Schrotrauschen begrenzte Empfindlichkeit im Pikotesla-Bereich wurde aus Messwerten abgeleitet. Die Empfindlichkeit im Femtotesla-Bereich wurde für ein verbessertes Bauelement simuliert, aber nicht direkt gemessen. Der erste Preprint erschien am 31. Dezember 2025. Der 17. Dezember 2026 ist das Datum der begutachteten Veröffentlichung, nicht das Datum einer neuen Erfindung. Als Nächstes sind die absolute Empfindlichkeit und die Leistung unter realen Störeinflüssen zu vergleichen."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionelle Grafik: Licht durchquert eine Diamantprobe zwischen zwei Spiegeln; kein Laborfoto."
+    ],
+    "referenceLabels": []
+  }
+}

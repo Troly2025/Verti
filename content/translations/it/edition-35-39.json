@@ -1,0 +1,160 @@
+{
+  "cern-open-research-europe-khong-phi": {
+    "title": "Chi paga quando pubblicare e leggere un articolo scientifico è gratuito?",
+    "summary": "A Ginevra il CERN gestisce Open Research Europe con il sostegno di 17 organizzazioni. Il modello sposta i costi editoriali dai singoli articoli a un’infrastruttura condivisa.",
+    "body": [
+      {
+        "heading": "Chi contribuisce e in che modo?",
+        "paragraphs": [
+          "La Commissione europea ha creato la piattaforma nel 2021. Oggi il CERN ne cura la gestione tecnica con il sostegno di 17 organizzazioni europee di ricerca e di finanziamento. Secondo il CERN, più di 2,5 milioni di ricercatori possono accedere alla piattaforma: non significa che abbiano tutti pubblicato."
+        ]
+      },
+      {
+        "heading": "Usarla è gratuito, gestirla no",
+        "paragraphs": [
+          "Gli autori idonei non pagano per pubblicare e i lettori non pagano per accedere. L’infrastruttura e i servizi editoriali richiedono comunque finanziamenti continuativi, risorse editoriali e una revisione trasparente. La piattaforma integra archivi e riviste, non li sostituisce. I gruppi esterni dovrebbero verificare i requisiti prima di inviare un articolo."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafica redazionale di Verti: chi paga quando pubblicare e leggere un articolo scientifico è gratuito?"
+    ],
+    "referenceLabels": []
+  },
+  "intmosaic-dung-dung-48-de-chip": {
+    "title": "Come si collegano 48 die senza praticare fori nel silicio?",
+    "summary": "L’Università di Tokyo e la Japan Science and Technology Agency hanno provato IntMOSAIC, un sistema che sposta le interconnessioni in un substrato organico invece di realizzare fori passanti nel silicio. Il prototipo ha verificato i collegamenti elettrici, ma non costituisce un dispositivo di memoria completo.",
+    "body": [
+      {
+        "heading": "Dove passano le connessioni?",
+        "paragraphs": [
+          "Nelle memorie ad alta larghezza di banda, di norma i die sono impilati e collegati verticalmente attraverso il silicio. Nel progetto annunciato congiuntamente il 15 dicembre, il gruppo dell’Università di Tokyo dispone i die in verticale e integra le connessioni in un interposer organico, il substrato comune sottostante."
+        ]
+      },
+      {
+        "heading": "Che cosa ha dimostrato il prototipo da 48 die?",
+        "paragraphs": [
+          "Il gruppo ha verificato la continuità dei percorsi misurati e la qualità del segnale fino a 6,4 gigabit al secondo per collegamento. I valori di 84 GB di capacità, 3,1 TB/s di larghezza di banda e 1,10 picojoule per bit sono stime di progetto, non prestazioni misurate su una memoria finita."
+        ]
+      },
+      {
+        "heading": "La prossima prova richiede una memoria funzionante",
+        "paragraphs": [
+          "Spostare le connessioni potrebbe semplificare alcune costose lavorazioni. Prima del confronto con le memorie commerciali ad alta larghezza di banda, occorre ancora dimostrare il funzionamento della memoria e verificare raffreddamento, resa di assemblaggio e costi. Il lavoro è stato presentato all’IEEE IEDM, negli Stati Uniti."
+        ]
+      },
+      {
+        "heading": "Fonte primaria",
+        "paragraphs": [
+          "https://www.jst.go.jp/pr/announce/20261215/index.html | https://www.t.u-tokyo.ac.jp/press/pr2026-12-15-001"
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione redazionale di Verti: come si collegano 48 die senza praticare fori nel silicio?"
+    ],
+    "referenceLabels": []
+  },
+  "robot-chuyen-mang-ban-dan-hai-chieu": {
+    "title": "Come fa un robot a sollevare un film spesso quanto un atomo?",
+    "summary": "Un gruppo guidato dalla Southeast University ha usato un robot per trasferire film semiconduttori tra substrati senza danneggiare l’interfaccia. Nella prova riportata ha superato i criteri sperimentali oltre il 95% dei 720 dispositivi al disolfuro di molibdeno.",
+    "body": [
+      {
+        "heading": "La difficoltà è spostare il film senza danneggiarlo",
+        "paragraphs": [
+          "Il 17 dicembre la Southeast University di Nanchino, con ricercatori della Dalian University of Technology, della Liaoning Academy of Materials e della Hong Kong Polytechnic University, ha descritto una piattaforma di trasferimento a secco. Nel passaggio dalla superficie di crescita al substrato di un dispositivo, i film di spessore atomico possono corrugarsi, lacerarsi o contaminarsi."
+        ]
+      },
+      {
+        "heading": "Il robot controlla la forza",
+        "paragraphs": [
+          "La piattaforma usa uno strato di contatto temporaneo per prelevare e rilasciare il film controllando adesione e forza. I ricercatori riportano una rugosità d’interfaccia inferiore a 0,2 nanometri su wafer da due pollici e dimostrano la sovrapposizione di un massimo di 20 strati. Nel suo confronto, l’università ha segnalato un’efficienza di trasferimento circa dieci volte superiore a quella della manipolazione manuale."
+        ]
+      },
+      {
+        "heading": "La resa dei dispositivi non è la resa di una fabbrica",
+        "paragraphs": [
+          "Oltre il 95% dei 720 dispositivi a singolo strato di disolfuro di molibdeno ha soddisfatto i criteri sperimentali. Ciò non determina la resa su una linea produttiva da 300 mm né le prestazioni di un processore finito. Restano da valutare i substrati più grandi, la contaminazione e la ripetibilità."
+        ]
+      },
+      {
+        "heading": "Fonte primaria",
+        "paragraphs": [
+          "https://physics.seu.edu.cn/2026/1217/c23138a594701/pagem.htm | https://www.nature.com/articles/s41928-026-01747-5"
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione redazionale di Verti: come fa un robot a sollevare un film spesso quanto un atomo?"
+    ],
+    "referenceLabels": []
+  },
+  "bo-thu-quang-germanium-520-gigabit": {
+    "title": "Come può una sola lunghezza d’onda trasportare 520 gigabit al secondo?",
+    "summary": "A Malta, nello Stato di New York, GlobalFoundries ha presentato un dispositivo che converte la luce in segnali elettrici su una piattaforma fotonica in silicio da 300 mm. I 520 gigabit al secondo sono un risultato di laboratorio ottenuto sul dispositivo, non la velocità di un prodotto già in commercio.",
+    "body": [
+      {
+        "heading": "Il ricevitore deve distinguere i livelli",
+        "paragraphs": [
+          "Un trasmettitore ottico varia l’ampiezza del segnale per trasportare dati. Il rivelatore converte le variazioni luminose in un segnale elettrico. Più livelli di ampiezza possono trasportare più informazione per simbolo, ma il ricevitore fatica di più a distinguerli."
+        ]
+      },
+      {
+        "heading": "La velocità si riferisce a una sola lunghezza d’onda",
+        "paragraphs": [
+          "Il 16 dicembre, su Nature, GlobalFoundries ha descritto un rivelatore al germanio su silicio capace di raggiungere, su una singola lunghezza d’onda, 448 gigabit al secondo con modulazione a quattro livelli e fino a 520 con modulazione a sei livelli. Il rivelatore è stato realizzato su una piattaforma fotonica in silicio da 300 mm."
+        ]
+      },
+      {
+        "heading": "Il test di un dispositivo non equivale a un ricetrasmettitore completo",
+        "paragraphs": [
+          "Le misurazioni si sono servite di strumentazione esterna, senza amplificatore a transimpedenza integrato. Per tradurre il risultato di laboratorio nelle prestazioni di un prodotto per centri dati, bisogna ancora dimostrare il tasso di errore, l’energia per bit e l’affidabilità del collegamento completo."
+        ]
+      },
+      {
+        "heading": "Fonte primaria",
+        "paragraphs": [
+          "https://www.nature.com/articles/s41586-026-11314-9 | https://doi.org/10.1038/s41586-026-11314-9"
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione redazionale di Verti: come può una sola lunghezza d’onda trasportare 520 gigabit al secondo?"
+    ],
+    "referenceLabels": []
+  },
+  "samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd": {
+    "title": "Samsung prevede fino a 133 miliardi di dollari per i chip in Texas. Quale fabbrica è in funzione?",
+    "summary": "Samsung prevede di portare gli investimenti complessivi in semiconduttori in Texas fino a 133 miliardi di dollari, di cui circa 75 miliardi per tre stabilimenti aggiuntivi a Taylor. È un piano, non una somma già spesa né capacità produttiva in servizio.",
+    "body": [
+      {
+        "heading": "A che cosa serviranno i nuovi stabilimenti?",
+        "paragraphs": [
+          "La sudcoreana Samsung Electronics ha annunciato tramite Samsung Austin Semiconductor l’intenzione di ampliare le attività ad Austin e Taylor, in Texas. Ha previsto circa 75 miliardi di dollari per tre nuovi stabilimenti a Taylor, destinati a produrre chip con processi per circuiti logici a 2 nanometri o meno, compresi i die di base per memorie ad alta larghezza di banda, e a sostenere il packaging avanzato."
+        ]
+      },
+      {
+        "heading": "Essere in funzione non equivale a produrre in grandi volumi",
+        "paragraphs": [
+          "Samsung dichiara che il primo stabilimento di Taylor è operativo e punta alla produzione di massa nel 2027. Il secondo, sempre secondo l’azienda, è in costruzione e l’obiettivo è avviare la produzione nel 2030. Il tetto di 133 miliardi di dollari amplia un precedente piano da oltre 37 miliardi: non si tratta di altri 133 miliardi né della conferma che le tre fabbriche aggiuntive siano completate."
+        ]
+      },
+      {
+        "heading": "Quali segnali indicano una capacità effettiva?",
+        "paragraphs": [
+          "Gli ordini di macchinari, la qualifica delle linee e la produzione conforme ai requisiti sono indicatori più solidi di un tetto agli investimenti. Gli obiettivi aziendali non dimostrano di per sé volumi, clienti od ordini per un singolo stabilimento."
+        ]
+      },
+      {
+        "heading": "Fonte primaria",
+        "paragraphs": [
+          "https://semiconductor.samsung.com/sas/local-news/samsung-electronics-to-expand-advanced-semiconductor-manufacturing-investment-in-texas-to-us133-billion/"
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione redazionale di Verti: Samsung prevede fino a 133 miliardi di dollari per i chip in Texas. Quale fabbrica è in funzione?"
+    ],
+    "referenceLabels": []
+  }
+}
