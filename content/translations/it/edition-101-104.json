@@ -1,0 +1,129 @@
+{
+  "o-nho-mos2-tinh-ngay-trong-bo-nho": {
+    "title": "Perché elaborare i dati dove sono memorizzati potrebbe risparmiare energia",
+    "summary": "Una cella di memoria sperimentale commuta in 20 nanosecondi. Indica un modo per trasferire meno dati, ma non misura una riduzione del consumo del sistema intero.",
+    "body": [
+      {
+        "heading": "Anche spostare i dati richiede energia",
+        "paragraphs": [
+          "Una moltiplicazione può imporre di prelevare un peso dalla memoria, inviarlo al processore e scrivere di nuovo il risultato. Se la matrice memorizza i pesi ed esegue lì una parte del calcolo, si spostano meno dati. Il risparmio effettivo dipende dal sistema."
+        ]
+      },
+      {
+        "heading": "Che cosa ha costruito il gruppo?",
+        "paragraphs": [
+          "I ricercatori hanno usato un transistor al disolfuro di molibdeno (MoS₂) per pilotare un elemento di memoria resistiva. Riportano commutazione in 20 nanosecondi, oltre 100.000 cicli e 0,27 picojoule di energia di programmazione per bit. Hanno realizzato una matrice 10 × 10 e valutato un approccio hardware e software per gestire le celle difettose."
+        ]
+      },
+      {
+        "heading": "Che cosa manca per valutare il risparmio?",
+        "paragraphs": [
+          "Un sistema completo richiede controllo, rilevazione ed elaborazione fuori dalla matrice. L’energia di programmazione di una cella non comprende questi costi. Restano da confrontare matrici più grandi, la variabilità tra celle e l’energia totale a parità di compito."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Perché elaborare i dati dove sono memorizzati potrebbe risparmiare energia — schema Verti"
+    ],
+    "referenceLabels": [
+      "Studio e dati supplementari"
+    ]
+  },
+  "robot-hoc-tu-gang-tay-gas": {
+    "title": "Perché addestrare un robot con un guanto?",
+    "summary": "Registrare i movimenti della mano umana può fornire più esempi a parità di impegno nella raccolta. Uno studio verifica come ricavare da quei dati i comandi per il robot.",
+    "body": [
+      {
+        "heading": "Vedere un movimento non indica quale comando inviare",
+        "paragraphs": [
+          "Un guanto registra i movimenti della mano umana. Un robot ha giunti, geometria e limiti diversi. Lo studio prova un metodo per dedurre comandi utilizzabili dal robot, invece di considerare le posture umane registrate direttamente come azioni del robot."
+        ]
+      },
+      {
+        "heading": "Due confronti, due risultati",
+        "paragraphs": [
+          "Con un impegno di raccolta comparabile, i dati del guanto contenevano più esempi. Su cinque compiti di laboratorio, le strategie addestrate con i dati del guanto e azioni dedotte avevano una riuscita media dell’86%, rispetto al 55% per i dati raccolti in teleoperazione. In una prova distinta, con lo stesso numero di episodi, la teleoperazione ha ottenuto risultati migliori in tutti e quattro i compiti confrontati."
+        ]
+      },
+      {
+        "heading": "Quando potrebbe valere la pena provare?",
+        "paragraphs": [
+          "La domanda pratica è quanto lavoro serve per raccogliere esempi utili in numero sufficiente. Il metodo può aumentare le dimostrazioni dei movimenti della mano, ma non ne dimostra l’affidabilità con oggetti sconosciuti o fuori dal laboratorio."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Perché addestrare un robot con un guanto? — schema Verti"
+    ],
+    "referenceLabels": [
+      "DROID: insieme di dati robotici distinto, non l’esperimento GAS"
+    ]
+  },
+  "sic-dong-nai-cong-doan-tam-nen": {
+    "title": "Dove si colloca Đồng Nai nella filiera dei wafer di SiC?",
+    "summary": "Coherent indica a Đồng Nai lavorazione, pulizia e ispezione dei wafer. Far crescere il cristallo, aggiungere uno strato epitassiale e incapsulare un chip sono fasi distinte.",
+    "body": [
+      {
+        "heading": "Dal cristallo al substrato",
+        "paragraphs": [
+          "La mappa del processo di Coherent colloca a Đồng Nai la lavorazione, la pulizia e l’ispezione dei wafer. Colloca negli Stati Uniti la crescita dei cristalli e l’epitassia. Qui «backend» indica le fasi finali di fabbricazione del substrato, non l’incapsulamento di un chip finito."
+        ]
+      },
+      {
+        "heading": "Che cosa dicono i documenti pubblici?",
+        "paragraphs": [
+          "Il certificato di gestione della qualità di Nhơn Trạch riguarda la fabbricazione di wafer di SiC. Un rapporto provinciale descrive un campione prodotto localmente e un accordo per il personale. Nessuno dei due documenti dimostra produzione locale di wafer da 200 mm, volumi commerciali o qualificazione da parte dei clienti."
+        ]
+      },
+      {
+        "heading": "Un controllo prima del taglio non è l’ispezione di un wafer finito",
+        "paragraphs": [
+          "Scientific Visual, a Renens in Svizzera, propone uno scanner per identificare difetti nel blocco di SiC prima del taglio. È un esempio di una fase diversa dall’ispezione del substrato finito. Non abbiamo trovato prove che l’azienda rifornisca il sito di Đồng Nai o il progetto CUMI in India."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Il ruolo di Đồng Nai nella filiera dei wafer di SiC — schema Verti"
+    ],
+    "referenceLabels": [
+      "Ambito della certificazione di Nhơn Trạch",
+      "Rapporto di Đồng Nai sul campione locale e sulla formazione",
+      "Esempio di ispezione prima del taglio"
+    ]
+  },
+  "kieu-dang-cong-bo-san-pham-truoc-khi-nop-don": {
+    "title": "Una foto di anteprima può costare la protezione di un disegno?",
+    "summary": "Pubblicare una foto del prodotto prima del deposito e chiedere all’ufficio di pubblicare la domanda più tardi sono due cose diverse. La consultazione svizzera sul trattato di Riad mostra perché conta il mercato di riferimento.",
+    "body": [
+      {
+        "heading": "Prima del deposito: la foto può costituire divulgazione",
+        "paragraphs": [
+          "Immaginiamo che uno studio pubblichi la foto di una nuova lampada mentre prepara la domanda di disegno. L’articolo 65 della legge vietnamita sulla proprietà intellettuale prevede un’eccezione condizionata: se divulga il titolare del diritto di depositare, o una persona che ha ottenuto da lui l’informazione, la novità non viene meno purché la domanda sia depositata entro sei mesi. Non è una garanzia di registrazione e non significa che la stessa eccezione valga all’estero."
+        ]
+      },
+      {
+        "heading": "Dopo il deposito: l’ufficio può pubblicare la domanda più tardi",
+        "paragraphs": [
+          "L’articolo 110 consente, presentando una domanda nazionale vietnamita di disegno, di chiedere al momento del deposito il rinvio della pubblicazione fino a sette mesi dalla data di deposito. La misura riguarda il momento della pubblicazione da parte dell’ufficio. Non annulla un’anteprima già pubblicata, non estende l’eccezione di sei mesi e non sostituisce le regole distinte del sistema dell’Aia."
+        ]
+      },
+      {
+        "heading": "La Svizzera consulta, non sta ratificando",
+        "paragraphs": [
+          "L’11 dicembre il Consiglio federale svizzero ha avviato una consultazione sul Trattato di Riad sul diritto dei disegni, aperta fino al 25 marzo 2027. Il rapporto propone riserve sul termine di grazia dopo la divulgazione e sulla procedura per il ripristino della priorità. Nessuna delle due costituisce una modifica di legge effettiva o uno strumento di ratifica. Al momento della stesura l’OMPI elencava quattro strumenti. Per l’entrata in vigore occorrono 15 depositi ammissibili e altri tre mesi. Se interessano più mercati, conviene verificare le rispettive regole prima di diffondere la foto."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Due cronologie: divulgazione del prodotto prima del deposito e pubblicazione della domanda dopo il deposito"
+    ],
+    "referenceLabels": [
+      "Legge del Vietnam sulla proprietà intellettuale, articolo 110",
+      "Avviso di consultazione del Consiglio federale svizzero",
+      "Dossier della consultazione su Fedlex",
+      "Testo del Trattato di Riad sul diritto dei disegni",
+      "Notifiche del depositario OMPI",
+      "OMPI: dichiarazioni del Vietnam in base al sistema dell’Aia"
+    ]
+  }
+}

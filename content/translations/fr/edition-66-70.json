@@ -1,0 +1,132 @@
+{
+  "gan-silicon-bo-khuech-dai-6g": {
+    "title": "Des transistors GaN sur silicium se rapprochent des fréquences de la 6G",
+    "summary": "Les W/mm expriment la puissance de sortie par largeur de grille, et non celle d’une station de base.",
+    "body": [
+      {
+        "heading": "Ce qui a été annoncé",
+        "paragraphs": [
+          "Le 15 décembre, imec, en Belgique, a annoncé un transistor en nitrure de gallium (GaN) sur un substrat de silicium de 200 mm, délivrant 5,9 W/mm de puissance de sortie en onde continue lors de son essai radiofréquence. Le rendement en puissance ajoutée a atteint 46,5 % ; cet indicateur mesure l’efficacité de conversion de la puissance électrique fournie en puissance radiofréquence supplémentaire."
+        ]
+      },
+      {
+        "heading": "Comment lire le chiffre",
+        "paragraphs": [
+          "Les W/mm rapportent la puissance de sortie à la largeur de grille. Ce n’est pas la puissance d’une station de base."
+        ]
+      },
+      {
+        "heading": "Limites et prochains essais",
+        "paragraphs": [
+          "Les substrats en silicium pourraient présenter des avantages de fabrication par rapport au carbure de silicium, mais la dissipation thermique reste difficile. Le résultat porte sur le composant, pas sur un amplificateur de station de base qualifié. Entre 2027 et 2029, il faudra suivre les circuits intégrés, la fiabilité, les kits de conception et le transfert technologique vers les fonderies."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "vat-lieu-quang-ghi-nho-chuyen-dong": {
+    "title": "Comment un matériau luminescent peut-il garder une trace du mouvement ?",
+    "summary": "Les différents points reçoivent la lumière à des instants différents. Une luminescence résiduelle peut conserver des informations sur cette succession.",
+    "body": [
+      {
+        "heading": "Ce qui a été annoncé",
+        "paragraphs": [
+          "Le 15 décembre, l’université des sciences et technologies de Macao, la Southern University of Science and Technology, l’université de Hong Kong, l’université de Shenzhen, la Hong Kong University of Science and Technology (Guangzhou) et Shenzhen Quanguang Times Technology, toutes situées en Chine, ont publié des travaux acceptés sur un système de calcul optique à luminescence persistante. Le matériau réagit en fonction de son exposition antérieure à la lumière. Les auteurs rapportent, dans leurs essais, 90,37 % d’exactitude pour la reconnaissance des actions et 99,92 % pour celle des directions, avec un délai de propagation de 2,67 ns dans le dispositif de lecture optique passive."
+        ]
+      },
+      {
+        "heading": "Comment l’interpréter",
+        "paragraphs": [
+          "Les différents points reçoivent la lumière à des instants différents. Une luminescence résiduelle peut conserver des informations sur cette succession."
+        ]
+      },
+      {
+        "heading": "Limites et prochains essais",
+        "paragraphs": [
+          "Réunir détection, mémoire temporaire et calcul dans un même matériau pourrait limiter les transferts de données vidéo entre composants. Le temps de propagation optique ne correspond pas au délai total entre la prise de vue et la décision. Les essais ont porté sur des tâches de laboratoire sélectionnées. Entre 2027 et 2030, il faudra suivre la consommation du système complet, l’étalonnage, la durabilité et les comparaisons indépendantes."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "openphysics-bench-vat-ly-mo": {
+    "title": "L’IA à l’épreuve de problèmes ouverts en physique",
+    "summary": "Améliorer une borne ne revient pas à résoudre tout le problème. La preuve ou le code, ainsi que la littérature, demandent une vérification indépendante.",
+    "body": [
+      {
+        "heading": "Ce qui a été annoncé",
+        "paragraphs": [
+          "Mis en ligne le 11 décembre et mis en avant le 15, OpenPhysics-Bench est issu d’une collaboration réunissant notamment l’université Johns-Hopkins, l’université de Californie à San Diego et l’université Stanford, aux États-Unis. Au cours de 1 200 exécutions avec un budget de six heures par tâche, au moins une configuration d’agent testée a dépassé le résultat de référence pour 30 des 41 problèmes ouverts, selon les auteurs. Après vérification et examen de la littérature, ils présentent 35 résultats comme nouveaux."
+        ]
+      },
+      {
+        "heading": "Comment l’interpréter",
+        "paragraphs": [
+          "Améliorer une borne ne revient pas à résoudre tout le problème. La preuve ou le code, ainsi que la littérature, demandent une vérification indépendante."
+        ]
+      },
+      {
+        "heading": "Limites et prochains essais",
+        "paragraphs": [
+          "L’étude est plus instructive qu’un test de questions de manuel, car elle mesure les progrès à partir de références de recherche, dont des tables de codes correcteurs d’erreurs quantiques. C’est une prépublication non évaluée par les pairs, pas une confirmation indépendante de toutes les revendications de nouveauté. Le résultat agrégé n’est pas non plus le taux de réussite d’un seul agent. En 2027, il faudra suivre l’examen mathématique externe et la reproduction des essais sur de nouveaux problèmes."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "nextron-ram-may-chu-gpu": {
+    "title": "Un logiciel d’entraînement s’appuie sur la RAM du serveur pour soulager la mémoire des GPU",
+    "summary": "La RAM du serveur est comme une armoire à côté de l’établi du GPU : elle libère de la place, mais déplacer le matériel peut ralentir le travail.",
+    "body": [
+      {
+        "heading": "Ce qui a été annoncé",
+        "paragraphs": [
+          "Physion Labs, aux États-Unis, a publié le 12 décembre sa prépublication NexTron, mise en avant le 15. Le moteur conserve les états persistants du modèle dans la RAM du serveur et réserve la mémoire des GPU aux calculs en cours. Les auteurs annoncent jusqu’à 54,9 % d’utilisation de la capacité de calcul théorique du modèle sur des GPU H100 et un débit atteignant 97,5 % de la référence linéaire idéale lorsque le préentraînement d’un modèle à mélange d’experts passe à 224 GPU."
+        ]
+      },
+      {
+        "heading": "Comment l’interpréter",
+        "paragraphs": [
+          "La RAM du serveur est comme une armoire à côté de l’établi du GPU : elle libère de la place, mais les transferts peuvent faire attendre le calcul."
+        ]
+      },
+      {
+        "heading": "Limites et prochains essais",
+        "paragraphs": [
+          "Déplacer des données hors de la mémoire GPU n’est pas une idée nouvelle. Le progrès revendiqué consiste à coordonner efficacement les transferts et le calcul à grande échelle. La comparaison provient du développeur et porte sur des configurations variables. Un débit supérieur ne prouve ni un coût total de possession moindre ni une qualité finale équivalente du modèle. En 2027, il faudra suivre des entraînements indépendants à ressources comparables."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "robot-tam-theo-doi-diem-3d": {
+    "title": "Des robots apprennent à agir en prédisant le mouvement des objets en trois dimensions",
+    "summary": "Prédire une trajectoire ne remplace pas le retour des capteurs si l’objet est déplacé pendant la tâche.",
+    "body": [
+      {
+        "heading": "Ce qui a été annoncé",
+        "paragraphs": [
+          "Le 14 décembre, le KAIST en Corée du Sud et l’université Queen Mary de Londres au Royaume-Uni ont mis en ligne Track Action Model (TAM). Il adapte un système de suivi de points 3D préentraîné pour prédire les mouvements du robot à partir d’images contenant des informations de profondeur. En entraînant le module de manipulation sur des données synthétiques, l’équipe a exécuté certaines tâches réelles sans démonstration réelle propre à chacune. Dix démonstrations ont suffi à l’adapter à certaines nouvelles tâches."
+        ]
+      },
+      {
+        "heading": "Comment l’interpréter",
+        "paragraphs": [
+          "Prédire le trajet de l’objet ne remplace pas le retour des capteurs si celui-ci est déplacé pendant la tâche."
+        ]
+      },
+      {
+        "heading": "Limites et prochains essais",
+        "paragraphs": [
+          "Prédire le mouvement géométrique peut être plus utile pour piloter un robot que de générer uniquement une vidéo réaliste. La méthode fonctionne actuellement sans replanification en boucle fermée, et un autre essai simulé sur plusieurs robots n’a atteint que 32,3 % de réussite moyenne. En 2027, il faudra suivre la commande avec retour des capteurs, la publication du code et les essais reproductibles sur du matériel réel."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  }
+}

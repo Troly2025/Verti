@@ -1,0 +1,184 @@
+{
+  "vat-lieu-quang-ghi-nho-chuyen-dong": {
+    "title": "Come può un materiale luminescente conservare tracce del movimento?",
+    "summary": "Punti diversi ricevono luce in momenti diversi. La luminescenza residua può conservare informazioni su quella sequenza.",
+    "body": [
+      {
+        "heading": "Che cosa è stato riportato",
+        "paragraphs": [
+          "Il 15 dicembre Macau University of Science and Technology, Southern University of Science and Technology, University of Hong Kong, Shenzhen University, Hong Kong University of Science and Technology (Guangzhou) e Shenzhen Quanguang Times Technology, in Cina, hanno pubblicato uno studio accettato su un sistema di calcolo ottico che sfrutta la luminescenza persistente. La risposta del materiale dipende dall’illuminazione ricevuta in precedenza. Nelle loro prove gli autori riportano un’accuratezza del 90,37% nel riconoscere le azioni e del 99,92% nel riconoscere la direzione, con 2,67 ns di latenza di propagazione nella lettura ottica passiva."
+        ]
+      },
+      {
+        "heading": "Come interpretarlo",
+        "paragraphs": [
+          "Punti diversi ricevono luce in momenti diversi. La luminescenza residua può conservare informazioni su quella sequenza."
+        ]
+      },
+      {
+        "heading": "Limiti e prove successive",
+        "paragraphs": [
+          "Unire rilevamento, memoria temporanea e calcolo in un solo materiale potrebbe ridurre il trasferimento di dati video tra componenti. Il tempo di propagazione ottica non è la latenza complessiva dalla videocamera alla decisione, e i risultati riguardano compiti di laboratorio selezionati. Tra il 2027 e il 2030 sarà utile seguire i dati sul consumo dell’intero sistema, la calibrazione, la durata e i confronti indipendenti."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "openphysics-bench-vat-ly-mo": {
+    "title": "L’IA per la ricerca viene messa alla prova su problemi aperti di fisica",
+    "summary": "Migliorare un limite non equivale a risolvere l’intero problema. La dimostrazione o il codice e la letteratura richiedono verifiche indipendenti.",
+    "body": [
+      {
+        "heading": "Che cosa è stato riportato",
+        "paragraphs": [
+          "OpenPhysics-Bench, pubblicato l’11 dicembre e segnalato il 15 dicembre, deriva da una collaborazione che comprende Johns Hopkins University, University of California San Diego e Stanford University, negli Stati Uniti. In 1.200 prove con sei ore a disposizione per compito, gli autori riportano che almeno una configurazione degli agenti testati ha superato il riferimento consolidato in 30 dei 41 problemi aperti. Dopo verifiche e controlli della letteratura, gli autori indicano 35 risultati come nuovi."
+        ]
+      },
+      {
+        "heading": "Come interpretarlo",
+        "paragraphs": [
+          "Migliorare un limite non equivale a risolvere l’intero problema. La dimostrazione o il codice e la letteratura richiedono verifiche indipendenti."
+        ]
+      },
+      {
+        "heading": "Limiti e prove successive",
+        "paragraphs": [
+          "Lo studio è più informativo di una prova con domande da manuale, poiché confronta i risultati con riferimenti di ricerca, comprese tabelle di codici quantistici per la correzione degli errori. È un preprint non revisionato, non una conferma indipendente di tutte le rivendicazioni di novità. Il dato aggregato non è il tasso di successo di un singolo agente; nel 2027 saranno importanti la verifica matematica esterna e la riproduzione su problemi nuovi."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "nextron-ram-may-chu-gpu": {
+    "title": "Un software di addestramento usa la RAM del server per alleggerire il carico sulla memoria delle GPU",
+    "summary": "La RAM del server è come un armadio accanto al banco di lavoro della GPU: libera spazio, ma i trasferimenti possono rallentare il lavoro.",
+    "body": [
+      {
+        "heading": "Che cosa è stato riportato",
+        "paragraphs": [
+          "La statunitense Physion Labs ha pubblicato il preprint NexTron il 12 dicembre; il lavoro è stato segnalato il 15. Il motore conserva gli stati persistenti del modello nella RAM del server e riserva la memoria della GPU al calcolo attivo. Gli autori riportano fino al 54,9% di utilizzo della capacità teorica di calcolo del modello sulle GPU H100 e il 97,5% della capacità di elaborazione ideale con scalabilità lineare quando un carico di preaddestramento con architettura a miscela di esperti viene esteso a 224 GPU."
+        ]
+      },
+      {
+        "heading": "Come interpretarlo",
+        "paragraphs": [
+          "La RAM del server è come un armadio accanto al banco di lavoro della GPU: libera spazio, ma i trasferimenti possono rallentare il lavoro."
+        ]
+      },
+      {
+        "heading": "Limiti e prove successive",
+        "paragraphs": [
+          "Spostare dati fuori dalla memoria della GPU non è un’idea nuova; il progresso dichiarato consiste nel coordinare con efficienza trasferimenti e calcolo su larga scala. Il confronto, condotto dagli sviluppatori, usa configurazioni diverse. Una maggiore capacità di elaborazione non dimostra un costo totale inferiore o una qualità finale equivalente del modello. Nel 2027 saranno utili prove di addestramento indipendenti a parità di risorse."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "robot-tam-theo-doi-diem-3d": {
+    "title": "I robot imparano ad agire prevedendo come gli oggetti si muovono nello spazio",
+    "summary": "Prevedere la traiettoria di un oggetto non sostituisce il riscontro dei sensori quando l’oggetto viene spostato a operazione in corso.",
+    "body": [
+      {
+        "heading": "Che cosa è stato riportato",
+        "paragraphs": [
+          "Il 14 dicembre il KAIST (Corea del Sud) e la Queen Mary University of London (Regno Unito) hanno pubblicato Track Action Model (TAM), che adatta un sistema preaddestrato di tracciamento di punti 3D per prevedere i movimenti del robot da immagini con dati di profondità. Addestrare sui dati sintetici il componente di manipolazione ha permesso di svolgere alcuni compiti reali senza dimostrazioni reali specifiche; dieci dimostrazioni sono bastate per adattarlo ad alcuni compiti nuovi."
+        ]
+      },
+      {
+        "heading": "Come interpretarlo",
+        "paragraphs": [
+          "Prevedere la traiettoria di un oggetto non sostituisce il riscontro dei sensori quando l’oggetto viene spostato a operazione in corso."
+        ]
+      },
+      {
+        "heading": "Limiti e prove successive",
+        "paragraphs": [
+          "Prevedere la geometria del movimento può essere più utile per il controllo del robot che produrre soltanto video realistici. Il metodo è attualmente eseguito senza ripianificazione ad anello chiuso; una prova distinta, simulata su robot diversi, ha ottenuto in media solo il 32,3% di successo. Nel 2027 saranno da seguire il controllo con retroazione, la pubblicazione del codice e le prove ripetibili sull’hardware."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "be-mat-xuc-tac-kem-co2": {
+    "title": "La chimica della superficie di un catalizzatore ribalta un’ipotesi sulla conversione della CO₂",
+    "summary": "Due materiali con la stessa composizione complessiva possono avere attività diverse se sulla superficie sono esposti atomi diversi.",
+    "body": [
+      {
+        "heading": "Che cosa è stato riportato",
+        "paragraphs": [
+          "Il 15 dicembre ricercatori della Beijing Forestry University, del Suzhou Laboratory, della Southeast University, della National University of Singapore e della Nanjing Tech University hanno riferito che zone ricche di zinco sulla superficie esterna di un catalizzatore a ossido di zinco e zirconio hanno favorito la produzione di metanolo. Le misurazioni e l’analisi della struttura elettronica suggeriscono che tali zone facilitino l’attivazione dell’idrogeno, in contrasto con lavori precedenti secondo cui alcuni aggregati di ossido di zinco erano controproducenti."
+        ]
+      },
+      {
+        "heading": "Come interpretarlo",
+        "paragraphs": [
+          "Due materiali con la stessa composizione complessiva possono avere attività diverse se sulla superficie sono esposti atomi diversi."
+        ]
+      },
+      {
+        "heading": "Limiti e prove successive",
+        "paragraphs": [
+          "Lo studio accettato suggerisce che la disposizione precisa degli atomi in superficie possa pesare più della sola composizione complessiva. Non dimostra un minor costo del metanolo industriale né risolve tutte le divergenze precedenti. Tra il 2027 e il 2030 sarà utile seguire stabilità e selettività in condizioni industriali, nonché misurazioni indipendenti dell’efficienza del processo."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "vat-lieu-in-3d-mat-do-ben": {
+    "title": "Gli scienziati modellizzano la perdita di resistenza di materiali medici stampati in 3D quando si degradano",
+    "summary": "Un oggetto può mantenere la forma anche se la sua rete polimerica si indebolisce; la massa residua non garantisce che possa sopportare un carico.",
+    "body": [
+      {
+        "heading": "Che cosa è stato riportato",
+        "paragraphs": [
+          "Il 15 dicembre la Duke University, il Lawrence Livermore National Laboratory e la University of North Carolina at Chapel Hill, negli Stati Uniti, hanno pubblicato uno studio accettato che collega la chimica della resina al degrado meccanico in tre reti polimeriche stampate. Gli autori dichiarano inoltre di aver presentato segnalazioni d’invenzione alla Duke University, ma rivendicazioni brevettuali pubbliche e stato giuridico non sono stati verificati in modo indipendente."
+        ]
+      },
+      {
+        "heading": "Come interpretarlo",
+        "paragraphs": [
+          "Un oggetto può mantenere la forma anche se la sua rete polimerica si indebolisce; la massa residua non garantisce che possa sopportare un carico."
+        ]
+      },
+      {
+        "heading": "Limiti e prove successive",
+        "paragraphs": [
+          "Una degradazione prevedibile potrebbe aiutare a progettare dispositivi medici temporanei che mantengano la resistenza per il periodo necessario. Le prove si sono svolte in condizioni fisiologiche simulate, non su pazienti. Tra il 2027 e il 2031 saranno da seguire biocompatibilità, effetti della sterilizzazione e sviluppo clinico indipendente."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "icecube-gen2-neutrino-nam-cuc": {
+    "title": "Un finanziamento da 17,5 milioni di dollari sostiene la nuova generazione di rivelatori di neutrini",
+    "summary": "Lo strumento rileva i segnali di interazioni rare anziché fotografare un neutrino.",
+    "body": [
+      {
+        "heading": "Che cosa è stato riportato",
+        "paragraphs": [
+          "Il 15 dicembre IceCube, collaborazione internazionale a guida statunitense, ha comunicato che la settimana precedente la National Science Foundation degli Stati Uniti aveva assegnato 17,5 milioni di dollari. I fondi sostengono la progettazione e lo sviluppo dell’osservatorio proposto IceCube-Gen2, comprese le tecnologie di rilevamento ottiche e radio per il sito antartico."
+        ]
+      },
+      {
+        "heading": "Come interpretarlo",
+        "paragraphs": [
+          "Lo strumento rileva i segnali di interazioni rare anziché fotografare un neutrino."
+        ]
+      },
+      {
+        "heading": "Limiti e prove successive",
+        "paragraphs": [
+          "È un primo segnale di sviluppo infrastrutturale per sensori di precisione e grandi strumenti scientifici, non l’approvazione dell’intero bilancio di costruzione. Tra il 2027 e il 2030 saranno da seguire le verifiche ingegneristiche, le prestazioni dei prototipi e gli impegni finanziari internazionali. Non è stato verificato un calendario definitivo di costruzione."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  }
+}

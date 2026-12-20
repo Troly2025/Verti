@@ -1,0 +1,262 @@
+{
+  "sieu-dan-hydride-ap-suat-hai-trieu-atmosphere": {
+    "title": "Fast Raumtemperatur, aber enormer Druck: Was die Ergebnisse zur Supraleitung bedeuten",
+    "summary": "Drei Teams berichten über Lanthan-Scandium-Hydride. Der Beginn des Übergangs und die Temperatur, bei der der Widerstand verschwindet, sind zwei unterschiedliche Messgrössen.",
+    "body": [
+      {
+        "heading": "Was haben die drei Teams berichtet?",
+        "paragraphs": [
+          "Am 16. Dezember veröffentlichte Nature drei Studien über Lanthan-Scandium-Hydride. Unter Leitung der chinesischen Jilin University beobachtete ein Team den Beginn des Übergangs oberhalb von 270 K bei 195–268 GPa. Zwei unabhängige Studien meldeten Nullwiderstand bei rund 236 K beziehungsweise 243 K."
+        ]
+      },
+      {
+        "heading": "Warum sind 270 K nur ein Teil der Geschichte?",
+        "paragraphs": [
+          "Der Widerstand kann bei einer bestimmten Temperatur zu sinken beginnen, aber erst nach weiterer Abkühlung ganz verschwinden. Ein Druck von 200 GPa entspricht fast zwei Millionen Atmosphären und liegt weit jenseits dessen, was ein Stromkabel aushalten muss."
+        ]
+      },
+      {
+        "heading": "Was bleibt zu prüfen?",
+        "paragraphs": [
+          "Die Ergebnisse stärken die Laborevidenz, belegen aber keinen Betrieb bei normalem Druck. Entscheidend sind unabhängige Wiederholungen, magnetische Messungen und übereinstimmende Befunde zur Probenstruktur."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "hydrogel-mong-hut-nuoc-khong-khi": {
+    "title": "Ein dünnes Gel gewinnt Wasser aus Luft: Wo wurden 1,16 Liter pro Tag gemessen?",
+    "summary": "Ein Freilandversuch in Zentralchina bestimmte die täglich gewonnene Wassermenge, nicht die Kapazität eines kommerziellen Geräts.",
+    "body": [
+      {
+        "heading": "Eine Messung im Freien im Winter",
+        "paragraphs": [
+          "Ein Team mit Beteiligung der Hefei University of Technology, der Huazhong University of Science and Technology und der University of Science and Technology of China prüfte ein dünnes wasserabsorbierendes Gel auf einem porösen Träger. Im Winter gewann es bei 12,4 °C und einer relativen Luftfeuchtigkeit von 70,4 Prozent in Zentralchina 1,16 Liter pro Tag."
+        ]
+      },
+      {
+        "heading": "Warum ist das Gel so dünn?",
+        "paragraphs": [
+          "Das Gel nimmt zunächst Wasserdampf auf und gibt ihn bei der Regeneration wieder ab. Eine dünne Schicht verkürzt den Weg des Wassers in das Material und aus ihm heraus. Die Angabe von 10,56 Litern je Kilogramm und Tag bezieht denselben Versuch auf die Gelmasse. Sie ist nicht die tatsächlich gewonnene Gesamtmenge."
+        ]
+      },
+      {
+        "heading": "Was für ein kommerzielles System noch fehlt",
+        "paragraphs": [
+          "Die 33,3 Liter je Kilogramm und Tag bei 30 Prozent Luftfeuchtigkeit sind ein theoretischer Wert. Energieverbrauch pro Liter, Leistung über wiederholte Zyklen und Wasserqualität müssen noch geprüft werden."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "membranes-lithium-luu-luong-do-chon-loc": {
+    "title": "Lithiumgewinnung: Ist eine selektivere Membran immer besser?",
+    "summary": "Eine US-amerikanisch-australische Analyse zeigt, warum die Antwort von der Salzlösung und den übrigen Prozessschritten abhängt.",
+    "body": [
+      {
+        "heading": "Wer hat die Frage neu untersucht?",
+        "paragraphs": [
+          "Am 16. Dezember veröffentlichten Forschende der Arizona State University und der University of Queensland eine quantitative Analyse zur Lithiumrückgewinnung mittels Nanofiltration. Sie beurteilten den gesamten Prozess, statt allein die Selektivität der Membran zu maximieren."
+        ]
+      },
+      {
+        "heading": "Was ändert sich oberhalb einer Schwelle?",
+        "paragraphs": [
+          "Jede Salzlösung stellt andere Anforderungen an die Selektivität, damit konkurrierende Ionen hinreichend zurückgehalten werden. Ist diese Schwelle erreicht, können die Lithiumdurchlässigkeit und die Abstimmung der Membran mit den übrigen Verfahrensschritten stärker zur Ausbeute beitragen."
+        ]
+      },
+      {
+        "heading": "Kein Anlagenversuch",
+        "paragraphs": [
+          "Es handelt sich um einen analytischen Rahmen, nicht um Betriebsdaten einer neuen kommerziellen Anlage. Membranen sollten mit derselben Ausgangslösung, demselben Reinheitsziel und unter Berücksichtigung von Ablagerungen im längeren Betrieb verglichen werden."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "imec-transistor-dien-ap-cao-3d-nand": {
+    "title": "Warum gestapelter Flash-Speicher weiterhin Platz für seine Steuerschaltungen braucht",
+    "summary": "Auf der IEDM in San Francisco stellte imec kompakte Hochspannungstransistoren für die peripheren Schaltungen von 3D-NAND vor.",
+    "body": [
+      {
+        "heading": "Was imec gezeigt hat",
+        "paragraphs": [
+          "Am 16. Dezember berichtete imec in Leuven, Belgien, über die vorgestellten Bauelemente am International Electron Devices Meeting in San Francisco. Die FinFET-Testbauelemente widerstanden im ausgeschalteten Zustand über 30 V bis zum Durchbruch und lieferten je Fläche rund doppelt so viel Ansteuerstrom wie planare Referenzbauelemente."
+        ]
+      },
+      {
+        "heading": "Warum die Peripherie wichtig bleibt",
+        "paragraphs": [
+          "Durch das Stapeln der Speicherzellen verschwinden die Schaltungen nicht, die Zellen auswählen und mit Spannung versorgen. Kleinere Hochspannungsbauelemente könnten den Platzbedarf senken und zugleich die erforderliche Spannungsfestigkeit erhalten."
+        ]
+      },
+      {
+        "heading": "Testbauelemente, kein Produkt",
+        "paragraphs": [
+          "Ein separater Prototyp eines gestapelten Oxidtransistors erreichte über 27 V. Keiner der Werte allein belegt Speicherdichte, Zuverlässigkeit oder Geschwindigkeit eines kommerziellen NAND-Chips."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "cea-leti-laser-transistor-lop-chip-400-do": {
+    "title": "Wie kann ein Laser eine neue Chipschicht bearbeiten, ohne die darunterliegende zu überhitzen?",
+    "summary": "CEA-Leti berichtete auf der IEDM über gepulstes Lasertempern. Die Angabe von 20 Jahren ist eine Hochrechnung zur Zuverlässigkeit, keine beobachtete Betriebsdauer.",
+    "body": [
+      {
+        "heading": "Was in San Francisco vorgestellt wurde",
+        "paragraphs": [
+          "Das französische Forschungsinstitut CEA-Leti stellte an der IEDM 2026 eine Nanosekunden-Laserbehandlung für Silizium-auf-Isolator-Transistoren vor. Sie blieb innerhalb eines thermischen Prozessbudgets von 400 °C."
+        ]
+      },
+      {
+        "heading": "Frühere Schichten schützen",
+        "paragraphs": [
+          "Bei der Herstellung von Transistoren oberhalb einer fertigen Schaltung kann Wärme deren Eigenschaften verändern. Ein kurzer Laserpuls konzentriert die Erwärmung auf den zu bearbeitenden Bereich und lässt wenig Zeit für die Ausbreitung der Wärme."
+        ]
+      },
+      {
+        "heading": "Was die 20 Jahre bedeuten",
+        "paragraphs": [
+          "Die Zahl ist eine Hochrechnung aus Zuverlässigkeitstests an Transistoren, keine Beobachtung von zwei Jahrzehnten Betrieb. Vollständige gestapelte Schaltungen und die Fertigungsausbeute sind noch nachzuweisen."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "tsmc-ke-hoach-nha-may-2nm-texas": {
+    "title": "TSMC wählt Texas für ein geplantes 2-nm-Werk: Wie weit ist das Projekt?",
+    "summary": "TSMC veranschlagt für Brazos County Investitionsausgaben von 22,6 Milliarden US-Dollar. Grundstücke und früh bestellte Anlagen bedeuten nicht, dass das Werk bereits läuft.",
+    "body": [
+      {
+        "heading": "Wo liegt das Projekt?",
+        "paragraphs": [
+          "In einer Mitteilung vom 17. Dezember aus Taiwan skizzierte TSMC ein geplantes 2-Nanometer-Halbleiterwerk in Brazos County, Texas. Das Unternehmen rechnet mit Investitionsausgaben von 22,6 Milliarden US-Dollar und hat nach eigenen Angaben mit dem Grundstückserwerb begonnen."
+        ]
+      },
+      {
+        "heading": "Warum Anlagen so früh bestellen?",
+        "paragraphs": [
+          "Die Herstellung mancher Fertigungsanlagen und Gebäudekomponenten dauert lange. Frühe Bestellungen können Verzögerungen mindern, auch wenn Bau, Installation und Tests der Fertigungslinien noch ausstehen."
+        ]
+      },
+      {
+        "heading": "Was ist noch nicht erreicht?",
+        "paragraphs": [
+          "Die Mitteilung nennt weder eine verfügbare Produktionskapazität noch einen Termin für erste Lieferungen. Die nächsten Meilensteine sind der Bau, die Installation der Anlagen und die Qualifizierung nach Kundenanforderungen."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "protein-tap-hop-cau-dang-idpfold2": {
+    "title": "Warum eine Momentaufnahme nicht alle Formen eines Proteins erfasst",
+    "summary": "Eine Studie aus China und Dänemark betrachtet die Form eines Proteins als Ensemble von Zuständen, nicht als ein einziges starres Modell.",
+    "body": [
+      {
+        "heading": "Von einer Momentaufnahme zu vielen Zuständen",
+        "paragraphs": [
+          "Am 16. Dezember veröffentlichten Forschende der Shanghai Jiao Tong University und der Universität Kopenhagen die IDPFold2-Studie in Nature. Sie untersucht, wie sich mehrere mögliche Formen vorhersagen lassen, denn manche Proteinregionen behalten keine stabile Struktur."
+        ]
+      },
+      {
+        "heading": "Warum auch ein korrektes Bild unvollständig sein kann",
+        "paragraphs": [
+          "Stellen Sie sich ein Band vor, das an einer Stelle befestigt ist und anderswo frei hängt. Ein Foto kann das lose Stück in einer Position zeigen, ohne die anderen möglichen Positionen zu erfassen. Der Vergleich von Vorhersagen mit mehreren Messungen hilft, das Gesamtbild zu prüfen."
+        ]
+      },
+      {
+        "heading": "Wo Bestätigung noch nötig ist",
+        "paragraphs": [
+          "Die Ergebnisse sind Vergleiche aus der Studie. Sie erfassen weder jeden Zustand in einer lebenden Zelle direkt noch belegen sie ein erprobtes Verfahren zur Wirkstoffsuche."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "nsf-dmref-2027-vong-lap-vat-lieu": {
+    "title": "NSF erwartet 40 Millionen US-Dollar für Materialforschung, die Versuchsdaten in den Entwurf zurückführt",
+    "summary": "Die DMREF-Ausschreibung fördert Forschung, die Modellierung und Experimente verknüpft. Die Antragsfrist endet am 1. Februar 2027 in der Zeitzone der einreichenden Einrichtung.",
+    "body": [
+      {
+        "heading": "Wer hat die Ausschreibung veröffentlicht?",
+        "paragraphs": [
+          "Die US-amerikanische National Science Foundation (NSF) veröffentlichte die Ausschreibung NSF 27-504. Sie rechnet mit 40 Millionen US-Dollar für rund 20–25 Förderzusagen, davon typischerweise je 1,5–2 Millionen über vier Jahre. Das sind Schätzungen, keine bereits erteilten Zusagen."
+        ]
+      },
+      {
+        "heading": "Wie sieht die Rückkopplung in der Praxis aus?",
+        "paragraphs": [
+          "Modelle helfen bei der Wahl von Materialien oder Versuchen. Die Versuchsergebnisse dienen anschliessend dazu, Vorhersagen zu prüfen und zu aktualisieren. Ziel ist ein wiederholter Austausch zwischen Modellierung und Messung statt zweier getrennter Arbeitsstränge."
+        ]
+      },
+      {
+        "heading": "Frist und Teilnahmebedingungen",
+        "paragraphs": [
+          "Anträge müssen am 1. Februar 2027 bis 17 Uhr Ortszeit der einreichenden Einrichtung vorliegen. Prüfen Sie die formalen Vorgaben für Einrichtungen und Projektleitende. Das ist keine direkte Einladung an jedes ausländische Institut."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "erc-han-quoc-trao-doi-nha-nghien-cuu": {
+    "title": "Wie Europa und Südkorea den Zugang zu Forschungsaufenthalten erweitert haben",
+    "summary": "Eine erneuerte Vereinbarung öffnet Forschungsaufenthalte für mehr Doktorierende und Promovierte an koreanischen Einrichtungen.",
+    "body": [
+      {
+        "heading": "Was wurde unterzeichnet?",
+        "paragraphs": [
+          "Am 15. Dezember erneuerten die Europäische Kommission und das südkoreanische Ministerium für Wissenschaft und IKT eine Vereinbarung. Sie ermöglicht Forschenden mit Sitz in Südkorea Besuche bei Teams, die der Europäische Forschungsrat (ERC) fördert."
+        ]
+      },
+      {
+        "heading": "Wer kann teilnehmen?",
+        "paragraphs": [
+          "Nun sind sowohl Doktorierende als auch Promovierte an koreanischen Forschungseinrichtungen einbezogen. Detaillierte Beschränkungen zu Zeitpunkt und Dauer der Aufenthalte fallen weg. Laut ERC nahmen unter der früheren Vereinbarung 186 Forschende teil."
+        ]
+      },
+      {
+        "heading": "Ein Vergleichspunkt für Vietnam",
+        "paragraphs": [
+          "Ein Forschungsaustausch kann an Teams anknüpfen, die bereits ein konkretes Projekt verfolgen. Dazu muss kein völlig neues Förderprogramm aufgebaut werden. Das ist ein Modell, das sich prüfen lässt, kein bereits für vietnamesische Forschende offenes Programm."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "arm-anthropic-giao-dien-robot-cong-nghiep": {
+    "title": "Eine gemeinsame Schnittstelle für Fabrikroboter: Welches Problem soll sie lösen?",
+    "summary": "Anthropic, Arm und Janelia bauen eine Forschungsvorschau aus, die den Integrationsaufwand für zivile Industrieausrüstung senken soll.",
+    "body": [
+      {
+        "heading": "Wer arbeitet daran?",
+        "paragraphs": [
+          "Am 16. Dezember beschrieben Anthropic, Arm und der Janelia Research Campus des Howard Hughes Medical Institute die Erweiterung des vorgeschlagenen Model Hardware Standard auf industrielle Sensoren und Roboter. Das dänische Unternehmen Universal Robots hat den Ansatz an eigenen Geräten erprobt."
+        ]
+      },
+      {
+        "heading": "Was hätte eine Fabrik davon?",
+        "paragraphs": [
+          "Zwei Maschinen mit ähnlicher Aufgabe können unterschiedliche Schnittstellen haben. Gerätefunktionen einheitlich zu beschreiben kann mehrfach anfallende Integrationsarbeit reduzieren. Welche Handlungen erlaubt sind und wo Sicherheitsgrenzen liegen, bestimmen weiterhin die Geräte und die Steuerungen der Fabrik."
+        ]
+      },
+      {
+        "heading": "Forschungsvorschau statt breiter Einführung",
+        "paragraphs": [
+          "Die Ankündigung belegt weder eine unabhängige Sicherheitszertifizierung noch die Unterstützung sämtlicher Geräte. Weitere Meldungen, die im ersten Halbjahr 2027 erwartet werden, sind kein Termin für den kommerziellen Einsatz."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  }
+}

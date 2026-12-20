@@ -1,0 +1,184 @@
+{
+  "sieu-dan-hydride-ap-suat-hai-trieu-atmosphere": {
+    "title": "Vicino alla temperatura ambiente, a pressioni immense: che cosa significano i risultati sulla superconduttività",
+    "summary": "Tre gruppi presentano risultati sugli idruri di lantanio e scandio. L’inizio della transizione e la temperatura alla quale la resistenza si annulla sono due misure diverse.",
+    "body": [
+      {
+        "heading": "Che cosa hanno osservato i tre gruppi?",
+        "paragraphs": [
+          "Il 16 dicembre Nature ha pubblicato tre studi sugli idruri di lantanio e scandio. Un gruppo guidato dalla Jilin University, in Cina, ha osservato l’inizio di una transizione sopra i 270 K a pressioni di 195–268 GPa. Due studi indipendenti hanno riportato una resistenza nulla a circa 236 K e 243 K."
+        ]
+      },
+      {
+        "heading": "Perché i 270 K raccontano solo una parte della storia?",
+        "paragraphs": [
+          "La resistenza può cominciare a diminuire a una temperatura e raggiungere lo zero soltanto raffreddando ancora il materiale. Una pressione di 200 GPa equivale a quasi due milioni di atmosfere, ben oltre le condizioni che un cavo elettrico deve poter sopportare."
+        ]
+      },
+      {
+        "heading": "Che cosa resta da verificare?",
+        "paragraphs": [
+          "Gli studi rafforzano le evidenze di laboratorio, non quelle a favore del funzionamento a pressione ordinaria. Saranno importanti la riproduzione indipendente dei risultati, le misurazioni magnetiche e la concordanza sulla struttura dei campioni."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "hydrogel-mong-hut-nuoc-khong-khi": {
+    "title": "Un gel sottile ricava acqua dall’aria: dove sono stati misurati 1,16 litri al giorno?",
+    "summary": "Una prova all’aperto nella Cina centrale ha misurato la produzione giornaliera d’acqua, non la capacità di un apparecchio in commercio.",
+    "body": [
+      {
+        "heading": "Una misurazione sul campo in inverno",
+        "paragraphs": [
+          "Un gruppo con ricercatori della Hefei University of Technology, della Huazhong University of Science and Technology e della University of Science and Technology of China ha provato un sottile gel assorbente su un supporto poroso. In una prova sul campo d’inverno nella Cina centrale, a 12,4 °C e al 70,4% di umidità relativa, ha raccolto 1,16 litri al giorno."
+        ]
+      },
+      {
+        "heading": "Perché il gel è sottile?",
+        "paragraphs": [
+          "Il gel cattura prima il vapore acqueo e lo rilascia durante la rigenerazione. Uno strato sottile accorcia il percorso dell’acqua in entrata e in uscita. I 10,56 litri al chilogrammo al giorno sono il risultato della stessa prova, rapportato alla massa del gel, non il volume assoluto raccolto."
+        ]
+      },
+      {
+        "heading": "Che cosa servirebbe ancora a un sistema produttivo?",
+        "paragraphs": [
+          "I 33,3 litri al chilogrammo al giorno al 30% di umidità sono un valore teorico. Restano da verificare il consumo di energia per litro, le prestazioni dopo più cicli e la qualità dell’acqua."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "membranes-lithium-luu-luong-do-chon-loc": {
+    "title": "Estrazione del litio: una membrana più selettiva è sempre migliore?",
+    "summary": "Un’analisi statunitense e australiana mostra perché la risposta dipende dalla salamoia e dalle altre fasi del processo.",
+    "body": [
+      {
+        "heading": "Chi ha riesaminato il problema?",
+        "paragraphs": [
+          "Il 16 dicembre, ricercatori dell’Arizona State University e dell’Università del Queensland hanno pubblicato un’analisi quantitativa del recupero del litio mediante nanofiltrazione. Hanno valutato il processo nel suo insieme, anziché puntare soltanto alla massima selettività della membrana."
+        ]
+      },
+      {
+        "heading": "Che cosa cambia oltre la soglia necessaria?",
+        "paragraphs": [
+          "Per ogni salamoia serve una selettività sufficiente a ridurre la presenza di ioni concorrenti. Superata la soglia richiesta, possono incidere di più sul recupero la permeanza al litio e l’integrazione della membrana con le altre fasi del processo."
+        ]
+      },
+      {
+        "heading": "Non è una prova su un impianto",
+        "paragraphs": [
+          "È un quadro di analisi, non una serie di dati operativi di un nuovo impianto commerciale. Per confrontare le membrane, usate la stessa soluzione in ingresso e lo stesso obiettivo di purezza, tenendo conto dell’imbrattamento nei test più lunghi."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "imec-transistor-dien-ap-cao-3d-nand": {
+    "title": "Perché le memorie flash impilate hanno ancora bisogno di spazio per i circuiti periferici",
+    "summary": "All’IEDM di San Francisco, imec ha presentato transistor compatti ad alta tensione per i circuiti periferici delle memorie NAND 3D.",
+    "body": [
+      {
+        "heading": "Che cosa ha dimostrato imec",
+        "paragraphs": [
+          "Il 16 dicembre, imec, con sede a Lovanio, in Belgio, ha annunciato i dispositivi presentati all’International Electron Devices Meeting di San Francisco. I FinFET sperimentali hanno resistito a oltre 30 V prima del cedimento in interdizione e hanno fornito una corrente di pilotaggio per unità di superficie circa doppia rispetto ai dispositivi planari di riferimento."
+        ]
+      },
+      {
+        "heading": "Perché contano i circuiti periferici",
+        "paragraphs": [
+          "Impilare le celle di memoria non elimina i circuiti che le selezionano e forniscono la tensione. Componenti ad alta tensione più piccoli potrebbero ridurre lo spazio occupato dai circuiti periferici senza sacrificare la tenuta in tensione richiesta."
+        ]
+      },
+      {
+        "heading": "Dispositivi di prova, non un prodotto",
+        "paragraphs": [
+          "Un distinto prototipo di transistor a ossido impilati ha superato i 27 V. Nessuno dei due dati stabilisce da solo la densità di memoria, l’affidabilità o la velocità di un chip NAND commerciale."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "cea-leti-laser-transistor-lop-chip-400-do": {
+    "title": "Come può un laser trattare un nuovo strato del chip senza surriscaldare quello sottostante?",
+    "summary": "CEA-Leti ha presentato all’IEDM un trattamento termico con laser a impulsi. Il dato dei 20 anni è una proiezione di affidabilità, non un periodo di funzionamento osservato.",
+    "body": [
+      {
+        "heading": "Che cosa è stato presentato a San Francisco",
+        "paragraphs": [
+          "L’istituto di ricerca francese CEA-Leti ha presentato all’IEDM 2026 un trattamento termico al laser della durata di nanosecondi per transistor su silicio su isolante, con un limite termico di processo di 400 °C."
+        ]
+      },
+      {
+        "heading": "Proteggere gli strati già realizzati",
+        "paragraphs": [
+          "Fabbricare transistor sopra un circuito finito può esporlo a temperature che ne modificano le proprietà. Un impulso breve concentra il riscaldamento nella zona da trattare e riduce il tempo a disposizione del calore per propagarsi."
+        ]
+      },
+      {
+        "heading": "Che cosa significano i 20 anni",
+        "paragraphs": [
+          "Il valore è estrapolato da prove di affidabilità dei transistor, non da due decenni di funzionamento osservato. Restano da dimostrare circuiti impilati completi e rese di produzione."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "tsmc-ke-hoach-nha-may-2nm-texas": {
+    "title": "TSMC sceglie il Texas per un impianto da 2 nm: a che punto è il progetto?",
+    "summary": "TSMC stima una spesa in conto capitale di 22,6 miliardi di dollari nella contea di Brazos. Terreni e ordini anticipati dei macchinari non significano che lo stabilimento sia già operativo.",
+    "body": [
+      {
+        "heading": "Dove sorgerà l’impianto?",
+        "paragraphs": [
+          "In un annuncio del 17 dicembre a Taiwan, TSMC ha delineato il progetto di un impianto di semiconduttori a 2 nm nella contea di Brazos, in Texas. Stima investimenti in capitale di 22,6 miliardi di dollari e afferma che l’acquisto dei terreni è iniziato."
+        ]
+      },
+      {
+        "heading": "Perché ordinare in anticipo i macchinari?",
+        "paragraphs": [
+          "Alcuni macchinari produttivi e componenti dell’impianto richiedono tempi lunghi di fabbricazione. Ordinare in anticipo può ridurre i ritardi anche se costruzione, installazione e collaudo delle linee devono ancora svolgersi."
+        ]
+      },
+      {
+        "heading": "Che cosa non è ancora avvenuto?",
+        "paragraphs": [
+          "L’annuncio non conferma capacità operativa né una data per le prime consegne. Le prossime tappe sono la costruzione, l’installazione dei macchinari e la qualifica secondo i requisiti dei clienti."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "protein-tap-hop-cau-dang-idpfold2": {
+    "title": "Perché una sola istantanea non descrive tutte le forme di una proteina",
+    "summary": "Uno studio condotto da ricercatori in Cina e in Danimarca interpreta la forma di una proteina come un insieme di stati, anziché come un unico modello fisso.",
+    "body": [
+      {
+        "heading": "Da un’istantanea a molti stati",
+        "paragraphs": [
+          "Il 16 dicembre ricercatori della Shanghai Jiao Tong University e dell’Università di Copenaghen hanno pubblicato su Nature lo studio IDPFold2. Il lavoro esamina come prevedere un insieme di conformazioni possibili, poiché alcune regioni delle proteine non mantengono una struttura stabile."
+        ]
+      },
+      {
+        "heading": "Perché anche un’immagine corretta può essere incompleta",
+        "paragraphs": [
+          "Immaginate un nastro fissato in un punto e libero in un altro. Una fotografia può cogliere il tratto libero in una posizione senza descrivere tutte le altre che può assumere. Confrontare le previsioni con più misurazioni aiuta a verificare il quadro complessivo."
+        ]
+      },
+      {
+        "heading": "Dove occorre ancora convalidare i risultati",
+        "paragraphs": [
+          "I risultati sono confronti riportati nello studio. Non costituiscono una misurazione diretta di ogni stato in una cellula viva né un processo dimostrato per la scoperta di farmaci."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  }
+}

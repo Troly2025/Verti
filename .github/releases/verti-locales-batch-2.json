@@ -1,0 +1,36 @@
+{
+  "base": "69139a737c131c4a0fefd77b32c020e7890d9621",
+  "pages": [
+    "vi/",
+    "en/",
+    "fr/",
+    "de/",
+    "it/",
+    "fr/archive/",
+    "de/archive/",
+    "it/archive/",
+    "articles/wto-tro-cap-nghe-ca-bay-tuan-dam-phan-2027/",
+    "en/articles/wto-tro-cap-nghe-ca-bay-tuan-dam-phan-2027/",
+    "fr/articles/wto-tro-cap-nghe-ca-bay-tuan-dam-phan-2027/",
+    "de/articles/wto-tro-cap-nghe-ca-bay-tuan-dam-phan-2027/",
+    "it/articles/wto-tro-cap-nghe-ca-bay-tuan-dam-phan-2027/",
+    "style.css",
+    "fr/articles/wipo-cach-doc-so-lieu-so-huu-tri-tue-2026/",
+    "de/articles/wipo-cach-doc-so-lieu-so-huu-tri-tue-2026/",
+    "it/articles/wipo-cach-doc-so-lieu-so-huu-tri-tue-2026/",
+    "fr/articles/sieu-dan-hydride-ap-suat-hai-trieu-atmosphere/",
+    "fr/articles/dune-neutrino-1300-km/",
+    "fr/articles/wto-chi-so-thuong-mai-hang-hoa-103-2/",
+    "de/articles/sieu-dan-hydride-ap-suat-hai-trieu-atmosphere/",
+    "de/articles/dune-neutrino-1300-km/",
+    "de/articles/wto-chi-so-thuong-mai-hang-hoa-103-2/",
+    "it/articles/sieu-dan-hydride-ap-suat-hai-trieu-atmosphere/",
+    "it/articles/dune-neutrino-1300-km/",
+    "it/articles/wto-chi-so-thuong-mai-hang-hoa-103-2/"
+  ],
+  "translationCounts": {
+    "fr": 107,
+    "de": 107,
+    "it": 107
+  }
+}

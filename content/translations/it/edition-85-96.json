@@ -1,0 +1,396 @@
+{
+  "quang-dien-tu-ma-tran-65536": {
+    "title": "Perché contano 65.536 dispositivi ottici su un solo wafer?",
+    "summary": "In Cina un gruppo ha fabbricato una matrice di 256 × 256 dispositivi su un substrato da quattro pollici combinando due materiali complementari. È una dimostrazione di integrazione su scala di wafer, non la scheda tecnica di una fotocamera in commercio.",
+    "body": [
+      {
+        "heading": "Chi ha realizzato la matrice?",
+        "paragraphs": [
+          "Lo studio, pubblicato il 14 dicembre 2026, ha coinvolto l’Università di Jinan a Guangzhou e l’Istituto di fisica tecnica di Shanghai dell’Accademia cinese delle scienze. Il team ha formato un’eterostruttura da quattro pollici di niobato di litio e seleniuro di bismuto e ha definito la matrice 256 × 256 con fotolitografia UV convenzionale con allineamento."
+        ]
+      },
+      {
+        "heading": "Perché combinare due materiali?",
+        "paragraphs": [
+          "Una variazione della temperatura può alterare la polarizzazione elettrica del niobato di litio e generare un segnale. Il seleniuro di bismuto è conduttivo e favorisce il trasporto delle cariche. A temperatura ambiente gli autori hanno osservato una risposta estesa dall’ultravioletto all’infrarosso a onde lunghe. Il risultato dipende dalla complementarità dei materiali, non solo dalle dimensioni."
+        ]
+      },
+      {
+        "heading": "65.536 è il numero delle posizioni progettate",
+        "paragraphs": [
+          "Il prodotto di 256 per 256 dà il numero di posizioni previste. Non dimostra che ogni posizione funzioni in modo uniforme a tutte le lunghezze d’onda misurate, né che sia in vendita una fotocamera finita. Le dimostrazioni di avviso e rilevamento per evitare ostacoli non sostituiscono le misure di resa, rumore e uniformità sull’intero wafer."
+        ]
+      },
+      {
+        "heading": "Che cosa possono seguire i gruppi vietnamiti",
+        "paragraphs": [
+          "I gruppi di fotonica possono esaminare le misure al centro e ai bordi del wafer, distinguere il rumore elettrico dagli effetti termici e verificare se i risultati si ripetono nei diversi lotti. Sono spesso questi dettagli a distinguere un rivelatore promettente da una matrice utile."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schema concettuale originale Verti, non un’immagine sperimentale: da due materiali a una matrice di 256 × 256"
+    ],
+    "referenceLabels": []
+  },
+  "khuyet-selen-lam-toi-anh-sang-luong-tu": {
+    "title": "Togliere un atomo: più o meno luce?",
+    "summary": "Un atomo mancante non è necessariamente una fonte luminosa. In due semiconduttori monostrato i ricercatori hanno osservato un’emissione più debole vicino a vacanze isolate e cariche di selenio.",
+    "body": [
+      {
+        "heading": "La posizione cambia la domanda",
+        "paragraphs": [
+          "Una misura su un’area estesa somma la luce proveniente da più punti. Una regione può illuminarsi anche se un determinato tipo di difetto riduce l’emissione nelle immediate vicinanze. Una mappa ottica a risoluzione spaziale distingue la luminosità dell’area dalla risposta accanto a un difetto identificato."
+        ]
+      },
+      {
+        "heading": "Che cosa ha misurato il gruppo",
+        "paragraphs": [
+          "Ricercatori del Lawrence Berkeley National Laboratory negli Stati Uniti e altri collaboratori hanno pubblicato lo studio su Nature Nanotechnology il 14 dicembre 2026. Hanno esaminato la risposta ottica su scala atomica in monostrati di diseleniuro di molibdeno (MoSe₂) e di diseleniuro di tungsteno (WSe₂). In entrambi i materiali l’emissione si indeboliva vicino alle vacanze di selenio isolate e cariche, anziché formare un punto luminoso."
+        ]
+      },
+      {
+        "heading": "Che cosa non esclude il risultato",
+        "paragraphs": [
+          "Il dato restringe l’insieme dei siti in grado di emettere luce, senza escludere ogni difetto. Una vacanza associata ad altri atomi, uno stato di carica differente o condizioni di eccitazione diverse potrebbero comportarsi diversamente. Due materiali e le condizioni testate non rappresentano tutti i semiconduttori bidimensionali."
+        ]
+      },
+      {
+        "heading": "Una lezione pratica per i laboratori di materiali",
+        "paragraphs": [
+          "I gruppi vietnamiti che studiano sorgenti di singoli fotoni possono innanzitutto associare un elemento strutturale identificato al suo segnale ottico, quindi verificare quanto il segnale sia stabile nelle condizioni di misura prescelte. Un campione più luminoso da solo non dimostra un particolare meccanismo legato a un difetto. I dati dello studio sono disponibili su https://doi.org/10.7910/DVN/NHWVAJ."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schema concettuale originale Verti, non un’immagine sperimentale: una vacanza può indebolire l’emissione circostante"
+    ],
+    "referenceLabels": []
+  },
+  "qt-rex-mo-dun-luong-tu-tich-hop": {
+    "title": "Meno giunzioni possono semplificare l’hardware quantistico?",
+    "summary": "A Ness Ziona, in Israele, QTREX ha annunciato una piattaforma commerciale che integra conduttori, schermature e dielettrici per l’hardware quantistico criogenico. È una dichiarazione dell’azienda, non una prova indipendente delle prestazioni.",
+    "body": [
+      {
+        "heading": "Una connessione, due effetti",
+        "paragraphs": [
+          "Un collegamento fra stadi trasporta un segnale elettrico e offre al calore una via di propagazione. Quando la capacità di raffreddamento è limitata, contano la conducibilità dei materiali, il numero di connettori e la qualità del contatto. Accorciare il percorso del segnale non servirebbe se aumentasse troppo il carico termico sullo stadio freddo."
+        ]
+      },
+      {
+        "heading": "Che cosa ha cambiato QTREX",
+        "paragraphs": [
+          "Il 14 dicembre 2026 QTREX ha annunciato a Ness Ziona la Quantum Monolith Platform (QMP). Ha allegato il comunicato al modulo 6-K depositato presso la statunitense Securities and Exchange Commission (SEC). Il progetto unisce conduttori, schermature e dielettrici criogenici in una struttura sola, invece di collegare schede e parti separate. Gli impieghi previsti comprendono moduli di controllo e lettura, sensori quantistici ed elettronica criogenica a microonde."
+        ]
+      },
+      {
+        "heading": "La disponibilità non è una misura comparativa",
+        "paragraphs": [
+          "Il comunicato non fornisce misure indipendenti di carico termico, attenuazione del segnale o affidabilità dopo cicli di raffreddamento, né dati indipendenti sulle consegne. Depositare il comunicato presso la SEC significa renderlo pubblico, non ottenere un avallo normativo delle prestazioni. Un confronto utile specificherebbe temperatura di prova, banda di frequenza, montaggio di riferimento e incertezza."
+        ]
+      },
+      {
+        "heading": "Come un fornitore può valutare l’opportunità",
+        "paragraphs": [
+          "I gruppi vietnamiti di manifattura di precisione ed elettronica possono chiedere a un integratore il carico termico per interconnessione, le perdite nella banda operativa e la stabilità dopo ripetuti raffreddamenti. Questi dati aiutano a capire se il componente è adatto. Non implicano un acquisto di QTREX né una sua ricerca di fornitori vietnamiti."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schema concettuale originale Verti, non un’immagine sperimentale: perché un filo può riscaldare lo stadio freddo?"
+    ],
+    "referenceLabels": []
+  },
+  "mot-nen-tang-giai-trinh-tu-ban-do-gen-3d": {
+    "title": "Una sola piattaforma di sequenziamento può aiutare a mappare il genoma in 3D?",
+    "summary": "Un gruppo dell’Università di Tubinga e i suoi partner hanno combinato letture di sequenza e dati di contatto sulla stessa piattaforma di sequenziamento a nanopori. Hanno distinto le copie cromosomiche e mappato le regioni del DNA che tendono a trovarsi vicine.",
+    "body": [
+      {
+        "heading": "Leggere la sequenza non significa mappare la vicinanza",
+        "paragraphs": [
+          "Una sequenza indica l’ordine dei segmenti del DNA. La mappa dei contatti chiede quanto spesso nei dati siano risultate vicine regioni lontane lungo la sequenza. Riassume i contatti misurati, non è una fotografia diretta di un cromosoma ripiegato."
+        ]
+      },
+      {
+        "heading": "Due serie di dati, una piattaforma di sequenziamento",
+        "paragraphs": [
+          "Il gruppo dell’Università di Tubinga in Germania e i collaboratori hanno usato lo stesso tipo di piattaforma a nanopori per letture lunghe e dati di contatto. Le letture lunghe hanno aiutato ad assemblare la sequenza. I contatti hanno sostenuto l’assegnazione delle regioni del DNA alle due copie del cromosoma e la loro mappatura separata. Una piattaforma comune non rende identiche le misure e non elimina l’analisi computazionale."
+        ]
+      },
+      {
+        "heading": "Che cosa indica il numero 360",
+        "paragraphs": [
+          "Su campioni di 23 persone, i ricercatori hanno ottenuto 360 assemblaggi cromosomici senza lacune. È un risultato di assemblaggio nelle condizioni dello studio: non significa che tutti i cromosomi di ogni persona fossero privi di lacune né che una mappa dei contatti ritragga un cromosoma a risoluzione microscopica. Lo studio non convalida costi su scala di popolazione o prestazioni diagnostiche."
+        ]
+      },
+      {
+        "heading": "Che cosa potrebbero confrontare i ricercatori in Viet Nam",
+        "paragraphs": [
+          "Per un impiego nella ricerca, conviene separare completezza della sequenza assemblata, affidabilità dell’assegnazione a ciascuna copia e ripetibilità delle mappe dei contatti. I costi includono preparazione dei campioni, tempo di sequenziamento e analisi. Una coorte di 23 non sostituisce una valutazione nella popolazione effettivamente studiata."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schema concettuale originale Verti, non un’immagine sperimentale: leggere la sequenza e mapparne i contatti"
+    ],
+    "referenceLabels": []
+  },
+  "darpa-keu-goi-tu-dong-hoa-phong-thi-nghiem": {
+    "title": "Perché finanziare la riproducibilità come obiettivo a sé?",
+    "summary": "La DARPA ha annunciato un calendario per le proposte di UC-RAPIDS, un programma legato all’automazione nella ricerca cellulare. L’avviso è utile per l’attenzione alla riproducibilità e al trasferimento fra laboratori. Non annuncia contratti né contributi assegnati.",
+    "body": [
+      {
+        "heading": "Chi ha pubblicato il bando?",
+        "paragraphs": [
+          "La Defense Advanced Research Projects Agency (DARPA) statunitense ha pubblicato l’avviso su UC-RAPIDS il 2 dicembre 2026. La pagina del programma indica l’apertura il 6 gennaio 2027 e la chiusura il 3 febbraio 2027 a mezzogiorno, ora della costa orientale statunitense. I potenziali candidati devono verificare termini e aggiornamenti sul portale ufficiale."
+        ]
+      },
+      {
+        "heading": "Automazione e riproducibilità non sono la stessa cosa",
+        "paragraphs": [
+          "Un sistema automatizzato può lavorare in modo uniforme senza garantire la riproducibilità dei risultati da parte di un altro gruppo. Per la valutazione occorre ancora documentare attrezzature e versioni software, variabili mantenute costanti, dati esclusi e gestione delle discrepanze. La velocità da sola non rende trasferibile un processo."
+        ]
+      },
+      {
+        "heading": "Gli obiettivi non sono risultati già raggiunti",
+        "paragraphs": [
+          "Scadenze, requisiti e traguardi di un bando non dimostrano che una piattaforma li abbia raggiunti. L’avviso citato non indica beneficiari e non stabilisce che un’organizzazione vietnamita possa candidarsi direttamente."
+        ]
+      },
+      {
+        "heading": "Una lezione sulla gestione dei dati",
+        "paragraphs": [
+          "I laboratori in Viet Nam possono sperimentare una regola più semplice: usare convenzioni chiare per nomi e versioni dei dati, registrare i motivi di ogni esclusione di risultati e far esaminare le prove a una persona estranea alla prima prova. Si può valutare questa pratica internamente, senza nuove apparecchiature né finanziamenti del programma."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schema concettuale originale Verti, non un’immagine sperimentale: l’automazione non sostituisce la verifica"
+    ],
+    "referenceLabels": []
+  },
+  "ai-nghien-cuu-nguoi-kiem-tra": {
+    "title": "Se l’IA accelera la ricerca, chi capisce perché il risultato è corretto?",
+    "summary": "OpenAI intende valutare se i ricercatori riescano ancora a comprendere, verificare e dirigere il proprio lavoro quando delegano di più all’IA. La proposta descrive obiettivi e pratiche di supervisione, non una misurazione validata.",
+    "body": [
+      {
+        "heading": "Una spiegazione non è una verifica",
+        "paragraphs": [
+          "Una spiegazione chiara può aiutare il revisore a iniziare, ma non rende il risultato corretto né riproducibile. Bisogna anche poter risalire dal risultato ottenuto con l’IA a dati, ipotesi, condizioni di misura e controlli. Un riepilogo ben scritto ma prodotto dallo stesso sistema può rendere più difficile riconoscere un errore."
+        ]
+      },
+      {
+        "heading": "Che cosa propone OpenAI",
+        "paragraphs": [
+          "Lo sviluppatore di IA statunitense descrive attività di ricerca su spiegazioni comprensibili, ispezione del lavoro distribuito fra più agenti e strumenti che collegano i risultati alle prove sperimentali. Per l’azienda, prima di usare un nuovo metodo nell’addestramento su larga scala un responsabile umano dovrebbe presentare le prove e rispondere a domande tecniche. È la descrizione dell’azienda, non un audit indipendente."
+        ]
+      },
+      {
+        "heading": "Che cosa resta aperto",
+        "paragraphs": [
+          "L’azienda afferma di stare elaborando misure quantitative della comprensione e del controllo dei ricercatori. L’articolo non convalida un benchmark comune né stabilisce una soglia numerica che imponga di fermare lo sviluppo. Automatizzare alcuni esperimenti entro limiti fissati da persone non equivale a un ciclo di sviluppo completamente autonomo senza valutazione umana."
+        ]
+      },
+      {
+        "heading": "Una pratica da provare subito",
+        "paragraphs": [
+          "Per un risultato importante, un team vietnamita può annotare brevemente provenienza degli input, definizione del riferimento, verifica indipendente e quali prove cambierebbero il giudizio del responsabile. Se un’altra persona non riesce a ricostruire il risultato, una spiegazione più lunga potrebbe non bastare; possono invece aiutare una documentazione più chiara e un nuovo test."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schema concettuale originale Verti, non un’immagine sperimentale: l’IA produce risultati. Chi verifica le prove?"
+    ],
+    "referenceLabels": []
+  },
+  "opensauce-robot-truyen-ky-nang": {
+    "title": "Un robot può trasmettere a un altro la capacità di afferrare?",
+    "summary": "Ricercatori dell’Istituto di automazione dell’Accademia cinese delle scienze, dell’Università Tsinghua di Pechino e altri partner internazionali hanno provato il trasferimento di competenze da un ARX LIFT3 a un AgileX NERO. Hanno salvato le conoscenze sotto forma di istruzioni e codice di riferimento, adattandole al destinatario invece di copiarne i movimenti. Il preprint del 10 dicembre non è stato sottoposto a revisione paritaria.",
+    "body": [
+      {
+        "heading": "Trasferire la procedura, non il movimento",
+        "paragraphs": [
+          "Un robot che prende una tazza deve sapere dove guardare, come avvicinarsi e come verificare la presa prima di sollevarla. Su un altro robot possono differire la posizione della videocamera, la portata e la pinza. Ripetere le vecchie coordinate può non funzionare, anche se la procedura di base è ancora utile.",
+          "OpenSauce raggruppa regole, lezioni tratte dagli errori e codice di riferimento in capacità riutilizzabili. Un agente di programmazione deve comunque esaminare configurazione, videocamere e interfaccia di controllo del robot destinatario, quindi scrivere e provare il codice adattato. Non è un robot che impara solo osservandone un altro."
+        ]
+      },
+      {
+        "heading": "Che cosa misurano il 30,0% e il 94,4%?",
+        "paragraphs": [
+          "Nella tabella 2, le prove di trasferimento tra robot reali hanno mostrato un aumento della riuscita media dal 30,0% quando lo stesso agente partiva da zero al 94,4% con un pacchetto di competenze. Quattro gruppi con pari peso comprendevano prendere e posare, spingere e poi afferrare, versare acqua e spingere un oggetto a T. Non è una percentuale di riuscita per le operazioni industriali.",
+          "Le prove fisiche hanno usato un’unica piattaforma destinataria e un braccio per esperimento. Il lavoro non è stato revisionato e non prova l’affidabilità in una linea produttiva, con pinze arbitrarie o su turni diversi."
+        ]
+      },
+      {
+        "heading": "Che cosa potrebbe testare un team vietnamita di automazione",
+        "paragraphs": [
+          "Cambiando robot o pinza, gli ingegneri possono separare le regole generali dalle impostazioni della macchina. Un piccolo progetto pilota può documentare come localizzare un componente, confermare la presa e recuperare dopo un errore, quindi confrontare tempi di integrazione e insuccessi ripetuti con uno sviluppo da zero nelle stesse condizioni. È una prova proposta, non un risultato ottenuto in uno stabilimento vietnamita."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schema Verti, non un’immagine sperimentale"
+    ],
+    "referenceLabels": []
+  },
+  "imec-day-dan-cong-chip-18-nanomet": {
+    "title": "Perché i collegamenti curvi potrebbero accorciare il percorso in un chip?",
+    "summary": "Il 14 dicembre imec a Lovanio, in Belgio, Samsung Electronics e ASML hanno annunciato di aver stampato in una sola esposizione motivi metallici curvi con passo di 18 nanometri usando litografia a ultravioletti estremi ad alta apertura numerica. Strutture di prova lineari separate, con lo stesso passo, hanno superato prove elettriche. È un risultato su strutture di test, non un nodo tecnologico né una prova di produzione di massa.",
+    "body": [
+      {
+        "heading": "Perché un collegamento dovrebbe fare una deviazione?",
+        "paragraphs": [
+          "Le piste metalliche portano segnali tra i dispositivi di un chip. Se uno strato denso ammette solo piste dritte, collegare piste vicine può richiedere uno strato metallico aggiuntivo e collegamenti verticali detti via. La deviazione occupa spazio e può aumentare il ritardo. Una pista curva nello stesso strato può offrire un percorso più diretto.",
+          "Il gruppo ha impiegato la litografia a ultravioletti estremi (EUV) con apertura numerica di 0,55 per tracciare le forme curve sul primo strato metallico. Il passo di 18 nanometri è la distanza tra i centri di linee adiacenti, non la loro larghezza né la dimensione del transistor."
+        ]
+      },
+      {
+        "heading": "Tre risultati da non confondere",
+        "paragraphs": [
+          "I partner hanno stampato i tracciati curvi in una sola esposizione. In una prova elettrica separata, sulle strutture lineari in rutenio con lo stesso passo non sono state rilevate interruzioni o cortocircuiti nel campione indicato. Ciò non dimostra che l’intero tracciato curvo sia validato elettricamente o che tutti i chip di produzione superino i test.",
+          "In uno studio di progettazione separato, il tracciato curvo ha liberato l’11% di risorse di instradamento in più nello strato metallico successivo. Il progetto a blocchi ha mostrato anche il 13% di via in meno negli strati esaminati. Le cifre valgono per il progetto studiato, non per tutti i prodotti. Il resoconto accompagna il contributo 21-1 all’International Electron Devices Meeting."
+        ]
+      },
+      {
+        "heading": "Che cosa possono ricavarne i progettisti vietnamiti",
+        "paragraphs": [
+          "La strategia vietnamita per i semiconduttori, decisione 1018/QĐ-TTg, include la progettazione oltre a fabbricazione, confezionamento e test. I gruppi possono confrontare le alternative di instradamento con le regole di una fonderia effettiva e valutare ritardo elettrico e affidabilità dei via. Il lavoro non implica accesso a impianti EUV o accordi di produzione in Viet Nam."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schema Verti, non un’immagine sperimentale"
+    ],
+    "referenceLabels": []
+  },
+  "c4ir-xuong-nho-do-du-lieu-xanh": {
+    "title": "Da dove può partire una piccola fabbrica quando gli acquirenti chiedono dati sulla sostenibilità?",
+    "summary": "Per iniziare non serve un cruscotto completo. Tracciare consumi elettrici e produzione di una linea può aiutare a misurare i risparmi e a preparare prove per gli acquirenti. Il 18 dicembre HCMC C4IR e ICED presenteranno in un seminario gratuito gli strumenti del Forum economico mondiale.",
+    "body": [
+      {
+        "heading": "A chi si rivolge?",
+        "paragraphs": [
+          "Il Centro per la quarta rivoluzione industriale di Ho Chi Minh City e l’Istituto per lo sviluppo dell’economia circolare dell’Università nazionale vietnamita di Ho Chi Minh City organizzano su Zoom un seminario gratuito il 18 dicembre 2026, dalle 14:00 alle 15:30 in Viet Nam (08:00–09:30 a Ginevra). È prevista l’interpretazione inglese-vietnamita. La priorità va ai piccoli produttori orientati all’export, fra cui tessili, calzature, elettronica e meccanica."
+        ]
+      },
+      {
+        "heading": "A che cosa serve la guida?",
+        "paragraphs": [
+          "Il Forum economico mondiale presenterà un questionario volontario di 33 domande su otto temi, fra cui energia, emissioni, acqua e rifiuti. Schneider Electric Viet Nam, SIHUB e Sedex discuteranno di miglioramenti in fabbrica e della misurazione dei risultati. Gli organizzatori indicano che i partecipanti riceveranno la guida in vietnamita."
+        ]
+      },
+      {
+        "heading": "Cominciare con una linea di produzione",
+        "paragraphs": [
+          "Registrare il periodo di misura, le unità prodotte e il consumo di elettricità. Confrontare i chilowattora per unità prima e dopo un cambiamento, con prodotti e condizioni operative comparabili. Conservare fatture o letture dei contatori e indicare le stime. È un esempio di organizzazione delle prove, non una certificazione, un audit delle emissioni o una garanzia di soddisfare ogni acquirente."
+        ]
+      },
+      {
+        "heading": "Iscriversi o leggere il manuale",
+        "paragraphs": [
+          "Iscrizione ufficiale: https://c4ir.vn/AMSC26. Gli organizzatori invieranno il collegamento Zoom agli iscritti. La guida inglese è disponibile anche senza partecipazione: https://initiatives.weforum.org/industry-net-zero-accelerator/sustainability-questionnaire-guidance-manual."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione su come organizzare i dati di elettricità e produzione"
+    ],
+    "referenceLabels": []
+  },
+  "pin-the-ran-hat-lon-dan-ion": {
+    "title": "Perché particelle più grandi possono aiutare gli ioni a muoversi in una batteria allo stato solido?",
+    "summary": "Un gruppo guidato dall’Harbin Institute of Technology di Shenzhen ha rilevato che, in uno specifico catodo composito allo stato solido, particelle di circa un micrometro miglioravano il trasporto ionico rispetto a particelle di circa 0,2 micrometri. Il risultato riguarda il trasporto attraverso l’elettrodo, non soltanto la diffusione nel singolo grano.",
+    "body": [
+      {
+        "heading": "Più piccolo non è sempre meglio",
+        "paragraphs": [
+          "Ricercatori dell’Harbin Institute of Technology di Shenzhen, in Cina, e partner fra cui gruppi del Guangdong e di Nanchino hanno pubblicato lo studio il 14 dicembre 2026. Hanno confrontato elettrodi positivi compositi contenenti particelle monocristalline di ossido a base di manganese ricco di litio da circa 0,2 e 1 micrometro. In questa configurazione, le particelle più grandi hanno dato risultati elettrochimici migliori."
+        ]
+      },
+      {
+        "heading": "Gli ioni hanno bisogno di un percorso attraverso tutto l’elettrodo",
+        "paragraphs": [
+          "In molte batterie con elettrolita liquido, piccole particelle possono ridurre la distanza percorsa dagli ioni al loro interno. In un elettrodo composito allo stato solido serve anche un percorso connesso fra materiali solidi vicini. Nel materiale provato le particelle di un micrometro hanno favorito percorsi di trasporto più lunghi e continui. Accorciare la diffusione nel singolo grano serve poco se il collo di bottiglia rimane il trasporto attraverso l’elettrodo."
+        ]
+      },
+      {
+        "heading": "Che cosa dice il dato 200,2, e che cosa non dice",
+        "paragraphs": [
+          "L’elettrodo ottimizzato ha fornito una capacità specifica di scarica di 200,2 mAh/g a 30 °C e con corrente specifica di 10 mA/g. Conteneva l’80% in peso di materiale attivo, con un carico di 15,9 mg/cm². Sono valori dell’elettrodo in laboratorio, non la densità energetica di un pacco batteria né una prova di ricarica rapida."
+        ]
+      },
+      {
+        "heading": "Una variabile di progettazione, non una regola universale",
+        "paragraphs": [
+          "Il risultato dipende dai materiali e dalle interfacce fra le fasi. Servono poi verifiche su durata ciclica a pressioni realistiche, funzionamento a correnti più alte e riproducibilità su scala maggiore. Per i laboratori vietnamiti è utile misurare il trasporto attraverso l’elettrodo, anziché scegliere a priori la polvere più fine."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Confronto concettuale fra due dimensioni delle particelle dell’elettrodo, non un’immagine sperimentale"
+    ],
+    "referenceLabels": []
+  },
+  "pin-chat-dien-phan-cung-len-khi-va-dap": {
+    "title": "Un elettrolita può irrigidirsi quando una batteria subisce un urto?",
+    "summary": "Ricercatori dell’Università della scienza e della tecnologia della Cina a Hefei, della University of Technology Sydney e di altri enti hanno provato un elettrolita che si addensa per breve tempo sotto urto. Le celle a sacchetto e quelle a bottone rispondevano a domande diverse: la reazione a un colpo e la durata ciclica secondo un protocollo di laboratorio definito.",
+    "body": [
+      {
+        "heading": "Una barriera fragile fra i due elettrodi",
+        "paragraphs": [
+          "In una cella agli ioni di litio il separatore tiene distinti gli elettrodi permettendo agli ioni di passare. Una deformazione intensa può danneggiare il separatore e causare un cortocircuito interno. Il gruppo ha cercato di ridurre il carico meccanico al momento dell’urto senza rendere permanentemente solido l’elettrolita."
+        ]
+      },
+      {
+        "heading": "Più viscoso sotto sforzo, poi torna fluido",
+        "paragraphs": [
+          "Il gruppo ha disperso particelle cave e porose di silice con superfici modificate in un elettrolita liquido. In condizioni normali gli ioni si muovono ancora nel liquido. Con un carico improvviso le interazioni e l’attrito fra particelle rendono la miscela più resistente alla deformazione e dissipano parte dell’energia. Una volta tolto il carico, la viscosità diminuisce. La cella non congela."
+        ]
+      },
+      {
+        "heading": "Due procedure e due formati di cella diversi",
+        "paragraphs": [
+          "Nel confronto meccanico sulle celle a sacchetto gli autori hanno registrato un calo di tensione e un riscaldamento inferiori per il campione nelle condizioni di prova. Gli oltre 5.000 cicli alla velocità 5C sono stati misurati in un esperimento separato di carica e scarica su una cella a bottone. Il dato non significa che una cella a sacchetto colpita abbia poi sostenuto 5.000 cicli."
+        ]
+      },
+      {
+        "heading": "Che cosa dovrebbe dimostrare un pacco commerciale",
+        "paragraphs": [
+          "Sono risultati di laboratorio. Per veicoli e accumulo servono studi di invecchiamento, prestazioni ripetibili a temperature e stati di carica diversi e prove di uniformità produttiva. Per i laboratori vietnamiti una domanda utile è se si ottenga la stessa risposta in formati di cella pertinenti. Lo studio non segnala adozioni in Viet Nam."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schema dei due stati di un elettrolita sensibile all’urto"
+    ],
+    "referenceLabels": []
+  },
+  "nuoc-lam-mat-trung-tam-du-lieu-ai": {
+    "title": "Perché un centro dati per l’IA deve pianificare l’uso dell’acqua?",
+    "summary": "L’11 dicembre la National Science Foundation degli Stati Uniti ha annunciato oltre 31 milioni di dollari per sei progetti sulla sicurezza energetica e idrica nel bacino del Colorado. Due gruppi lavorano su problemi che riguardano centri dati e produzione di semiconduttori.",
+    "body": [
+      {
+        "heading": "Il calore viene prima dell’acqua",
+        "paragraphs": [
+          "I server trasformano in calore gran parte dell’elettricità che consumano. Allontanare il calore dai server è solo metà del lavoro: va poi smaltito all’esterno. In una torre di raffreddamento evapora parte dell’acqua, portando via calore. Un circuito chiuso al chiuso non risolve la questione del consumo totale d’acqua, che dipende anche dal metodo finale di dissipazione."
+        ]
+      },
+      {
+        "heading": "Che cosa proveranno due gruppi",
+        "paragraphs": [
+          "Nell’iniziativa della National Science Foundation, la Utah State University sperimenterà il trattamento dell’acqua estratta insieme a petrolio e gas, quindi progetterà impieghi possibili nell’accumulo di energia e nel raffreddamento. L’Università dell’Arizona svilupperà metodi per recuperare risorse e rendere più efficiente l’uso dell’acqua, anche per centri dati e produzione di semiconduttori. Gli oltre 31 milioni di dollari riguardano sei progetti e non un bilancio dedicato al raffreddamento dell’IA."
+        ]
+      },
+      {
+        "heading": "Tre dati da chiedere per ogni sito",
+        "paragraphs": [
+          "Per un progetto in Viet Nam, chiedere quanta acqua si preleva, quanta ne evapora o viene consumata altrimenti e in che condizioni è restituita al bacino. Confrontare le cifre della stagione secca e quelle annuali in rapporto all’energia delle apparecchiature informatiche. Il raffreddamento a secco può ridurre i consumi d’acqua sul posto, ma occorre confrontare consumi elettrici e prestazioni con il caldo. I finanziamenti sostengono la ricerca e non dimostrano l’operatività commerciale di un progetto."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schema redazionale originale Verti"
+    ],
+    "referenceLabels": []
+  }
+}

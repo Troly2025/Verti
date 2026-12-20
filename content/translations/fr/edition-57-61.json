@@ -1,0 +1,132 @@
+{
+  "cea-leti-laser-transistor-lop-chip-400-do": {
+    "title": "Comment un laser peut-il traiter une nouvelle couche de puce sans surchauffer celle du dessous ?",
+    "summary": "Le CEA-Leti a présenté à l’IEDM un procédé de recuit par laser pulsé. Les 20 ans annoncés sont une extrapolation de fiabilité, pas une durée de fonctionnement observée.",
+    "body": [
+      {
+        "heading": "Ce qui a été présenté à San Francisco",
+        "paragraphs": [
+          "L’institut de recherche français CEA-Leti a présenté à l’IEDM 2026 un recuit laser à impulsions nanosecondes pour des transistors sur silicium sur isolant, dans la limite d’un budget thermique de 400 °C."
+        ]
+      },
+      {
+        "heading": "Protéger les couches déjà fabriquées",
+        "paragraphs": [
+          "La fabrication de transistors au-dessus d’un circuit fini peut exposer celui-ci à une chaleur qui modifie ses propriétés. Une impulsion brève concentre le chauffage dans la zone à traiter et limite le temps dont dispose la chaleur pour se propager."
+        ]
+      },
+      {
+        "heading": "Que signifient les 20 ans ?",
+        "paragraphs": [
+          "Ce chiffre est extrapolé à partir d’essais de fiabilité des transistors. Il ne correspond pas à deux décennies de fonctionnement observé. Il reste à démontrer la réalisation de circuits empilés complets et les rendements de fabrication."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "tsmc-ke-hoach-nha-may-2nm-texas": {
+    "title": "TSMC choisit le Texas pour une usine de puces de 2 nm : où en est le projet ?",
+    "summary": "TSMC estime ses dépenses d’investissement à 22,6 milliards de dollars dans le comté de Brazos. L’achat de terrains et les premières commandes d’équipement ne signifient pas que l’usine tourne déjà.",
+    "body": [
+      {
+        "heading": "Où se situe le projet ?",
+        "paragraphs": [
+          "Dans une annonce publiée le 17 décembre à Taïwan, TSMC a présenté son projet d’usine de semi-conducteurs de 2 nm dans le comté de Brazos, au Texas. L’entreprise estime ses dépenses d’investissement à 22,6 milliards de dollars et indique que l’acquisition des terrains a commencé."
+        ]
+      },
+      {
+        "heading": "Pourquoi commander des équipements en avance ?",
+        "paragraphs": [
+          "Certains équipements de production et éléments d’infrastructure sont longs à fabriquer. Les commander tôt peut réduire les délais alors que la construction, l’installation et les essais des lignes restent à faire."
+        ]
+      },
+      {
+        "heading": "Quelles étapes restent à franchir ?",
+        "paragraphs": [
+          "L’annonce ne précise ni la capacité opérationnelle ni la date des premières livraisons. Les prochaines étapes sont la construction, l’installation des équipements et la qualification selon les exigences des clients."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "protein-tap-hop-cau-dang-idpfold2": {
+    "title": "Pourquoi un seul instantané ne suffit pas à décrire toutes les formes d’une protéine",
+    "summary": "Une étude de chercheurs en Chine et au Danemark décrit la forme d’une protéine par un ensemble d’états plutôt que par un modèle unique et fixe.",
+    "body": [
+      {
+        "heading": "D’un instantané à de multiples états",
+        "paragraphs": [
+          "Le 16 décembre, des chercheurs de l’université Jiao Tong de Shanghai et de l’université de Copenhague ont publié dans Nature l’étude IDPFold2. Ils examinent comment prédire un ensemble de conformations possibles, puisque certaines régions des protéines ne conservent pas une structure stable."
+        ]
+      },
+      {
+        "heading": "Pourquoi une image exacte peut rester incomplète",
+        "paragraphs": [
+          "Imaginez un ruban fixé à un endroit et libre à un autre. Une photo peut montrer la partie libre dans une position sans décrire les autres positions qu’elle peut prendre. Comparer les prédictions à plusieurs mesures aide à éprouver la représentation d’ensemble."
+        ]
+      },
+      {
+        "heading": "Ce qui reste à valider",
+        "paragraphs": [
+          "Les résultats sont des comparaisons présentées dans l’étude. Il ne s’agit ni d’une mesure directe de tous les états dans une cellule vivante ni d’une méthode éprouvée de découverte de médicaments."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "nsf-dmref-2027-vong-lap-vat-lieu": {
+    "title": "La NSF prévoit 40 millions de dollars pour une recherche sur les matériaux qui réinjecte les résultats expérimentaux dans la conception",
+    "summary": "L’appel DMREF soutient des travaux qui relient modélisation et expérimentation. Les dossiers sont attendus le 1er février 2027, à l’heure locale de l’établissement déposant.",
+    "body": [
+      {
+        "heading": "Qui a lancé l’appel ?",
+        "paragraphs": [
+          "La National Science Foundation (NSF) des États-Unis a publié l’appel NSF 27-504. Elle prévoit 40 millions de dollars pour environ 20 à 25 financements, généralement de 1,5 à 2 millions sur quatre ans. Ce sont des estimations, pas des subventions déjà attribuées."
+        ]
+      },
+      {
+        "heading": "Comment fonctionne la boucle en pratique ?",
+        "paragraphs": [
+          "Les modèles orientent le choix des matériaux ou des expériences. Les résultats expérimentaux servent ensuite à tester et à affiner les prédictions. Il s’agit de répéter ce cycle plutôt que de dissocier la modélisation et les mesures."
+        ]
+      },
+      {
+        "heading": "Date limite et admissibilité",
+        "paragraphs": [
+          "Les dossiers sont attendus le 1er février 2027 à 17 h, heure locale de l’établissement déposant. Il convient de vérifier les règles officielles applicables aux organismes et aux responsables scientifiques : ce n’est pas un appel directement ouvert à tous les établissements étrangers."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "erc-han-quoc-trao-doi-nha-nghien-cuu": {
+    "title": "Comment l’Europe et la Corée du Sud ont élargi l’accès aux séjours de recherche",
+    "summary": "Un accord renouvelé ouvre davantage les séjours de recherche aux doctorants et aux docteurs rattachés à des établissements coréens.",
+    "body": [
+      {
+        "heading": "Qu’a-t-on signé ?",
+        "paragraphs": [
+          "Le 15 décembre, la Commission européenne et le ministère sud-coréen des Sciences et des Technologies de l’information et de la communication ont renouvelé un accord permettant à des chercheurs basés en Corée du Sud de séjourner auprès d’équipes financées par le Conseil européen de la recherche (ERC)."
+        ]
+      },
+      {
+        "heading": "Qui peut y participer ?",
+        "paragraphs": [
+          "L’accord couvre désormais les doctorants et les titulaires d’un doctorat affiliés à des établissements de recherche coréens. Il lève également certaines restrictions précises sur les dates et la durée des séjours. Selon l’ERC, 186 chercheurs ont participé dans le cadre du précédent accord."
+        ]
+      },
+      {
+        "heading": "Un exemple à étudier pour le Viet Nam",
+        "paragraphs": [
+          "Les échanges scientifiques peuvent s’organiser autour d’équipes qui travaillent déjà sur un projet précis, sans qu’il soit nécessaire de créer un nouveau programme de subventions. C’est un modèle à étudier, pas un dispositif déjà ouvert aux chercheurs vietnamiens."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  }
+}

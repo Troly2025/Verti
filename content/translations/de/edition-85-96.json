@@ -1,0 +1,396 @@
+{
+  "quang-dien-tu-ma-tran-65536": {
+    "title": "Warum sind 65.536 optische Bauelemente auf einem Wafer wichtig?",
+    "summary": "Ein Team in China fertigte aus zwei Materialien mit sich ergänzenden Eigenschaften ein Raster von 256 × 256 Bauelementen auf einem Vier-Zoll-Substrat. Das belegt Integration im Wafermassstab, nicht die Spezifikationen einer handelsüblichen Kamera.",
+    "body": [
+      {
+        "heading": "Wer fertigte das Raster?",
+        "paragraphs": [
+          "An der am 14. Dezember 2026 veröffentlichten Studie waren die Jinan-Universität in Guangzhou und das Schanghaier Institut für Technische Physik der Chinesischen Akademie der Wissenschaften beteiligt. Das Team bildete eine Vier-Zoll-Heterostruktur aus Lithiumniobat und Bismutselenid und strukturierte das Raster mittels konventioneller ausgerichteter UV-Fotolithografie."
+        ]
+      },
+      {
+        "heading": "Warum zwei Materialien kombinieren?",
+        "paragraphs": [
+          "Eine Temperaturänderung kann die elektrische Polarisation von Lithiumniobat verändern und ein Signal erzeugen. Bismutselenid leitet Strom und erleichtert den Ladungstransport. Bei Raumtemperatur berichteten die Autoren über eine breite Antwort vom Ultraviolett bis zum langwelligen Infrarot. Entscheidend sind die sich ergänzenden Materialfunktionen, nicht nur die Grösse."
+        ]
+      },
+      {
+        "heading": "65.536 zählt die vorgesehenen Positionen",
+        "paragraphs": [
+          "256 mal 256 ergibt die Anzahl der entworfenen Positionen. Das zeigt weder, dass jede Position für alle gemessenen Wellenlängen gleichmässig funktionierte, noch dass eine fertige Kamera erhältlich ist. Demonstrationen zu Warnung und Hindernisvermeidung ersetzen keine waferweiten Messungen von Ausbeute, Rauschen und Gleichmässigkeit."
+        ]
+      },
+      {
+        "heading": "Worauf vietnamesische Forschungsteams achten können",
+        "paragraphs": [
+          "Photonikteams können Messungen an Waferrand und -mitte prüfen, elektrisches Rauschen von thermischen Effekten trennen und die Wiederholbarkeit über Fertigungschargen hinweg untersuchen. Solche Details trennen oft einen vielversprechenden Detektor von einem brauchbaren Array."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Originales Verti-Schaubild, kein Laborbild: von zwei Materialien zu einem Raster von 256 × 256"
+    ],
+    "referenceLabels": []
+  },
+  "khuyet-selen-lam-toi-anh-sang-luong-tu": {
+    "title": "Ein Atom entfernen: heller oder dunkler?",
+    "summary": "Ein fehlendes Atom ist nicht automatisch eine Lichtquelle. In zwei einschichtigen Halbleitern beobachteten Forschende eine schwächere Emission nahe isolierten, geladenen Selenleerstellen.",
+    "body": [
+      {
+        "heading": "Der Ort verändert die Fragestellung",
+        "paragraphs": [
+          "Eine grossflächige Messung summiert Licht aus verschiedenen Bereichen. Ein Gebiet kann leuchten, obwohl eine bestimmte Defektklasse die Emission in ihrer Umgebung verringert. Eine ortsaufgelöste optische Karte kann die Helligkeit eines Gebiets von der Antwort neben einem identifizierten Defekt unterscheiden."
+        ]
+      },
+      {
+        "heading": "Was das Team gemessen hat",
+        "paragraphs": [
+          "Forschende des Lawrence Berkeley National Laboratory in den USA und ihre Partner veröffentlichten die Studie am 14. Dezember 2026 in Nature Nanotechnology. Sie untersuchten die optische Antwort auf atomarer Skala in Monolagen aus Molybdändiselenid (MoSe₂) und Wolframdiselenid (WSe₂). In beiden Materialien wurde die Emission in der Nähe isolierter geladener Selenleerstellen schwächer, statt dort einen hellen Fleck zu bilden."
+        ]
+      },
+      {
+        "heading": "Was der Befund nicht ausschliesst",
+        "paragraphs": [
+          "Der Befund grenzt mögliche Emissionsorte ein, schliesst aber nicht alle Defekte aus. Eine Leerstelle in Verbindung mit anderen Atomen, ein anderer Ladungszustand oder andere Anregungsbedingungen könnten sich anders verhalten. Zwei Werkstoffe und die geprüften Bedingungen können nicht alle zweidimensionalen Halbleiter repräsentieren."
+        ]
+      },
+      {
+        "heading": "Eine praktische Lehre für Materiallabore",
+        "paragraphs": [
+          "Vietnamesische Teams, die Einzelphotonenquellen untersuchen, können zunächst ein identifiziertes Strukturmerkmal räumlich seinem optischen Signal zuordnen und dann prüfen, wie stabil es unter den gewählten Messbedingungen bleibt. Eine hellere Probe allein belegt keinen bestimmten Defektmechanismus. Die Studiendaten sind unter https://doi.org/10.7910/DVN/NHWVAJ abrufbar."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Originales Verti-Schaubild, kein Laborbild: Eine Leerstelle kann ihre Umgebung abdunkeln"
+    ],
+    "referenceLabels": []
+  },
+  "qt-rex-mo-dun-luong-tu-tich-hop": {
+    "title": "Vereinfachen weniger Verbindungsstellen Quantenhardware?",
+    "summary": "QTREX kündigte im israelischen Ness Ziona eine kommerzielle Plattform an, die Leiter, Abschirmungen und Dielektrika für kryogene Quantenhardware vereint. Das ist eine Aussage des Herstellers, kein unabhängiger Leistungstest.",
+    "body": [
+      {
+        "heading": "Eine Verbindung hat zwei Wirkungen",
+        "paragraphs": [
+          "Eine Verbindung zwischen Stufen führt ein elektrisches Signal und bietet Wärme einen Übertragungsweg. Bei begrenzter Kühlleistung zählen Materialleitfähigkeit, Zahl der Anschlüsse und Kontaktqualität. Ein kürzerer Signalweg wäre kein Vorteil, wenn er die kalte Stufe thermisch zu stark belastete."
+        ]
+      },
+      {
+        "heading": "Was QTREX geändert hat",
+        "paragraphs": [
+          "Am 14. Dezember 2026 kündigte QTREX in Ness Ziona seine Quantum Monolith Platform (QMP) an. Das Unternehmen reichte die Mitteilung als Anlage zu seinem Formular 6-K bei der US-Börsenaufsicht SEC ein. Leiter, Abschirmungen und kryogene Dielektrika bilden eine Struktur, statt separate Platinen und Teile zusammenzufügen. Zielanwendungen sind unter anderem Steuerungs- und Auslesemodule, Quantensensoren und kryogene Mikrowellenelektronik."
+        ]
+      },
+      {
+        "heading": "Verfügbarkeit ist kein Vergleichsmassstab",
+        "paragraphs": [
+          "Die Mitteilung enthält keine unabhängigen Messungen zu Wärmelast, Signaldämpfung oder Zuverlässigkeit nach Kühlzyklen und keine unabhängigen Angaben zu Lieferungen. Die SEC-Einreichung ist eine Offenlegung, keine behördliche Bestätigung der Leistungsdaten. Ein aussagekräftiger Vergleich würde Prüftemperatur, Frequenzband, Referenzaufbau und Unsicherheit angeben."
+        ]
+      },
+      {
+        "heading": "Wie Zulieferer die Möglichkeiten bewerten können",
+        "paragraphs": [
+          "Teams der vietnamesischen Präzisionsfertigung und Elektronik können bei einem Integrator Wärmelast je Verbindung, Verluste im Arbeitsband und Stabilität nach wiederholtem Abkühlen erfragen. Daraus lässt sich abschätzen, ob ein Teil zum System passt. Die Fragen deuten weder auf einen QTREX-Kauf noch auf die Suche nach vietnamesischen Zulieferern hin."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Originales Verti-Schaubild, kein Laborbild: Warum kann ein Draht die kalte Stufe erwärmen?"
+    ],
+    "referenceLabels": []
+  },
+  "mot-nen-tang-giai-trinh-tu-ban-do-gen-3d": {
+    "title": "Kann eine einzige Sequenzierplattform das Genom räumlich kartieren helfen?",
+    "summary": "Ein Team der Universität Tübingen und Partner kombinierten Sequenzlesungen und Kontaktdaten auf derselben Nanoporen-Sequenzierplattform. Sie trennten die Chromosomenkopien und kartierten die DNA-Regionen, die häufig beieinanderliegen.",
+    "body": [
+      {
+        "heading": "Sequenz lesen ist nicht dasselbe wie Nähe kartieren",
+        "paragraphs": [
+          "Eine Sequenz hält die Reihenfolge der DNA-Abschnitte fest. Eine Kontaktkarte zeigt, wie oft entlang dieser Sequenz weit voneinander entfernte Regionen in den Daten nahe beieinander lagen. Sie fasst gemessene Kontakte zusammen und ist kein direktes Foto eines gefalteten Chromosoms."
+        ]
+      },
+      {
+        "heading": "Zwei Datensätze, eine Sequenzierplattform",
+        "paragraphs": [
+          "Das Team der Universität Tübingen und seine Partner nutzten denselben Typ Nanoporenplattform für lange Sequenzlesungen und Kontaktdaten. Lange Lesungen halfen beim Zusammenbau der Sequenz. Kontaktdaten unterstützten die Zuordnung von DNA-Regionen zu den beiden Chromosomenkopien und deren getrennte Kartierung. Eine gemeinsame Plattform macht Messungen nicht identisch und ersetzt keine rechnerische Auswertung."
+        ]
+      },
+      {
+        "heading": "Was die Zahl 360 zählt",
+        "paragraphs": [
+          "Bei Proben von 23 Personen berichteten die Forschenden 360 lückenlose Chromosomenassemblierungen. Das ist ein Ergebnis unter dem gewählten Studiendesign. Es bedeutet nicht, dass alle Chromosomen aller Personen ohne Lücken waren oder dass eine Kontaktkarte ein Chromosom in mikroskopischer Auflösung erfasst. Die Studie prüft keine bevölkerungsweiten Kosten oder diagnostische Leistung."
+        ]
+      },
+      {
+        "heading": "Was vietnamesische Forschende vergleichen könnten",
+        "paragraphs": [
+          "Für den Forschungseinsatz sind drei Fragen getrennt zu prüfen: Vollständigkeit der assemblierten Sequenz, Zuverlässigkeit ihrer Zuordnung zu jeder Kopie und Wiederholbarkeit der Kontaktkarten. Kosten umfassen Probenvorbereitung, Sequenzierzeit und Analyse. Eine Gruppe von 23 Personen ersetzt keine Prüfung in der tatsächlich untersuchten Bevölkerung."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Originales Verti-Schaubild, kein Laborbild: Sequenz lesen und Kontakte kartieren"
+    ],
+    "referenceLabels": []
+  },
+  "darpa-keu-goi-tu-dong-hoa-phong-thi-nghiem": {
+    "title": "Warum Reproduzierbarkeit eigenständig fördern?",
+    "summary": "Die DARPA kündigte einen Zeitplan zur Einreichung von Anträgen für UC-RAPIDS an, ein Programm zur Automatisierung in der Zellforschung. Die Ausschreibung ist wegen ihres Schwerpunkts auf Reproduzierbarkeit und Übertragbarkeit zwischen Laboren bemerkenswert. Ein Auftrag oder eine Förderzusage wurde damit nicht bekannt gegeben.",
+    "body": [
+      {
+        "heading": "Wer veröffentlichte die Ausschreibung?",
+        "paragraphs": [
+          "Die US-amerikanische Defense Advanced Research Projects Agency (DARPA) veröffentlichte die UC-RAPIDS-Mitteilung am 2. Dezember 2026. Laut Programmseite öffnet die Ausschreibung am 6. Januar 2027 und endet am 3. Februar 2027 um 12 Uhr US-Ostküstenzeit. Mögliche Antragstellende sollten Bedingungen und Änderungen im offiziellen Portal prüfen."
+        ]
+      },
+      {
+        "heading": "Automatisierung ist nicht gleich Reproduzierbarkeit",
+        "paragraphs": [
+          "Ein automatisiertes System kann Arbeiten gleichförmig ausführen, ohne dass andere Teams die Ergebnisse reproduzieren können. Zur Begutachtung braucht es weiterhin Aufzeichnungen über Geräte und Softwareversionen, konstant gehaltene Bedingungen, ausgeschlossene Daten und den Umgang mit Abweichungen. Geschwindigkeit allein macht den Ablauf nicht übertragbar."
+        ]
+      },
+      {
+        "heading": "Ziele sind keine vorliegenden Ergebnisse",
+        "paragraphs": [
+          "Termine, Antragsvorgaben und Meilensteine einer Ausschreibung belegen nicht, dass eine Plattform sie erfüllt hat. Die genannte Mitteilung benennt keinen Förderempfänger und zeigt nicht, dass Einrichtungen in Vietnam direkt antragsberechtigt sind."
+        ]
+      },
+      {
+        "heading": "Eine Lehre für das Datenmanagement",
+        "paragraphs": [
+          "Labore in Vietnam können etwas Einfacheres erproben: eine klare Namens- und Versionskonvention anwenden, Gründe für den Ausschluss von Ergebnissen dokumentieren und die Ergebnisnachweise durch jemanden prüfen lassen, der am ersten Durchlauf nicht beteiligt war. Das lässt sich ohne neue Geräte und ohne diese Förderung intern testen."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Originales Verti-Schaubild, kein Laborbild: Automatisierung ersetzt keine Prüfung"
+    ],
+    "referenceLabels": []
+  },
+  "ai-nghien-cuu-nguoi-kiem-tra": {
+    "title": "Wenn KI Forschung beschleunigt, wer versteht dann, warum das Ergebnis stimmt?",
+    "summary": "OpenAI will nach eigenen Angaben untersuchen, ob Forschende ihre Arbeit noch verstehen, prüfen und steuern können, wenn sie mehr an KI delegieren. Der Vorschlag nennt Ziele und Aufsichtspraktiken, keine validierte Messung.",
+    "body": [
+      {
+        "heading": "Eine Erklärung ist keine Prüfung",
+        "paragraphs": [
+          "Eine verständliche Erklärung hilft Gutachtenden beim Einstieg, macht ein Ergebnis aber weder richtig noch reproduzierbar. Ein KI-gestützter Befund muss sich auf Daten, Annahmen, Messbedingungen und Kontrollen zurückführen lassen. Eine geglättete Zusammenfassung desselben Systems kann es erschweren, einen Fehler zu entdecken."
+        ]
+      },
+      {
+        "heading": "Was OpenAI vorschlägt",
+        "paragraphs": [
+          "OpenAI, ein US-amerikanischer KI-Entwickler, beschreibt Forschungsarbeit an verständlichen Erklärungen, der Prüfung auf mehrere Agenten verteilter Arbeit und Werkzeugen, die Befunde mit ihren Versuchsbelegen verbinden. Vor dem Einsatz einer neuen Methode für gross angelegtes Training solle eine verantwortliche Person die Belege vorlegen und Fachfragen beantworten. Dies ist OpenAIs Darstellung, kein unabhängiges Audit."
+        ]
+      },
+      {
+        "heading": "Was offenbleibt",
+        "paragraphs": [
+          "Das Unternehmen entwickelt nach eigenen Angaben quantitative Masse für Verständnis und Kontrolle der Forschenden. Der Beitrag validiert weder einen gemeinsamen Benchmark noch nennt er eine zahlenmässige Schwelle, ab der die Entwicklung anhalten muss. Einzelne automatisierte Versuche innerhalb menschlich gesetzter Grenzen sind von einem vollständig eigenständigen Entwicklungszyklus ohne menschliche Prüfung zu unterscheiden."
+        ]
+      },
+      {
+        "heading": "Was Teams bereits jetzt testen können",
+        "paragraphs": [
+          "Vietnamesische KI-Teams können für ein wichtiges Ergebnis kurz festhalten, woher Eingaben stammen, wie die Vergleichsbasis festgelegt wurde, wer unabhängig geprüft hat und welche Evidenz die Einschätzung der verantwortlichen Person ändern würde. Lässt sich die Behauptung nicht nachvollziehen, hilft eine längere Erläuterung womöglich nicht; eine klarere Dokumentation und ein neuer Test können helfen."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Originales Verti-Schaubild, kein Laborbild: KI liefert Ergebnisse. Wer prüft die Belege?"
+    ],
+    "referenceLabels": []
+  },
+  "opensauce-robot-truyen-ky-nang": {
+    "title": "Kann ein Roboter seine Greifkenntnisse an einen anderen weitergeben?",
+    "summary": "Forschende des Instituts für Automatisierung der Chinesischen Akademie der Wissenschaften, der Tsinghua-Universität in Peking und internationale Partner prüften, ob sich Fähigkeiten vom ARX LIFT3 auf den AgileX NERO übertragen lassen. Sie speicherten das Wissen als Anleitung und Referenzcode und passten es an den Zielroboter an, statt Bewegungen zu kopieren. Der Preprint vom 10. Dezember wurde nicht begutachtet.",
+    "body": [
+      {
+        "heading": "Verfahren übertragen, nicht Bewegungen",
+        "paragraphs": [
+          "Ein Roboter, der eine Tasse aufhebt, muss wissen, wohin er blickt, wie er sich nähert und wie er den Griff vor dem Anheben prüft. Am anderen Roboter können Kameraposition, Reichweite und Greifer abweichen. Das Abspielen alter Koordinaten kann scheitern, obwohl das Verfahren nützlich bleibt.",
+          "OpenSauce bündelt Aufgabenregeln, Erkenntnisse aus Fehlversuchen und Referenzcode als wiederverwendbare Fähigkeiten. Ein Programmieragent muss weiterhin Konfiguration, Kameras und Steuerschnittstelle des Zielroboters prüfen und angepassten Code schreiben und testen. Es lernt nicht einfach ein Roboter durch Beobachten des anderen."
+        ]
+      },
+      {
+        "heading": "Was messen 30,0 % und 94,4 %?",
+        "paragraphs": [
+          "In Tabelle 2 stieg die durchschnittliche Erfolgsquote in Versuchen mit zwei realen Robotertypen von 30,0 % beim Neustart desselben Programmieragenten ohne Vorlage auf 94,4 % mit einem Fähigkeitspaket. Vier gleich gewichtete Aufgabengruppen umfassten Aufnehmen und Ablegen, Schieben und anschliessendes Greifen, Wasser ausgiessen und Schieben eines T-förmigen Gegenstands. Das ist keine Erfolgsquote über verschiedene Fabrikabläufe.",
+          "Die Versuche mit realen Robotern nutzten eine einzige Zielplattform und einen Arm pro Experiment. Der Preprint ist kein begutachteter Nachweis für den zuverlässigen Betrieb in einer Fertigungslinie, mit beliebigen Greifern oder über verschiedene Schichten hinweg."
+        ]
+      },
+      {
+        "heading": "Was ein vietnamesisches Automatisierungsteam testen könnte",
+        "paragraphs": [
+          "Beim Wechsel von Roboter oder Greifer lassen sich allgemeine Aufgabenregeln von gerätespezifischen Einstellungen trennen. In einem Pilotprojekt kann man festhalten, wie ein Teil gefunden, der Griff überprüft und ein Fehler behoben wird, und dann Integrationsdauer und wiederholte Fehler mit einer Neuentwicklung unter denselben Bedingungen vergleichen. Das ist ein Versuchsvorschlag, kein Ergebnis aus einer vietnamesischen Fabrik."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Verti-Schaubild, kein Laborbild"
+    ],
+    "referenceLabels": []
+  },
+  "imec-day-dan-cong-chip-18-nanomet": {
+    "title": "Warum können gebogene Leiterbahnen Chip-Signale auf kürzeren Wegen führen?",
+    "summary": "Am 14. Dezember meldeten imec aus Leuven in Belgien, Samsung Electronics und ASML, mit hochaperturiger Extremultraviolett-Lithografie gebogene Metallstrukturen mit einem Rasterabstand von 18 Nanometern in einer Belichtung hergestellt zu haben. Separate Linienteststrukturen mit demselben Abstand bestanden elektrische Tests. Das ist ein Ergebnis an Teststrukturen, kein Technologieknoten und kein Nachweis der Massenfertigung.",
+    "body": [
+      {
+        "heading": "Warum macht eine Leiterbahn einen Umweg?",
+        "paragraphs": [
+          "Metallleitungen verbinden die Bauelemente im Chip. Sind auf einer dichten Ebene nur gerade Bahnen möglich, kann eine Verbindung benachbarter Bahnen eine zusätzliche Metallebene und vertikale Verbindungen, sogenannte Vias, benötigen. Der Umweg kostet Platz und kann Signale verzögern. Eine Kurve in derselben Ebene kann einen direkteren Weg ermöglichen.",
+          "Das Team setzte Extremultraviolett-Lithografie (EUV) mit einer numerischen Apertur von 0,55 für gebogene Strukturen auf der ersten Metallebene ein. Der Rasterabstand von 18 Nanometern misst den Abstand von Mitte zu Mitte benachbarter Linien, nicht die Linienbreite oder Transistorgrösse."
+        ]
+      },
+      {
+        "heading": "Drei unterschiedliche Ergebnisse",
+        "paragraphs": [
+          "Die Partner druckten gebogene Strukturen mit einer Belichtung. Bei einer separaten elektrischen Prüfung wurden an den berichteten Rutheniumlinien mit demselben Rasterabstand weder Unterbrechungen noch Kurzschlüsse festgestellt. Das belegt weder die elektrische Validierung des gesamten gebogenen Layouts noch eine fehlerfreie Serienproduktion.",
+          "In einer getrennten Entwurfsstudie gab das gebogene Layout 11 % mehr Verdrahtungsressourcen auf der nächsten Metalllage frei. Der Blockentwurf zeigte zudem 13 % weniger Vias in den untersuchten Ebenen. Die Zahlen gelten für den untersuchten Entwurf, nicht für alle Produkte. Der Bericht begleitet Beitrag 21-1 beim International Electron Devices Meeting."
+        ]
+      },
+      {
+        "heading": "Was vietnamesische Chip-Designer daraus ableiten können",
+        "paragraphs": [
+          "Vietnams Halbleiterstrategie, Beschluss 1018/QĐ-TTg, nennt Entwurf neben Fertigung, Packaging und Prüfung. Teams können Verdrahtungsoptionen nach den Regeln einer konkreten Foundry vergleichen und Signallaufzeit und Via-Zuverlässigkeit untersuchen. Die Arbeit belegt weder Zugang zu EUV-Anlagen noch ein Fertigungsabkommen in Vietnam."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Verti-Schaubild, kein Laborbild"
+    ],
+    "referenceLabels": []
+  },
+  "c4ir-xuong-nho-do-du-lieu-xanh": {
+    "title": "Wo kann eine kleine Fabrik anfangen, wenn Käufer Nachhaltigkeitsdaten verlangen?",
+    "summary": "Eine Fabrik braucht nicht sofort ein vollständiges Nachhaltigkeits-Dashboard. Wer Stromverbrauch und Ausstoss einer Linie erfasst, kann Einsparungen beziffern und Nachweise für Käufer vorbereiten. Ein kostenloser Workshop von HCMC C4IR und ICED stellt am 18. Dezember das Werkzeug des Weltwirtschaftsforums vor.",
+    "body": [
+      {
+        "heading": "Für wen ist der Workshop gedacht?",
+        "paragraphs": [
+          "Das Zentrum für die Vierte Industrielle Revolution von Ho-Chi-Minh-Stadt und das Institut für Kreislaufwirtschaftsentwicklung der Vietnamesischen Nationaluniversität Ho-Chi-Minh-Stadt veranstalten am 18. Dezember 2026 von 14 bis 15.30 Uhr vietnamesischer Zeit (8 bis 9.30 Uhr in Genf) einen kostenlosen Zoom-Workshop. Englisch–Vietnamesisch-Dolmetschen ist vorgesehen. Vorrang haben kleinere exportorientierte Hersteller, unter anderem aus Textil, Schuhindustrie, Elektronik und Maschinenbau."
+        ]
+      },
+      {
+        "heading": "Was leistet der Leitfaden?",
+        "paragraphs": [
+          "Das Weltwirtschaftsforum präsentiert einen freiwilligen Fragenkatalog mit 33 Fragen zu acht Themen, darunter Energie, Emissionen, Wasser und Abfall. Schneider Electric Viet Nam, SIHUB und Sedex sollen über Verbesserungen im Betrieb und deren Messung sprechen. Laut Veranstaltern erhalten Teilnehmende eine vietnamesische Fassung."
+        ]
+      },
+      {
+        "heading": "Mit einer Produktionslinie anfangen",
+        "paragraphs": [
+          "Messzeitraum, Stückzahl und Stromverbrauch festhalten. Kilowattstunden pro Stück vor und nach der Veränderung bei vergleichbaren Produkten und Betriebsbedingungen gegenüberstellen. Rechnungen oder Zähleraufzeichnungen aufbewahren und Schätzwerte kennzeichnen. Dieses Beispiel organisiert Nachweise, ist aber keine Zertifizierung, CO₂-Prüfung oder Garantie für die Erfüllung einzelner Käuferanforderungen."
+        ]
+      },
+      {
+        "heading": "Anmelden oder den Leitfaden lesen",
+        "paragraphs": [
+          "Offizielle Anmeldung: https://c4ir.vn/AMSC26. Registrierte erhalten von den Veranstaltern den Zoom-Link. Der englische Leitfaden ist auch ohne Teilnahme verfügbar: https://initiatives.weforum.org/industry-net-zero-accelerator/sustainability-questionnaire-guidance-manual."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration zur Erfassung von Strom- und Produktionsdaten"
+    ],
+    "referenceLabels": []
+  },
+  "pin-the-ran-hat-lon-dan-ion": {
+    "title": "Warum können grössere Teilchen die Ionenbewegung in einer Festkörperbatterie erleichtern?",
+    "summary": "Ein Team unter Leitung des Harbin Institute of Technology in Shenzhen fand, dass Partikel von etwa einem Mikrometer in einer bestimmten Festkörper-Verbundkathode den Ionentransport gegenüber Partikeln von rund 0,2 Mikrometern verbesserten. Es geht um den Transport durch die Elektrodenstruktur, nicht nur um die Diffusion in einem Korn.",
+    "body": [
+      {
+        "heading": "Kleiner ist nicht immer besser",
+        "paragraphs": [
+          "Forschende des Harbin Institute of Technology in Shenzhen, China, und Partner unter anderem in Guangdong und Nanjing veröffentlichten die Arbeit am 14. Dezember 2026. Sie verglichen Verbund-Kathoden mit einkristallinen, lithiumreichen manganbasierten Oxidpartikeln von etwa 0,2 und 1 Mikrometer. Die grösseren Teilchen schnitten in diesem Aufbau elektrochemisch besser ab."
+        ]
+      },
+      {
+        "heading": "Ionen müssen die ganze Elektrode durchqueren können",
+        "paragraphs": [
+          "In vielen Batterien mit flüssigem Elektrolyten können kleinere Teilchen den Weg der Ionen im Teilchen verkürzen. In einer Festkörper-Verbundelektrode brauchen sie zusätzlich einen durchgehenden Weg über benachbarte Feststoffe. Im Testmaterial trugen die mikrometergrossen Partikel zu längeren zusammenhängenden Transportpfaden bei. Kürzere Diffusionswege im Korn nützen wenig, solange der Transport durch die Elektrode der Engpass ist."
+        ]
+      },
+      {
+        "heading": "Was der Wert 200,2 aussagt und was nicht",
+        "paragraphs": [
+          "Die optimierte Elektrode erzielte bei 30 °C und einem spezifischen Strom von 10 mA/g eine spezifische Entladekapazität von 200,2 mAh/g. Sie enthielt 80 Massenprozent Aktivmaterial bei einer Flächenbeladung von 15,9 mg/cm². Das sind Elektrodenwerte aus dem Labor, keine Energiedichte eines Batteriepacks und kein Nachweis für Schnellladen."
+        ]
+      },
+      {
+        "heading": "Eine Konstruktionsvariable, keine allgemeine Regel",
+        "paragraphs": [
+          "Das Ergebnis hängt von den Materialien und ihren Phasengrenzen ab. Nächste sinnvolle Prüfungen betreffen die Zyklenlebensdauer bei praxisrelevantem Druck, höhere Ströme und die Reproduzierbarkeit in grösserem Massstab. Vietnamesische Materiallabore können daraus ableiten, den Transport durch die gesamte Elektrode zu messen, statt einfach das feinste Pulver zu wählen."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schematischer Vergleich zweier Elektroden-Partikelgrössen, kein Laborbild"
+    ],
+    "referenceLabels": []
+  },
+  "pin-chat-dien-phan-cung-len-khi-va-dap": {
+    "title": "Kann ein Elektrolyt bei einem Schlag auf die Batterie steifer werden?",
+    "summary": "Forschende der University of Science and Technology of China in Hefei, der University of Technology Sydney und weiterer Einrichtungen prüften einen Elektrolyten, der sich bei einem Anprall vorübergehend verdickt. Pouchzellen und Knopfzellen beantworteten unterschiedliche Fragen: die Reaktion auf einen Schlag und die Zahl der Zyklen nach einem festgelegten Laborprotokoll.",
+    "body": [
+      {
+        "heading": "Eine empfindliche Grenze zwischen den Elektroden",
+        "paragraphs": [
+          "In Lithium-Ionen-Zellen trennt ein Separator die Elektroden und lässt Ionen passieren. Starke Verformungen können ihn schädigen und einen internen Kurzschluss auslösen. Das Team wollte die mechanische Belastung beim Aufprall begrenzen, ohne den Elektrolyten dauerhaft zu verfestigen."
+        ]
+      },
+      {
+        "heading": "Unter Belastung zähflüssiger, danach wieder flüssig",
+        "paragraphs": [
+          "Das Team verteilte hohle poröse Siliziumdioxidpartikel mit veränderter Oberfläche in einem flüssigen Elektrolyten. Unter normalen Bedingungen bleiben Ionen im Medium beweglich. Bei plötzlicher Last erhöhen Wechselwirkungen und Reibung zwischen Partikeln den Verformungswiderstand und verteilen einen Teil der Energie. Die Viskosität sinkt nach Entlastung wieder. Die Zelle friert nicht fest."
+        ]
+      },
+      {
+        "heading": "Zwei unterschiedliche Verfahren und Zellformate",
+        "paragraphs": [
+          "Bei einem mechanischen Vergleich von Pouchzellen berichteten die Autoren unter den geprüften Bedingungen einen kleineren Spannungsabfall und geringere Erwärmung bei ihrer Probe. Mehr als 5.000 Zyklen mit der Rate 5C stammen aus einem separaten Lade- und Entladeversuch mit einer Knopfzelle. Das heisst nicht, dass eine zuvor angeschlagene Pouchzelle anschliessend 5.000 Zyklen durchlief."
+        ]
+      },
+      {
+        "heading": "Was ein kommerzieller Batteriepack noch belegen müsste",
+        "paragraphs": [
+          "Dies sind Laborergebnisse. Anwendungen in Fahrzeugen und Speichern erfordern Alterungsstudien, wiederholbare Leistung bei unterschiedlichen Temperaturen und Ladezuständen sowie Belege für gleichmässige Fertigung. Vietnamesische Prüflabore könnten untersuchen, ob die Reaktion bei relevanten Zellformaten reproduzierbar ist. Die Studie meldet keinen Einsatz in Vietnam."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schaubild zu zwei Zuständen eines auf Anprall reagierenden Elektrolyten"
+    ],
+    "referenceLabels": []
+  },
+  "nuoc-lam-mat-trung-tam-du-lieu-ai": {
+    "title": "Warum muss ein KI-Rechenzentrum mit Wasser planen?",
+    "summary": "Am 11. Dezember kündigte die US-amerikanische National Science Foundation über 31 Millionen Dollar für sechs Projekte zur Energie- und Wassersicherheit im Einzugsgebiet des Colorado River an. Zwei Teams befassen sich mit Fragen, die für Rechenzentren und Halbleiterfertigung relevant sind.",
+    "body": [
+      {
+        "heading": "Zuerst entsteht Wärme",
+        "paragraphs": [
+          "Server wandeln den Grossteil ihres Stromverbrauchs in Wärme um. Die Wärme von den Servern wegzuführen ist nur die Hälfte der Aufgabe: Sie muss anschliessend ins Freie abgegeben werden. Im Kühlturm verdunstet ein Teil des Wassers und führt Wärme ab. Ein geschlossener Kreislauf im Gebäude sagt nicht, wie viel Wasser insgesamt benötigt wird; das hängt auch davon ab, wie die Anlage die Wärme letztlich abgibt."
+        ]
+      },
+      {
+        "heading": "Was zwei Teams prüfen werden",
+        "paragraphs": [
+          "Im Rahmen der National Science Foundation untersucht die Utah State University, wie sich zusammen mit Öl und Gas an die Oberfläche gefördertes Wasser aufbereiten lässt, und entwirft mögliche Anwendungen für Energiespeicherung und Kühlung. Die University of Arizona entwickelt Methoden zur Rückgewinnung von Ressourcen und effizienten Wassernutzung, unter anderem für Rechenzentren und die Halbleiterfertigung. Die mehr als 31 Millionen Dollar decken sechs Projekte ab und sind kein eigener Etat für KI-Kühlung."
+        ]
+      },
+      {
+        "heading": "Drei Kenngrössen für jeden Standort",
+        "paragraphs": [
+          "Bei einem vietnamesischen Projekt sollte man nach Wasserentnahme, durch Verdunstung oder anderweitig verbrauchter Menge und Qualität des ins Einzugsgebiet zurückgeleiteten Wassers fragen. Kennzahlen für die Trockenzeit und das Gesamtjahr lassen sich ins Verhältnis zum Energieverbrauch der IT setzen. Trockenkühlung kann den Wasserverbrauch vor Ort senken; Stromverbrauch und Leistung bei Hitze sind aber zu vergleichen. Die Mittel fördern Forschung und belegen keinen kommerziellen Betrieb."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionelles Schaubild von Verti"
+    ],
+    "referenceLabels": []
+  }
+}
