@@ -1,0 +1,33 @@
+<!doctype html><title>Verti homepage responsive verification</title>
+<script>
+document.addEventListener("DOMContentLoaded", async () => {
+  try {
+    for (const [path, lang] of [["/en/", "en"], ["/vi/", "vi"]]) {
+      for (const width of [320, 375, 1280]) {
+        const frame = document.createElement("iframe");
+        frame.style.cssText = "border:0;width:"+width+"px;height:900px";
+        frame.src = path;
+        const loaded = new Promise(resolve => frame.onload=resolve);
+        document.body.append(frame);
+        await loaded;
+        const doc = frame.contentDocument;
+        const panel = doc.querySelector(".imoi-banner");
+        const links = [...doc.querySelectorAll(".imoi-locales li a")];
+        const boxes = links.map(link=>link.getBoundingClientRect());
+        const viewport = doc.documentElement.clientWidth;
+        const verify = (claim, item) => { if (!claim) throw new Error(path+" "+width+": "+item); };
+        verify(doc.documentElement.lang === lang, "homepage language");
+        verify(links.length === 3 && links.every(link=>link.href === "https://imoi.ch/"), "exact CTA targets");
+        verify(boxes.every(box=>box.left >= 0 && box.right <= viewport && box.height >= 44),"visible and tappable links");
+        verify(panel.getBoundingClientRect().right <= viewport,"banner within the viewport");
+        verify(width <= 520 ? boxes[0].bottom <= boxes[1].top && boxes[1].bottom <= boxes[2].top :
+          boxes[0].top === boxes[1].top && boxes[1].top === boxes[2].top,"mobile stack or desktop row");
+        frame.remove();
+      }
+    }
+    document.body.setAttribute("data-verified","responsive-imoi");
+  } catch (error) {
+    document.body.setAttribute("data-error",error.message);
+  }
+});
+</script><body></body>

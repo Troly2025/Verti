@@ -51,7 +51,15 @@ try {
     const homepage = read("dist/" + prefix + "index.html");
     const article = read("dist/" + prefix + "articles/regression-image/index.html");
     const archive = read("dist/" + prefix + "archive/index.html");
-    assert.ok(homepage.includes('lang="' + language + '"'));
+    assert.ok(homepage.includes('<html lang="' + language + '">'));
+    assert.ok(homepage.includes('<aside class="imoi-banner"'));
+    assert.equal([...homepage.matchAll(/href="https:\/\/imoi\.ch\/" rel="sponsored"/g)].length,3);
+    for (const locale of ["fr","de","en"]) assert.ok(homepage.includes('<li lang="'+locale+'">'));
+    assert.ok(homepage.includes('href="/vi/" lang="vi"'));
+    assert.ok(homepage.includes('href="/en/" lang="en"'));
+    assert.ok(homepage.includes('rel="canonical" href="'+(language==="vi"?"https://verti.vn/":"https://verti.ch/en/")+'"'));
+    assert.ok(!article.includes('imoi-banner'));
+    assert.ok(article.includes('rel="canonical" href="https://verti.ch/'+prefix+'articles/regression-image/"'));
     assert.ok(archive.includes("regression-image"));
     assert.ok(!archive.includes("regression-private"));
     assert.ok(article.includes('src="' + image.src + '"'));
@@ -82,6 +90,7 @@ try {
     const archiveLinks = [...archive.matchAll(/<article class="story-card"><a href="([^"]+)"/g)].map(x=>x[1]);
     assert.deepEqual(archiveLinks,expectedPublished.map(a=>langPath+"articles/"+a.slug+"/"),"general archive sees all published stories, excluding drafts");
   }
+  assert.equal(read("dist/vi/index.html"), read("dist/index.html"), "explicit Vietnamese homepage remains reachable on every domain");
   assert.equal(read("dist/images/test/nested/sample.svg"), bytes);
   assert.ok(!exists("dist/images/draft-only.svg"));
   assert.ok(!read("dist/sitemap.xml").includes("regression-private"));

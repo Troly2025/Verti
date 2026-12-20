@@ -66,3 +66,19 @@ footer{background:var(--navy)}.foot p{margin:0}.footlinks{display:flex;gap:20px}
 
 .contact-panel{margin-top:32px;padding:26px 30px;border-radius:12px;background:#e8eff6;scroll-margin-top:120px}
 .contact-panel h2{font-size:25px;line-height:1.25;margin:0 0 14px}.contact-links{display:flex;flex-wrap:wrap;gap:8px 23px;list-style:none;padding:0;margin:0;font-variant-numeric:tabular-nums}.contact-links li{white-space:nowrap}.contact-links a,.foot-contact>a{text-decoration:underline;text-underline-offset:3px}.foot-contact .contact-links{margin-top:6px;gap:5px 17px}.foot-contact .contact-links a:hover{color:var(--gold)}
+
+/* Homepage sponsorship; all three languages remain visible on small screens. */
+.imoi-banner{display:grid;grid-template-columns:minmax(180px,1fr) minmax(0,3fr);align-items:center;gap:clamp(12px,2.5vw,28px);margin:0 0 38px;padding:clamp(16px,2.5vw,28px);color:#fff;background:radial-gradient(ellipse at 10% 0%,#284963 0,transparent 70%),linear-gradient(120deg,#0b182d,#142942);border:1px solid #39536b;border-radius:16px;box-shadow:0 10px 24px #10263e22}
+.imoi-brand{min-width:0;line-height:1.15}
+.imoi-ad{display:block;margin-bottom:9px;color:#d2e1ef;font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase}
+#imoi-banner-brand{display:flex;align-items:center;gap:9px}
+#imoi-banner-brand strong{font-size:clamp(25px,3vw,36px);letter-spacing:-.04em;white-space:nowrap}
+.imoi-mark{width:35px;height:35px;flex:none}
+.imoi-locales{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;list-style:none;margin:0;padding:0}
+.imoi-locales li{min-width:0}
+.imoi-locales a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 6px;align-content:center;height:100%;padding:11px 12px;border:1px solid #7c94aa;border-radius:9px;background:#fff1;color:#fff;font-size:14px;font-weight:650;line-height:1.35}
+.imoi-locales small{grid-column:1/-1;color:#ffd487;font-size:10px;font-weight:800;letter-spacing:.08em}
+.imoi-locales a:hover,.imoi-locales a:focus-visible{color:#fff7e8;background:#344f69;border-color:#ffd487}
+.imoi-locales a:focus-visible{outline:2px solid #ffd487;outline-offset:2px}
+@media(max-width:760px){.imoi-banner{grid-template-columns:1fr;margin-bottom:28px}}
+@media(max-width:520px){.imoi-locales{grid-template-columns:1fr}.imoi-locales a{grid-template-columns:24px minmax(0,1fr) auto;align-items:center;min-height:44px}.imoi-locales small{grid-column:auto}}

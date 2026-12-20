@@ -22,6 +22,7 @@ function build() {
   };
   const other = (lang) => lang === "vi" ? "en" : "vi";
   const prefix = (lang) => lang === "vi" ? "/" : "/en/";
+  const homePath = (lang) => lang === "vi" ? "/vi/" : "/en/";
   const articlePath = (a,lang) => prefix(lang) + "articles/" + a.slug + "/";
   const topicPath = (category, lang) => prefix(lang) + "topics/" + category.id + "/";
   const sections = (item,lang) => item[lang] || [];
@@ -107,7 +108,10 @@ function build() {
     }
   };
   function h(title,description,lang,uri,kind="website",image="") {
-    const url = site.origin + uri;
+    const isHome = uri === "/" || uri === "/en/";
+    const viHome = "https://verti.vn/";
+    const enHome = site.origin + "/en/";
+    const url = isHome ? (lang === "vi" ? viHome : enHome) : site.origin + uri;
     const vi = uri.replace(/^\/en\//,"/").replace(/^\/en$/,"/") || "/";
     const en = vi === "/" ? "/en/" : "/en" + vi;
     const safeTitle = escape(title);
@@ -115,7 +119,7 @@ function build() {
     const json = JSON.stringify({"@context":"https://schema.org","@type":kind === "article" ? "NewsArticle" : "WebSite",headline:title,name:kind === "article" ? title:"VERTI",url,description}).replace(/</g,"\\u003c");
     return '<!doctype html><html lang="'+lang+'"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b182d">'+
     '<title>'+safeTitle+' | VERTI</title><meta name="description" content="'+safeDescription+'">'+
-    '<link rel="canonical" href="'+escape(url)+'"><link rel="alternate" hreflang="vi" href="'+escape(site.origin+vi)+'"><link rel="alternate" hreflang="en" href="'+escape(site.origin+en)+'">'+
+    '<link rel="canonical" href="'+escape(url)+'"><link rel="alternate" hreflang="vi" href="'+escape(isHome ? viHome : site.origin+vi)+'"><link rel="alternate" hreflang="en" href="'+escape(isHome ? enHome : site.origin+en)+'">'+
     '<meta property="og:type" content="'+(kind==="article"?"article":"website")+'"><meta property="og:title" content="'+safeTitle+'"><meta property="og:description" content="'+safeDescription+'"><meta property="og:url" content="'+escape(url)+'">'+
     '<meta property="og:locale" content="'+(lang==="vi"?"vi_VN":"en_US")+'">'+(image?'<meta property="og:image" content="'+escape(image)+'">':'')+
     '<link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="stylesheet" href="/style.css"><script type="application/ld+json">'+json+'</script></head><body>';
@@ -133,8 +137,8 @@ function build() {
   }
   function header(lang,uriVi,uriEn) {
     const s = strings[lang];
-    return '<a class="skip" href="#main">Skip to main content</a><header class="site-header"><div class="shell header-row"><a class="logo" href="'+prefix(lang)+'">VER<span>TI</span><small>INSIGHT & INNOVATION</small></a>'+
-    '<nav aria-label="Navigation"><a href="'+prefix(lang)+'#latest">'+s.navLatest+'</a><a href="'+prefix(lang)+'#coverage">'+s.navTopics+'</a><a href="'+prefix(lang)+'#mission">'+s.navAbout+'</a><a href="'+prefix(lang)+'archive/">'+s.navArchive+'</a><a href="'+prefix(lang)+'#contact">'+contactTitle(lang)+'</a></nav>'+
+    return '<a class="skip" href="#main">Skip to main content</a><header class="site-header"><div class="shell header-row"><a class="logo" href="'+homePath(lang)+'">VER<span>TI</span><small>INSIGHT & INNOVATION</small></a>'+
+    '<nav aria-label="Navigation"><a href="'+homePath(lang)+'#latest">'+s.navLatest+'</a><a href="'+homePath(lang)+'#coverage">'+s.navTopics+'</a><a href="'+homePath(lang)+'#mission">'+s.navAbout+'</a><a href="'+prefix(lang)+'archive/">'+s.navArchive+'</a><a href="'+homePath(lang)+'#contact">'+contactTitle(lang)+'</a></nav>'+
     '<div class="lang" role="group" aria-label="Chọn ngôn ngữ / Choose language"><a class="'+(lang==="vi"?"active":"")+'" href="'+uriVi+'" lang="vi" hreflang="vi">VI</a><a class="'+(lang==="en"?"active":"")+'" href="'+uriEn+'" lang="en" hreflang="en">EN</a></div></div></header>';
   }
   const contactTitle = lang => lang === "vi" ? "Liên hệ" : "Contact";
@@ -145,7 +149,7 @@ function build() {
     return '<section id="contact" class="contact-panel" aria-labelledby="contact-title"><h2 id="contact-title">'+contactTitle(lang)+'</h2>'+contactLinks()+'</section>';
   }
   function footer(lang) {
-    return '<footer><div class="shell foot"><div>© '+new Date().getUTCFullYear()+' VERTI · verti.ch</div><p>'+strings[lang].note+'</p><div class="foot-contact"><a href="'+prefix(lang)+'#contact"><strong>'+contactTitle(lang)+'</strong></a>'+contactLinks()+'</div><div class="footlinks"><a href="https://www.wipo.int/" target="_blank" rel="noopener noreferrer">WIPO</a><a href="https://www.wto.org/" target="_blank" rel="noopener noreferrer">WTO</a><a href="'+safeUrl(site.facebook)+'" target="_blank" rel="noopener noreferrer">Facebook</a></div></div></footer></body></html>';
+    return '<footer><div class="shell foot"><div>© '+new Date().getUTCFullYear()+' VERTI · verti.ch</div><p>'+strings[lang].note+'</p><div class="foot-contact"><a href="'+homePath(lang)+'#contact"><strong>'+contactTitle(lang)+'</strong></a>'+contactLinks()+'</div><div class="footlinks"><a href="https://www.wipo.int/" target="_blank" rel="noopener noreferrer">WIPO</a><a href="https://www.wto.org/" target="_blank" rel="noopener noreferrer">WTO</a><a href="'+safeUrl(site.facebook)+'" target="_blank" rel="noopener noreferrer">Facebook</a></div></div></footer></body></html>';
   }
   function card(a,lang,heading="h3") {
     const cat = categories.find(c=>c.id===a.category);
@@ -154,14 +158,25 @@ function build() {
     return '<article class="story-card"><a href="'+articlePath(a,lang)+'">'+img+'<div class="story-details"><p class="meta">'+escape(cat.name[lang])+' · '+dateOnly(a.date,lang)+'</p><'+heading+'>'+escape(a.title[lang])+'</'+heading+'><p class="excerpt">'+escape(a.summary[lang])+'</p><span class="read">'+s.read+' →</span></div></a></article>';
   }
   const all = (lang,limit=0) => published.slice(0,limit || undefined).map(a=>card(a,lang)).join("");
+  function imoiBanner(lang) {
+    const adLabel = lang === "vi" ? "Quảng cáo" : "Advertisement";
+    return '<aside class="imoi-banner" aria-labelledby="imoi-banner-brand">' +
+      '<div class="imoi-brand"><span class="imoi-ad">'+adLabel+'</span>' +
+      '<div id="imoi-banner-brand"><svg viewBox="0 0 48 48" class="imoi-mark" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="13" fill="#e74740"/><path d="M14 25 24 15 34 25v10h-7v-8h-6v8h-7Z" fill="#fff"/></svg><strong>imoi.ch</strong></div></div>' +
+      '<ul class="imoi-locales" role="list">' +
+      '<li lang="fr"><a href="https://imoi.ch/" rel="sponsored"><small>FR</small><span>Immobilier en Suisse</span><span aria-hidden="true">↗</span></a></li>' +
+      '<li lang="de"><a href="https://imoi.ch/" rel="sponsored"><small>DE</small><span>Immobilien in der Schweiz</span><span aria-hidden="true">↗</span></a></li>' +
+      '<li lang="en"><a href="https://imoi.ch/" rel="sponsored"><small>EN</small><span>Real estate in Switzerland</span><span aria-hidden="true">↗</span></a></li>' +
+      '</ul></aside>';
+  }
   function home(lang) {
-    const s=strings[lang]; const uri=prefix(lang); const switchVi="/",switchEn="/en/";
+    const s=strings[lang]; const uri=prefix(lang); const switchVi=homePath("vi"),switchEn=homePath("en");
     const cards=published.length?'<div class="stories">'+all(lang,9)+'</div>':
       '<div class="empty"><div class="dot"></div><h3>'+s.emptyTitle+'</h3><p>'+s.emptyBody+'</p></div>';
     const categoryCards=categories.map((c,i)=>'<a class="topic" href="'+topicPath(c,lang)+'"><span class="topic-no">'+String(i+1).padStart(2,"0")+' / '+escape(c.label)+'</span><h3>'+escape(c.name[lang])+'</h3><p>'+escape(c.description[lang])+'</p><span class="topic-card-count">'+s.topicCount(byCategory.get(c.id).length)+' <span aria-hidden="true">→</span></span></a>').join("");
     return h(lang==="vi"?"Tin tức công nghệ, sở hữu trí tuệ và thương mại thế giới":"Technology, intellectual property and world trade",s.lead,lang,uri)+header(lang,switchVi,switchEn)+
       '<section class="hero"><div class="shell hero-inner"><p class="kicker">'+s.kicker+'</p><h1>'+ (lang==="vi"?'Tin tức công nghệ,<br><em>sở hữu trí tuệ</em><br>và thương mại thế giới':'Technology,<br><em>intellectual property</em><br>and world trade') +'</h1><p class="hero-desc">'+s.lead+'</p><div class="hero-actions"><a class="btn gold" href="#latest">'+s.action+'</a><a class="btn outline" target="_blank" rel="noopener noreferrer" href="'+safeUrl(site.facebook)+'">'+s.follow+'</a></div><div class="hero-tags"><span>01 / INNOVATION</span><span>02 / INTELLECTUAL PROPERTY</span><span>03 / WORLD TRADE</span></div></div></section>'+
-      '<main id="main" class="shell main"><section id="latest" class="latest"><div class="section-head"><div><p class="eyebrow">NEWSROOM</p><h2>'+s.section+'</h2></div><a class="all-link" href="'+uri+'archive/">'+s.all+' →</a></div>'+cards+'</section>'+
+      '<main id="main" class="shell main">'+imoiBanner(lang)+'<section id="latest" class="latest"><div class="section-head"><div><p class="eyebrow">NEWSROOM</p><h2>'+s.section+'</h2></div><a class="all-link" href="'+uri+'archive/">'+s.all+' →</a></div>'+cards+'</section>'+
       '<section id="coverage" class="coverage"><div class="section-head"><div><p class="eyebrow">EDITORIAL COVERAGE</p><h2>'+s.coverage+'</h2></div></div><div class="topics">'+categoryCards+'</div></section>'+
       '<section id="mission" class="mission"><div><p class="eyebrow">ABOUT VERTI</p><h2>'+s.aboutTitle+'</h2><p>'+s.about+'</p></div><div><p class="eyebrow">EDITORIAL PRINCIPLES</p><h2>'+s.principlesTitle+'</h2><p>'+s.principles+'</p></div></section>'+contactSection(lang)+'</main>'+footer(lang);
   }
@@ -179,7 +194,7 @@ function build() {
       ? '<div class="stories">'+articles.map(a=>card(a,lang,"h2")).join("")+'</div>'
       : '<div class="empty"><h2>'+s.topicEmptyTitle+'</h2><p>'+s.topicEmptyBody+'</p></div>';
     return h(name,description,lang,uri)+header(lang,topicPath(category,"vi"),topicPath(category,"en"))+
-      '<main id="main" class="shell article-shell topic-page"><nav class="breadcrumbs" aria-label="'+(lang==="vi"?"Đường dẫn":"Breadcrumbs")+'"><a href="'+prefix(lang)+'#coverage">'+s.topicReturn+'</a> / <span aria-current="page">'+escape(name)+'</span></nav>'+
+      '<main id="main" class="shell article-shell topic-page"><nav class="breadcrumbs" aria-label="'+(lang==="vi"?"Đường dẫn":"Breadcrumbs")+'"><a href="'+homePath(lang)+'#coverage">'+s.topicReturn+'</a> / <span aria-current="page">'+escape(name)+'</span></nav>'+
       '<p class="eyebrow">'+escape(category.label)+'</p><h1 class="page-title">'+escape(name)+'</h1><p class="page-lead">'+escape(description)+'</p>'+
       '<p class="topic-list-count">'+s.topicCount(articles.length)+'</p>'+list+
       '<p class="topic-back"><a class="all-link" href="'+prefix(lang)+'archive/">'+s.all+' →</a></p></main>'+footer(lang);
@@ -196,7 +211,7 @@ function build() {
     const image = a.images?.[0]?.src;
     return h(a.title[lang], a.summary[lang], lang, uri, "article", image ? new URL(image, site.origin).href : "")+
       header(lang,articlePath(a,"vi"),articlePath(a,"en"))+
-      '<main id="main" class="shell article-shell"><nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="'+prefix(lang)+'">'+s.home+'</a> / '+escape(cat.name[lang])+'</nav>'+
+      '<main id="main" class="shell article-shell"><nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="'+homePath(lang)+'">'+s.home+'</a> / '+escape(cat.name[lang])+'</nav>'+
       '<p class="eyebrow">'+escape(cat.label)+' / '+s.published+' '+dateOnly(a.date,lang)+'</p><h1 class="page-title">'+escape(a.title[lang])+'</h1><p class="page-lead">'+escape(a.summary[lang])+'</p>'+
       '<div class="article-layout"><article class="article-body">'+figures+paragraphs+'</article>'+links+'</div>'+
       '<div class="read-more"><h2>'+s.related+'</h2><div class="stories">'+published.filter(x=>x.slug!==a.slug).slice(0,3).map(x=>card(x,lang)).join("")+'</div></div></main>'+
@@ -216,8 +231,9 @@ function build() {
     for (const category of categories) write(topicPath(category,lang).slice(1)+"index.html",renderTopic(category,lang));
     for (const a of published) write(pre+"articles/"+a.slug+"/index.html",renderArticle(a,lang));
   }
+  write("vi/index.html",home("vi"));
   const urls=["/","/en/","/archive/","/en/archive/",...categories.flatMap(c=>[topicPath(c,"vi"),topicPath(c,"en")]),...published.flatMap(a=>[articlePath(a,"vi"),articlePath(a,"en")])];
-  write("sitemap.xml",'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+urls.map(x=>"<url><loc>"+escape(site.origin+x)+"</loc></url>").join("")+"</urlset>");
+  write("sitemap.xml",'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+urls.map(x=>"<url><loc>"+escape((x === "/" ? "https://verti.vn" : site.origin)+x)+"</loc></url>").join("")+"</urlset>");
   write("robots.txt","User-agent: *\nAllow: /\nSitemap: "+site.origin+"/sitemap.xml\n");
   const rssItems=published.slice(0,30).map(a=>'<item><title>'+escape(a.title.vi)+'</title><link>'+escape(site.origin+articlePath(a,"vi"))+'</link><guid>'+escape(site.origin+articlePath(a,"vi"))+'</guid><pubDate>'+new Date(a.date).toUTCString()+'</pubDate><description>'+escape(a.summary.vi)+'</description></item>').join("");
   write("rss.xml",'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>VERTI</title><link>'+site.origin+'</link><description>Vietnamese and English science, IP and world trade news</description><language>vi</language>'+rssItems+'</channel></rss>');
