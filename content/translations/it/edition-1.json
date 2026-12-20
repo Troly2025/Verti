@@ -1,0 +1,69 @@
+{
+  "wto-tro-cap-nghe-ca-bay-tuan-dam-phan-2027": {
+    "title": "Se un accordo esiste già, perché l’OMC continua a negoziare sui sussidi alla pesca?",
+    "summary": "Il 16 dicembre 2026, a Ginevra, l’ambasciatore della Guyana Leslie Ramsammy, presidente del Gruppo negoziale sulle regole dell’Organizzazione mondiale del commercio (OMC), ha diffuso un bilancio dei negoziati dell’anno sui sussidi alla pesca. Il suo calendario indicativo prevede sette settimane di negoziati tra marzo e novembre 2027. È una proposta di programma di lavoro, non una data per l’entrata in vigore di nuove norme.",
+    "body": [
+      {
+        "heading": "Che cosa resta da negoziare?",
+        "paragraphs": [
+          "L’accordo è stato adottato nel 2022. I negoziati supplementari riguardano i sussidi che contribuiscono alla sovraccapacità e allo sfruttamento eccessivo delle risorse ittiche, comprese le questioni sollevate dalla pesca in acque lontane. I membri discutono anche del trattamento speciale e differenziato per le economie in via di sviluppo e quelle meno sviluppate, della trasparenza e delle notifiche, nonché di un’eventuale clausola di riesame."
+        ]
+      },
+      {
+        "heading": "Che cosa significa per il Vietnam?",
+        "paragraphs": [
+          "I negoziati non hanno ancora prodotto norme supplementari definitive. Le riunioni in programma non cambiano il trattamento di un determinato sussidio. Per le autorità e le imprese vietnamite, le questioni pratiche da seguire sono quali misure di sostegno rientrerebbero nelle future norme, quali informazioni potrebbe essere necessario comunicare e come si applicherebbero le eccezioni. La sola pubblicazione del programma di lavoro del presidente non fa entrare in vigore alcun nuovo obbligo."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione: le sette settimane di negoziati sui sussidi alla pesca previste dal calendario indicativo del presidente del gruppo dell’OMC, da marzo a novembre 2027."
+    ],
+    "referenceLabels": []
+  },
+  "nasa-quarc-tin-hieu-luong-tu-may-bay-mat-dat": {
+    "title": "La NASA sperimenta un segnale quantistico tra un aereo e il suolo",
+    "summary": "Il 18 dicembre la NASA ha riferito che, durante la prima campagna di voli QUARC, è stato trasmesso un segnale quantistico tra un aereo e una stazione a terra. Le prove si sono svolte presso il Glenn Research Center della NASA, a Cleveland, in Ohio. Si è trattato di un esperimento di collegamento, non di una rete quantistica operativa.",
+    "body": [
+      {
+        "heading": "Perché portare l’esperimento in volo?",
+        "paragraphs": [
+          "In laboratorio, trasmettitore e ricevitore possono restare fermi. Quando uno dei due è a bordo di un aereo, distanza e direzione cambiano durante il volo. Stabilire un collegamento in queste condizioni è un traguardo diverso da quello di una prova a postazioni fisse in laboratorio."
+        ]
+      },
+      {
+        "heading": "Che cosa è stato provato in volo e quali sono i prossimi passi?",
+        "paragraphs": [
+          "Secondo la NASA, la prima campagna ha dimostrato che un segnale può essere trasmesso sul collegamento tra l’aereo e il suolo. Le fasi successive della ricerca devono ancora raggiungere i propri obiettivi. Questo risultato non indica quale sarebbe la velocità o l’affidabilità di un servizio completo."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Aereo della NASA durante la campagna di prove QUARC dell’ottobre 2026 a Cleveland.",
+      "La NASA sperimenta un segnale quantistico tra un aereo e il suolo."
+    ],
+    "referenceLabels": []
+  },
+  "feal-ai-phong-thi-nghiem-phan-biet-phep-do-loi": {
+    "title": "Un test in un laboratorio virtuale verifica se l’IA sa riconoscere una misura errata",
+    "summary": "Il 16 dicembre, Scale Labs, con sede negli Stati Uniti, e i suoi partner di ricerca hanno presentato FEAL, un benchmark per agenti di intelligenza artificiale in scenari di laboratorio virtuale. Su 90 famiglie di esperimenti, il modello migliore ha superato tutte le varianti in 15 famiglie. Questo dato non è il tasso di successo delle singole prove.",
+    "body": [
+      {
+        "heading": "Il benchmark mette alla prova la capacità di giudizio",
+        "paragraphs": [
+          "Un valore insolito può essere un risultato reale o un artefatto di misurazione. FEAL verifica se i modelli sanno distinguere queste due possibilità e riconoscere quando le evidenze non bastano. Gli scenari virtuali si basano su misurazioni registrate."
+        ]
+      },
+      {
+        "heading": "Che cosa non dicono i risultati",
+        "paragraphs": [
+          "Il risultato confronta i modelli all’interno del benchmark degli autori, descritto in un preprint su arXiv. Non stima la frequenza degli errori con strumenti reali né in tutte le discipline. Indica però quali decisioni meritano una verifica umana."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Un test in un laboratorio virtuale verifica se l’IA sa riconoscere una misura errata."
+    ],
+    "referenceLabels": []
+  }
+}

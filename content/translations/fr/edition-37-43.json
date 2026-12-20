@@ -1,0 +1,188 @@
+{
+  "robot-chuyen-mang-ban-dan-hai-chieu": {
+    "title": "Comment un robot saisit-il un film de quelques atomes d’épaisseur ?",
+    "summary": "Une équipe menée par l’Université du Sud-Est, en Chine, a utilisé un robot pour transférer des films semi-conducteurs d’un substrat à l’autre sans endommager l’interface. Dans l’essai rapporté, plus de 95 % des 720 dispositifs au disulfure de molybdène ont satisfait aux critères expérimentaux.",
+    "body": [
+      {
+        "heading": "La difficulté : transférer le film sans l’abîmer",
+        "paragraphs": [
+          "Le 17 décembre, l’Université du Sud-Est à Nankin et ses partenaires de l’Université de technologie de Dalian, de l’Académie des matériaux du Liaoning et de l’Université polytechnique de Hong Kong ont présenté une plateforme de transfert à sec. En passant de la surface où ils ont été formés au substrat du dispositif, ces films ultraminces peuvent se froisser, se déchirer ou être contaminés."
+        ]
+      },
+      {
+        "heading": "Le robot maîtrise la force exercée",
+        "paragraphs": [
+          "La plateforme utilise une couche de contact temporaire pour saisir puis relâcher le film en maîtrisant l’adhérence et la force. L’équipe indique une rugosité d’interface inférieure à 0,2 nanomètre sur des tranches de deux pouces et montre qu’il est possible d’empiler jusqu’à 20 couches. Selon la comparaison publiée par l’université, le transfert est environ dix fois plus efficace que la manipulation manuelle."
+        ]
+      },
+      {
+        "heading": "Le rendement des dispositifs n’est pas celui d’une usine",
+        "paragraphs": [
+          "Plus de 95 % des 720 dispositifs monocouches au disulfure de molybdène ont satisfait aux critères de l’expérience. Ce résultat n’établit ni le rendement d’une ligne de production sur tranches de 300 mm, ni les performances d’un processeur fini. Il reste à vérifier le comportement sur des substrats plus grands, la contamination et la répétabilité."
+        ]
+      },
+      {
+        "heading": "Sources primaires",
+        "paragraphs": [
+          "https://physics.seu.edu.cn/2026/1217/c23138a594701/pagem.htm | https://www.nature.com/articles/s41928-026-01747-5"
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration de Verti : comment un robot saisit-il un film de quelques atomes d’épaisseur ?"
+    ],
+    "referenceLabels": []
+  },
+  "bo-thu-quang-germanium-520-gigabit": {
+    "title": "Comment transmettre 520 gigabits par seconde sur une seule longueur d’onde ?",
+    "summary": "À Malta, dans l’État de New York, GlobalFoundries a présenté sur une plateforme de photonique sur silicium de 300 mm un dispositif qui convertit la lumière en signaux électriques. Les 520 gigabits par seconde ont été mesurés sur un composant en laboratoire, et non sur un produit commercialisé.",
+    "body": [
+      {
+        "heading": "Le récepteur doit distinguer les niveaux",
+        "paragraphs": [
+          "Un émetteur optique fait varier l’amplitude du signal pour transmettre des données. Le détecteur reconvertit ces variations lumineuses en signal électrique. Augmenter le nombre de niveaux d’amplitude permet de transmettre plus d’informations par symbole, mais rend les niveaux plus difficiles à distinguer à la réception."
+        ]
+      },
+      {
+        "heading": "Le débit est mesuré sur une seule longueur d’onde",
+        "paragraphs": [
+          "Dans Nature, le 16 décembre, GlobalFoundries rapporte qu’un détecteur au germanium sur silicium a atteint 448 gigabits par seconde avec une modulation à quatre niveaux et jusqu’à 520 avec une modulation à six niveaux, sur une seule longueur d’onde. Le détecteur a été fabriqué sur une plateforme de photonique sur silicium de 300 mm."
+        ]
+      },
+      {
+        "heading": "Un composant testé ne fait pas un émetteur-récepteur complet",
+        "paragraphs": [
+          "Les mesures ont été réalisées avec des instruments externes, sans amplificateur transimpédance intégré. Il reste à établir le taux d’erreur, l’énergie par bit et la fiabilité d’une liaison complète avant de transposer ce résultat de laboratoire aux équipements de centres de données."
+        ]
+      },
+      {
+        "heading": "Sources primaires",
+        "paragraphs": [
+          "https://www.nature.com/articles/s41586-026-11314-9 | https://doi.org/10.1038/s41586-026-11314-9"
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration de Verti : comment transmettre 520 gigabits par seconde sur une seule longueur d’onde ?"
+    ],
+    "referenceLabels": []
+  },
+  "samsung-ke-hoach-mo-rong-chip-texas-133-ty-usd": {
+    "title": "Samsung prévoit d’investir jusqu’à 133 milliards de dollars dans les puces au Texas. Quelle usine fonctionne déjà ?",
+    "summary": "Samsung prévoit de porter ses investissements cumulés dans les semi-conducteurs au Texas à 133 milliards de dollars au maximum, dont environ 75 milliards pour trois usines supplémentaires à Taylor. Il s’agit d’un projet, pas de sommes déjà dépensées ni de capacités de production en service.",
+    "body": [
+      {
+        "heading": "À quoi serviront les usines supplémentaires ?",
+        "paragraphs": [
+          "Le groupe sud-coréen Samsung Electronics a annoncé, par l’intermédiaire de Samsung Austin Semiconductor, son intention de développer ses activités à Austin et à Taylor. Il prévoit environ 75 milliards de dollars pour trois usines supplémentaires à Taylor. Elles doivent fabriquer des circuits logiques avec des procédés de 2 nanomètres et moins, notamment des puces de base pour les mémoires à haut débit, et soutenir l’assemblage avancé."
+        ]
+      },
+      {
+        "heading": "Une usine en fonctionnement ne produit pas forcément à grande échelle",
+        "paragraphs": [
+          "Selon Samsung, sa première usine de Taylor est en fonctionnement et vise la production de masse en 2027. La deuxième est en construction, avec un démarrage visé en 2030. Le plafond de 133 milliards englobe un projet antérieur de plus de 37 milliards. Il ne s’agit ni de 133 milliards supplémentaires ni d’une confirmation que les trois nouvelles usines sont terminées."
+        ]
+      },
+      {
+        "heading": "Quels signes attesteraient d’une capacité réelle ?",
+        "paragraphs": [
+          "Les commandes d’équipements, la qualification des lignes et celle des premiers produits sont des indicateurs plus solides qu’un plafond d’investissement. Les objectifs d’un groupe ne suffisent pas à établir la production, la clientèle ou les commandes d’une usine donnée."
+        ]
+      },
+      {
+        "heading": "Source primaire",
+        "paragraphs": [
+          "https://semiconductor.samsung.com/sas/local-news/samsung-electronics-to-expand-advanced-semiconductor-manufacturing-investment-in-texas-to-us133-billion/"
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration de Verti : Samsung prévoit jusqu’à 133 milliards de dollars pour les semi-conducteurs au Texas. Quelle usine fonctionne déjà ?"
+    ],
+    "referenceLabels": []
+  },
+  "cam-bien-tu-kim-cuong-buong-cong-huong-laser": {
+    "title": "Pourquoi plusieurs passages de lumière aident-ils un diamant à détecter un champ magnétique ?",
+    "summary": "Une équipe allemande a placé un diamant dans une cavité laser. Son dispositif a multiplié par 180 la sensibilité magnétique par rapport au montage de référence à passage unique. La sensibilité de l’ordre du femtotesla n’a été obtenue qu’en simulation.",
+    "body": [
+      {
+        "heading": "Lire un champ magnétique à l’aide de la lumière",
+        "paragraphs": [
+          "Des chercheurs de l’Université Humboldt de Berlin, de l’Institut Ferdinand Braun et de l’Institut Leibniz de modification des surfaces ont publié ces travaux évalués par les pairs dans Nature Communications le 17 décembre 2026. Les centres azote-lacune du diamant réagissent aux variations du champ magnétique. Le capteur mesure cette réponse par voie optique."
+        ]
+      },
+      {
+        "heading": "Deux gains à ne pas confondre",
+        "paragraphs": [
+          "Dans la cavité laser, la lumière interagit plusieurs fois avec le matériau au lieu de le traverser une seule fois. Près du seuil d’émission laser, l’équipe rapporte un contraste optique multiplié par 475 et une sensibilité magnétique multipliée par 180 par rapport à son montage à passage unique. Ces gains sont mesurés par rapport à ce dispositif précis, pas par rapport à tous les magnétomètres du commerce."
+        ]
+      },
+      {
+        "heading": "Ce qui reste à mesurer",
+        "paragraphs": [
+          "La limite imposée par le bruit de grenaille, de l’ordre du picotesla, a été extrapolée à partir des mesures. La sensibilité de l’ordre du femtotesla a été simulée pour un dispositif amélioré, sans être mesurée directement. La première prépublication date du 31 décembre 2025 ; le 17 décembre 2026 est la date de publication après évaluation par les pairs, pas celle d’une nouvelle invention. Les comparaisons les plus utiles porteront sur la sensibilité absolue et sur les performances en présence de bruit ambiant."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schéma du passage de la lumière à travers un échantillon de diamant placé entre deux miroirs, et non photographie du laboratoire."
+    ],
+    "referenceLabels": []
+  },
+  "pin-kem-chat-dien-phan-dac-van-dan-ion": {
+    "title": "Comment un électrolyte plus visqueux peut-il laisser circuler les ions zinc ?",
+    "summary": "Des chercheurs de l’Université du Shandong et de l’Université des sciences et technologies de Weifang ont testé un électrolyte aqueux à base de silice et de sorbitol. Malgré sa plus forte viscosité, des voies microscopiques permettaient aux ions zinc de circuler dans les cellules de laboratoire.",
+    "body": [
+      {
+        "heading": "Regarder les voies de transport, pas seulement la viscosité",
+        "paragraphs": [
+          "Les chercheurs chinois ont présenté l’étude acceptée pour publication le 17 décembre 2026. Ils attribuent le résultat à des voies microscopiques dans un colloïde contenant de la silice, tandis que le sorbitol réduit l’adsorption irrégulière de la silice sur l’électrode négative. Dans cette formulation, un électrolyte plus visqueux ne s’est pas traduit par un transport plus lent des ions zinc."
+        ]
+      },
+      {
+        "heading": "Deux essais distincts",
+        "paragraphs": [
+          "L’équipe rapporte que des cellules souples ont conservé 82,3 % de leur capacité initiale après 30 jours de stockage. Dans un essai de cyclage distinct, à 60 °C et 5 mA/cm², les cellules affichaient 104,9 % de leur capacité initiale après 130 cycles. Ce chiffre est rapporté à la valeur initiale retenue dans les conditions précisées : il ne s’agit pas d’un rendement énergétique supérieur à 100 %."
+        ]
+      },
+      {
+        "heading": "Quelles preuves pour un usage pratique ?",
+        "paragraphs": [
+          "Les travaux suggèrent un moyen de faciliter le passage des ions dans l’électrolyte. Pour un stockage commercial sur le réseau, il faudrait encore documenter le vieillissement sur de nombreux cycles et dans le temps, la densité énergétique et le coût à grande échelle."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schéma illustrant des voies possibles pour les ions zinc, et non micrographie."
+    ],
+    "referenceLabels": []
+  },
+  "robot-dung-mo-hinh-video-khong-tao-khung-hinh": {
+    "title": "Un robot peut-il apprendre d’un modèle vidéo sans générer de vidéo ?",
+    "summary": "Des chercheurs de NVIDIA, de l’Université technologique de Nanyang et de l’Université de Pékin ont testé si un robot pouvait agir à partir des signaux internes d’un modèle vidéo sans générer les images futures. Leur prépublication rapporte un taux de réussite moyen de 81 % sur cinq tâches réalisées avec un robot physique.",
+    "body": [
+      {
+        "heading": "Passer de la prédiction d’images à l’action",
+        "paragraphs": [
+          "La prépublication Cosmos-Latent-Policy a été déposée sur arXiv le 15 décembre 2026. L’idée est de réutiliser l’information sur les mouvements déjà présente dans un modèle vidéo. Au moment de piloter le robot, le système n’a pas besoin de générer une séquence complète d’images futures avant de commander une action."
+        ]
+      },
+      {
+        "heading": "Cinq tâches avec un robot physique",
+        "paragraphs": [
+          "La page du projet indique qu’un bras UR7e a été utilisé, avec 40 essais par tâche. Les auteurs rapportent une réussite moyenne de 81,0 %, contre 54,5 % pour le meilleur système de comparaison qu’ils ont testé. La latence nécessaire pour produire un bloc d’actions a été divisée par cinq au maximum par rapport à leur modèle de départ. Cela ne signifie pas que la tâche entière s’achève cinq fois plus vite."
+        ]
+      },
+      {
+        "heading": "Les performances dans d’autres contextes restent à établir",
+        "paragraphs": [
+          "Les résultats proviennent d’une prépublication non évaluée par les pairs. Cinq tâches réalisées dans une configuration limitée ne démontrent ni des capacités générales du robot, ni la sécurité en production. Des essais indépendants avec d’autres objets, éclairages et équipements permettraient de vérifier si les performances se maintiennent."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schéma de Verti : les signaux d’une caméra guident un bras robotisé. Ce n’est pas une image de l’expérience."
+    ],
+    "referenceLabels": []
+  }
+}

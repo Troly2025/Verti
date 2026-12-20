@@ -1,0 +1,112 @@
+{
+  "pear-go-robot-hoc-tu-nhiem-vu-nho": {
+    "title": "Perché addestrare un robot un piccolo gesto alla volta?",
+    "summary": "In un preprint del 17 dicembre, un gruppo della National University of Singapore ha presentato PEAR-Go, un metodo per scomporre un compito lungo in azioni più brevi e verificabili. Nel simulatore LIBERO, il gruppo ha riportato un tasso di successo del 76,5%, contro il 73,4% del metodo di riferimento.",
+    "body": [
+      {
+        "heading": "Prima esercitarsi sulle singole azioni, poi affrontare il compito completo",
+        "paragraphs": [
+          "Un compito lungo può fallire in qualunque fase. Se un tentativo di addestramento conta solo quando riesce tutta la sequenza, il robot rischia di non ricevere un riscontro utile anche quando esegue correttamente i primi movimenti. Gli autori lo addestrano prima su azioni più semplici e poi le combinano in compiti più lunghi."
+        ]
+      },
+      {
+        "heading": "Il risultato riguarda un benchmark in simulazione",
+        "paragraphs": [
+          "Nel proprio ambiente di prova, il gruppo ha riportato anche un minore impiego di risorse di addestramento e di token di inferenza. Nel confronto tra gli addestramenti sono state utilizzate GPU di generazioni diverse: il solo numero di ore, quindi, non dimostra un risparmio valido in generale. Il lavoro è un preprint e non dimostra che lo stesso tasso di successo si ottenga con robot reali."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Perché addestrare un robot un piccolo gesto alla volta?"
+    ],
+    "referenceLabels": []
+  },
+  "ai-kinh-hien-vi-ban-do-phan-tu-nao-chuot": {
+    "title": "Una mappa molecolare di circa 370.000 cellule del tessuto cerebrale del topo",
+    "summary": "In uno studio pubblicato il 18 dicembre, Yumin Lian e colleghi di HHMI Janelia, Human Technopole e Johns Hopkins University hanno combinato microscopia e apprendimento automatico per studiare le molecole nel tessuto cerebrale di topi maschi. I ricercatori hanno caratterizzato circa 370.000 cellule e misurato fino a 46 proteine e 79 tipi di RNA.",
+    "body": [
+      {
+        "heading": "Perché la posizione conta",
+        "paragraphs": [
+          "Una misurazione complessiva può indicare quali molecole sono presenti in un campione, ma non in quale cellula si trovino né in quale punto del tessuto. La mappatura spaziale conserva queste informazioni e permette di confrontare la distribuzione delle caratteristiche molecolari nei diversi tipi di cellule."
+        ]
+      },
+      {
+        "heading": "Che cosa significa il numero 370.000?",
+        "paragraphs": [
+          "È il numero di cellule caratterizzate nei campioni dello studio. Non si tratta della mappatura di un cervello umano. È ricerca di base su tessuti animali, non un metodo di diagnosi o di trattamento."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Una mappa molecolare di circa 370.000 cellule del tessuto cerebrale del topo."
+    ],
+    "referenceLabels": []
+  },
+  "ai-nghien-cuu-con-nguoi-giam-sat-quyet-dinh": {
+    "title": "Quando l’IA aiuta nella ricerca, chi la supervisiona riesce a seguirne le decisioni?",
+    "summary": "Il 18 dicembre OpenAI ha riferito i risultati di un’indagine interna su quanto i ricercatori avessero compreso le decisioni prese dai loro agenti di IA. Tra le domande a cui i partecipanti hanno provato a rispondere, quelle sulle decisioni giudicate più importanti hanno ottenuto il 51% di risposte corrette, contro il 33% atteso scegliendo a caso. L’indagine non misurava se le decisioni dell’IA fossero corrette.",
+    "body": [
+      {
+        "heading": "Supervisionare non significa soltanto leggere il risultato finale",
+        "paragraphs": [
+          "Un agente può scegliere un approccio senza che chi lo supervisiona si accorga di ogni decisione intermedia. OpenAI ha posto ai ricercatori domande su sessioni di lavoro recenti, a posteriori. Il risultato di questa indagine interna non va generalizzato a tutte le organizzazioni o a tutti i compiti."
+        ]
+      },
+      {
+        "heading": "Un’altra risposta è limitare ciò che si può delegare",
+        "paragraphs": [
+          "Sempre il 18 dicembre, Anthropic ha annunciato l’intenzione di limitare l’assistenza del prossimo modello Opus in alcuni tipi di ricerca sull’addestramento dei modelli. È una modifica delle regole ancora da attuare, non una prova indipendente della sua efficacia. Le due comunicazioni sollevano una questione pratica di governance: prima di un passaggio irreversibile, chi ne è responsabile sa che cosa ha deciso il sistema?"
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Quando l’IA aiuta nella ricerca, chi la supervisiona riesce a seguirne le decisioni?"
+    ],
+    "referenceLabels": []
+  },
+  "wipo-sach-cong-nghe-xanh-phuc-hoi-he-sinh-thai": {
+    "title": "Ripristinare gli ecosistemi: che cosa misurare oltre al numero di alberi piantati?",
+    "summary": "Il 17 dicembre l’Organizzazione mondiale della proprietà intellettuale (OMPI) ha inserito nel proprio catalogo la sintesi dell’edizione del Green Technology Book dedicata al ripristino degli ecosistemi colpiti dai cambiamenti climatici. La pubblicazione riguarda terre emerse, oceani, acque dolci e criosfera ed esamina come la tecnologia possa aiutare a monitorare i risultati.",
+    "body": [
+      {
+        "heading": "Piantare alberi non significa necessariamente ripristinare un ecosistema",
+        "paragraphs": [
+          "Dopo la piantumazione, un’area può sembrare più verde senza che il suolo, i flussi d’acqua o la biodiversità si siano ripresi. Il libro esamina le funzioni degli ecosistemi: se i suoli trattengono più acqua, se i fiumi tornano a collegarsi con le pianure alluvionali e se ricompaiono le specie autoctone. Servono indicatori diversi a seconda del luogo."
+        ]
+      },
+      {
+        "heading": "La tecnologia aiuta a misurare i risultati, ma non dimostra da sola il successo",
+        "paragraphs": [
+          "Le immagini satellitari facilitano il confronto nel tempo dei cambiamenti su vaste aree; le osservazioni sul campo aiutano a verificare che cosa sia cambiato davvero. Prima di attribuire un risultato a un intervento di ripristino, occorre definire una situazione iniziale, protrarre il monitoraggio per un periodo significativo e tenere conto delle condizioni locali. La sintesi è un documento di riferimento, non un bando di finanziamento né una prova relativa a un progetto specifico in Vietnam."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Ripristinare gli ecosistemi: che cosa misurare oltre al numero di alberi piantati?"
+    ],
+    "referenceLabels": []
+  },
+  "micron-marcy-dong-goi-bo-nho-hbm": {
+    "title": "Micron prevede un impianto da 25 miliardi di dollari nello Stato di New York per il packaging delle memorie HBM",
+    "summary": "Micron ha annunciato un investimento previsto di 25 miliardi di dollari in un impianto per il packaging di memorie ad alta larghezza di banda (HBM) a Marcy, nello Stato di New York. L’azienda punta ad avviare la produzione nel 2031. Il progetto riguarda nuova capacità prevista, non un impianto già in funzione.",
+    "body": [
+      {
+        "heading": "Perché tenere la memoria vicina al processore?",
+        "paragraphs": [
+          "I processori per l’IA prelevano continuamente dati dalla memoria. La tecnologia HBM impila più die di memoria vicino al processore. Numerosi collegamenti paralleli permettono di spostare più dati contemporaneamente in poco spazio. Il packaging non consiste soltanto nel racchiudere i componenti in un involucro: significa assemblarli, collegarli e collaudarli."
+        ]
+      },
+      {
+        "heading": "Una linea pilota non è produzione in grandi volumi",
+        "paragraphs": [
+          "Micron prevede di usare dal 2028 una parte della camera bianca esistente di Wolfspeed a Marcy per una linea pilota a basso volume, come passaggio verso la produzione. Il 2028 e il 2031 sono obiettivi, non date di consegna. I campioni e la produzione convalidati dai clienti saranno indicatori più solidi dei progressi."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Micron prevede un impianto da 25 miliardi di dollari nello Stato di New York per il packaging delle memorie HBM."
+    ],
+    "referenceLabels": []
+  }
+}

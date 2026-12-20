@@ -1,0 +1,337 @@
+{
+  "pin-the-ran-vi-sao-can-luc-ep": {
+    "title": "Pourquoi les batteries tout solide ont-elles encore besoin de pression ?",
+    "summary": "Le 19 décembre, Chaochao Wei et ses collègues, issus d’une collaboration réunissant notamment l’université Lingnan, l’université des sciences et technologies de Huazhong et l’université d’Oxford, ont présenté un essai de batterie au lithium tout solide. Les cellules testées ont conservé 70,1 % de leur capacité après 2 500 cycles à 2C sous une pression d’empilement de 2,5 MPa.",
+    "body": [
+      {
+        "heading": "Deux surfaces solides ne comblent pas spontanément un interstice",
+        "paragraphs": [
+          "Le lithium quitte l’électrode ou s’y dépose au fil de la charge et de la décharge. De petits interstices peuvent se former entre électrode et électrolyte. La pression aide à maintenir le contact. L’équipe a modifié à la fois l’électrolyte et l’électrode pour mieux stabiliser leur interface."
+        ]
+      },
+      {
+        "heading": "Les conditions de l’essai doivent se lire ensemble",
+        "paragraphs": [
+          "Les 2 500 cycles ont été mesurés à 2C sous une pression d’empilement de 2,5 MPa, et 70,1 % de la capacité a été conservée. Ce n’est ni un essai à pression atmosphérique ni un résultat obtenu sur une batterie commerciale. Les cellules de plus grande taille devront être validées aux pressions et dans les conditions d’utilisation pertinentes."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Pourquoi les batteries tout solide ont-elles encore besoin de pression ?"
+    ],
+    "referenceLabels": []
+  },
+  "vat-lieu-tu-dien-polyimide-250-do": {
+    "title": "Un matériau pour condensateurs testé à 250 °C : qu’a-t-on mesuré ?",
+    "summary": "Dong-Duan Liu et ses collègues, parmi lesquels des chercheurs des universités du Hunan et Tsinghua en Chine, ont présenté le 18 décembre des essais sur un diélectrique en polyimide. À 250 °C, le matériau testé a restitué 4,68 joules par centimètre cube, avec un rendement énergétique supérieur à 90 %.",
+    "body": [
+      {
+        "heading": "Pourquoi la chaleur met les condensateurs à rude épreuve",
+        "paragraphs": [
+          "Un condensateur stocke de l’énergie dans le champ électrique entre ses électrodes. Le diélectrique qui les sépare doit limiter le courant de fuite, ce qui devient plus difficile quand la température monte. Les chercheurs ont ajusté la structure des chaînes du polymère pour réduire le mouvement des charges à l’origine des pertes."
+        ]
+      },
+      {
+        "heading": "Un échantillon de matériau n’est pas un composant encapsulé",
+        "paragraphs": [
+          "L’étude indique 7,30 joules par centimètre cube à 200 °C et 4,68 à 250 °C. Ces valeurs concernent le matériau dans les conditions expérimentales de l’étude. Un condensateur commercial exige aussi des électrodes, un boîtier et la validation de sa fiabilité : ces chiffres ne sont donc pas des caractéristiques nominales d’un produit."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Un matériau pour condensateurs testé à 250 °C : qu’a-t-on mesuré ?"
+    ],
+    "referenceLabels": []
+  },
+  "erc-xet-tai-tro-khi-ai-giai-bai-toan": {
+    "title": "Et si l’IA résolvait une partie d’un projet de recherche avant la décision de financement ?",
+    "summary": "Le 18 décembre, le Conseil scientifique du Conseil européen de la recherche (ERC) a adressé une recommandation à ses comités et évaluateurs. Si un objectif du projet est atteint pendant l’instruction du dossier, le comité doit évaluer ce qui reste à faire, que la solution soit venue de l’IA ou d’un autre chercheur.",
+    "body": [
+      {
+        "heading": "La proposition entière n’est pas automatiquement écartée",
+        "paragraphs": [
+          "Un projet peut rester pertinent s’il aborde d’autres problèmes ouverts ou propose une nouvelle approche utile. L’ERC demande aux évaluateurs d’appliquer le même principe à toutes les candidatures d’un appel. Cette recommandation n’interdit pas l’IA et ne signifie pas que chaque réponse produite par un modèle est vérifiée."
+        ]
+      },
+      {
+        "heading": "Expliciter l’apport qui reste à fournir",
+        "paragraphs": [
+          "Les candidats peuvent mieux distinguer les résultats attendus, les méthodes et les contributions réutilisables. Si un résultat est publié ailleurs en premier, l’évaluateur doit encore pouvoir discerner les questions qui demeurent et ce qui différencie l’approche proposée."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Et si l’IA résolvait une partie d’un projet de recherche avant la décision de financement ?"
+    ],
+    "referenceLabels": []
+  },
+  "doe-genesis-20-trieu-ha-tang-ai-khoa-hoc": {
+    "title": "Le département américain de l’Énergie annonce jusqu’à 20 millions de dollars pour les infrastructures d’IA au service de la science",
+    "summary": "Le 2 décembre, le département américain de l’Énergie a annoncé jusqu’à 20 millions de dollars de financement pour faire avancer la plateforme Genesis Mission. L’accent porte sur les logiciels, les données et les outils partagés pour la recherche, et non sur le simple entraînement d’un nouveau modèle d’IA.",
+    "body": [
+      {
+        "heading": "Pourquoi l’infrastructure compte-t-elle ?",
+        "paragraphs": [
+          "Un résultat scientifique requiert des données traçables, des conditions de mesure connues et des étapes de traitement documentées. Une infrastructure partagée peut aider les outils d’analyse à utiliser des données d’entrée cohérentes et permettre à une autre équipe de vérifier les résultats. Une annonce de financement n’est pas une liste de subventions attribuées."
+        ]
+      },
+      {
+        "heading": "Date limite et admissibilité",
+        "paragraphs": [
+          "Le DOE indique le 15 janvier 2027 à 17 h, heure normale de l’Est des États-Unis, soit 23 h le même jour à Genève. Consultez les documents de l’appel pour les conditions de participation et le rôle des partenaires ; rien ne permet de supposer qu’un établissement vietnamien peut candidater directement. Le dossier doit comprendre un établissement chef de file et au moins un partenaire ; les bénéficiaires doivent rejoindre le consortium avant l’attribution du financement."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Le département américain de l’Énergie annonce jusqu’à 20 millions de dollars pour les infrastructures d’IA au service de la science"
+    ],
+    "referenceLabels": []
+  },
+  "wipo-icann-tam-dung-phan-doi-ten-mien-gtld-moi": {
+    "title": "L’OMPI suspend à partir du 19 décembre le dépôt d’objections aux nouveaux domaines de premier niveau",
+    "summary": "À compter du 19 décembre 2026 à 2 h, heure de Genève, le Centre d’arbitrage et de médiation de l’Organisation Mondiale de la Propriété Intellectuelle (OMPI) cesse temporairement d’accepter deux types d’objections dans le cycle 2026 de nouveaux domaines génériques de premier niveau. La pause dure jusqu’au 4 janvier 2027 à 17 h, heure de Genève. L’ICANN avait annoncé ce calendrier ; la date limite du 16 mars 2027 est inchangée.",
+    "body": [
+      {
+        "heading": "Quelles objections sont concernées ?",
+        "paragraphs": [
+          "Le domaine de premier niveau est ce qui suit le dernier point, par exemple .com. Pour le cycle 2026, le Centre de l’OMPI traite les objections fondées sur des droits, notamment de marque, et les objections pour risque de confusion entre une chaîne de caractères et un domaine de premier niveau existant ou une autre chaîne proposée.",
+          "L’OMPI demande de ne déposer aucune de ces objections pendant la pause, car les dossiers ne seront pas acceptés. Cela concerne les chaînes proposées avant leur intégration au système de noms de domaine. Il ne s’agit pas d’une suspension de tous les litiges concernant les noms de domaine existants."
+        ]
+      },
+      {
+        "heading": "Les candidatures publiques restent accessibles",
+        "paragraphs": [
+          "La Société pour l’attribution des noms de domaine et des numéros sur Internet (ICANN) indique que les parties publiques des candidatures restent accessibles dans son système de publication. Le forum de commentaires fait exception : fermé durant la pause, il rouvrira le 4 janvier.",
+          "L’ICANN a intégré la pause à la période de consultation et d’objections. La date limite du 16 mars 2027 n’a pas changé. Cet intervalle permet d’examiner les chaînes pertinentes et de consulter les instructions de l’OMPI pour les deux procédures plutôt que de tenter un dépôt durant la suspension."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Vue de face de baies de serveurs au NERSC. Photo d’archives illustrative, sans lien avec les infrastructures de l’ICANN ou de l’OMPI.",
+      "Chronologie de la suspension, de la réouverture et de la date limite inchangée pour les objections dans le cycle 2026 de nouveaux gTLD"
+    ],
+    "referenceLabels": [
+      "OMPI : objections fondées sur des droits",
+      "ICANN : annonce du 3 décembre relative à la pause des opérations",
+      "Photo d’illustration et licence CC0"
+    ]
+  },
+  "loihi-2-ai-mo-hinh-ngon-ngu-2-5-watt": {
+    "title": "Une puce inspirée du cerveau fait tourner un modèle de langage à 2,5 watts. Que mesure ce chiffre ?",
+    "summary": "Des chercheurs de l’université de Californie à Santa Cruz ont travaillé avec Intel pour exécuter un modèle de langage expérimental sur la plateforme de recherche Loihi 2. L’étude de Rui-Jie Zhu et de ses collègues est parue dans Nature Computational Science le 16 décembre 2026. Deux jours plus tard, l’université a annoncé environ 100 jetons par seconde à 2,5 watts dans le dispositif expérimental.",
+    "body": [
+      {
+        "heading": "Repenser les calculs, pas seulement la puce",
+        "paragraphs": [
+          "Pour produire le jeton suivant, les modèles de langage effectuent généralement de nombreuses multiplications de matrices. L’équipe dirigée par Jason Eshraghian a conçu un modèle qui remplace des calculs essentiels par des opérations plus simples et réduit la quantité de données à stocker et à déplacer. Elle a travaillé avec Intel pour l’exécuter sur Loihi 2, un matériel conçu pour traiter l’information à mesure que les événements surviennent."
+        ]
+      },
+      {
+        "heading": "2,5 watts ne représentent pas la consommation de tout un système",
+        "paragraphs": [
+          "Le résultat concerne un essai de génération de texte après l’entraînement. Un jeton est une unité de texte définie par l’outil de segmentation ; il peut ne correspondre qu’à une partie d’un mot. Les 2,5 watts et les quelque 100 jetons par seconde doivent être lus ensemble et rapportés au dispositif décrit. Ces chiffres ne couvrent ni l’énergie d’entraînement ni la consommation d’un service complet en production.",
+          "Les chercheurs décrivent trois tailles de modèle. On ne peut pas leur appliquer à toutes les chiffres publiés ni comparer ces résultats aux services d’IA commerciaux sans connaître la taille testée, le périmètre de mesure, la qualité des réponses et les conditions d’essai."
+        ]
+      },
+      {
+        "heading": "La prochaine étape : comparer la même tâche à qualité égale",
+        "paragraphs": [
+          "Pour voir si les gains dépassent le laboratoire, il faut comparer les systèmes sur les mêmes tâches, à qualité de sortie et données d’entrée équivalentes, avec un périmètre de mesure identique pour les processeurs, la mémoire, les systèmes hôtes et les éléments associés. C’est une piste pour l’inférence à faible puissance, pas la preuve que les téléphones actuels peuvent déjà utiliser ce système."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Gros plan illustratif d’une carte électronique ; il ne représente ni Loihi 2 ni le dispositif d’essai de l’université de Californie à Santa Cruz"
+    ],
+    "referenceLabels": [
+      "UC Santa Cruz : dispositif et chiffres annoncés le 18 décembre",
+      "Dépôt de code des chercheurs",
+      "Séquence illustrative d’une carte électronique",
+      "Licence Pexels"
+    ]
+  },
+  "an-do-horizon-europe-hop-tac-nghien-cuu": {
+    "title": "L’Inde rejoint Horizon Europe. Qu’est-ce qui change pour les équipes de recherche ?",
+    "summary": "L’Union européenne et l’Inde ont signé à Bruxelles, le 16 décembre 2026, un accord d’association de l’Inde à Horizon Europe. La délégation de l’UE indique qu’il couvre le pilier II, consacré aux défis mondiaux et à la compétitivité industrielle, et qu’il devrait prendre effet le 1er janvier 2027 une fois les procédures requises achevées.",
+    "body": [
+      {
+        "heading": "De la coopération au cas par cas à l’association au programme",
+        "paragraphs": [
+          "L’UE et l’Inde disposent depuis 2001 d’un accord de coopération scientifique et technologique, renouvelé jusqu’en 2030. L’association ajoute un autre mécanisme : dans les domaines couverts, les organisations d’un pays associé peuvent participer et solliciter un financement à des conditions généralement similaires à celles des organisations de l’UE, en contrepartie d’une contribution financière au programme.",
+          "L’accès ne garantit pas une subvention. Les équipes doivent trouver un appel adapté, former un consortium si nécessaire et se soumettre à l’évaluation habituelle. Les critères d’admissibilité, les rôles possibles et les restrictions éventuelles dépendent de chaque appel."
+        ]
+      },
+      {
+        "heading": "Pourquoi le pilier II est important",
+        "paragraphs": [
+          "Le pilier II soutient la recherche collaborative sur des défis communs, notamment les technologies numériques, l’industrie, le climat, l’énergie et la mobilité. L’association offre un cadre partagé pour répondre à des appels précis, plutôt que de négocier un programme distinct pour chaque projet.",
+          "Les 93,5 milliards d’euros indiqués par la Commission européenne représentent le budget global d’Horizon Europe pour 2021–2027, non une enveloppe réservée à l’Inde. La délégation de l’UE a donné le 1er janvier comme date de démarrage prévue. Le communiqué conjoint confirme la signature, pas l’achèvement de toutes les formalités."
+        ]
+      },
+      {
+        "heading": "Ce que les équipes de recherche peuvent en retenir",
+        "paragraphs": [
+          "Le cas indien souligne trois questions : quelles parties du programme sont couvertes, qui peut entrer dans un consortium et qui finance le travail de chaque partenaire ? Le Viet Nam ne devient pas admissible au titre de cet accord. Pour un projet donné, il faut vérifier les règles par pays de l’appel et discuter du financement avec le consortium envisagé avant de préparer un budget."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Photo de groupe lors de la visite à la Commission européenne à Bruxelles, le 16 décembre 2026"
+    ],
+    "referenceLabels": [
+      "Délégation de l’UE en Inde : pilier II et calendrier prévu",
+      "Commission européenne : coopération avec l’Inde et budget global du programme",
+      "Photographies de la visite à Bruxelles le 16 décembre",
+      "Licence photographique CC BY 4.0"
+    ]
+  },
+  "ha-tinh-linxon-luoi-dien-zurich": {
+    "title": "À Zurich, Hà Tĩnh et Linxon discutent des infrastructures du réseau électrique",
+    "summary": "Le 17 décembre 2026 à Zurich, une délégation de la province vietnamienne de Hà Tĩnh a rencontré Linxon pour explorer des pistes de coopération en matière de transport d’électricité, de postes électriques et d’infrastructures énergétiques. Les deux parties ont convenu de poursuivre les échanges techniques ; aucun contrat ni appel d’offres n’a été annoncé.",
+    "body": [
+      {
+        "heading": "Qui a rencontré qui ?",
+        "paragraphs": [
+          "La réunion s’est tenue en marge du forum Vietnam Business & Investment Outlook 2027, coorganisé par le Forum économique Suisse–Vietnam (SVEF), l’ambassade du Viet Nam en Suisse et son bureau commercial. Le secrétaire provincial du Parti, Nguyễn Duy Lâm, dirigeait la délégation de Hà Tĩnh. Linxon était représentée par le responsable régional Thomas Rechsteiner.",
+          "La province a expliqué le rôle de la zone économique de Vũng Áng et demandé à Linxon d’examiner les besoins locaux en matière de transport d’électricité, de postes et d’infrastructures énergétiques. Linxon s’est intéressée aux plans et à la liste des projets de la province. Selon cette dernière, les deux parties ont convenu de continuer à échanger des informations et de mettre en relation leurs équipes techniques."
+        ]
+      },
+      {
+        "heading": "Des mises en relation dans les deux sens, pas un appel d’offres",
+        "paragraphs": [
+          "La délégation a rencontré l’ambassade du Viet Nam en Suisse le 18 décembre. D’après le service des affaires étrangères de Hà Tĩnh, la province examinera sa liste de projets et précisera ses besoins de coopération à l’intention de l’ambassade et de partenaires éventuels. Dans l’autre sens, elle a sollicité de l’aide pour mettre ses filières textiles, thé, produits du bois et produits agricoles transformés en contact avec des importateurs et distributeurs suisses.",
+          "Il s’agit de demandes de mise en relation et de démarches préparatoires, non d’une liste d’acheteurs, d’une invitation à soumissionner ou d’une décision d’investissement. Il faudra vérifier si l’organisme compétent publie un projet nommé, un cahier des charges, des critères d’admissibilité et une échéance."
+        ]
+      },
+      {
+        "heading": "L’accord commercial est signé, mais pas encore en vigueur",
+        "paragraphs": [
+          "Le Viet Nam et l’Association européenne de libre-échange (AELE) ont signé leur accord de libre-échange le 18 octobre 2026. L’AELE indique que l’entrée en vigueur est toujours en attente. Les entreprises peuvent se préparer aux règles d’origine et aux normes, mais ne devraient pas établir leurs prix en supposant que les préférences sont déjà applicables."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Centre de Zurich en 2020, illustration d’archives ; ce n’est pas une photo de la réunion",
+      "Schéma de la réunion à l’examen des projets prévu par la province"
+    ],
+    "referenceLabels": [
+      "Service des affaires étrangères de Hà Tĩnh : suivi auprès de l’ambassade",
+      "Agence vietnamienne d’information : compte rendu du forum économique de Zurich",
+      "AELE : état de l’entrée en vigueur de l’accord",
+      "Linxon : domaines d’activité",
+      "Photo d’archives de Zurich : Lovasoa, CC0",
+      "Déclaration de mise à disposition de la photographie sous CC0"
+    ]
+  },
+  "wipo-pct-ho-tro-ky-thuat-2026-viet-nam": {
+    "title": "Comment l’OMPI aide-t-elle les pays à utiliser le système international de dépôt de brevets ?",
+    "summary": "Le 18 décembre 2026, le Bureau international de l’Organisation Mondiale de la Propriété Intellectuelle (OMPI) a publié un rapport actualisé sur l’assistance technique au titre du Traité de coopération en matière de brevets (PCT). Pour 2026, il fait état de plus de 65 activités, de plus de 80 pays éligibles à une réduction des taxes du PCT concernés et de plus de 7 500 participants. Le Viet Nam figure dans une activité régionale tenue en novembre en Thaïlande.",
+    "body": [
+      {
+        "heading": "Du dépôt électronique à l’examen des brevets",
+        "paragraphs": [
+          "Le rapport couvre la formation des utilisateurs d’ePCT, l’appui aux agents des offices récepteurs qui traitent les demandes et le renforcement des capacités d’examen. En 2026, les activités en présentiel et à distance étaient presque à parts égales.",
+          "Pour 2025, l’OMPI recense plus de 50 activités, plus de 65 pays éligibles à une réduction des taxes et plus de 5 000 participants. Ces chiffres mesurent l’ampleur de l’assistance technique, non le nombre de brevets délivrés, de demandes déposées ou de bénéficiaires de réductions."
+        ]
+      },
+      {
+        "heading": "Où le Viet Nam apparaît-il dans le rapport ?",
+        "paragraphs": [
+          "L’annexe II, page 6, cite le Viet Nam parmi les origines des participants au séminaire régional PCT de l’ASEAN et aux activités Future Growth en Thaïlande en novembre 2026. Le programme comprenait des visites d’entreprises et un séminaire. Le chiffre de 22 concerne l’ensemble de l’activité, et non les Vietnamiens ; aucun effectif propre au Viet Nam n’est donné.",
+          "L’annexe de 2025 mentionne aussi le Viet Nam pour une formation en ligne en octobre et une deuxième phase à Singapour en novembre. Le Groupe de travail est invité à prendre note du rapport révisé. La reprise de sa réunion est prévue du 26 au 28 janvier 2027 à Genève. Le rapport n’annonce ni nouveau financement ni modification des règles du PCT."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Siège de l’OMPI à Genève, photo d’archives illustrative, et non le séminaire en Thaïlande.",
+      "Schéma comparant les activités d’assistance technique, les pays touchés et la participation en 2025 et 2026."
+    ],
+    "referenceLabels": [
+      "Notice du document de l’OMPI publié le 18 décembre",
+      "Calendrier de la reprise de la réunion, du 26 au 28 janvier 2027",
+      "Photo d’archives et licence CC BY 3.0"
+    ]
+  },
+  "wipo-thai-lan-growth-connect-nhan-hieu": {
+    "title": "Thaïlande : où les exportateurs doivent-ils protéger leurs marques en priorité ?",
+    "summary": "Du 8 au 11 décembre 2026, vingt entreprises thaïlandaises des secteurs de la santé et du bien-être ont participé à Growth Connect à Bangkok. Le Bureau de Singapour de l’Organisation Mondiale de la Propriété Intellectuelle (OMPI) et l’Agence nationale de l’innovation de Thaïlande ont organisé le programme avec l’appui du Département thaïlandais de la propriété intellectuelle. L’objectif était de prévoir la protection des marques dès la préparation de l’entrée sur le marché, plutôt que de la traiter comme une formalité après le lancement.",
+    "body": [
+      {
+        "heading": "Le formulaire de dépôt n’est pas le point de départ",
+        "paragraphs": [
+          "Lors du forum du 9 décembre, un spécialiste de l’OMPI s’est appuyé sur l’exemple d’un dispositif médical pour comparer les dépôts nationaux directs et le système de Madrid. Les participants ont recensé les marques prioritaires, les marchés cibles, les dates de lancement et les étapes commerciales, puis examiné la titularité, les recherches d’antériorité, les classes de produits et services et les coûts de dépôt et de maintien.",
+          "Les fournisseurs de composants peuvent eux aussi avoir intérêt à développer leur marque. Leur public peut être formé d’acheteurs professionnels plutôt que de consommateurs en magasin. Mais enregistrer le nom de l’entreprise dans son propre pays ne revient pas à le protéger comme marque sur un marché d’exportation."
+        ]
+      },
+      {
+        "heading": "Du forum aux portefeuilles individuels",
+        "paragraphs": [
+          "Le 11 décembre, les organisateurs ont mené des consultations approfondies auprès d’entreprises sélectionnées. Ils ont examiné les demandes et enregistrements thaïlandais existants et relevé les lacunes des portefeuilles. Selon l’OMPI, les partenaires étudient un suivi début 2027. Le chiffre de vingt concerne les entreprises présentes, non des marques enregistrées. L’annonce ne donne aucun résultat d’enregistrement sur un marché quelconque.",
+          "Pour les exportateurs vietnamiens, un point de départ concret : sur quels marchés existe-t-il un véritable projet de vente, qui détient la marque et a-t-on cherché si le nom y est déjà utilisé ou enregistré ? Les réponses aident à établir des priorités avant de comparer les voies de dépôt."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Bâtiments autour de Ratchaprasong, à Bangkok. Photo illustrative, et non photo de l’événement.",
+      "Choisir d’abord ses marchés : schéma rédactionnel"
+    ],
+    "referenceLabels": [
+      "Photo illustrative et licence CC0"
+    ]
+  },
+  "wipo-mong-co-cap-phep-tep-3d": {
+    "title": "Vendre un fichier 3D, est-ce céder le droit d’auteur ?",
+    "summary": "L’Organisation Mondiale de la Propriété Intellectuelle (OMPI) et l’Office de la propriété intellectuelle de Mongolie ont lancé à Oulan-Bator, du 30 novembre au 2 décembre 2026, un projet pour aider les créateurs à proposer leurs contenus 3D et numériques sur les marchés internationaux. Vingt-cinq créateurs ont participé à l’atelier inaugural, où ils se sont exercés à négocier des licences, à rédiger des contrats et à choisir des places de marché.",
+    "body": [
+      {
+        "heading": "L’acheteur reçoit un fichier ; le contrat fixe les usages autorisés",
+        "paragraphs": [
+          "Payer pour télécharger un modèle ne suffit pas à déterminer si l’acheteur peut vendre des impressions physiques, employer le modèle dans un jeu ou redistribuer le fichier. Ce sont des usages distincts. Une licence claire peut préciser qui peut utiliser le fichier, à quelle fin et pour combien de temps, et si la modification ou la redistribution est autorisée. Mieux vaut régler ces questions avant la remise du fichier qu’après un litige.",
+          "Les exercices portaient sur la négociation de licences de droit d’auteur et la rédaction de clauses commerciales. Les participants ont aussi appris à choisir une plateforme, à étiqueter leurs actifs numériques et à exploiter les données des plateformes pour améliorer les fiches produits. Les séances sur l’intelligence artificielle générative ont abordé la protection des contenus avec l’arrivée de ces outils dans la production numérique."
+        ]
+      },
+      {
+        "heading": "Le patrimoine culturel est un point de départ, pas un résultat commercial",
+        "paragraphs": [
+          "Le 2 décembre, les participants ont visité le musée du palais du Bogd Khaan et le fabricant d’objets artisanaux traditionnels Khaadyn Ger. Ils ont exploré l’architecture, les arts décoratifs et les jeux traditionnels pour y puiser des idées. Selon l’OMPI, les étapes suivantes prévoient la création de contenus, du mentorat en ligne et une boîte à outils pratique de propriété intellectuelle en mongol. Le communiqué ne fait état d’aucune vente, signature de contrat ou recette."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Place Sükhbaatar à Oulan-Bator en 2023. Photo illustrative, et non photo de l’atelier.",
+      "Quels droits accompagnent un fichier 3D ? Schéma rédactionnel"
+    ],
+    "referenceLabels": [
+      "Photo illustrative et licence CC0"
+    ]
+  },
+  "wipo-slovakia-man-hinh-chu-noi": {
+    "title": "Pourquoi utiliser le braille quand un appareil peut lire à voix haute ?",
+    "summary": "Comment vérifier une suite de chiffres alors qu’on écoute déjà quelqu’un au téléphone ? En Slovaquie, Michal Tkáčik s’est servi d’une plage braille actualisable pour ce type de tâche. Dans un portrait publié le 18 décembre en amont de la Journée mondiale du braille, le 4 janvier, le Consortium pour des livres accessibles, dirigé par l’Organisation Mondiale de la Propriété Intellectuelle (OMPI), s’appuie sur son expérience pour illustrer la complémentarité de deux technologies d’assistance.",
+    "body": [
+      {
+        "heading": "Un afficheur qui se lit au toucher plutôt qu’à la lumière",
+        "paragraphs": [
+          "Une plage braille actualisable comporte une rangée de petites cellules. Des picots se soulèvent pour former les caractères braille, puis changent lorsque l’utilisateur passe à la partie suivante du texte. Une personne qui lit le braille peut ainsi vérifier un caractère au toucher sans introduire une autre voix dans la conversation.",
+          "Tkáčik a travaillé au service des réclamations d’une compagnie d’assurance. La bibliothèque slovaque pour personnes aveugles Matej Hrebenda de Levoča le présente comme le coordinateur principal de l’Autorité slovaque du braille. Son expérience n’implique pas que tous les lecteurs préfèrent le même format. La synthèse vocale peut être pratique pour une lecture continue ; le braille peut faciliter la vérification de l’orthographe, la relecture à son propre rythme ou le contrôle de chiffres un à un."
+        ]
+      },
+      {
+        "heading": "Laisser le choix aux lecteurs",
+        "paragraphs": [
+          "En Slovaquie, Tkáčik a aidé la bibliothèque nationale pour personnes aveugles à proposer des livres en braille numérique en complément des éditions en relief. Avec le soutien du ministère slovaque de la Culture, il a aussi contribué à créer un centre de transcription de manuels en braille. L’OMPI souligne que ce centre ne peut encore produire qu’un nombre limité d’ouvrages.",
+          "Le Consortium pour des livres accessibles élargit l’accès aux livres en braille, audio, texte électronique et grands caractères. Pour les éditeurs numériques, il ne faut pas considérer l’audio comme l’unique voie d’accessibilité. Rendre le texte de base lisible par les technologies d’assistance permet à chacun de choisir plus librement comment l’utiliser."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Plage braille actualisable avec une rangée de cellules ; photo illustrative, pas l’appareil de Michal Tkáčik.",
+      "Deux façons de suivre le même appel : schéma rédactionnel"
+    ],
+    "referenceLabels": [
+      "Biographie publiée par la bibliothèque slovaque",
+      "Consortium pour des livres accessibles",
+      "Photo illustrative et licence CC0"
+    ]
+  }
+}

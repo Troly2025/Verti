@@ -1,0 +1,184 @@
+{
+  "pin-kem-chat-dien-phan-dac-van-dan-ion": {
+    "title": "Wie kann ein zähflüssiger Elektrolyt Zinkionen dennoch gut leiten?",
+    "summary": "Forschende der Shandong University und der Weifang University of Science and Technology prüften einen wasserbasierten Elektrolyten mit Siliziumdioxid und Sorbit. Er war zähflüssiger; mikroskopische Wege ermöglichten in den Laborzellen weiterhin den Transport von Zinkionen.",
+    "body": [
+      {
+        "heading": "Transportwege sind wichtiger als die Viskosität allein",
+        "paragraphs": [
+          "Die Forschenden in China meldeten die zur Veröffentlichung angenommene Studie am 17. Dezember 2026. Sie führen das Ergebnis auf mikroskopische Wege in einem Kolloid mit Siliziumdioxid zurück. Sorbit verringerte zugleich die ungleichmässige Anlagerung von Siliziumdioxid an der negativen Elektrode. In dieser Zusammensetzung führte höhere Viskosität nicht zu langsamerem Zinkionentransport."
+        ]
+      },
+      {
+        "heading": "Zwei unterschiedliche Tests",
+        "paragraphs": [
+          "Das Team meldete, dass Pouch-Zellen nach 30 Tagen Lagerung 82,3 Prozent ihrer Ausgangskapazität behielten. In einem separaten Zyklenversuch bei 60 °C und 5 mA/cm² wurden nach 130 Zyklen 104,9 Prozent der Ausgangskapazität gemessen. Das ist ein Wert relativ zur gewählten Anfangsmessung unter festgelegten Bedingungen, kein Energiewirkungsgrad über 100 Prozent."
+        ]
+      },
+      {
+        "heading": "Was braucht es für den praktischen Einsatz?",
+        "paragraphs": [
+          "Die Arbeit zeigt einen möglichen Weg, Ionen den Transport durch den Elektrolyten zu erleichtern. Für kommerzielle Netzspeicher wären weitere Nachweise zur Alterung über viele Zyklen und über die Zeit, zur Energiedichte und zu den Kosten bei grossen Stückzahlen nötig."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionelle Grafik möglicher Wege von Zinkionen; keine mikroskopische Aufnahme."
+    ],
+    "referenceLabels": []
+  },
+  "robot-dung-mo-hinh-video-khong-tao-khung-hinh": {
+    "title": "Kann ein Roboter aus einem Videomodell lernen, ohne ein Video zu erzeugen?",
+    "summary": "Forschende von NVIDIA, der Nanyang Technological University und der Peking University prüften, ob Roboter nach internen Signalen eines Videomodells handeln können, ohne künftige Bilder zu erzeugen. Ihr Preprint nennt im Mittel 81 Prozent Erfolg bei fünf realen Aufgaben.",
+    "body": [
+      {
+        "heading": "Von der Bildvorhersage zur Handlung",
+        "paragraphs": [
+          "Der Preprint zu Cosmos-Latent-Policy erschien am 15. Dezember 2026 auf arXiv. Die Idee ist, Bewegungsinformationen zu nutzen, die bereits im Videomodell enthalten sind. Zur Steuerung muss das System vor dem Auslösen einer Handlung keine vollständige Folge künftiger Bilder erzeugen."
+        ]
+      },
+      {
+        "heading": "Fünf Aufgaben an einem echten Roboter",
+        "paragraphs": [
+          "Die Projektseite nennt einen Roboterarm UR7e und 40 Durchläufe je Aufgabe. Das Team meldet im Mittel 81,0 Prozent Erfolg, gegenüber 54,5 Prozent beim besten getesteten Vergleichsverfahren. Die Verzögerung bei der Erzeugung von Aktionsblöcken war gegenüber dem Basismodell bis zu fünfmal geringer. Das bedeutet nicht, dass die ganze Aufgabe fünfmal schneller abgeschlossen war."
+        ]
+      },
+      {
+        "heading": "Die allgemeine Leistungsfähigkeit ist noch offen",
+        "paragraphs": [
+          "Die Ergebnisse stammen aus einem nicht begutachteten Preprint. Fünf Aufgaben in einer begrenzten Versuchsanordnung belegen weder eine allgemeine Roboterkompetenz noch die Sicherheit im laufenden Betrieb. Unabhängige Tests mit anderen Gegenständen, Beleuchtungsbedingungen und Geräten würden zeigen, wie gut sich die Ergebnisse übertragen lassen."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionelle Grafik: Kamerasignale steuern einen Roboterarm; keine Aufnahme des Versuchs."
+    ],
+    "referenceLabels": []
+  },
+  "nsf-accelphd-cu-nhan-tien-si-sau-nam": {
+    "title": "Die USA erproben einen sechsjährigen Weg zum Bachelor und Doktorat",
+    "summary": "Die US-amerikanische National Science Foundation erprobt einen früheren Einstieg in die Forschung und eine bessere Verzahnung der Studienabschlüsse. Sechs Jahre sind ein Ziel für die Gestaltung, kein nachgewiesenes Ergebnis und keine Zulassungsgarantie.",
+    "body": [
+      {
+        "heading": "Zwei Abschlüsse verzahnen",
+        "paragraphs": [
+          "Die National Science Foundation kündigte AccelPhD am 7. Dezember 2026 an. Das Pilotprogramm lädt Hochschulen dazu ein, in den MINT-Fächern integrierte Studiengänge zu entwerfen, in denen sich Bachelor und Doktorat in höchstens sechs Jahren abschliessen lassen. Vorgesehen sind frühe Forschungsarbeit, Praktika und Mentoring sowie ein klarer Plan für Meilensteine und die Verteidigung der Dissertation."
+        ]
+      },
+      {
+        "heading": "Förderung für Einrichtungen, keine Einzelbewerbungen",
+        "paragraphs": [
+          "Die Stiftung erwartet vorbehaltlich verfügbarer Mittel ein Jahresbudget von 50 Millionen US-Dollar. Bis zu 6 Millionen US-Dollar pro Projekt können für höchstens sieben Jahre beantragt werden. Anträge stellen akkreditierte Hochschulen mit einem Campus in den USA. Es handelt sich nicht um ein Stipendium, für das sich einzelne internationale Studierende direkt bei der NSF bewerben können."
+        ]
+      },
+      {
+        "heading": "Zwei Fristen für Anträge",
+        "paragraphs": [
+          "Vollständige Anträge sind am 3. März oder am 14. September 2027 bis 17 Uhr Ortszeit der einreichenden Einrichtung über Research.gov einzureichen. Das Informationswebinar fand am 15. Dezember 2026 statt und war kein neuer Programmstart. Hochschulen in Vietnam können prüfen, wie sich doppelte Ausbildungsinhalte vermeiden und frühere Forschungserfahrungen ermöglichen lassen, ohne Standards oder Betreuung aufzugeben."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionelle Grafik, die Bachelorstudium, frühe Forschung und Doktorat verbindet."
+    ],
+    "referenceLabels": []
+  },
+  "wto-lap-ban-hoi-tham-brazil-hoa-ky-ds646": {
+    "title": "WTO setzt für zusätzliche US-Zölle auf brasilianische Waren ein Panel ein",
+    "summary": "Am 17. Dezember gab die WTO in Genf dem zweiten Antrag Brasiliens im Streitfall DS646 statt. Die Schweiz behielt sich Drittparteirechte vor. Die Einsetzung des Panels ist noch keine Entscheidung über die Zölle.",
+    "body": [
+      {
+        "heading": "Vom ersten Antrag zur Einsetzung des Panels",
+        "paragraphs": [
+          "Brasilien beantragte ein Panel zur Prüfung zweier zusätzlicher US-Zölle auf Waren brasilianischen Ursprungs. Die USA wandten sich in der Sitzung vom 24. November gegen die Einsetzung. Beim zweiten brasilianischen Antrag am 17. Dezember stimmte das WTO-Streitbeilegungsorgan der Einsetzung zu."
+        ]
+      },
+      {
+        "heading": "Zwei Massnahmen, kein allgemeiner Gesamtzollsatz",
+        "paragraphs": [
+          "Laut WTO-Bericht handelt es sich um zwei getrennte Zusatzzölle von 25 und 12,5 Prozent, jeweils mit Ausnahmen. Sie gehen auf verschiedene US-Untersuchungen nach Abschnitt 301 zurück. Die zweite Untersuchung betraf Vorwürfe im Zusammenhang mit Zwangsarbeit. Brasilien macht Verstösse gegen WTO-Pflichten geltend; die USA erklärten ihren Ansatz zum Handel mit unter Zwangsarbeit hergestellten Waren. Keine der beiden Positionen ist eine Feststellung des Panels."
+        ]
+      },
+      {
+        "heading": "Was die Rolle der Schweiz bedeutet",
+        "paragraphs": [
+          "Die Schweiz gehörte zu den Mitgliedern, die sich Drittparteirechte vorbehielten. Vietnam stand nicht auf der für diese Sitzung veröffentlichten Liste. Drittparteien können nach den WTO-Verfahrensregeln angehört werden, ohne zur Beschwerdeführerin zu werden. Die Einsetzung entschied den Streit nicht und änderte keinen Zoll."
+        ]
+      },
+      {
+        "heading": "Ein anderer Fall in derselben Sitzung",
+        "paragraphs": [
+          "Das Streitbeilegungsorgan verschob auch die Behandlung des Panelberichts in DS629 über türkische Massnahmen für Fahrzeuge chinesischen Ursprungs auf den 26. Januar 2027. Das ist ein anderer Fall als DS646."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Zeitachse vom ersten brasilianischen Antrag in DS646 bis zur Einsetzung des Panels; noch kein Entscheid"
+    ],
+    "referenceLabels": [
+      "Sitzung vom 24. November",
+      "Artikel 6 und 10 der WTO-Streitbeilegungsvereinbarung"
+    ]
+  },
+  "my-lay-y-kien-thue-muc-301-viet-nam-thuy-si": {
+    "title": "USA bitten bis 5. Januar um Stellungnahmen zu getrennten Zollvorschlägen für Vietnam und die Schweiz",
+    "summary": "Am 3. Dezember veröffentlichte die US-Handelsvertretung (USTR) in Washington zwei getrennte Vorschläge. Vorausgegangen waren Untersuchungen nach Abschnitt 301 zu strukturellen Überkapazitäten und Überproduktion im verarbeitenden Gewerbe. Für beide Mitteilungen sind schriftliche Stellungnahmen und Anträge auf Anhörung mit einer Zusammenfassung der vorgesehenen Aussage bis zum 5. Januar 2027 einzureichen. Die Anhörungen beginnen am 25. Januar um 10 Uhr in Washington, 16 Uhr in Genf und 22 Uhr in Vietnam. Die Mitteilungen setzen keine neuen Zölle in Kraft.",
+    "body": [
+      {
+        "heading": "Den Anhang nach Ursprung und Zolltarifnummer lesen",
+        "paragraphs": [
+          "Die Behandlung richtet sich nach dem Ursprung, dem achtstelligen US-Zolltarifcode und der Spalte zum Geltungsbereich im jeweiligen Anhang. Der veröffentlichte Vietnam-Anhang nennt unter den vorgeschlagenen Ausnahmen nicht entkoffeinierten Rohkaffee (0901.11.00), nicht aromatisierten löslichen Kaffee (2101.11.21), andere Kaffeeauszüge oder -konzentrate der Position 2101.11.29 und bestimmte Zubereitungen unter 2101.12.90. Auch Röstkaffee ist aufgeführt. Daraus folgt nicht, dass alle Mischungen erfasst sind oder andere Zölle wegfallen. Für die Schweiz gibt es einen eigenen Anhang."
+        ]
+      },
+      {
+        "heading": "Wohin gehen Stellungnahmen?",
+        "paragraphs": [
+          "Die Aktenzeichen für schriftliche Stellungnahmen lauten USTR-2026-0740 für Vietnam und USTR-2026-0737 für die Schweiz. Für Schweizer Anhörungsanträge gilt USTR-2026-0741. In der Vietnam-Mitteilung unterscheiden sich die Nummern für Anhörungsanträge im Vorspann und in Abschnitt VIII. Prüfen Sie deshalb den länderspezifischen Titel im USTR-Portal, statt sich auf eine strittige Nummer zu verlassen. Die Stellungnahmefrist ist kein Datum für das Inkrafttreten eines Zolls."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafik mit zwei Beispielcodes für Kaffee in den vorgeschlagenen Ausnahmen und der Stellungnahmefrist"
+    ],
+    "referenceLabels": [
+      "Separate Mitteilung für Schweizer Waren",
+      "Vietnam-Anhang (Kaffeebohnen)",
+      "Vietnam-Anhang (löslicher Kaffee)",
+      "USTR-Portal für Stellungnahmen"
+    ]
+  },
+  "adb-ldc-100-trieu-usd-ca-phe-viet-nam": {
+    "title": "Welche Rolle spielt vietnamesischer Kaffee beim 100-Millionen-Dollar-Kredit der ADB an LDC?",
+    "summary": "Am 14. Dezember gab die Asiatische Entwicklungsbank (ADB) in Manila bekannt, dass sie mit zwei Gesellschaften der Louis Dreyfus Company (LDC) einen Kredit über 100 Millionen US-Dollar vereinbart hat. Die Betriebsmittelfinanzierung unterstützt den Einkauf, die Verarbeitung und die Ausfuhr von Kaffee oder Baumwolle in vier Ländern. Der vietnamesische Teil betrifft Kaffee; einen Betrag für Vietnam nannte die ADB nicht.",
+    "body": [
+      {
+        "heading": "Was finanziert der Kredit?",
+        "paragraphs": [
+          "Ein Handelsunternehmen kann Lieferanten bezahlen und Lagerung, Verarbeitung und Lieferung finanzieren müssen, bevor seine Kunden zahlen. Betriebsmittel überbrücken diese Zeit. Die 46’000 Kleinbetriebe sind erwartete Begünstigte in allen vier Ländern, nicht vietnamesische Haushalte oder bereits bezahlte Empfänger. Die angekündigte technische Hilfe umfasst Schulungen in Indonesien und Pakistan; weitere 225’000 US-Dollar unterstützen die Planung eines Pilotprojekts auf Sumatra. Die Ankündigung ist weder ein Zuschuss für vietnamesische Kaffeebetriebe noch eine Lieferantenausschreibung."
+        ]
+      },
+      {
+        "heading": "Welche Rolle spielt Genf?",
+        "paragraphs": [
+          "Genf ist eines der Kaffeehandelszentren von LDC. In Vietnam nennt das Unternehmen zwei Robusta-Einkaufsstationen in Lâm Đồng und Đắk Lắk sowie eine Trockenaufbereitungsanlage in Pleiku. Das sind bestehende Standorte, keine von der ADB als Empfänger dieser Finanzierung ausgewiesenen Einrichtungen."
+        ]
+      },
+      {
+        "heading": "Was sollten Lieferanten bereithalten?",
+        "paragraphs": [
+          "Der Kaffee-Lieferantenkodex von LDC verlangt, jede Partie mindestens bis zum direkten Lieferanten und zum Ursprungsland zurückzuverfolgen, Einkäufe, Verkäufe und Ein- und Ausgangsmengen zu dokumentieren und die Daten sechs Jahre aufzubewahren. Zertifizierter und nicht zertifizierter Kaffee sollen physisch getrennt bleiben. Wählen Sie eine Partie im Lager: Verbinden die Unterlagen ihre Kennung mit Lieferant, Ursprung und Menge? Diese Käufervorgabe ersetzt bei Lieferungen im Geltungsbereich der EU-Entwaldungsverordnung (EUDR) weder flächenbezogene Aufzeichnungen noch die Sorgfaltspflicht. Klären Sie den geltenden Kodex und die Vertragsanforderungen mit dem Käufer."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafik zur Rückverfolgung von Kaffee: von der Partiekennung zum direkten Lieferanten und Ursprung"
+    ],
+    "referenceLabels": [
+      "ADB-Projekt 59068-001",
+      "Kaffeenetzwerk von LDC",
+      "Standorte und Tätigkeiten von LDC in Vietnam",
+      "Kodex für Kaffeelieferanten",
+      "Offizielle EUDR-Leitlinien"
+    ]
+  }
+}

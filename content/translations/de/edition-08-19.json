@@ -1,0 +1,337 @@
+{
+  "pin-the-ran-vi-sao-can-luc-ep": {
+    "title": "Warum brauchen Festkörperbatterien weiterhin Druck?",
+    "summary": "Chaochao Wei und Kollegen aus einer Forschungskooperation unter Beteiligung der Lingnan University, der Huazhong University of Science and Technology und der Universität Oxford berichteten am 19. Dezember über einen Test mit Lithium-Festkörperzellen. Nach 2.500 Zyklen bei 2C und einem Stapeldruck von 2,5 MPa hatten die getesteten Zellen noch 70,1 % ihrer Kapazität.",
+    "body": [
+      {
+        "heading": "Zwei feste Oberflächen schliessen einen Spalt nicht von selbst",
+        "paragraphs": [
+          "Beim Laden und Entladen verlässt Lithium die Elektrode oder lagert sich auf ihr ab. Zwischen Elektrode und Elektrolyt können kleine Spalten entstehen. Druck hält den Kontakt aufrecht. Das Team veränderte sowohl den Elektrolyten als auch die Elektrode, um die Grenzfläche zu stabilisieren."
+        ]
+      },
+      {
+        "heading": "Die Testbedingungen gehören zusammen",
+        "paragraphs": [
+          "Die 2.500 Zyklen wurden bei 2C und 2,5 MPa Stapeldruck gemessen; erhalten blieben 70,1 % der Kapazität. Das ist weder ein Ergebnis bei Atmosphärendruck noch der Test eines handelsüblichen Batteriepacks. Grössere Zellen müssen bei den jeweils relevanten Drücken und Betriebsbedingungen separat geprüft werden."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Warum brauchen Festkörperbatterien weiterhin Druck?"
+    ],
+    "referenceLabels": []
+  },
+  "vat-lieu-tu-dien-polyimide-250-do": {
+    "title": "Kondensatormaterial bei 250 °C: Was wurde gemessen?",
+    "summary": "Dong-Duan Liu und Kollegen, darunter Forschende der Hunan University und der Tsinghua University in China, berichteten am 18. Dezember über Versuche mit einem Polyimid-Dielektrikum. Bei 250 °C gab das Testmaterial 4,68 Joule pro Kubikzentimeter bei einem energetischen Wirkungsgrad von über 90 % ab.",
+    "body": [
+      {
+        "heading": "Warum Hitze Kondensatoren zusetzt",
+        "paragraphs": [
+          "Ein Kondensator speichert Energie im elektrischen Feld zwischen seinen Elektroden. Das Dielektrikum dazwischen soll Leckströme begrenzen, was bei höheren Temperaturen schwieriger wird. Die Forschenden passten die Struktur der Polymerketten an, um verlustverursachende Ladungsbewegungen einzuschränken."
+        ]
+      },
+      {
+        "heading": "Eine Materialprobe ist kein fertig verpacktes Bauteil",
+        "paragraphs": [
+          "Die Studie gibt 7,30 Joule pro Kubikzentimeter bei 200 °C und 4,68 bei 250 °C an. Das sind Materialwerte unter den Versuchsbedingungen der Studie. Ein kommerzieller Kondensator braucht zudem Elektroden, ein Gehäuse und einen Nachweis seiner Zuverlässigkeit; die Zahlen sind daher keine Produktspezifikationen."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Kondensatormaterial bei 250 °C: Was wurde gemessen?"
+    ],
+    "referenceLabels": []
+  },
+  "erc-xet-tai-tro-khi-ai-giai-bai-toan": {
+    "title": "Was, wenn eine KI einen Teil des Forschungsvorhabens vor dem Förderentscheid löst?",
+    "summary": "Am 18. Dezember richtete der Wissenschaftliche Rat des Europäischen Forschungsrats (ERC) eine Empfehlung an seine Gutachtergremien und Gutachtenden. Wird eines der Ziele erreicht, während der Antrag geprüft wird, soll das Gremium bewerten, was noch offen ist. Dabei spielt es keine Rolle, ob eine KI oder andere Forschende die Lösung gefunden haben.",
+    "body": [
+      {
+        "heading": "Nicht automatisch das ganze Vorhaben ausschliessen",
+        "paragraphs": [
+          "Ein Projekt kann weiterhin förderwürdig sein, wenn es andere offene Probleme angeht oder einen wertvollen neuen Ansatz bietet. Der ERC bittet die Gutachtenden, denselben Grundsatz auf alle Anträge einer Ausschreibung anzuwenden. Das ist weder ein KI-Verbot noch bedeutet es, dass jede Modellausgabe überprüft ist."
+        ]
+      },
+      {
+        "heading": "Den verbleibenden Beitrag ausdrücklich benennen",
+        "paragraphs": [
+          "Antragstellende können zwischen erwarteten Ergebnissen, Methoden und wiederverwendbaren Beiträgen klarer unterscheiden. Erscheint ein Ergebnis zuerst anderswo, muss weiterhin erkennbar sein, welche Fragen offen sind und worin sich der vorgeschlagene Ansatz unterscheidet."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Was, wenn eine KI einen Teil des Forschungsvorhabens vor dem Förderentscheid löst?"
+    ],
+    "referenceLabels": []
+  },
+  "doe-genesis-20-trieu-ha-tang-ai-khoa-hoc": {
+    "title": "US-Energieministerium kündigt bis zu 20 Millionen Dollar für KI-Infrastruktur in der Wissenschaft an",
+    "summary": "Am 2. Dezember kündigte das US-Energieministerium bis zu 20 Millionen Dollar zur Weiterentwicklung der Plattform Genesis Mission an. Im Mittelpunkt stehen Software, Daten und gemeinsam genutzte Werkzeuge für wissenschaftliche Arbeit, nicht einfach das Training eines weiteren KI-Modells.",
+    "body": [
+      {
+        "heading": "Warum ist die Infrastruktur wichtig?",
+        "paragraphs": [
+          "Ein wissenschaftliches Ergebnis braucht nachvollziehbare Daten, Messbedingungen und Verarbeitungsschritte. Gemeinsame Infrastruktur kann Analysewerkzeugen konsistente Eingangsdaten liefern und anderen Gruppen die Überprüfung des Ergebnisses ermöglichen. Eine Förderankündigung ist keine Liste bereits erteilter Zusagen."
+        ]
+      },
+      {
+        "heading": "Frist und Teilnahmeberechtigung",
+        "paragraphs": [
+          "Das DOE nennt den 15. Januar 2027 um 17 Uhr US-Ostküstenstandardzeit, also 23 Uhr desselben Tages in Genf. Teilnahmebedingungen und Partnerrollen stehen in den Ausschreibungsunterlagen. Die direkte Antragsberechtigung vietnamesischer Einrichtungen ist nicht vorauszusetzen. Eingereicht werden muss durch eine federführende Einrichtung mit mindestens einem Partner; Förderempfänger müssen vor der Bewilligung dem Konsortium beitreten."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "US-Energieministerium kündigt bis zu 20 Millionen Dollar für KI-Infrastruktur in der Wissenschaft an"
+    ],
+    "referenceLabels": []
+  },
+  "wipo-icann-tam-dung-phan-doi-ten-mien-gtld-moi": {
+    "title": "WIPO setzt ab 19. Dezember Einwände gegen neue Top-Level-Domains vorübergehend aus",
+    "summary": "Ab 2 Uhr Genfer Zeit am 19. Dezember 2026 nimmt das Schieds- und Mediationszentrum der Weltorganisation für geistiges Eigentum (WIPO) in der Bewerbungsrunde 2026 für neue generische Top-Level-Domains zwei Arten von Einwänden vorübergehend nicht entgegen. Die Pause dauert bis zum 4. Januar 2027 um 17 Uhr Genfer Zeit. Die ICANN kündigte sie im Voraus an; die Frist vom 16. März 2027 bleibt bestehen.",
+    "body": [
+      {
+        "heading": "Welche Einwände sind betroffen?",
+        "paragraphs": [
+          "Eine Top-Level-Domain ist der Teil hinter dem letzten Punkt, etwa .com. In der Runde 2026 bearbeitet das WIPO-Zentrum Einwände aufgrund bestehender Rechte, etwa Markenrechte, sowie Einwände wegen Verwechslungsgefahr mit einer bestehenden Top-Level-Domain oder einer anderen beantragten Zeichenfolge.",
+          "Laut WIPO sollte während der Pause keiner dieser Einwände eingereicht werden, da Eingaben nicht angenommen werden. Es geht um vorgeschlagene Zeichenfolgen vor der Aufnahme in das Domainnamensystem, nicht um eine allgemeine Aussetzung von Streitigkeiten über bestehende Domainnamen."
+        ]
+      },
+      {
+        "heading": "Öffentliche Teile der Anträge bleiben zugänglich",
+        "paragraphs": [
+          "Die Internet Corporation for Assigned Names and Numbers (ICANN) erklärt, dass die öffentlichen Teile der Bewerbungen im Veröffentlichungsportal abrufbar bleiben. Das Diskussionsforum ist die Ausnahme: Es ist während der Pause geschlossen und öffnet am 4. Januar wieder.",
+          "Die Pause ist in die Frist für Stellungnahmen und Einwände eingeplant. Der 16. März 2027 bleibt der Stichtag. Die Zwischenzeit lässt sich nutzen, um relevante Zeichenfolgen und die WIPO-Hinweise zu beiden Verfahren zu prüfen, statt während der Unterbrechung Einwände einzureichen."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Vorderseite von Serverschränken am NERSC. Illustratives Archivfoto, keine Infrastruktur der ICANN oder WIPO.",
+      "Zeitplan mit Pause, Wiedereröffnung und unveränderter Einwandsfrist der Runde 2026 für neue gTLDs"
+    ],
+    "referenceLabels": [
+      "WIPO: Einwände aufgrund bestehender Rechte",
+      "ICANN: Mitteilung vom 3. Dezember zur Betriebspause",
+      "Illustrationsfoto und CC0-Lizenz"
+    ]
+  },
+  "loihi-2-ai-mo-hinh-ngon-ngu-2-5-watt": {
+    "title": "Ein vom Gehirn inspirierter Chip betreibt ein Sprachmodell mit 2,5 Watt. Was wurde gemessen?",
+    "summary": "Forschende der University of California, Santa Cruz, führten gemeinsam mit Intel ein experimentelles Sprachmodell auf der Forschungshardware Loihi 2 aus. Die Studie von Rui-Jie Zhu und Kollegen erschien am 16. Dezember 2026 in Nature Computational Science. Zwei Tage später meldete die Universität für den Testaufbau rund 100 Tokens pro Sekunde bei 2,5 Watt.",
+    "body": [
+      {
+        "heading": "Nicht nur den Chip ändern, sondern auch die Berechnungen",
+        "paragraphs": [
+          "Sprachmodelle führen üblicherweise viele Matrixmultiplikationen durch, um das nächste Token zu erzeugen. Das Team um Jason Eshraghian entwickelte ein Modell, das zentrale Berechnungen durch einfachere Operationen ersetzt und weniger Daten speichern und übertragen muss. Gemeinsam mit Intel führte es das Modell auf Loihi 2 aus. Diese Hardware verarbeitet Informationen, wenn Ereignisse eintreffen."
+        ]
+      },
+      {
+        "heading": "2,5 Watt sind nicht der Energiebedarf des gesamten Systems",
+        "paragraphs": [
+          "Das Ergebnis stammt aus einem Textgenerierungstest nach dem Training. Ein Token ist eine vom Tokenizer definierte Texteinheit und kann nur ein Teil eines Wortes sein. Die 2,5 Watt und rund 100 Tokens pro Sekunde sind zusammen und im Kontext des beschriebenen Aufbaus zu lesen. Sie erfassen weder den Energiebedarf des Trainings noch den Verbrauch eines vollständig betriebenen Dienstes.",
+          "Die Forschenden nennen drei Modellgrössen. Die veröffentlichten Leistungs- und Geschwindigkeitswerte lassen sich nicht auf alle drei übertragen oder mit kommerziellen KI-Diensten vergleichen, solange getestete Modellgrösse, Messgrenzen, Ausgabequalität und Bedingungen nicht bekannt sind."
+        ]
+      },
+      {
+        "heading": "Nächster Test: dieselbe Aufgabe bei gleicher Qualität",
+        "paragraphs": [
+          "Um die Übertragbarkeit der Vorteile zu beurteilen, sollte man Systeme mit gleichen Aufgaben, gleichwertiger Ausgabequalität und gleichen Eingabedaten vergleichen und dabei dieselben Messgrenzen für Prozessoren, Speicher, Host-Systeme und weitere beteiligte Komponenten anwenden. Das ist ein vielversprechender Weg zu sparsamerer Inferenz, aber kein Nachweis, dass heutige Smartphones den Aufbau bereits ausführen können."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrative Nahaufnahme einer Leiterplatte, weder Loihi 2 noch der Versuchsaufbau der UC Santa Cruz"
+    ],
+    "referenceLabels": [
+      "UC Santa Cruz: Testaufbau und am 18. Dezember veröffentlichte Messwerte",
+      "Code-Archiv des Forschungsteams",
+      "Illustratives Filmmaterial einer Leiterplatte",
+      "Pexels-Lizenz"
+    ]
+  },
+  "an-do-horizon-europe-hop-tac-nghien-cuu": {
+    "title": "Indien schliesst sich Horizont Europa an. Was ändert sich für Forschungsteams?",
+    "summary": "Die Europäische Union und Indien unterzeichneten am 16. Dezember 2026 in Brüssel ein Abkommen über Indiens Assoziierung an Horizont Europa. Laut EU-Delegation umfasst es Säule II mit dem Schwerpunkt globale Herausforderungen und industrielle Wettbewerbsfähigkeit und soll am 1. Januar 2027 in Kraft treten, sobald die erforderlichen Verfahren abgeschlossen sind.",
+    "body": [
+      {
+        "heading": "Von einzelnen Projekten zur Programmassoziierung",
+        "paragraphs": [
+          "Die EU und Indien haben seit 2001 ein Abkommen über wissenschaftlich-technische Zusammenarbeit, das bis 2030 verlängert wurde. Die Assoziierung ergänzt einen anderen Mechanismus: In den erfassten Bereichen können Einrichtungen aus dem assoziierten Land zu weitgehend ähnlichen Bedingungen wie EU-Einrichtungen teilnehmen und sich um Fördermittel bewerben. Im Gegenzug leistet das Land einen finanziellen Beitrag zum Programm.",
+          "Der Zugang garantiert keine Förderung. Teams müssen eine geeignete Ausschreibung finden, gegebenenfalls ein Konsortium bilden und sich im regulären Begutachtungsverfahren behaupten. Teilnahmeberechtigung, Rollen und Einschränkungen hängen vom jeweiligen Aufruf ab."
+        ]
+      },
+      {
+        "heading": "Warum Säule II wichtig ist",
+        "paragraphs": [
+          "Säule II unterstützt gemeinsame Forschung zu Herausforderungen etwa in Digitaltechnologien, Industrie, Klima, Energie und Mobilität. Dank der Assoziierung können Teilnehmende unter einem gemeinsamen Rahmen auf konkrete Ausschreibungen bieten, statt für jedes Projekt ein eigenes Programm auszuhandeln.",
+          "Die von der Europäischen Kommission genannten 93,5 Milliarden Euro sind das Gesamtbudget von Horizont Europa für 2021–2027, keine Indien vorbehaltenen Mittel. Die EU-Delegation nennt den 1. Januar als erwarteten Starttermin. Die gemeinsame Erklärung bestätigt die Unterschrift, nicht den Abschluss aller Verfahrensschritte."
+        ]
+      },
+      {
+        "heading": "Was Forschungsteams aus dem Beispiel lernen können",
+        "paragraphs": [
+          "Indiens Fall macht drei Fragen deutlich: Welche Teile eines Programms sind erfasst, wer kann einem Konsortium beitreten und wer bezahlt die Arbeit der einzelnen Partner? Vietnam wird durch dieses Abkommen nicht teilnahmeberechtigt. Für ein konkretes Projekt sollten Teams die Länderregeln der Ausschreibung prüfen und die Finanzierung mit dem möglichen Konsortium besprechen, bevor sie den Etat ausarbeiten."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Gruppenfoto beim Besuch der Europäischen Kommission in Brüssel am 16. Dezember 2026"
+    ],
+    "referenceLabels": [
+      "EU-Delegation in Indien: Säule II und erwarteter Zeitplan",
+      "Europäische Kommission: Kooperation mit Indien und Gesamtbudget des Programms",
+      "Fotos des Brüssel-Besuchs am 16. Dezember",
+      "Fotolizenz CC BY 4.0"
+    ]
+  },
+  "ha-tinh-linxon-luoi-dien-zurich": {
+    "title": "Ha Tinh und Linxon sprechen in Zürich über Stromnetzinfrastruktur",
+    "summary": "Am 17. Dezember 2026 traf eine Delegation der vietnamesischen Provinz Ha Tinh in Zürich das Unternehmen Linxon, um eine Zusammenarbeit bei Stromübertragung, Umspannwerken und Energieinfrastruktur auszuloten. Beide Seiten vereinbarten weitere Fachgespräche; weder ein Vertrag noch eine Ausschreibung wurde bekannt gegeben.",
+    "body": [
+      {
+        "heading": "Wer traf sich mit wem?",
+        "paragraphs": [
+          "Das Treffen fand am Rande des Vietnam Business & Investment Outlook 2027 statt. Mitveranstalter waren das Swiss-Viet Economic Forum (SVEF), die vietnamesische Botschaft in der Schweiz und deren Handelsbüro. Der Provinzparteisekretär Nguyen Duy Lam leitete die Delegation. Linxon wurde vom regionalen Manager Thomas Rechsteiner vertreten.",
+          "Die Provinz erläuterte die Rolle der Wirtschaftszone Vung Ang und bat Linxon, den Bedarf an Stromübertragung, Umspannwerken und Energieinfrastruktur vor Ort zu prüfen. Linxon zeigte Interesse an den Plänen und der Projektliste. Laut Provinz vereinbarten beide Seiten, den Informationsaustausch fortzusetzen und ihre Fachleute zu vernetzen."
+        ]
+      },
+      {
+        "heading": "Vermittlung in beide Richtungen, keine Ausschreibung",
+        "paragraphs": [
+          "Am 18. Dezember traf die Delegation die vietnamesische Botschaft in der Schweiz. Laut dem Amt für auswärtige Angelegenheiten von Ha Tinh wird die Provinz ihre Projektliste überprüfen und der Botschaft und möglichen Partnern den Kooperationsbedarf erläutern. Umgekehrt bat sie um Hilfe beim Kontakt mit Schweizer Importeuren und Vertriebspartnern für Textilien, Tee, Holzprodukte und verarbeitete Agrarerzeugnisse.",
+          "Das sind Kontaktanfragen und vorbereitende Schritte, keine Käuferliste, Einladung zur Angebotsabgabe oder Investitionsentscheidung. Als Nächstes ist zu prüfen, ob die zuständige Stelle ein konkretes Projekt, den Leistungsumfang, die Zulassungsbedingungen und eine Frist veröffentlicht."
+        ]
+      },
+      {
+        "heading": "Das Handelsabkommen ist unterzeichnet, aber noch nicht in Kraft",
+        "paragraphs": [
+          "Vietnam und die Europäische Freihandelsassoziation (EFTA) unterzeichneten ihr Freihandelsabkommen am 18. Oktober 2026. Die EFTA führt das Inkrafttreten weiterhin als ausstehend. Unternehmen können sich auf Ursprungsregeln und Normen vorbereiten, sollten Preise aber nicht so kalkulieren, als gälten die Vergünstigungen bereits."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Zürcher Innenstadt 2020, illustratives Archivfoto; keine Aufnahme des Treffens",
+      "Schaubild vom Treffen bis zur geplanten Projektprüfung der Provinz"
+    ],
+    "referenceLabels": [
+      "Amt für auswärtige Angelegenheiten von Ha Tinh: weitere Gespräche mit der Botschaft",
+      "Vietnamesische Nachrichtenagentur: Rückblick auf das Zürcher Wirtschaftsforum",
+      "EFTA: Stand des Inkrafttretens",
+      "Linxon: Tätigkeitsfelder",
+      "Quelle des Zürcher Archivfotos: Lovasoa, CC0",
+      "CC0-Freigabe der Fotografie"
+    ]
+  },
+  "wipo-pct-ho-tro-ky-thuat-2026-viet-nam": {
+    "title": "Wie hilft die WIPO Ländern beim internationalen Patentanmeldesystem?",
+    "summary": "Das Internationale Büro der Weltorganisation für geistiges Eigentum (WIPO) veröffentlichte am 18. Dezember 2026 einen aktualisierten Bericht über die technische Hilfe im Rahmen des Vertrags über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens (PCT). Für 2026 nennt er mehr als 65 Aktivitäten, mehr als 80 erreichte Länder mit Anspruch auf PCT-Gebührenermässigung und mehr als 7.500 Teilnehmende. Vietnam ist bei einer regionalen Veranstaltung in Thailand im November aufgeführt.",
+    "body": [
+      {
+        "heading": "Von der elektronischen Anmeldung zur Patentprüfung",
+        "paragraphs": [
+          "Der Bericht behandelt Schulungen für ePCT-Nutzende, Unterstützung für Angestellte der Anmeldeämter, die Anmeldungen bearbeiten, und Initiativen zum Ausbau der Patentprüfung. Präsenz- und Onlineangebote hielten sich 2026 fast die Waage.",
+          "Für 2025 nennt die WIPO mehr als 50 Aktivitäten, mehr als 65 Länder mit Anspruch auf Gebührenermässigungen und über 5.000 Teilnehmende. Die Zahlen beschreiben den Umfang der technischen Hilfe, nicht die erteilten Patente, eingereichten Anmeldungen oder einzelnen Begünstigten."
+        ]
+      },
+      {
+        "heading": "Wo taucht Vietnam im Bericht auf?",
+        "paragraphs": [
+          "Anhang II nennt auf Seite 6 Vietnam unter den Herkunftsländern der Teilnehmenden am regionalen PCT-Seminar der ASEAN und an Future-Growth-Aktivitäten in Thailand im November 2026. Zum Programm gehörten Firmenbesuche und ein Seminar. Die Zahl 22 bezieht sich auf die gesamte Veranstaltung, nicht auf Vietnam. Für Vietnam ist kein Einzelwert angegeben.",
+          "Im Anhang von 2025 erscheint Vietnam auch bei einer Online-Schulung im Oktober und einer zweiten Phase in Singapur im November. Die Arbeitsgruppe soll den überarbeiteten Bericht zur Kenntnis nehmen. Ihre fortgesetzte Sitzung ist vom 26. bis 28. Januar 2027 in Genf geplant. Der Bericht kündigt weder eine neue Förderrunde noch eine Änderung der PCT-Regeln an."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "WIPO-Sitz in Genf, illustratives Archivfoto, keine Aufnahme des Seminars in Thailand.",
+      "Vergleich der technischen Hilfe, der erreichten Länder und der Beteiligung 2025 und 2026."
+    ],
+    "referenceLabels": [
+      "WIPO-Dokumenteintrag, veröffentlicht am 18. Dezember",
+      "Termin der fortgesetzten Sitzung vom 26. bis 28. Januar 2027",
+      "Archivfoto und CC-BY-3.0-Lizenz"
+    ]
+  },
+  "wipo-thai-lan-growth-connect-nhan-hieu": {
+    "title": "Thailand: Wo sollten Exporteure ihre Marken zuerst schützen?",
+    "summary": "Zwanzig thailändische Unternehmen aus den Bereichen Gesundheit und Wellness nahmen vom 8. bis 11. Dezember 2026 in Bangkok an Growth Connect teil. Das Singapurer Büro der Weltorganisation für geistiges Eigentum (WIPO) und Thailands Nationale Innovationsagentur organisierten das Programm mit Unterstützung des thailändischen Amts für geistiges Eigentum. Markenschutz soll früh in die Planung des Markteintritts einfliessen, statt erst nach dem Start als Formalität behandelt zu werden.",
+    "body": [
+      {
+        "heading": "Das Anmeldeformular ist nicht der Ausgangspunkt",
+        "paragraphs": [
+          "Auf dem Forum am 9. Dezember verglich ein WIPO-Fachmann anhand eines Medizinprodukts die direkte nationale Anmeldung mit dem Madrider System. Die Teilnehmenden erfassten vorrangige Marken, Zielmärkte, Starttermine und geschäftliche Meilensteine. Danach betrachteten sie die Markeninhaberschaft, Recherchen, Waren- und Dienstleistungsklassen sowie Anmelde- und Aufrechterhaltungskosten.",
+          "Auch Zulieferer können gute Gründe haben, eine eigene Marke aufzubauen. Ihre Zielgruppe sind möglicherweise Geschäftskunden statt Käufer im Laden. Eine inländische Eintragung des Firmennamens ist aber nicht dasselbe wie Markenschutz für diesen Namen in einem Exportmarkt."
+        ]
+      },
+      {
+        "heading": "Vom Forum zur Beratung einzelner Portfolios",
+        "paragraphs": [
+          "Am 11. Dezember berieten die Veranstalter ausgewählte Unternehmen eingehender. Sie prüften vorhandene thailändische Anmeldungen und Eintragungen und ermittelten Lücken in den Portfolios. Laut WIPO prüfen die Partner Folgeaktivitäten für Anfang 2027. Die Zahl zwanzig bezeichnet die teilnehmenden Firmen, nicht eingetragene Marken. Die Mitteilung nennt für keinen Markt ein Eintragungsergebnis.",
+          "Ein praktischer Einstieg für vietnamesische Exporteure: Für welche Märkte besteht ein konkreter Vertriebsplan, wem gehört die Marke und wurde geprüft, ob der Name dort schon genutzt oder eingetragen ist? Die Antworten helfen, vor dem Vergleich der Anmeldewege Prioritäten festzulegen."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Gebäude in der Umgebung von Ratchaprasong, Bangkok. Illustrationsfoto, keine Aufnahme der Veranstaltung.",
+      "Zuerst die Märkte auswählen – redaktionelles Schaubild"
+    ],
+    "referenceLabels": [
+      "Illustrationsfoto und CC0-Lizenz"
+    ]
+  },
+  "wipo-mong-co-cap-phep-tep-3d": {
+    "title": "Wird mit einer 3D-Datei auch ihr Urheberrecht verkauft?",
+    "summary": "Die Weltorganisation für geistiges Eigentum (WIPO) und das Amt für geistiges Eigentum der Mongolei starteten vom 30. November bis zum 2. Dezember 2026 in Ulaanbaatar ein Projekt für die internationale Vermarktung von 3D- und digitalen Inhalten. 25 Kreative nahmen am Auftaktworkshop teil und übten Lizenzverhandlungen, Vertragsgestaltung und die Auswahl geeigneter Marktplätze.",
+    "body": [
+      {
+        "heading": "Der Käufer erhält eine Datei; der Vertrag bestimmt die Nutzung",
+        "paragraphs": [
+          "Wer den Download eines Modells bezahlt, weiss damit noch nicht, ob er gedruckte Exemplare verkaufen, das Modell in einem Spiel verwenden oder die Datei weitergeben darf. Das sind unterschiedliche Nutzungen. Eine klare Lizenz kann regeln, wer die Datei wie lange und zu welchem Zweck nutzen darf und ob Bearbeitung oder Weiterverbreitung erlaubt sind. Das lässt sich leichter vor der Übergabe klären als nach einem Streit.",
+          "Die Workshopübungen betrafen die Verhandlung von Urheberrechtslizenzen und die Formulierung kommerzieller Bedingungen. Die Teilnehmenden befassten sich auch mit der Auswahl von Plattformen, der Verschlagwortung digitaler Inhalte und der Nutzung von Plattformdaten zur Verbesserung ihrer Produktangebote. Beim Thema generative KI ging es um Schutzfragen, die durch den Einsatz solcher Werkzeuge in der digitalen Produktion entstehen."
+        ]
+      },
+      {
+        "heading": "Kulturelles Material ist ein Ausgangspunkt, kein Geschäftsergebnis",
+        "paragraphs": [
+          "Am 2. Dezember besuchten die Teilnehmenden das Palastmuseum des Bogd Khaan und den traditionellen Handwerksbetrieb Khaadyn Ger. Inspiration suchten sie in der Architektur, im Kunsthandwerk und in traditionellen Spielen. Laut WIPO sind als Nächstes Inhaltsentwicklung, Online-Mentoring und ein praktischer Leitfaden zum geistigen Eigentum in mongolischer Sprache geplant. Die Meldung nennt keine Verkäufe, Vertragsabschlüsse oder Einnahmen."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Sükhbaatar-Platz in Ulaanbaatar 2023. Illustrationsfoto, keine Aufnahme des Workshops.",
+      "Welche Rechte gehen mit einer 3D-Datei einher? Redaktionelles Schaubild"
+    ],
+    "referenceLabels": [
+      "Illustrationsfoto und CC0-Lizenz"
+    ]
+  },
+  "wipo-slovakia-man-hinh-chu-noi": {
+    "title": "Wozu Braille, wenn ein Gerät vorlesen kann?",
+    "summary": "Wie prüft man eine Zahlenfolge, während man am Telefon schon einer anderen Person zuhört? Michal Tkáčik aus der Slowakei nutzte für solche Aufgaben eine aktualisierbare Braillezeile. In einem Beitrag vom 18. Dezember zum Welt-Braille-Tag am 4. Januar zeigt das von der Weltorganisation für geistiges Eigentum (WIPO) geleitete Accessible Books Consortium anhand seiner Erfahrung, wie sich zwei Hilfstechnologien ergänzen können.",
+    "body": [
+      {
+        "heading": "Eine Anzeige zum Ertasten statt zum Sehen",
+        "paragraphs": [
+          "Eine aktualisierbare Braillezeile besteht aus kleinen Modulen in einer Reihe. Stifte heben sich zu Braillezeichen und ändern sich, wenn der nächste Textabschnitt angezeigt wird. Wer Braille liest, kann ein Zeichen ertasten, ohne eine weitere Stimme ins Gespräch zu bringen.",
+          "Tkáčik arbeitete früher in der Beschwerdeabteilung einer Versicherung. Die slowakische Matej-Hrebenda-Bibliothek für Blinde in Levoča führt ihn als Hauptkoordinator der slowakischen Braille-Behörde. Nicht alle Lesenden bevorzugen deshalb dasselbe Format. Sprachausgabe kann sich für fortlaufende Texte eignen; mit Braille lassen sich Rechtschreibung und einzelne Ziffern prüfen und Abschnitte im eigenen Tempo erneut lesen."
+        ]
+      },
+      {
+        "heading": "Den Lesenden die Wahl lassen",
+        "paragraphs": [
+          "Tkáčik half der slowakischen Nationalbibliothek für Blinde, neben geprägten Ausgaben auch digitale Braillebücher einzuführen. Mit Unterstützung des slowakischen Kulturministeriums war er an der Einrichtung eines Zentrums beteiligt, das Schulbücher in Braille überträgt. Laut WIPO kann das Zentrum nach wie vor nur eine begrenzte Zahl von Büchern herstellen.",
+          "Das Accessible Books Consortium erleichtert den Zugang zu Büchern in Braille, als Audio, elektronischem Text und Grossdruck. Digitale Verlage sollten Audio nicht als den einzigen Weg zur Barrierefreiheit betrachten. Können Hilfstechnologien den zugrunde liegenden Text lesen, haben Menschen mehr Kontrolle darüber, wie sie ihn nutzen."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Aktualisierbare Braillezeile mit einer Reihe von Braille-Modulen. Illustrationsfoto, nicht das Gerät von Michal Tkáčik.",
+      "Zwei Wege, einem Telefonat zu folgen – redaktionelles Schaubild"
+    ],
+    "referenceLabels": [
+      "Biografie bei der slowakischen Bibliothek",
+      "Accessible Books Consortium",
+      "Illustrationsfoto und CC0-Lizenz"
+    ]
+  }
+}

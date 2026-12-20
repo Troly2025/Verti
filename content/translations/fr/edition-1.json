@@ -1,0 +1,179 @@
+{
+  "wto-tro-cap-nghe-ca-bay-tuan-dam-phan-2027": {
+    "title": "Pourquoi l’OMC négocie-t-elle encore sur les subventions à la pêche alors qu’un accord existe déjà ?",
+    "summary": "Le 16 décembre 2026 à Genève, l’ambassadeur du Guyana Leslie Ramsammy, président du Groupe de négociation sur les règles de l’Organisation mondiale du commerce (OMC), a diffusé un bilan des pourparlers de l’année sur les subventions à la pêche. Son calendrier indicatif prévoit sept semaines de négociation entre mars et novembre 2027. Il s’agit d’un programme de travail proposé, et non d’une date d’entrée en vigueur de nouvelles règles.",
+    "body": [
+      {
+        "heading": "Quelles questions restent à la table des négociations ?",
+        "paragraphs": [
+          "L’accord a été adopté en 2022. Les négociations complémentaires portent sur les subventions qui contribuent à la surcapacité et à la surpêche, notamment sur les questions que soulève la pêche lointaine. Les membres discutent aussi du traitement spécial et différencié des économies en développement et des moins avancées, de la transparence et des notifications, ainsi que d’une éventuelle clause de réexamen."
+        ]
+      },
+      {
+        "heading": "Qu’est-ce que cela change pour le Viet Nam ?",
+        "paragraphs": [
+          "Les pourparlers n’ont pas encore abouti à des règles complémentaires définitives. Les réunions prévues ne changent pas le traitement d’une subvention donnée. Pour les autorités et les entreprises vietnamiennes, les points à suivre sont concrets : quelles aides seraient visées, quelles informations pourraient devoir être communiquées et comment les exceptions s’appliqueraient. La publication du programme de travail du président ne fait entrer en vigueur aucune obligation nouvelle."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration du calendrier indicatif du président du groupe de l’OMC : sept semaines de négociation sur les subventions à la pêche, de mars à novembre 2027."
+    ],
+    "referenceLabels": []
+  },
+  "nasa-quarc-tin-hieu-luong-tu-may-bay-mat-dat": {
+    "title": "La NASA teste la transmission d’un signal quantique entre un avion et le sol",
+    "summary": "La NASA a annoncé le 18 décembre que la première campagne de vols du projet QUARC avait permis de transmettre un signal quantique entre un avion et une station au sol. Les essais se sont déroulés au centre de recherche Glenn de la NASA à Cleveland, dans l’Ohio. Il s’agissait d’un essai de liaison, et non d’un réseau quantique opérationnel.",
+    "body": [
+      {
+        "heading": "Pourquoi mener l’expérience en vol ?",
+        "paragraphs": [
+          "En laboratoire, l’émetteur et le récepteur peuvent rester immobiles. Dès que l’un est embarqué dans un avion, la distance et l’orientation varient en cours de vol. Établir une liaison dans ces conditions représente une étape différente d’un essai à poste fixe."
+        ]
+      },
+      {
+        "heading": "Qu’a démontré le vol, et quelle est la suite ?",
+        "paragraphs": [
+          "Selon la NASA, la première campagne a établi qu’un signal pouvait passer par la liaison entre l’avion et le sol. Les phases suivantes de la recherche doivent encore atteindre leurs objectifs. Ce résultat ne permet pas de déterminer le débit ni la fiabilité d’un service complet."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Avion de la NASA pendant la campagne d’essais QUARC d’octobre 2026 à Cleveland.",
+      "La NASA teste la transmission d’un signal quantique entre un avion et le sol."
+    ],
+    "referenceLabels": []
+  },
+  "feal-ai-phong-thi-nghiem-phan-biet-phep-do-loi": {
+    "title": "Une IA sait-elle repérer une mesure erronée ? Un test en laboratoire virtuel",
+    "summary": "Le 16 décembre, Scale Labs, aux États-Unis, et ses partenaires de recherche ont présenté FEAL, un outil d’évaluation d’agents d’intelligence artificielle (IA) dans des scénarios de laboratoire virtuel. Sur 90 familles d’expériences, le modèle le plus performant a réussi toutes les variantes dans 15 d’entre elles. Ce chiffre n’est pas un taux de réussite par essai.",
+    "body": [
+      {
+        "heading": "Le test évalue la capacité de jugement",
+        "paragraphs": [
+          "Une mesure inhabituelle peut signaler une découverte ou n’être qu’un artefact. FEAL évalue la capacité des modèles à faire la différence et à reconnaître quand les éléments disponibles ne suffisent pas pour conclure. Les scénarios virtuels s’appuient sur des mesures enregistrées."
+        ]
+      },
+      {
+        "heading": "Ce que les résultats ne disent pas",
+        "paragraphs": [
+          "Le résultat compare les modèles dans le cadre du protocole d’évaluation des auteurs, décrit dans une prépublication sur arXiv. Il ne permet pas d’estimer les taux d’erreur sur des instruments réels ni dans l’ensemble des disciplines. Il signale en revanche les décisions qui méritent d’être revues par une personne."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Un laboratoire virtuel met à l’épreuve la capacité d’une IA à repérer une mesure erronée."
+    ],
+    "referenceLabels": []
+  },
+  "pear-go-robot-hoc-tu-nhiem-vu-nho": {
+    "title": "Pourquoi entraîner un robot un geste à la fois ?",
+    "summary": "Dans une prépublication du 17 décembre, une équipe de l’Université nationale de Singapour présente PEAR-Go, une méthode qui décompose une tâche longue en actions plus simples dont la réussite peut être vérifiée. Dans le simulateur LIBERO, l’équipe rapporte un taux de réussite de 76,5 %, contre 73,4 % pour sa méthode de référence.",
+    "body": [
+      {
+        "heading": "Travailler les gestes séparément avant de les enchaîner",
+        "paragraphs": [
+          "Une tâche longue peut échouer à n’importe quelle étape. Si un essai ne compte comme réussite que lorsque toute la séquence est correcte, le robot peut être privé d’un retour utile même quand ses premiers gestes sont justes. Les auteurs commencent par entraîner le robot à exécuter des actions simples, puis les combinent en tâches plus longues."
+        ]
+      },
+      {
+        "heading": "Un résultat obtenu en simulation",
+        "paragraphs": [
+          "L’équipe indique également avoir utilisé moins de ressources pour l’entraînement et moins de jetons à l’inférence dans sa configuration. Comme la comparaison des entraînements porte sur des processeurs graphiques de générations différentes, le temps de calcul à lui seul ne permet pas de conclure à une économie généralisable. La prépublication n’établit pas que des robots physiques obtiendraient le même taux de réussite."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Pourquoi entraîner un robot un geste à la fois ?"
+    ],
+    "referenceLabels": []
+  },
+  "ai-kinh-hien-vi-ban-do-phan-tu-nao-chuot": {
+    "title": "Une carte moléculaire d’environ 370 000 cellules dans du tissu cérébral de souris",
+    "summary": "Dans une étude publiée le 18 décembre, Yumin Lian et ses collègues de HHMI Janelia, de Human Technopole et de l’université Johns-Hopkins ont combiné microscopie et apprentissage automatique pour étudier des molécules dans du tissu cérébral de souris mâles. Les chercheurs ont dressé le profil d’environ 370 000 cellules et mesuré jusqu’à 46 protéines et 79 types d’ARN.",
+    "body": [
+      {
+        "heading": "Pourquoi la localisation compte",
+        "paragraphs": [
+          "Une mesure globale renseigne sur le contenu d’un échantillon sans indiquer quelles cellules contiennent telle molécule ni où elle se trouve dans le tissu. La cartographie spatiale conserve ces renseignements et permet ainsi de comparer la répartition des marqueurs moléculaires selon les types cellulaires."
+        ]
+      },
+      {
+        "heading": "Que représentent les 370 000 cellules ?",
+        "paragraphs": [
+          "C’est le nombre de cellules dont le profil a été établi dans l’ensemble des échantillons de l’étude. Il ne s’agit pas d’une cartographie du cerveau humain. C’est une recherche fondamentale sur des tissus animaux, et non une méthode de diagnostic ou de traitement."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Carte moléculaire d’environ 370 000 cellules dans du tissu cérébral de souris."
+    ],
+    "referenceLabels": []
+  },
+  "ai-nghien-cuu-con-nguoi-giam-sat-quyet-dinh": {
+    "title": "Quand l’IA aide à la recherche, les superviseurs comprennent-ils ses décisions ?",
+    "summary": "Le 18 décembre, OpenAI a rendu compte d’une enquête interne sur la façon dont ses chercheurs comprenaient les décisions prises par leurs agents d’IA. Parmi les questions auxquelles ils ont répondu sur les décisions jugées les plus importantes, 51 % des réponses étaient correctes, contre un taux de 33 % en répondant au hasard. L’enquête ne mesurait pas si les décisions de l’IA étaient justes.",
+    "body": [
+      {
+        "heading": "Superviser ne se résume pas à lire le résultat final",
+        "paragraphs": [
+          "Un agent peut choisir une approche sans que la personne qui le supervise remarque chaque décision intermédiaire. OpenAI a interrogé les chercheurs sur leurs sessions récentes, une fois le travail effectué. Ce résultat interne ne saurait être généralisé à toutes les organisations ni à toutes les tâches."
+        ]
+      },
+      {
+        "heading": "Une autre réponse consiste à limiter ce que l’on délègue",
+        "paragraphs": [
+          "Le 18 décembre également, Anthropic a annoncé son intention de limiter l’aide que son prochain modèle Opus pourra apporter à certains travaux de recherche sur l’entraînement de modèles. C’est un changement de politique annoncé, pas une évaluation indépendante de son efficacité. Les deux publications soulèvent une question concrète de gouvernance : avant une étape irréversible, la personne responsable sait-elle ce que le système vient de décider ?"
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Quand l’IA aide à la recherche, les superviseurs comprennent-ils ses décisions ?"
+    ],
+    "referenceLabels": []
+  },
+  "wipo-sach-cong-nghe-xanh-phuc-hoi-he-sinh-thai": {
+    "title": "Restaurer les écosystèmes : que mesurer au-delà du nombre d’arbres plantés ?",
+    "summary": "Le 17 décembre, l’Organisation Mondiale de la Propriété Intellectuelle (OMPI) a inscrit à son catalogue le résumé de l’édition du Green Technology Book consacrée à la restauration des écosystèmes touchés par le changement climatique. La publication aborde les milieux terrestres, les océans, les eaux douces et la cryosphère, et examine comment la technologie peut aider à suivre les résultats.",
+    "body": [
+      {
+        "heading": "Planter des arbres est une action, pas nécessairement une restauration",
+        "paragraphs": [
+          "Une zone peut paraître plus verte après des plantations sans que la qualité des sols, les écoulements d’eau ou la biodiversité se soient rétablis. L’ouvrage s’intéresse au fonctionnement des écosystèmes : les sols retiennent-ils davantage d’eau, les rivières retrouvent-elles un lien avec leurs plaines inondables, les espèces indigènes reviennent-elles ? Les indicateurs doivent être adaptés à chaque site."
+        ]
+      },
+      {
+        "heading": "La technologie aide à mesurer les résultats, pas à prouver à elle seule la réussite",
+        "paragraphs": [
+          "Les images satellitaires facilitent la comparaison des changements sur de vastes zones au fil du temps, tandis que les observations de terrain permettent de vérifier ce qui a réellement changé. Avant d’attribuer un résultat aux mesures de restauration, il faut établir un état de référence, assurer un suivi sur une période suffisante et tenir compte des conditions locales. Le résumé est une ressource documentaire, pas un appel à financement ni une preuve pour un projet particulier au Viet Nam."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Restaurer les écosystèmes : que mesurer au-delà du nombre d’arbres plantés ?"
+    ],
+    "referenceLabels": []
+  },
+  "micron-marcy-dong-goi-bo-nho-hbm": {
+    "title": "Micron prévoit un site d’assemblage de mémoire HBM à 25 milliards de dollars dans l’État de New York",
+    "summary": "Micron prévoit d’investir 25 milliards de dollars dans un site d’assemblage de mémoire à haut débit (HBM) à Marcy, dans l’État de New York. L’entreprise vise un démarrage de la production en 2031. Il s’agit d’une capacité prévue, et non d’une usine en service.",
+    "body": [
+      {
+        "heading": "Pourquoi placer la mémoire près du processeur ?",
+        "paragraphs": [
+          "Les processeurs d’IA vont sans cesse chercher des données en mémoire. La technologie HBM empile plusieurs puces de mémoire au plus près du processeur. De nombreuses connexions parallèles permettent de transférer davantage de données à la fois dans un espace réduit. Le « packaging » consiste à assembler, à relier et à tester les composants, pas simplement à les mettre dans un boîtier."
+        ]
+      },
+      {
+        "heading": "Une ligne pilote n’est pas une production à grande échelle",
+        "paragraphs": [
+          "Micron prévoit d’utiliser dès 2028 une partie de la salle blanche existante de Wolfspeed à Marcy pour lancer une ligne pilote à faible volume avant de passer à la production. Les échéances de 2028 et de 2031 sont des objectifs, et non des dates de livraison. La qualification des échantillons et de la production par les clients donnerait des indications plus solides sur l’avancement."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Micron prévoit un site d’assemblage de mémoire HBM à 25 milliards de dollars dans l’État de New York."
+    ],
+    "referenceLabels": []
+  }
+}

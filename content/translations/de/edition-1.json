@@ -1,0 +1,69 @@
+{
+  "wto-tro-cap-nghe-ca-bay-tuan-dam-phan-2027": {
+    "title": "Warum verhandelt die WTO weiter über Fischereisubventionen, obwohl es schon ein Abkommen gibt?",
+    "summary": "Am 16. Dezember 2026 legte Botschafter Leslie Ramsammy aus Guyana in Genf eine Bilanz der diesjährigen Verhandlungen über Fischereisubventionen vor. Er leitet die Verhandlungsgruppe für Regeln der Welthandelsorganisation (WTO). Sein vorläufiger Plan sieht von März bis November 2027 sieben Verhandlungswochen vor. Das ist ein Arbeitsvorschlag, kein Termin für das Inkrafttreten neuer Regeln.",
+    "body": [
+      {
+        "heading": "Worüber wird noch verhandelt?",
+        "paragraphs": [
+          "Das Abkommen wurde 2022 verabschiedet. Die weiteren Verhandlungen betreffen Subventionen, die zu übermässiger Fangkapazität oder Überfischung beitragen. Zur Diskussion stehen auch Fragen der Fernfischerei, die besondere und differenzierte Behandlung von Entwicklungsländern und am wenigsten entwickelten Ländern, Transparenz und Notifikationen sowie eine mögliche Überprüfungsklausel."
+        ]
+      },
+      {
+        "heading": "Was bedeutet das für Vietnam?",
+        "paragraphs": [
+          "Die Verhandlungen haben noch keine abschliessenden Zusatzregeln ergeben. Die geplanten Sitzungen ändern nichts daran, wie eine bestimmte Subvention behandelt wird. Für vietnamesische Behörden und Unternehmen stellen sich drei praktische Fragen: Welche Fördermassnahmen würden künftige Regeln erfassen? Welche Informationen müssten gemeldet werden? Wie könnten Ausnahmen angewandt werden? Allein durch den Arbeitsplan des Vorsitzenden tritt keine neue Pflicht in Kraft."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration: Der vorläufige Plan des WTO-Vorsitzenden sieht zwischen März und November 2027 sieben Verhandlungswochen zu Fischereisubventionen vor."
+    ],
+    "referenceLabels": []
+  },
+  "nasa-quarc-tin-hieu-luong-tu-may-bay-mat-dat": {
+    "title": "NASA erprobt die Übertragung eines Quantensignals zwischen Flugzeug und Bodenstation",
+    "summary": "Die NASA meldete am 18. Dezember, dass bei der ersten Flugtestreihe des QUARC-Projekts ein Quantensignal zwischen einem Flugzeug und einer Bodenstation übertragen wurde. Die Tests fanden am Glenn Research Center der NASA in Cleveland im US-Bundesstaat Ohio statt. Erprobt wurde eine einzelne Verbindung, kein betriebsbereites Quantennetz.",
+    "body": [
+      {
+        "heading": "Warum fand der Versuch im Flug statt?",
+        "paragraphs": [
+          "Im Labor können Sender und Empfänger an ihrem Platz bleiben. Befindet sich eines der Geräte in einem Flugzeug, ändern sich während des Flugs Richtung und Entfernung. Eine erfolgreiche Übertragung unter diesen Bedingungen ist ein anderer Meilenstein als ein stationärer Laborversuch."
+        ]
+      },
+      {
+        "heading": "Was gelang im Flugversuch, und was steht noch aus?",
+        "paragraphs": [
+          "Laut NASA zeigte die erste Testreihe, dass ein Signal über die Verbindung zwischen Flugzeug und Bodenstation übertragen werden kann. Die weiteren Forschungsphasen müssen ihre Ziele erst noch nachweisen. Aus dem Ergebnis lassen sich weder die Geschwindigkeit noch die Zuverlässigkeit eines vollständigen Dienstes ableiten."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "NASA-Flugzeug bei der QUARC-Testreihe im Oktober 2026 in Cleveland.",
+      "NASA erprobt die Übertragung eines Quantensignals zwischen Flugzeug und Bodenstation"
+    ],
+    "referenceLabels": []
+  },
+  "feal-ai-phong-thi-nghiem-phan-biet-phep-do-loi": {
+    "title": "Virtueller Labortest: Erkennt KI einen Messfehler?",
+    "summary": "Am 16. Dezember veröffentlichten das US-Unternehmen Scale Labs und seine Forschungspartner FEAL, einen Vergleichstest für KI-Agenten in virtuellen Laborszenarien. Das leistungsstärkste Modell bestand in 15 von 90 Versuchsgruppen sämtliche Varianten. Diese Zahl ist keine Erfolgsquote pro Einzelversuch.",
+    "body": [
+      {
+        "heading": "Der Test prüft das Urteilsvermögen",
+        "paragraphs": [
+          "Ein ungewöhnlicher Messwert kann eine echte Entdeckung sein oder auf einem Messartefakt beruhen. FEAL prüft, ob Modelle diese Fälle unterscheiden und erkennen können, wann die Daten für eine Entscheidung nicht ausreichen. Die virtuellen Szenarien beruhen auf aufgezeichneten Messdaten."
+        ]
+      },
+      {
+        "heading": "Was die Ergebnisse nicht aussagen",
+        "paragraphs": [
+          "Das Ergebnis gilt für den Vergleichstest der Autoren, den sie in einem Preprint auf arXiv beschreiben. Es liefert keine Schätzung der Fehlerquoten an realen Messgeräten oder über alle Fachgebiete hinweg. Es zeigt aber, bei welchen Entscheidungen sich eine menschliche Überprüfung lohnt."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Virtueller Labortest: Erkennt KI einen Messfehler?"
+    ],
+    "referenceLabels": []
+  }
+}

@@ -2,7 +2,7 @@
 <script>
 document.addEventListener("DOMContentLoaded", async () => {
   try {
-    for (const [path, lang] of [["/en/", "en"], ["/vi/", "vi"]]) {
+    for (const [path, lang] of ["vi", "en", "fr", "de", "it"].map(code=>["/"+code+"/",code])) {
       for (const width of [320, 375, 1280]) {
         const frame = document.createElement("iframe");
         frame.style.cssText = "border:0;width:"+width+"px;height:900px";
@@ -20,6 +20,12 @@ document.addEventListener("DOMContentLoaded", async () => {
         verify(links.length === 3 && links.every(link=>link.href === "https://imoi.ch/"), "exact CTA targets");
         verify(boxes.every(box=>box.left >= 0 && box.right <= viewport && box.height >= 44),"visible and tappable links");
         verify(panel.getBoundingClientRect().right <= viewport,"banner within the viewport");
+        const toolbar=[...doc.querySelectorAll(".lang a")];
+        verify(toolbar.map(link=>link.hreflang).join(",")==="vi,en,fr,de,it","all five language links");
+        verify(toolbar.every(link=>link.querySelector(".lang-flag") &&
+          link.querySelector(".lang-code").textContent===link.hreflang.toUpperCase() &&
+          link.getBoundingClientRect().right<=viewport && link.getBoundingClientRect().height>=44),"visible flag tiles and codes");
+        verify(doc.querySelector(".lang .active").getAttribute("hreflang")===lang,"active edition");
         verify(width <= 520 ? boxes[0].bottom <= boxes[1].top && boxes[1].bottom <= boxes[2].top :
           boxes[0].top === boxes[1].top && boxes[1].top === boxes[2].top,"mobile stack or desktop row");
         frame.remove();

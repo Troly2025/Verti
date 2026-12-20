@@ -1,0 +1,27 @@
+{
+  "base": "92a6433b09ffe5aa0e19ba2aee8f4507dae9613c",
+  "pages": [
+    "vi/",
+    "en/",
+    "fr/",
+    "de/",
+    "it/",
+    "fr/archive/",
+    "de/archive/",
+    "it/archive/",
+    "articles/wto-tro-cap-nghe-ca-bay-tuan-dam-phan-2027/",
+    "en/articles/wto-tro-cap-nghe-ca-bay-tuan-dam-phan-2027/",
+    "fr/articles/wto-tro-cap-nghe-ca-bay-tuan-dam-phan-2027/",
+    "de/articles/wto-tro-cap-nghe-ca-bay-tuan-dam-phan-2027/",
+    "it/articles/wto-tro-cap-nghe-ca-bay-tuan-dam-phan-2027/",
+    "style.css",
+    "fr/articles/wipo-cach-doc-so-lieu-so-huu-tri-tue-2026/",
+    "de/articles/wipo-cach-doc-so-lieu-so-huu-tri-tue-2026/",
+    "it/articles/wipo-cach-doc-so-lieu-so-huu-tri-tue-2026/"
+  ],
+  "translationCounts": {
+    "fr": 52,
+    "de": 52,
+    "it": 52
+  }
+}
