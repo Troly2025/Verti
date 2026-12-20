@@ -1,0 +1,36 @@
+{
+  "cobifive-chip-dao-dong-toi-uu": {
+    "title": "Wie kann ein Chip mit Schwingungen schneller eine gute Lösung finden?",
+    "summary": "Der COBIFIVE-Chip eines Teams der University of Minnesota nutzt fünf schwingende Kerne, um nach Lösungen für Optimierungsprobleme zu suchen. Die gemeldete Testzeit von rund 0,3 Millisekunden bedeutet nicht, dass jeder Durchlauf die bestmögliche Antwort lieferte.",
+    "body": [
+      {
+        "heading": "Welche Rolle spielen die Schwingungen?",
+        "paragraphs": [
+          "Der am 17. Dezember in Nature Electronics vorgestellte CMOS-Chip mit fünf Kernen stammt von einem Team der US-amerikanischen University of Minnesota. Gekoppelte Oszillatoren beeinflussen sich gegenseitig. Wenn sie sich einschwingen, können ihre Zustände einen Lösungskandidaten für das kodierte Optimierungsproblem darstellen. Die Hardware ist klassisch und kein Quantencomputer."
+        ]
+      },
+      {
+        "heading": "Geschwindigkeit und Lösungsqualität sind unterschiedliche Messgrössen",
+        "paragraphs": [
+          "Die Gruppe berichtete für ein Problem mit 45 Spins von rund 0,3 Millisekunden einschliesslich Programmierung und Auslesen sowie von etwa 24 Milliwatt pro Kern, nicht für das Gesamtsystem. In einem Beispiel fanden 29,8 % der Durchläufe das genaue Optimum, während 99,9 % das 95-%-Energiekriterium der Autoren erfüllten. Diese Angaben beziehen sich auf unterschiedliche Schwellen."
+        ]
+      },
+      {
+        "heading": "Der nächste Vergleich braucht grössere Probleme",
+        "paragraphs": [
+          "Tests mit grösseren Aufgaben, die Erfassung des Energieverbrauchs des gesamten Systems und Vergleiche mit abgestimmten klassischen Lösungsverfahren helfen zu beurteilen, wo der Ansatz nützlich ist. Es handelt sich um einen Ansatz für Näherungslösungen, nicht um eine Garantie für das globale Optimum."
+        ]
+      },
+      {
+        "heading": "Primärquelle",
+        "paragraphs": [
+          "https://www.nature.com/articles/s41928-026-01744-8 | https://doi.org/10.1038/s41928-026-01744-8"
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionelle Verti-Illustration: Wie kann ein Chip mit Schwingungen schneller eine gute Lösung finden?"
+    ],
+    "referenceLabels": []
+  }
+}

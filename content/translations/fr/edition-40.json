@@ -1,0 +1,36 @@
+{
+  "cobifive-chip-dao-dong-toi-uu": {
+    "title": "Comment une puce peut-elle exploiter des oscillations pour trouver plus vite une bonne réponse ?",
+    "summary": "La puce COBIFIVE, mise au point par une équipe de l’université du Minnesota, utilise cinq cœurs oscillants pour chercher des solutions à des problèmes d’optimisation. Un temps d’essai d’environ 0,3 milliseconde ne signifie pas que chaque exécution a trouvé la meilleure réponse possible.",
+    "body": [
+      {
+        "heading": "À quoi servent les oscillations ?",
+        "paragraphs": [
+          "Présentée le 17 décembre dans Nature Electronics, la puce CMOS à cinq cœurs de l’université du Minnesota, aux États-Unis, laisse des oscillateurs couplés interagir. Lorsqu’ils se stabilisent, leurs états peuvent représenter une solution possible au problème d’optimisation codé. Le matériel est classique : ce n’est pas un ordinateur quantique."
+        ]
+      },
+      {
+        "heading": "La rapidité et la qualité de la solution sont deux mesures distinctes",
+        "paragraphs": [
+          "L’équipe indique environ 0,3 milliseconde pour un problème à 45 spins, programmation et lecture des résultats comprises, et environ 24 milliwatts par cœur, non pour le système entier. Dans un exemple, 29,8 % des exécutions ont trouvé l’optimum exact, tandis que 99,9 % ont satisfait au critère énergétique de 95 % des auteurs. Ces chiffres correspondent à des seuils différents."
+        ]
+      },
+      {
+        "heading": "Il faudra comparer sur des problèmes plus grands",
+        "paragraphs": [
+          "Des essais sur de plus grands problèmes, un bilan de la consommation énergétique du système entier et des comparaisons avec des solveurs classiques bien réglés aideront à déterminer où la méthode est utile. Il s’agit d’une approche de recherche de solutions approchées, non d’une garantie d’optimalité globale."
+        ]
+      },
+      {
+        "heading": "Source primaire",
+        "paragraphs": [
+          "https://www.nature.com/articles/s41928-026-01744-8 | https://doi.org/10.1038/s41928-026-01744-8"
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration éditoriale Verti : comment une puce peut-elle exploiter des oscillations pour trouver plus vite une bonne réponse ?"
+    ],
+    "referenceLabels": []
+  }
+}

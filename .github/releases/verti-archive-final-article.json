@@ -1,0 +1,25 @@
+{
+  "base": "4cd3a8c7ee2428989ff797d24f662d15b393a2d5",
+  "translationCounts": {
+    "fr": 242,
+    "de": 242,
+    "it": 242
+  },
+  "untranslatedSlugs": [],
+  "pages": [
+    "vi/",
+    "en/",
+    "fr/",
+    "de/",
+    "it/",
+    "fr/archive/",
+    "de/archive/",
+    "it/archive/",
+    "articles/cobifive-chip-dao-dong-toi-uu/",
+    "en/articles/cobifive-chip-dao-dong-toi-uu/",
+    "fr/articles/cobifive-chip-dao-dong-toi-uu/",
+    "de/articles/cobifive-chip-dao-dong-toi-uu/",
+    "it/articles/cobifive-chip-dao-dong-toi-uu/",
+    "style.css"
+  ]
+}
