@@ -1,0 +1,194 @@
+{
+  "sipearl-axelera-may-chu-ai-chau-au": {
+    "title": "SiPearl e Axelera abbinano processore e acceleratore per un server europeo per l’IA",
+    "summary": "I progettisti di chip francesi e olandesi hanno annunciato un server che abbina il processore Rhea1 di SiPearl all’acceleratore Europa di Axelera. Le imprese prevedono le prime consegne entro pochi giorni e una disponibilità più ampia dal 2027. Non hanno pubblicato prezzi né benchmark del sistema.",
+    "body": [
+      {
+        "heading": "Che cosa apporta ciascun partner",
+        "paragraphs": [
+          "Il comunicato congiunto del 3 dicembre 2026 abbina il processore centrale Rhea1 di SiPearl e l’acceleratore Europa di Axelera AI. La collaborazione è stata annunciata al Tech Creators Summit, al Palazzo dell’Eliseo di Parigi, il 2 dicembre. La presidenza francese conferma che il vertice è stato copresieduto dal presidente francese Emmanuel Macron e dal primo ministro olandese Rob Jetten."
+        ]
+      },
+      {
+        "heading": "Un annuncio non è una prova di consegna",
+        "paragraphs": [
+          "Le società prevedono un primo lotto a pochi giorni dall’annuncio, nell’ambito di una piattaforma pensata per dare maggiore controllo ai clienti, seguito da una disponibilità più ampia in Europa e nel resto del mondo dal 2027. Primi clienti, consegne, configurazioni commerciali e prezzi non sono stati confermati in modo indipendente."
+        ]
+      },
+      {
+        "heading": "La progettazione europea non equivale alla fabbricazione europea",
+        "paragraphs": [
+          "SiPearl presenta Rhea1 come una CPU Arm Neoverse V1 a 80 core. Entrambe le società progettano chip senza gestire proprie fonderie. L’annuncio non stabilisce dove siano fabbricati tutti i componenti e non dimostra in modo indipendente la sicurezza o le prestazioni del sistema."
+        ]
+      },
+      {
+        "heading": "Che cosa potrebbero misurare gli operatori vietnamiti",
+        "paragraphs": [
+          "Un centro dati potrebbe eseguire lo stesso modello su questo sistema e su quello già in uso, confrontando capacità di elaborazione, latenza ed energia totale assorbita dalla rete, per poi verificare supporto software, manutenzione e controllo dei dati. È un test da considerare in caso di acquisto, non la prova di un ordine o di un partner in Vietnam."
+        ]
+      },
+      {
+        "heading": "Fonti",
+        "paragraphs": [
+          "Comunicato congiunto SiPearl e Axelera AI (3 dicembre 2026): https://sipearl.com/wp-content/uploads/2026/12/PR_SiPearl_Axelera_Ai_first_AI_European_server_VEN.pdf . Resoconto della presidenza francese sul vertice (2 dicembre 2026): https://www.elysee.fr/en/emmanuel-macron/2026/12/02/tech-creators-summit-in-paris ."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione dei moduli di processore e acceleratore in un server, non una foto del prodotto"
+    ],
+    "referenceLabels": []
+  },
+  "timotion-mo-nha-may-truyen-dong-dien-vsip-iii": {
+    "title": "TiMOTION apre in Vietnam uno stabilimento per sistemi di movimentazione elettrica e punta al secondo trimestre 2027 per la produzione",
+    "summary": "Lo stabilimento a Ho Chi Minh City ha circa 33.000 metri quadrati di superficie coperta. Produrrà attuatori lineari, colonne di sollevamento e sistemi di controllo. L’apertura non coincide con l’avvio della produzione di massa.",
+    "body": [
+      {
+        "heading": "Lo stabilimento è aperto; la produzione crescerà per fasi",
+        "paragraphs": [
+          "In un comunicato del 3 dicembre, TiMOTION ha annunciato il suo stabilimento nel parco industriale Vietnam–Singapore III. Il sito occupa circa 30.000 metri quadrati. La società punta al secondo trimestre 2027 per la prima fase della produzione di massa, senza precisare la data di avvio o i volumi annui."
+        ]
+      },
+      {
+        "heading": "A che cosa servono i componenti",
+        "paragraphs": [
+          "Un attuatore lineare converte la rotazione del motore in una spinta o una trazione. Abbinati a colonne di sollevamento e centraline di controllo, questi sistemi possono servire per letti assistenziali, scrivanie regolabili o apparecchiature di automazione. Non è confermato che tutte le categorie citate nel comunicato saranno prodotte a VSIP III."
+        ]
+      },
+      {
+        "heading": "L’incremento della capacità è una previsione per il gruppo",
+        "paragraphs": [
+          "Quando tutte le linee saranno complete e a pieno regime, TiMOTION prevede un aumento di oltre il 20% della capacità del gruppo. Non è la produzione attuale dello stabilimento vietnamita. La società afferma che la rete fra Taiwan, Cina e Vietnam consentirà una maggiore flessibilità nell’assegnare la produzione."
+        ]
+      },
+      {
+        "heading": "Che cosa dovrebbero seguire i fornitori",
+        "paragraphs": [
+          "La qualifica delle linee o un avviso formale per i fornitori sarebbero segnali commerciali più concreti. Se la società acquisterà localmente, i fornitori di meccanica ed elettronica potrebbero dover dimostrare tolleranze, durata e tracciabilità dei lotti. Il comunicato non annuncia gare, obiettivi di contenuto locale o nuovi clienti."
+        ]
+      },
+      {
+        "heading": "Fonte primaria",
+        "paragraphs": [
+          "Annuncio TiMOTION, 3 dicembre 2026: https://www.timotion.com/en/news-and-articles/timotion-vietnam-manufacturing-facility-opening"
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schema redazionale di un attuatore lineare elettrico e della sua centralina, non una foto dello stabilimento"
+    ],
+    "referenceLabels": []
+  },
+  "tsmc-khoi-cong-nha-may-thu-nam-arizona": {
+    "title": "TSMC avvia la costruzione della quinta fabbrica di chip in Arizona",
+    "summary": "La nuova tappa a Phoenix è la cerimonia del 4 dicembre per l’avvio dei lavori e la presentazione del progetto South Campus, non l’inizio della produzione nella quinta fabbrica.",
+    "body": [
+      {
+        "heading": "Che cosa è successo a Phoenix?",
+        "paragraphs": [
+          "Il 4 dicembre 2026 TSMC ha celebrato l’avvio dei lavori del suo quinto stabilimento di semiconduttori avanzati in Arizona e ha inaugurato il progetto di ampliamento del South Campus. La tappa riguarda il complesso di produzione di chip di TSMC a Phoenix, non le distinte decisioni su terreni o alimentazione del centro dati SpaceX nella contea di Cochise."
+        ]
+      },
+      {
+        "heading": "Quali dati riguardano l’intero sito?",
+        "paragraphs": [
+          "Secondo TSMC, il North Campus e il South Campus si estendono complessivamente per circa 2.000 acri. L’azienda elenca tecnologie a 4 nm, 3 nm, 2 nm e A14 e packaging avanzato per l’intero complesso. Il comunicato non assegna tali nodi al quinto stabilimento né ne indica capacità produttiva o data di avvio."
+        ]
+      },
+      {
+        "heading": "Che cosa dovrebbero seguire i fornitori",
+        "paragraphs": [
+          "L’avvio dei lavori è una tappa del progetto. Non dice quando sarà installata o qualificata una linea, né quando sarà pronta a produrre. Avvisi di acquisto, requisiti di qualifica, installazione dei macchinari e previsioni confermate sui volumi sono indicatori migliori per i piani commerciali. Qui non è stato annunciato alcun ordine che coinvolga il Vietnam."
+        ]
+      },
+      {
+        "heading": "Fonte primaria",
+        "paragraphs": [
+          "Comunicato dell’azienda e PDF allegato: https://pr.tsmc.com/english/news/3358"
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione di un cantiere per semiconduttori in un paesaggio desertico, non una foto del sito"
+    ],
+    "referenceLabels": []
+  },
+  "nhat-ban-satas-tim-doi-tac-dong-goi-chip": {
+    "title": "La giapponese SATAS cerca partner per automatizzare il packaging e il collaudo dei chip",
+    "summary": "Il materiale espositivo pubblicato da NEDO il 4 dicembre indica i partner che SATAS cerca. Il progetto pilota di Kameyama non è ancora in funzione e l’invito non è una gara.",
+    "body": [
+      {
+        "heading": "Chi cerca partner?",
+        "paragraphs": [
+          "L’associazione di ricerca giapponese SATAS cerca fornitori esterni di assemblaggio e collaudo, produttori integrati e imprese o istituzioni di ricerca che si occupano di progettazione dei chip, apparecchiature, materiali, automazione e controllo. NEDO ha pubblicato il materiale espositivo il 4 dicembre 2026. Non indica scadenze, criteri di nazionalità o fondi per i nuovi partner."
+        ]
+      },
+      {
+        "heading": "Che cosa si proverà nel pilota?",
+        "paragraphs": [
+          "Il progetto collegherebbe macchinari modulari mediante interfacce standard, automatizzando la movimentazione dei materiali. SATAS ha scelto per il pilota la sede Sharp di Kameyama, nella prefettura di Mie, e punta a metterlo in funzione nell’esercizio 2027, con le prime applicazioni pratiche dal 2028. I 20 miliardi di yen sul pannello sono il bilancio complessivo del progetto prima della valutazione, non una sovvenzione per i nuovi partner."
+        ]
+      },
+      {
+        "heading": "Una prova pratica per i fornitori",
+        "paragraphs": [
+          "Uno stabilimento vietnamita di packaging e un fornitore svizzero di apparecchiature potrebbero esplorare una prova circoscritta: seguire un solo lotto fra macchinari di due produttori. Dovrebbero concordare accesso ai dati, convalida e titolarità dei risultati. È un esempio redazionale, non una collaborazione riferita né una decisione di ammissibilità."
+        ]
+      },
+      {
+        "heading": "Partecipare o saperne di più",
+        "paragraphs": [
+          "La sessione SATAS si svolge il 9 dicembre dalle 13:30 alle 15:00 a Tokyo (05:30–07:00 a Ginevra; 11:30–13:00 in Vietnam), al sesto piano della Conference Tower di Tokyo Big Sight. La sessione è gratuita e non richiede una prenotazione separata: registratevi per la fiera e portate il pass stampato: https://www.semiconjapan.org/en/about/pricing-and-register",
+          "Programma: https://www.semiconjapan.org/en/standard",
+          "Pannello espositivo in inglese: https://www.nedo.go.jp/content/800076897.pdf",
+          "Segreteria: https://satas-cip.jp/contact/"
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione di un robot che sposta un vassoio di componenti fra due macchinari in una camera bianca"
+    ],
+    "referenceLabels": []
+  },
+  "anh-proqure-mua-sam-may-tinh-luong-tu": {
+    "title": "Il Regno Unito seleziona 11 gruppi per testare computer quantistici prima di comprarli su larga scala",
+    "summary": "Il 5 dicembre il Regno Unito ha annunciato circa 140 milioni di sterline per la prima fase di ProQure. Saranno sperimentate varie tecnologie in parallelo; le selezioni restano subordinate alla firma dei contratti definitivi.",
+    "body": [
+      {
+        "heading": "Finanziare la raccolta di evidenze",
+        "paragraphs": [
+          "Il governo britannico ha selezionato 11 imprese con sede nel Regno Unito per la fase 1 di ProQure. Innovate UK attua il programma tramite UK Research and Innovation, in coordinamento con il National Quantum Computing Centre e il National Physical Laboratory. L’annuncio precisa che le assegnazioni dipendono dai contratti definitivi. I circa 140 milioni di sterline della prima fase sono distinti dal potenziale bilancio per gli acquisti, fino a un miliardo di sterline dopo il 2030."
+        ]
+      },
+      {
+        "heading": "Più architetture, nessun vincitore per ora",
+        "paragraphs": [
+          "Aegiq lavorerà a un prototipo fotonico modulare; ORCA intende collegare un banco di prova fotonico a un’infrastruttura di calcolo ad alte prestazioni. Quantum Motion segue la via degli spin nel silicio industriale. Sono in elenco anche progetti a ioni intrappolati, atomi neutri e superconduttori. Il sistema Rigetti da 108 qubit previsto a Harwell è un risultato atteso, non una prestazione già dimostrata."
+        ]
+      },
+      {
+        "heading": "Che cosa vale la pena misurare?",
+        "paragraphs": [
+          "Il numero di qubit fisici non dice quali problemi una macchina può risolvere. Fra le misure pertinenti figurano i tassi di errore su carichi comparabili, le prestazioni con correzione degli errori, il tempo di esecuzione e l’accesso esterno. Il bando chiedeva un piano di accesso operativo al banco prova prima di luglio 2028 o, se precedente, tre mesi prima della fine del progetto. Non garantisce la consegna di una macchina commerciale a quella data."
+        ]
+      },
+      {
+        "heading": "Un’opzione per il Vietnam",
+        "paragraphs": [
+          "Un progetto pilota potrebbe scegliere un compito preciso, come la simulazione di materiali, pubblicare criteri di valutazione comuni e confrontare i risultati con il calcolo convenzionale prima di scegliere una piattaforma. Un’altra tappa è l’intenzione della Quantum Growth Alliance di individuare entro l’estate 2027 le sfide industriali prioritarie. Non sono stati annunciati partecipazione o finanziamenti per gruppi vietnamiti."
+        ]
+      },
+      {
+        "heading": "Documenti primari",
+        "paragraphs": [
+          "Avviso del bando Innovate UK: https://apply-for-innovation-funding.service.gov.uk/competition/2439/overview/06423ffe-b763-4cac-b83b-f80208dfe2f2",
+          "Dichiarazione dell’Alleanza: https://www.gov.uk/government/publications/uk-quantum-growth-alliance-plans-to-accelerate-quantum-adoption/quantum-growth-alliance-statement-of-intent"
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione di un laboratorio con banco fotonico e refrigeratore quantistico"
+    ],
+    "referenceLabels": []
+  }
+}

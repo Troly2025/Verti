@@ -1,0 +1,37 @@
+{
+  "eu-de-xuat-dao-luat-luong-tu": {
+    "title": "L’UE propone il Quantum Act per aprire le infrastrutture condivise e portare la ricerca sul mercato",
+    "summary": "Il 25 novembre, a Bruxelles, la Commissione europea ha proposto un quadro che collega programmi di ricerca, infrastrutture di prova e produzione quantistica. Tra le idee principali, l’accesso condiviso a hardware, software e attrezzature che molti laboratori e imprese non possono permettersi da soli. È una proposta, non una legge in vigore.",
+    "body": [
+      {
+        "heading": "Non solo costruire computer quantistici",
+        "paragraphs": [
+          "La Commissione intende coordinare i programmi europei e nazionali dalla ricerca ai test e alla produzione. Il quadro comprende informatica, comunicazioni, sensoristica e metrologia quantistiche. Una piattaforma di servizi scientifici e industriali migliorerebbe l’accesso a hardware e software condivisi. Centri specializzati sosterrebbero sperimentazione e ampliamento della produzione."
+        ]
+      },
+      {
+        "heading": "Dove possono servire le strutture condivise",
+        "paragraphs": [
+          "Una squadra competente senza attrezzature per le prove, operatori formati o un processo di validazione consolidato può impiegare molto tempo a capire come funziona un progetto fuori dal proprio laboratorio. Con regole d’accesso trasparenti, misure comparabili e capacità sufficiente, le strutture condivise potrebbero facilitare i test su diverse apparecchiature e la preparazione alla produzione. È un beneficio potenziale, non un risultato misurato."
+        ]
+      },
+      {
+        "heading": "Proporre un fondo non significa assegnare finanziamenti",
+        "paragraphs": [
+          "La Commissione ha proposto anche un fondo sovrano per investimenti azionari nella tecnologia, per aiutare alcune imprese a svilupparsi e crescere. Non significa che il fondo sia operativo, abbia un bilancio definito o accetti domande. L’atto deve ancora seguire l’iter legislativo dell’UE e l’annuncio non stabilisce diritti di accesso per i gruppi esterni all’UE."
+        ]
+      },
+      {
+        "heading": "Che cosa osservare ora",
+        "paragraphs": [
+          "Tre segnali utili sono quali strutture partecipano, chi può utilizzarle e quanto tempo impiegano i gruppi per accedere alle attrezzature. Quando saranno disponibili questi dettagli, sarà più facile capire se la rete collegherà ricerca, test e produzione nella pratica e non solo sulla carta."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione redazionale: due ricercatori e un refrigeratore a diluizione in un laboratorio quantistico.",
+      "Schema dalla ricerca all’ampliamento della produzione passando per le infrastrutture di prova condivise."
+    ],
+    "referenceLabels": []
+  }
+}

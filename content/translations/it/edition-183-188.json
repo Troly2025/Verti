@@ -1,0 +1,201 @@
+{
+  "wipo-dao-tao-tinh-nguyen-vien-sang-che": {
+    "title": "L’OMPI esenta dal costo di un corso avanzato all’anno gli specialisti volontari in brevetti che soddisfano i requisiti",
+    "summary": "Il Programma di assistenza agli inventori offre ai volontari idonei l’esenzione integrale per un corso online con tutor. Devono essere registrati sulla piattaforma e aver contribuito ad almeno un caso.",
+    "body": [
+      {
+        "heading": "Chi ne ha diritto?",
+        "paragraphs": [
+          "Il 26 novembre l’OMPI ha annunciato l’iniziativa per riconoscere il contributo dei volontari che assistono gratuitamente inventori e piccole imprese. I volontari devono essere iscritti alla piattaforma online del programma IAP e aver prestato assistenza in almeno un caso. È un beneficio formativo per i volontari idonei, non una borsa aperta agli inventori."
+        ]
+      },
+      {
+        "heading": "Che cosa copre, e quando?",
+        "paragraphs": [
+          "Ogni anno i volontari idonei possono scegliere un corso online avanzato o specialistico in proprietà intellettuale, con tutor. La disponibilità dipende dal calendario, dalla lingua e dai prerequisiti del corso. L’OMPI riferisce che la sua Accademia contatterà i volontari idonei all’inizio di gennaio."
+        ]
+      },
+      {
+        "heading": "Perché è importante",
+        "paragraphs": [
+          "L’esenzione può aiutare ad aggiornare le competenze di professionisti che già offrono assistenza gratuita. L’impatto dipenderà dalla partecipazione, dalla pertinenza dei corsi e dall’applicazione pratica di ciò che i volontari imparano. L’annuncio non estende il programma a nuovi Paesi né garantisce la concessione di brevetti."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione di una bozza di domanda di brevetto su una scrivania"
+    ],
+    "referenceLabels": []
+  },
+  "egmof-ai-thiet-ke-khung-co-kim": {
+    "title": "L’IA propone strutture porose per assorbire idrogeno, ma le evidenze sono ancora computazionali",
+    "summary": "Seunghee Han e colleghi hanno separato il problema progettuale in una fase relativa alla proprietà e una fase relativa alla struttura. L’articolo sottoposto a revisione paritaria è uscito il 28 novembre 2026, dopo un preprint arXiv del 2025.",
+    "body": [
+      {
+        "heading": "Partire dalla proprietà desiderata",
+        "paragraphs": [
+          "Un reticolo metallo-organico (MOF) è un cristallo formato da nodi metallici e leganti organici. I suoi pori possono accogliere molecole di gas. Per gran parte delle strutture possibili mancano però dati misurati o etichettati. EGMOF traduce dapprima la proprietà desiderata in descrittori chimici con un modello di diffusione, quindi usa un Transformer per proporre una struttura coerente con i descrittori."
+        ]
+      },
+      {
+        "heading": "Che cosa significano le due percentuali",
+        "paragraphs": [
+          "Su un insieme di dati sull’assorbimento di idrogeno, il gruppo ha riportato una validità strutturale superiore al 94% secondo i propri controlli e un tasso di successo del 90% secondo la propria metrica. Il sistema ha prodotto risultati anche con 1.000 esempi di addestramento. Gli autori hanno inoltre provato la generazione condizionata su 29 insiemi di dati di proprietà. I risultati sull’idrogeno non garantiscono prestazioni per altre proprietà."
+        ]
+      },
+      {
+        "heading": "Che cosa servirebbe per utilizzare il metodo",
+        "paragraphs": [
+          "L’assorbimento previsto e la validità strutturale aiutano a selezionare i candidati, ma non dimostrano che il materiale sia fabbricabile o funzioni in un dispositivo. Un prossimo passo utile sarebbe sintetizzare i candidati, misurare l’assorbimento alle condizioni previste di temperatura, pressione e umidità, poi verificare il rilascio del gas e la durata dopo più cicli."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Poro illustrativo in un reticolo molecolare ipotetico, non una struttura dello studio"
+    ],
+    "referenceLabels": []
+  },
+  "innowwide-thuy-si-viet-nam-khao-sat-thi-truong-2026": {
+    "title": "Innowwide è ancora aperto: le PMI svizzere possono scegliere il Vietnam per uno studio di fattibilità",
+    "summary": "Il bando Eureka si chiude il 1º dicembre 2026. Un candidato svizzero può chiedere fino a 60.000 euro per un progetto di sei mesi con un subappaltatore indipendente in Vietnam, se sceglie quel mercato.",
+    "body": [
+      {
+        "heading": "Un bando verificato, non un ordine di acquisto",
+        "paragraphs": [
+          "Il quinto bando Innowwide di Eureka va dal 1º ottobre alle 14:00 CET del 1º dicembre 2026, cioè alle 20:00 in Vietnam. Sostiene progetti di sei mesi sulla fattibilità di una soluzione innovativa in un mercato di destinazione. Un candidato svizzero può scegliere il Vietnam nell’ambito geografico del bando. Non è un programma bilaterale dedicato; non sono stati annunciati acquirenti o contratti."
+        ]
+      },
+      {
+        "heading": "Imprese svizzere: chi fa domanda e riceve fondi?",
+        "paragraphs": [
+          "Presentano domanda le PMI innovative idonee, legalmente costituite entro il 1º dicembre 2024 e non già finanziate dai bandi Innowwide 2022–2025. Il contributo può arrivare a 60.000 euro e non superare il 70% dei costi ammissibili, che devono essere almeno 86.000 euro. Le domande vanno presentate in inglese. I progetti possono verificare fattibilità tecnica o commerciale e condizioni locali: il contributo non serve ad aprire uno stabilimento."
+        ]
+      },
+      {
+        "heading": "Imprese vietnamite: il ruolo del partner locale",
+        "paragraphs": [
+          "Se si sceglie il Vietnam, la domanda deve includere un subappaltatore principale indipendente con sede nel Paese. Secondo il progetto, il soggetto locale potrebbe svolgere ricerche retribuite presso i clienti, prove di adattamento o analisi di mercato. Deve confermare l’impegno sulla piattaforma. Eureka finanzia solo chi presenta la domanda; il partner vietnamita non è parte dell’accordo di finanziamento e dovrebbe chiarire nel contratto ambito, diritti sui dati e pagamento."
+        ]
+      },
+      {
+        "heading": "Verifiche prima della domanda",
+        "paragraphs": [
+          "Consultate le regole complete di Eureka e il modello di piano di lavoro, nonché la pagina Innosuisse per il sostegno svizzero. Dato il poco tempo rimasto, il bando è più pratico per chi dispone già di partner, piano di lavoro e cofinanziamento. Alla verifica del 29 novembre non risultava confermata la selezione di una coppia svizzero-vietnamita in questo ciclo. Il finanziamento non è garantito."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione di ingegneri che discutono un prototipo in officina"
+    ],
+    "referenceLabels": [
+      "Avviso svizzero del bando: Innosuisse",
+      "Linee guida e criteri del quinto bando"
+    ]
+  },
+  "arizona-spacex-cochise-du-lieu-giay-phep-va-cap-dien": {
+    "title": "Per il centro dati SpaceX in Arizona servono decisioni distinte sull’uso del suolo e sull’elettricità",
+    "summary": "La procuratrice generale dell’Arizona vuole rinviare la decisione sull’uso del suolo. SpaceX chiede di mantenere l’udienza e subordinare le fasi del progetto ad approvazioni distinte. Secondo la cooperativa elettrica, l’accordo di fornitura non è definitivo.",
+    "body": [
+      {
+        "heading": "La contea esamina l’uso del suolo",
+        "paragraphs": [
+          "La domanda SU26-22 chiede di destinare circa 747 acri (302 ettari) vicino alla U.S. Highway 191 a un complesso di centri dati e allo stoccaggio a batterie. Il richiedente è Tombstone Resources LLC; una lettera del 24 novembre la indica come controllata al 100% da SpaceX e afferma che, se il progetto procederà, SpaceX costruirà, possederà e gestirà il complesso. Sono previsti fino a nove edifici in quattro fasi. La contea non lo ha approvato."
+        ]
+      },
+      {
+        "heading": "Rinviare la decisione o imporre condizioni?",
+        "paragraphs": [
+          "Il 19 novembre la procuratrice generale Kris Mayes ha chiesto alla contea di rinviare la decisione finché non saranno chiarite le questioni di elettricità, acqua, traffico e sicurezza. SpaceX ha chiesto di mantenere l’udienza del 9 dicembre e si è offerta di rendere vincolanti gli impegni per fasi come condizioni dell’autorizzazione. Sono proposte aziendali, non condizioni adottate dalla contea. L’autorizzazione all’uso del suolo non sostituisce i permessi edilizi."
+        ]
+      },
+      {
+        "heading": "Per l’elettricità serve un procedimento separato",
+        "paragraphs": [
+          "La cooperativa di distribuzione SSVEC stima un carico di 1,5 GW per la prima fase. Il valore fino a 6 GW è una stima della domanda a progetto completo, non fornitura garantita. Secondo SSVEC, l’accordo di servizio con il promotore e con AEPCO, cooperativa di generazione e trasmissione, non è definitivo e richiede l’approvazione dell’Arizona Corporation Commission. SpaceX stima in circa 3,6 miliardi di dollari gli interventi su linee e sottostazioni e propone un pagamento anticipato; nessun contratto finale è stato confermato."
+        ]
+      },
+      {
+        "heading": "Che cosa seguire",
+        "paragraphs": [
+          "Se il 9 dicembre sarà confermato, la contea prevede di pubblicare il materiale dei funzionari nel fascicolo all’ordine del giorno una settimana prima dell’udienza. Il fascicolo dovrebbe indicare le condizioni effettivamente raccomandate. Il deposito di una pratica elettrica specifica presso l’autorità statale sarebbe una tappa separata. È un progetto a terra, non un piano per un centro dati orbitale."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione del deserto dell’Arizona con linee elettriche"
+    ],
+    "referenceLabels": [
+      "Procuratrice generale dell’Arizona, 19 novembre 2026",
+      "Lettera di SpaceX, 24 novembre 2026",
+      "Cooperativa elettrica SSVEC"
+    ]
+  },
+  "vernier-bang-xep-hang-mo-hinh-du-bao-chuoi-thoi-gian": {
+    "title": "Vernier: un posto in più in classifica non significa sempre una previsione migliore",
+    "summary": "Un preprint sulle previsioni di serie temporali rileva che le differenze fra modelli vicini possono essere inferiori alla risoluzione della classifica. I risultati suggeriscono di esaminare dati di prova e incertezza, invece di affidarsi soltanto alla posizione.",
+    "body": [
+      {
+        "heading": "97 configurazioni non equivalgono a 97 fonti indipendenti",
+        "paragraphs": [
+          "In un preprint del 23 novembre, Arya Sikder e Sriram Pillutla propongono Vernier, uno strumento per stimare quale differenza può distinguere una classifica di previsioni temporali. GIFT-Eval comprende 97 configurazioni derivate da soli 28 insiemi di dati; i risultati ricavati dallo stesso insieme possono variare insieme. Il metodo tiene conto di tale dipendenza quando confronta le previsioni su dati non visti."
+        ]
+      },
+      {
+        "heading": "Le posizioni adiacenti non sono sempre distinguibili",
+        "paragraphs": [
+          "Per GIFT-Eval gli autori stimano una risoluzione di 6,8 posizioni in termini di rango medio, contro un divario mediano di 0,91 fra posizioni adiacenti nelle prime dieci. Dopo la correzione per confronti multipli, nessuna coppia adiacente risultava distinguibile nei test riportati. Non riuscire a distinguere i modelli non dimostra che abbiano prestazioni uguali."
+        ]
+      },
+      {
+        "heading": "Le condizioni di prova possono cambiare i risultati",
+        "paragraphs": [
+          "In una prova separata su 70 configurazioni, usare 512 passi di storico al posto del contesto documentato ha fatto aumentare la media geometrica dell’errore scalato del 15,3% per due modelli e del 6,2% per un terzo. Gli autori non hanno dimostrato un effetto sul quarto. BOOM è stata l’eccezione fra le classifiche: trattare le sue 2.554 serie come fonti indipendenti ha permesso una risoluzione più fine nelle prime posizioni. Le stime dipendono da campioni e ipotesi specifici."
+        ]
+      },
+      {
+        "heading": "Che cosa può fare un acquirente",
+        "paragraphs": [
+          "Per prevedere vendite o carichi, un passo pratico è provare i modelli vicini in classifica sui propri dati con la stessa finestra storica e criteri di valutazione concordati. Lo studio non identifica la scelta migliore per un’organizzazione specifica."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione di due analisti che confrontano curve previsionali"
+    ],
+    "referenceLabels": []
+  },
+  "oecd-ban-do-cong-nghe-dong-goi-ban-dan": {
+    "title": "L’OCSE propone un metodo per mappare le capacità di packaging dei semiconduttori",
+    "summary": "L’OCSE distingue 13 archetipi di package per circuiti integrati e propone di rilevare capacità di assemblaggio, collaudo e packaging fino alle singole linee. È un quadro di misurazione, non una mappa già completa delle capacità nazionali.",
+    "body": [
+      {
+        "heading": "Più che un involucro protettivo",
+        "paragraphs": [
+          "Il package di un semiconduttore protegge il die, fornisce collegamenti per alimentazione e segnali e può integrare più die in un solo modulo. Un rapporto del 25 novembre 2026 dell’Organizzazione per la cooperazione e lo sviluppo economico (OCSE) distingue 13 archetipi. Considera grado di integrazione, complessità del processo ed esigenze specifiche di dispositivi di potenza, sensori, fotonica e radiofrequenza."
+        ]
+      },
+      {
+        "heading": "Come sono disposti e collegati i die",
+        "paragraphs": [
+          "Nei package 2D convenzionali si possono usare collegamenti a filo oppure montare il die a faccia in giù su un substrato. Il rapporto distingue varianti 2D assemblate su scala wafer o pannello. Nelle architetture 2.5D i die affiancati comunicano tramite un interposer o un ponte; in 3D sono impilati verticalmente. Una maggiore integrazione non è automaticamente migliore: contano anche potenza, calore, larghezza di banda e costi."
+        ]
+      },
+      {
+        "heading": "Perché mappare le singole linee",
+        "paragraphs": [
+          "L’OCSE propone di censire imprese, siti e linee produttive. Un sito che sa produrre più tipi di package non dispone necessariamente di una linea dedicata per ciascuno. Sommare la capacità nominale per tipo può contare due volte le stesse apparecchiature. Contare i package senza indicare dimensioni o processo può inoltre nascondere grandi differenze fra linee."
+        ]
+      },
+      {
+        "heading": "Che cosa aiuterebbe a distinguere in Vietnam",
+        "paragraphs": [
+          "Una possibile applicazione è chiedere alle imprese quali fasi svolgono, su quale scala assemblano, quali collaudi possono eseguire e se la linea è sperimentale o produttiva. Si potrebbero così distinguere le attività di assemblaggio consolidate dall’integrazione ad alta densità, senza presumere che una sia sempre preferibile. È un’applicazione del quadro, non una nuova misurazione delle fabbriche vietnamite o una previsione d’investimento."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione di un ingegnere che osserva un’apparecchiatura di posizionamento dei die in una stazione di packaging"
+    ],
+    "referenceLabels": []
+  }
+}

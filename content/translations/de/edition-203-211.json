@@ -1,0 +1,281 @@
+{
+  "pin-mat-troi-perovskite-hai-lop-308": {
+    "title": "Reine Perowskit-Tandemsolarzelle erreicht zertifizierte 30,8 Prozent",
+    "summary": "Shaomin Yang und sein Team berichteten am 25. November in Nature von 30,8 Prozent zertifiziertem Wirkungsgrad bei einer Tandemzelle mit zwei Perowskitabsorbern und einer beleuchteten Messblende von 0,107 cm². Das Ergebnis zeigt den Nutzen einer Grenzflächenbehandlung in der unteren Zelle, steht aber nicht für ein Freiluftmodul.",
+    "body": [
+      {
+        "heading": "Warum zwei Absorber stapeln?",
+        "paragraphs": [
+          "Die obere und die untere Schicht nutzen unterschiedliche Teile des Spektrums und verwerten das einfallende Licht besser als ein einzelner Übergang. Beide Absorber bestehen aus Perowskiten; der untere verwendet Zinn und Blei statt Silizium. Die Hainan University, die Huazhong University of Science and Technology und weitere Partner behandelten die Grenzfläche zwischen Ladungstransportschicht und unterem Absorber. Dort können Defekte Ladungsverluste vor dem Abgriff verursachen."
+        ]
+      },
+      {
+        "heading": "Wie gross war die zertifizierte Zelle?",
+        "paragraphs": [
+          "Die Autoren geben für das Tandem 31,1 Prozent an. Ergänzende Abbildung 49 dokumentiert einen vom chinesischen National PV Industry Measurement and Testing Center zertifizierten stabilisierten Wirkungsgrad von 30,8 Prozent bei 0,107 cm² beleuchteter Fläche. Das ist die Messfläche, nicht die Grösse eines Moduls. Die separaten Messungen bei 1,00 cm² in Abbildung 50 sind nicht mit dem 30,8-Prozent-Ergebnis gleichzusetzen."
+        ]
+      },
+      {
+        "heading": "Die Haltbarkeit muss im grösseren Massstab geprüft werden",
+        "paragraphs": [
+          "Wärme- und Betriebstests fanden unter kontrollierten Bedingungen statt. Ein zusätzlicher Versuch bei etwa 85 °C verfolgte den maximalen Leistungspunkt während 120 Stunden in einer Handschuhbox mit Stickstoffatmosphäre. Das belegt weder die Lebensdauer im Freien noch die Beständigkeit gegen Feuchtigkeit und Temperaturwechsel oder die Kosten der Verkapselung und Entsorgung bleihaltiger Geräte. Ein grösseres verkapseltes Modul zu bauen und zu testen wäre ein eigener Meilenstein."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Konzeptbild: Labormessung an einer kleinen Solarzelle",
+      "Konzeptbild: Sonnensimulator beleuchtet einen Probenhalter"
+    ],
+    "referenceLabels": []
+  },
+  "arizona-dai-loan-trung-tam-nhan-luc-ban-dan": {
+    "title": "Arizona und Taiwan eröffnen in Tucson ein Ausbildungszentrum für Halbleitertechnik",
+    "summary": "Die University of Arizona, Taiwans National Yang Ming Chiao Tung University und Pima County eröffneten am 13. November das Talent and Innovation Hub in Tucson. Ein Bericht der taiwanischen Universität vom 25. November beschreibt geplante gemeinsame Kurse und Abschlussprojekte, die ab 2027 schrittweise beginnen sollen.",
+    "body": [
+      {
+        "heading": "Was trägt jeder Partner bei?",
+        "paragraphs": [
+          "Das Zentrum befindet sich im Gebäude Roy Place im Zentrum von Tucson. Pima County besitzt die Liegenschaft und stellt im Rahmen einer Vereinbarung mit der University of Arizona Räume bereit. Taiwans National Yang Ming Chiao Tung University (NYCU) bringt anwendungsorientierte Forschung, Lehre und Industriekontakte ein. Arizona steuert Stärken in Ingenieurwissenschaften und Optik sowie Verbindungen zu Colleges vor Ort bei. TSMC Arizona war bei der Eröffnung vertreten; daraus lässt sich keine Einstellungszusage für das Zentrum ableiten."
+        ]
+      },
+      {
+        "heading": "Das Programm ab 2027",
+        "paragraphs": [
+          "Laut Mitteilung der NYCU vom 25. November sollen gemeinsame Kurse, Austausche und standortübergreifende Projekte schrittweise eingeführt werden. Die University of Arizona plant ab Januar 2027 einen Einstiegskurs in berufsbezogenem Chinesisch. Die Partner prüfen auch Zertifikate, Übergänge zwischen Studienprogrammen und gemeinsame Forschungsfelder. Das sind Pläne, keine Ergebnisse eines abgeschlossenen Jahrgangs."
+        ]
+      },
+      {
+        "heading": "Was sich übertragen liesse",
+        "paragraphs": [
+          "Ein fester Standort ermöglicht es Hochschulen, Projektaufgaben und Betreuung in die Ausbildung aufzunehmen. Unternehmen können technische Fragen einbringen und Studierende früher kennenlernen. Bei einem vietnamesischen Pilotversuch könnte eine Firma eine Aufgabe zur Chipmontage oder zum Testen stellen und eine Fachperson aus der Praxis zur Beurteilung hinzuziehen. Abschlüsse, Praktika und Stellenantritte wären bessere Kennzahlen als die Teilnahme an der Eröffnung. Die Berichte nennen weder Betriebsbudget noch Vermittlungsergebnisse."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Konzeptillustration von Studierenden an einem Halbleiterprüfstand in Arizona",
+      "Illustration: Studierende verlassen einen Ausbildungsstandort in Tucson"
+    ],
+    "referenceLabels": []
+  },
+  "day-dan-nano-nbp-dien-tro-suat": {
+    "title": "Schmalere NbP-Nanobänder zeigen geringeren spezifischen Widerstand",
+    "summary": "In einer am 25. November in Nature veröffentlichten Studie massen Stanford und seine Partner bei Raumtemperatur 18 ± 4,1 Mikroohm-Zentimeter für ein Niobphosphidband mit rund neun Quadratnanometern Querschnitt. Der Grössentrend verläuft entgegen dem von Kupferleitungen, belegt aber keinen kommerziellen Ersatz.",
+    "body": [
+      {
+        "heading": "An realen Bändern gemessen",
+        "paragraphs": [
+          "Haotian Su und Eric Pop strukturierten mit ihrem Team NbP-Bänder bis hinunter zu etwa sechs Nanometern Breite. Beteiligt waren Stanford, das SLAC National Accelerator Laboratory, Penn State, das Weizmann Institute of Science und TSMC Corporate Research in San Jose. Die 18 ± 4,1 Mikroohm-Zentimeter sind ein aus Messungen abgeleiteter spezifischer Widerstand bei Raumtemperatur für ein Band mit rund neun Quadratnanometern Querschnitt."
+        ]
+      },
+      {
+        "heading": "Warum sich Kupfer anders verhält",
+        "paragraphs": [
+          "Bei herkömmlichen Metallen steigt der spezifische Widerstand in kleinen Dimensionen häufig, weil Elektronen stärker an Oberflächen und Korngrenzen gestreut werden. Die NbP-Messungen deuten darauf hin, dass bei schmaleren Bändern die Leitung entlang von Oberflächen und Kanten stärker beiträgt, auch bei einer gewissen Kantenrauheit. Das belegt nicht dasselbe Verhalten bei jedem Halbmetall."
+        ]
+      },
+      {
+        "heading": "Spezifischer Widerstand ist nicht Gesamtwiderstand",
+        "paragraphs": [
+          "Der Gesamtwiderstand eines Leiters kann trotz sinkendem spezifischem Widerstand steigen, wenn sein Querschnitt kleiner wird. Der Befund könnte den Nachteil kleinerer Leiter gegenüber vergleichbaren Materialien mindern. Er macht nicht jeden dünneren Leiter elektrisch besser."
+        ]
+      },
+      {
+        "heading": "Was braucht es für die Fertigung?",
+        "paragraphs": [
+          "Eine brauchbare Chipverbindung benötigt verlässliche Kontakte sowie Strom- und Wärmebeständigkeit und reproduzierbare Eigenschaften auf Wafer-Ebene. Die Studie zeigt keinen kommerziellen Chip. Ein sinnvoller Vergleich würde Gesamtwiderstand und Zuverlässigkeit integrierter Leitungen im selben Prozess gegen Referenzmaterialien messen."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Konzeptillustration von Nanobändern über einem Wafer, keine mikroskopische Aufnahme",
+      "Illustration zur Vermessung von Halbleitermaterial"
+    ],
+    "referenceLabels": []
+  },
+  "nhat-ban-thu-chuoi-nhien-lieu-go": {
+    "title": "Japan wählt drei Projekte zur Erprobung der Brennholzversorgung aus",
+    "summary": "NEDO kündigte am 26. November drei Projekte an: eines für die Maschinenentwicklung bei schnell wachsenden Bäumen und zwei zur Erprobung der Sammlung, Verarbeitung oder Verteilung wenig genutzter lokaler Hölzer. Die Agentur erwartet für die Geschäftsjahre 2026–2028 einen Beitrag von rund 510 Millionen Yen. Kommerzielle Einsparungen wurden noch nicht nachgewiesen.",
+    "body": [
+      {
+        "heading": "Drei Engpässe auf dem Prüfstand",
+        "paragraphs": [
+          "NTT Docomo und Chikusui Canycom wollen Pflanzung, Pflege und Ernte schnell wachsender Bäume wie Weiden mechanisieren. Biomass Power Technologies plant, die Sammlung und Herstellung von Brennstoffhackschnitzeln aus Laubholz, besonders Sendan, zu erproben. Der Forstverband Nagano will ein System für Ressourcenmanagement, Produktion und Verteilung von wenig genutztem Laubholz testen."
+        ]
+      },
+      {
+        "heading": "Was das Budget zeigt und nicht zeigt",
+        "paragraphs": [
+          "NEDO nennt 510 Millionen Yen als erwarteten Beitrag zu den ausgewählten Arbeiten in den Geschäftsjahren 2026–2028, vorbehaltlich weiterer Verfahren. Die Förderobergrenze liegt bei zwei Dritteln der förderfähigen Kosten. Die bedingte Auswahl belegt weder schnellere Ernte noch billigeren Transport."
+        ]
+      },
+      {
+        "heading": "Die ganze Kette messen",
+        "paragraphs": [
+          "Eine Tonne frisches Holz kann je nach Feuchtigkeit sehr unterschiedliche Mengen nutzbarer Energie liefern. Ein sinnvoller Pilot misst die angelieferten Kosten pro Energieeinheit, Feuchtigkeit, saisonale Verlässlichkeit, Transportdistanz und Auswirkungen auf Waldböden. Das sind Analysekriterien, keine von der Agentur veröffentlichten Messwerte."
+        ]
+      },
+      {
+        "heading": "Eine Frage für Vietnam",
+        "paragraphs": [
+          "Gebiete mit vorhandenen Holzverarbeitungsresten und industriellen Wärmeabnehmern könnten zunächst eine kurze Route mit vereinbarten Feuchtevorgaben und transparenten Lieferpreisen prüfen. Zu testen wäre, ob Logistikkosten sinken, ohne zusätzliche Waldnutzung anzuregen oder die Bodenqualität zu beeinträchtigen."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration einer kleinen Forstmaschine in Reihen junger Weiden",
+      "Illustration einer Fachkraft bei der Kontrolle von Hackschnitzeln an einer Sammelstelle"
+    ],
+    "referenceLabels": []
+  },
+  "dhqghn-vsv-uom-tao-spin-off": {
+    "title": "VNU Hanoi und Vietnam Silicon Valley erproben ein Modell für Hochschulausgründungen",
+    "summary": "Das am 23. November gestartete Pilotvorhaben zielt auf mindestens zehn Teams. Das Paket von 500 Millionen VND je ausgewähltem Projekt bezeichnet den Wert der Betreuungsleistungen, keinen Geldzuschuss. Teilnehmende sagen VNU Hanoi im Rahmen der Inkubationsvereinbarung zehn Prozent Eigenkapital zu; spätere Investitionen werden separat entschieden.",
+    "body": [
+      {
+        "heading": "Wie ergänzen sich die Partner?",
+        "paragraphs": [
+          "Der Hochtechnologie- und Innovationspark der VNU Hanoi und Vietnam Silicon Valley wollen Forschungsteams und Gründende von Dezember 2026 bis März 2027 durch einen Pilot begleiten. Das Angebot umfasst Kundengewinnung, Produktarbeit, Geschäftsmodell, geistiges Eigentum und Kontakte zu Firmen und Investoren. Beim Start wurde ein Ziel von mindestens zehn Projekten gesetzt, keine Zahl bereits ausgewählter Teams gemeldet."
+        ]
+      },
+      {
+        "heading": "Zwei getrennte Entscheidungen",
+        "paragraphs": [
+          "Als Sachleistung werden Schulung, Mentoring, Produktentwicklung und Marktzugang je ausgewähltem Projekt mit 500 Millionen VND bewertet. Die Zusage von zehn Prozent Eigenkapital an VNU Hanoi hängt an der Inkubationsvereinbarung, unabhängig von einer späteren Investition des VNU Fund. Weitere Finanzierung setzt eine eigene Prüfung und eigene Bedingungen voraus."
+        ]
+      },
+      {
+        "heading": "Rechte vor der Unterschrift klären",
+        "paragraphs": [
+          "Wer institutionelle Forschung oder geistiges Eigentum nutzt, muss vor dem Vertragsabschluss Eigentum, Verwertungs- und Übertragungsrechte klären. Davon getrennt ist die Frage, ob ein Produkt ohne Verletzung von Rechten Dritter eingesetzt werden kann. Die WIPO führt das Transferzentrum der VNU als Anbieter von Recherchen und Lizenzberatung auf; die Befugnis über die Rechte verbleibt bei den betreffenden Parteien."
+        ]
+      },
+      {
+        "heading": "Ergebnisse statt Veranstaltungen zählen",
+        "paragraphs": [
+          "Eine gute Bewertung würde geklärte Eigentumsfälle, Teams mit echten Kundenversuchen, unterschriebene Lizenz- oder Transferverträge und erste bezahlte Nutzung erfassen. Sie sollte auch fragen, welche Rechte mit dem Beteiligungsanteil verbunden sind und wer lange Verhandlungen bezahlt. Das sind Prüffragen, keine behaupteten Ergebnisse."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration eines Forschungsteams bei der Vorstellung eines Prototyps",
+      "Illustration: Zwei Personen untersuchen gemeinsam einen Prototyp"
+    ],
+    "referenceLabels": []
+  },
+  "epo-hoan-phi-tra-cuu-pct": {
+    "title": "EPA erweitert die Erstattung von Recherchegebühren für bestimmte PCT-Anmeldungen",
+    "summary": "Der WIPO-PCT-Newsletter vom 25. November hebt eine Änderung beim Europäischen Patentamt (EPA) hervor. Eine frühere Recherche kann die effektiven Kosten senken, wenn das EPA den Bericht für die internationale Recherche weiterverwendet. Es ist eine bedingte Rückerstattung, kein allgemeiner Rabatt bei Anmeldung.",
+    "body": [
+      {
+        "heading": "Ab wann gilt der Entscheid?",
+        "paragraphs": [
+          "Die Entscheidung vom 2. November 2026 gilt für internationale Rechercheberichte, die ab diesem Datum erstellt werden, wenn das EPA als Internationale Recherchenbehörde nach dem Patentzusammenarbeitsvertrag (PCT) tätig ist. Das EPA muss einen früheren Bericht für eine Anmeldung erstellt haben, deren Priorität beansprucht wird, und den Bericht bei der internationalen Recherche verwenden."
+        ]
+      },
+      {
+        "heading": "Nicht jeder frühere Bericht führt zur gleichen Erstattung",
+        "paragraphs": [
+          "Der Entscheid erweitert die Arten früherer Recherchen, die infrage kommen. Laut WIPO-Newsletter wurden Irland, Montenegro und die Schweiz in die Liste potenziell anrechenbarer nationaler Recherchen aufgenommen, die das EPA im Auftrag eines nationalen Amts erstellt. Der Betrag hängt von der Berichtsart, einer allfälligen schriftlichen Stellungnahme und vollständiger oder teilweiser Wiederverwendbarkeit ab. Nicht jeder Fall führt zur vollen Erstattung."
+        ]
+      },
+      {
+        "heading": "Vor der Budgetierung prüfen",
+        "paragraphs": [
+          "Prüfen Sie, wer die frühere Recherche durchgeführt hat, welche Anmeldung die Priorität begründet und ob das EPA die Ergebnisse verwenden kann. Ein Rechercheauftrag allein begründet keine Erstattung. Die Änderung betrifft nicht die Zuständigkeit der Recherchenbehörden für eine konkrete Anmeldung."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration einer Patentfachkraft beim Vergleich technischer Zeichnungen",
+      "Kann eine frühere Recherche zu einer Rückerstattung führen?"
+    ],
+    "referenceLabels": []
+  },
+  "slic-toi-uu-mach-tuong-tu": {
+    "title": "SLIC lässt ein kleines KI-Modell analoge Schaltungen Schritt für Schritt mithilfe von Simulationen verbessern",
+    "summary": "In einem November-Preprint beschreibt ein vom MIT geführtes Team mit Partnern ein Modell mit vier Milliarden Parametern, das Schaltungsparameter anpasst und Simulationsergebnisse auswertet. Bei unbekannten Topologien schnitt es schlechter ab als bei vertrauten.",
+    "body": [
+      {
+        "heading": "Das Modell schlägt vor, der Simulator prüft",
+        "paragraphs": [
+          "Ein Analogverstärker muss mehrere Anforderungen zugleich erfüllen. Eine Änderung von Strom, Bauelementgrössen oder Arbeitspunkten zugunsten der Verstärkung kann andere Eigenschaften verschlechtern. SLIC erhält ein Ziel, ändert Parameter, simuliert die Schaltung und nutzt das Ergebnis für den nächsten Schritt. Der offene Benchmark umfasst 41 Verstärkertopologien."
+        ]
+      },
+      {
+        "heading": "Drei Zahlen, drei Testbedingungen",
+        "paragraphs": [
+          "Innerhalb von acht Interaktionen erfüllte SLIC–Random beim ersten Versuch in 87,1 Prozent der Tests aus der bekannten Verteilung alle vier Vorgaben. Auf zurückgehaltenen Topologien erreichte SLIC–Softmax 72,6 Prozent. Mit einem kommerziellen TSMC-65-nm-Entwicklungskit kam SLIC–Random auf zurückgehaltenen Topologien auf 49,9 Prozent. Die Zahlen gehören nicht zu einer Variante und einem einzigen Testsatz."
+        ]
+      },
+      {
+        "heading": "Lokale Ausführung hilft, ersetzt aber keine Prüfung",
+        "paragraphs": [
+          "Ein lokal ausgeführtes Modell kann Teams unterstützen, die proprietäre Prozessentwicklungskits nicht an einen externen KI-Dienst schicken dürfen. Erfolgsquoten in der Simulation sind keine Ausbeutewerte gefertigter Chips. Die Studie belegt keine Leistung auf gefertigten Siliziumchips und macht technische Prüfungen nicht entbehrlich."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration von Messspitzen und Chipplättchen auf einem Prüfstand; kein SLIC-Prototyp",
+      "Eine KI passt die Schaltung an. Wer prüft das Ergebnis?"
+    ],
+    "referenceLabels": []
+  },
+  "cern-iris-thu-ai-ha-tang-nghien-cuu": {
+    "title": "CERN setzt Energie, Wasser und Materialien auf die Agenda für Forschungsinfrastruktur",
+    "summary": "CERN teilte am 25. November mit, dass iRIS KI-Werkzeuge und Methoden zur Messung von Umweltauswirkungen an Grossforschungsanlagen testen wird. Die EU stellt über vier Jahre rund fünf Millionen Euro bereit. Das ist die Projektförderung, kein bereits erzielter Sparbetrag.",
+    "body": [
+      {
+        "heading": "Grossanlagen als Testumgebungen",
+        "paragraphs": [
+          "Die EU-finanzierte Phase begann am CERN vor der Mitteilung vom 25. November. Laut Projekt koordiniert CERN 24 Organisationen in Europa und Japan. Teilchenbeschleuniger und Gravitationswellenobservatorien eignen sich als Testumgebungen, da sie jahrzehntelang betrieben werden und Flächen-, Strom- und Kühlwasserbedarf mit den wissenschaftlichen Anforderungen ausbalancieren müssen."
+        ]
+      },
+      {
+        "heading": "Mehr als eine niedrigere Stromrechnung",
+        "paragraphs": [
+          "Das Team will Lastüberwachung zur Verbesserung der Energieeffizienz testen. Weitere Arbeiten betreffen die Aufbereitung von Bau- und Abbruchmaterial zur Wiederverwendung sowie die Wiederherstellung von Böden. Geplant sind auch gemeinsame Bewertungen, Daten und wiederverwendbare Modelle zur Gegenüberstellung verschiedener Planungs- und Betriebsoptionen."
+        ]
+      },
+      {
+        "heading": "Mit der bisherigen Betriebsweise vergleichen",
+        "paragraphs": [
+          "Eine aussagekräftige Bewertung würde den Verbrauch vorher und nachher unter vergleichbaren Betriebsbedingungen messen, statt nur die Genauigkeit von KI-Prognosen zu prüfen. Tunnel, Fabriken und Rechenzentren könnten aus der Arbeit lernen. Die Mitteilung belegt jedoch keine Einsparungen bei Strom, Wasser oder Material."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration einer Umweltingenieurin an einem technischen Tunneleingang",
+      "Kann ein Beschleuniger helfen, Verschwendung zu verringern?"
+    ],
+    "referenceLabels": []
+  },
+  "thuy-si-an-do-quy-thu-nghiem-explore": {
+    "title": "Schweiz und Indien eröffnen Explore-Förderung zum Erproben gemeinsamer Forschungsideen",
+    "summary": "Am 25. November eröffneten die Länder eine Ausschreibung für Grundlagenforschung mit einer Dauer von neun bis zwölf Monaten. Jeder Vorschlag hat eine antragstellende Person je Land. Die Förderstellen beurteilen die Anträge gemeinsam, finanzieren aber die Arbeiten jeweils im eigenen Land.",
+    "body": [
+      {
+        "heading": "Mittel zur Prüfung einer Forschungsidee",
+        "paragraphs": [
+          "Der Schweizerische Nationalfonds (SNF) und Indiens Department of Science and Technology (DST) machen Explore zur ersten Ausschreibung im neuen indisch-schweizerischen Forschungsrahmen. Sie steht der Grundlagenforschung aller Disziplinen offen. Teams können damit Machbarkeit prüfen, Methoden abstimmen oder gemeinsame Daten vorbereiten, ohne sofort ein mehrjähriges Projekt einzugehen."
+        ]
+      },
+      {
+        "heading": "Ein Antrag, zwei Budgets",
+        "paragraphs": [
+          "Jeder Vorschlag braucht eine berechtigte hauptantragstellende Person in der Schweiz und eine in Indien. Beide Budgets laufen über das SNF-Portal, aber der SNF finanziert die Schweizer und das DST die indische Seite. Das Schweizer Budget muss zwischen 50’000 und 100’000 Franken liegen; das indische ist auf 1,5 Millionen INR begrenzt. Unabhängige Gutachten und ein gemeinsames Gremium gehen den Förderentscheiden voraus. Unterstützt werden können bis zu 20 Projekte. Einreichungsfrist ist der 26. Februar 2027 um 17 Uhr Schweizer Zeit."
+        ]
+      },
+      {
+        "heading": "Ein kleineres Anfangsrisiko",
+        "paragraphs": [
+          "Zwei Teams könnten gemeinsam eine Messmethode festlegen und dieselben Proben damit untersuchen, um zu sehen, ob sich die Ergebnisse in beiden Laboren bestätigen. Andernfalls erkennen sie, was vor einem grösseren Antrag verbessert werden muss. Das ist ein möglicher Vorteil des Designs; zu Folgeprojekten liegen noch keine Ergebnisse vor. Explore garantiert keine spätere Förderung und steht Teams mit Sitz allein in Vietnam nicht offen."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionelle Illustration zweier Forschender beim Test eines optischen Geräts im Labor",
+      "Grafik: zwei getrennte Budgets, ein Vorschlag und gemeinsame Begutachtung"
+    ],
+    "referenceLabels": []
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "wipo-singapore-dao-tao-so-huu-tri-tue-thuc-hanh": {
+    "title": "À Singapour, des instituts de formation à la propriété intellectuelle échangent sur l’enseignement des compétences pratiques",
+    "summary": "L’OMPI a indiqué le 27 novembre 2026 que des instituts de formation de huit pays, dont le Viet Nam, et le Secrétariat de l’ASEAN se sont réunis à Singapour du 19 au 21 octobre. L’Académie de l’OMPI et IPOS International ont réuni 17 participants.",
+    "body": [
+      {
+        "heading": "DE LA SENSIBILISATION AUX COMPÉTENCES PRATIQUES",
+        "paragraphs": [
+          "Les participants ont comparé diverses façons de constituer un vivier de formateurs, d’adapter les cours et de développer l’enseignement en ligne. Le programme comprenait deux ateliers et une table ronde sur les partenariats. La valorisation commerciale et l’évaluation de la propriété intellectuelle figuraient parmi les compétences abordées."
+        ]
+      },
+      {
+        "heading": "UNE PISTE À TESTER AU VIET NAM",
+        "paragraphs": [
+          "Une option serait d’enseigner à partir de courtes études de cas. En plus d’apprendre à déposer une demande de brevet, une équipe de recherche pourrait s’exercer à rédiger une fiche technologique, à identifier des partenaires et à expliquer ses hypothèses de valorisation. C’est une suggestion, pas un engagement de la délégation vietnamienne."
+        ]
+      },
+      {
+        "heading": "CE DONT LES PARTICIPANTS SONT CONVENUS",
+        "paragraphs": [
+          "Selon l’OMPI, les participants sont convenus de rester en contact et d’explorer l’échange d’expériences, d’experts et de supports de formation. L’annonce ne décrit ni fonds commun, ni cours conjoint déjà ouvert aux étudiants, ni accord contraignant."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration générée par IA d’enseignants échangeant des idées",
+      "Réunion de Singapour : dates, participants et sujets"
+    ],
+    "referenceLabels": []
+  },
+  "pin-lithium-ion-chat-dien-phan-nhiet-do-thap": {
+    "title": "Batteries lithium-ion par grand froid : des cellules de laboratoire au module de 48 V",
+    "summary": "Les chercheurs ont testé un nouvel électrolyte sur plusieurs formats, de la pile bouton au module de 48 V et 30 Ah. L’article décrit un fonctionnement électrochimique jusqu’à −50 °C lors d’expériences. L’essai routier du scooter équipé du module 48 V s’est déroulé à −10 °C.",
+    "body": [
+      {
+        "heading": "POURQUOI LE FROID RALENTIT LES IONS LITHIUM",
+        "paragraphs": [
+          "Dans une batterie lithium-ion, les ions traversent l’électrolyte et se séparent des molécules qui les entourent avant d’entrer dans l’électrode. Le froid peut ralentir les deux étapes. Jia-Yan Liang et ses collègues ont modifié l’environnement chimique des ions lithium pour qu’ils se déplacent et franchissent plus facilement l’interface de l’électrode."
+        ]
+      },
+      {
+        "heading": "DES CELLULES DE LABORATOIRE À L’ESSAI ROUTIER",
+        "paragraphs": [
+          "Les chercheurs ont testé différents formats, de la pile bouton au module de 48 V et 30 Ah. La valeur de −50 °C correspond au fonctionnement électrochimique rapporté dans des expériences. Une vidéo en annexe montre un essai différent : un scooter équipé du module de deuxième génération, sur la route à −10 °C le 6 février 2026. L’article ne montre pas que le scooter a roulé à −50 °C."
+        ]
+      },
+      {
+        "heading": "CE QU’IL RESTE À MESURER",
+        "paragraphs": [
+          "Un module rapproche le travail d’un appareil réel davantage qu’une pile bouton. Un seul essai routier ne suffit toutefois pas à établir l’autonomie ni la durée de vie sur un hiver. Des essais de suivi utiles mesureraient l’énergie disponible, les vitesses de charge sûres par temps froid et la durabilité sur des cycles répétés."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration générée par IA d’un essai de batterie en hiver",
+      "Conditions des essais électrochimiques et routiers"
+    ],
+    "referenceLabels": []
+  },
+  "laser-hong-ngoai-vi-dia-nhiet-do-phong": {
+    "title": "Un laser à microdisque émet en continu dans l’infrarouge à température ambiante",
+    "summary": "Des chercheurs ont démontré une émission laser infrarouge continue à température ambiante avec un microdisque de 5,5 µm de diamètre. Nature Communications a publié l’étude le 27 novembre.",
+    "body": [
+      {
+        "heading": "DEUX CHIFFRES AUX SIGNIFICATIONS DIFFÉRENTES",
+        "paragraphs": [
+          "Haotian Zeng et ses collègues rapportent une émission laser monomode en onde continue à 2,064 µm et à température ambiante. Le disque suspendu a un diamètre de 5,5 µm. Ce n’est pas la dimension de l’ensemble du montage optique."
+        ]
+      },
+      {
+        "heading": "LE RÔLE DES BOÎTES QUANTIQUES",
+        "paragraphs": [
+          "La région active utilise cinq couches de boîtes quantiques en arséniure d’indium sur du phosphure d’indium. Les boîtes confinent les porteurs et aident à les maintenir dans la zone active lorsque le dispositif chauffe. Cette approche ouvre une piste vers de petites sources infrarouges pour les circuits photoniques."
+        ]
+      },
+      {
+        "heading": "LE RÉSULTAT À 110 °C A ÉTÉ OBTENU EN RÉGIME PULSÉ",
+        "paragraphs": [
+          "Les chercheurs ont observé une émission laser jusqu’à 110 °C sous excitation pulsée, pas en fonctionnement continu. Pour la détection optique en pratique, il reste à tester la puissance de sortie utile, le couplage à des guides d’ondes et la stabilité après mise en boîtier."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration générée par IA d’un laboratoire de photonique et d’un microdisque",
+      "Dimensions, longueur d’onde et température d’essai"
+    ],
+    "referenceLabels": []
+  },
+  "nedo-nhat-ban-thu-nghiem-thu-giu-co2": {
+    "title": "Le Japon prévoit deux volets de financement pour le captage industriel du CO₂",
+    "summary": "Le 27 novembre 2026, l’agence japonaise de développement technologique NEDO a préannoncé un appel visant à rapprocher de l’usage industriel les sorbants solides et les systèmes membranaires de captage du CO₂. L’ouverture est prévue fin décembre ; les candidatures ne sont pas encore ouvertes.",
+    "body": [
+      {
+        "heading": "DEUX VOIES POUR LES EFFLUENTS GAZEUX INDUSTRIELS",
+        "paragraphs": [
+          "La NEDO prévoit des financements distincts pour les sorbants solides et les systèmes membranaires. Les premiers retiennent le CO₂ sur un matériau solide pour le récupérer ensuite. Les seconds concentrent le CO₂ d’un côté lorsque le gaz traverse la membrane. Les deux volets visent des flux contenant plus de 10 % de CO₂. La NEDO cite notamment la production thermique d’électricité, la chimie, le ciment et l’acier."
+        ]
+      },
+      {
+        "heading": "LA PRIORITÉ EST LE SYSTÈME COMPLET",
+        "paragraphs": [
+          "La NEDO veut que les équipes optimisent la conception des équipements et leurs conditions d’exploitation, pas seulement un matériau isolé. Dans une cimenterie, par exemple, il serait utile d’évaluer l’énergie par tonne captée, la stabilité lorsque les impuretés varient et la facilité d’intégration à l’usine. Ce sont des critères d’évaluation possibles, pas des performances promises par la NEDO."
+        ]
+      },
+      {
+        "heading": "QUELLES SUITES SURVEILLER ?",
+        "paragraphs": [
+          "La NEDO prévoit environ trois ans par volet à partir de l’exercice 2027, sous réserve des décisions budgétaires et politiques japonaises. Elle accepte les demandes de consultation préalable jusqu’à midi, heure du Japon, le 22 décembre. Les conditions détaillées paraîtront à l’ouverture de l’appel. L’avis signale une orientation de recherche industrielle, mais ne précise pas si les entreprises étrangères peuvent candidater."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration d’un ingénieur inspectant un équipement de captage de CO₂",
+      "Les deux volets de captage du CO₂ dans l’avis de la NEDO"
+    ],
+    "referenceLabels": []
+  },
+  "eu-cptpp-canh-bao-som-chuoi-cung-ung-ha-noi": {
+    "title": "L’UE et le PTPGP lancent à Hanoï un réseau d’alerte précoce pour les chaînes d’approvisionnement",
+    "summary": "Lors de leur deuxième dialogue sur le commerce et l’investissement, le 26 novembre 2026, l’UE et les membres du PTPGP ont lancé un réseau pour détecter et échanger les premiers signaux de perturbation. La première réunion est prévue début 2027.",
+    "body": [
+      {
+        "heading": "À QUOI SERT LE RÉSEAU ?",
+        "paragraphs": [
+          "Selon la Commission européenne, le réseau réunira des responsables publics pour évaluer les risques, accélérer l’échange d’informations et examiner les effets en cascade après une perturbation. Les participants pourront aussi partager des réponses possibles. C’est un mécanisme de coordination, pas un engagement d’accès au marché, une baisse tarifaire ni une garantie d’accès à une plateforme de données pour les entreprises."
+        ]
+      },
+      {
+        "heading": "CE QUE LE VIET NAM PEUT SUIVRE",
+        "paragraphs": [
+          "L’utilité dépendra de la capacité à joindre à temps les personnes qui peuvent reprogrammer les expéditions, modifier les trajets ou organiser un approvisionnement de remplacement. En cas de perturbation d’une route maritime, par exemple, il faut que les exportateurs sachent quels trajets et quelles dates sont visés par l’alerte. C’est un exemple d’usage, pas une capacité annoncée au lancement."
+        ]
+      },
+      {
+        "heading": "CE QUI RESTE INCONNU",
+        "paragraphs": [
+          "Le communiqué ne précise ni les seuils d’alerte, ni les champs de données minimaux, ni la manière dont les entreprises recevraient les informations. Les échanges de Hanoï ont aussi porté sur le commerce numérique, le partage d’informations sur les mesures environnementales liées au commerce et l’élaboration d’un document de référence sur les services de chaîne d’approvisionnement et de logistique. Ces travaux sont distincts des règles du réseau d’alerte."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration générée par IA de logisticiens observant un port fluvial, et non photographie documentaire",
+      "Schéma illustratif : détecter, échanger, coordonner"
+    ],
+    "referenceLabels": []
+  },
+  "kazakhstan-wto-giay-phep-dich-vu": {
+    "title": "Le Kazakhstan inscrit les disciplines sur les licences de services dans ses engagements à l’OMC",
+    "summary": "Le Kazakhstan a indiqué le 25 novembre à l’Organisation mondiale du commerce (OMC) que les disciplines relatives à la réglementation intérieure des services étaient entrées en vigueur pour lui le 27 octobre 2026. Elles portent sur les procédures et n’ouvrent pas à elles seules de nouveaux secteurs aux fournisseurs étrangers.",
+    "body": [
+      {
+        "heading": "OÙ FIGURE L’ENGAGEMENT ?",
+        "paragraphs": [
+          "Le Kazakhstan a intégré les disciplines à sa liste au titre de l’Accord général sur le commerce des services (AGCS), document GATS/SC/154/Suppl.1. La notification du 25 novembre ne correspond pas à l’entrée en vigueur. Selon l’OMC, les disciplines sont en vigueur pour 58 membres. Par ailleurs, 72 économies se sont engagées à les appliquer et à les intégrer après certification."
+        ]
+      },
+      {
+        "heading": "QU’EST-CE QUI CHANGE POUR LES FOURNISSEURS ?",
+        "paragraphs": [
+          "Les disciplines visent les obstacles procéduraux involontaires dans les licences, les prescriptions et procédures de qualification ainsi que les normes techniques. Pour un service couvert, la première étape concrète consiste à déterminer l’autorité compétente, les exigences et la procédure à suivre. Cette prévisibilité compte particulièrement pour les petites entreprises, dont les moyens pour gérer des démarches complexes sont limités."
+        ]
+      },
+      {
+        "heading": "QUE DOIT VÉRIFIER UN FOURNISSEUR VIETNAMIEN ?",
+        "paragraphs": [
+          "Selon l’OMC, les disciplines s’appliquent sur la base de la nation la plus favorisée : leurs avantages ne sont donc pas réservés aux participants. Les fournisseurs vietnamiens doivent vérifier le secteur et le mode de fourniture dans la liste AGCS du Kazakhstan, puis consulter les règles locales et l’autorité de délivrance compétente. Les disciplines procédurales ne suppriment pas toutes les licences et n’élargissent pas automatiquement l’accès au marché."
+        ]
+      },
+      {
+        "heading": "127 MILLIARDS DE DOLLARS RESTENT UNE PROJECTION",
+        "paragraphs": [
+          "L’OMC cite des travaux qui estiment à 127 milliards de dollars la baisse mondiale possible des coûts du commerce des services. Ce n’est pas une économie constatée au Kazakhstan. Pour mesurer l’effet, il faudrait examiner les instructions publiées, les délais de traitement et les coûts de conformité après mise en œuvre."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration éditoriale d’un chef d’entreprise près d’un centre de services publics à Astana",
+      "Entrée en vigueur le 27 octobre, notification le 25 novembre et 58 membres de l’OMC"
+    ],
+    "referenceLabels": []
+  }
+}

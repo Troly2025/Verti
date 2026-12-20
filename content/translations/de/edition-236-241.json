@@ -1,0 +1,164 @@
+{
+  "wipo-nha-sang-che-nu-chien-luoc-ip": {
+    "title": "Sieben Innovatorinnen zeigen, wie geistiges Eigentum ein Geschäftsmodell stützen kann",
+    "summary": "Die WIPO berichtete am 24. November über das abschliessende Investorengespräch von Scale Up Your IP. Sieben Innovatorinnen hatten je fünf Minuten, um ihre Technologie, die Eigentumsverhältnisse und ihren Weg zum Markt zu erklären.",
+    "body": [
+      {
+        "heading": "Von der Schulung zur Präsentation vor Investoren",
+        "paragraphs": [
+          "Das Gespräch im Oktober folgte auf sechs Module, an denen über 100 Innovatorinnen, Forscherinnen und Unternehmerinnen teilgenommen hatten. Investoren und Fachleute gaben Rückmeldungen zu Geschäftsmodellen, Marktchancen, Finanzierungsreife und Strategien für geistiges Eigentum. Der Bericht meldet keine abgeschlossenen Investitionen."
+        ]
+      },
+      {
+        "heading": "Eine Erfindung, unterschiedliche Rollen",
+        "paragraphs": [
+          "Favourite Technologies stellte einen Abfallbehälter vor, der im Freien Feuchtigkeit und Gerüche ohne Netzstrom reguliert. Die Erfinderin bleibt Inhaberin und lizenziert die Erfindung an das Unternehmen. Dieses kann Auftragshersteller beiziehen und will Behälter und Ersatzbeutel verkaufen. Das Beispiel trennt Eigentum, Produktion und Einnahmen; es belegt keine Rentabilität."
+        ]
+      },
+      {
+        "heading": "Was vietnamesische Unternehmen daraus mitnehmen können",
+        "paragraphs": [
+          "Vor der Kapitalsuche kann ein Unternehmen klären, wem die Technologie gehört, was es damit tun darf, welche Arbeiten es auslagert und wofür Kunden bezahlen. Ein Patent kann einen Vorteil verdeutlichen, ersetzt aber keinen Nachweis der Nachfrage."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionelle Illustration: sieben Innovatorinnen"
+    ],
+    "referenceLabels": []
+  },
+  "wipo-trinidad-tobago-kinh-te-sang-tao": {
+    "title": "Trinidad und Tobago richtet eine behördenübergreifende Gruppe zur Bewertung der Kreativwirtschaft ein",
+    "summary": "Die WIPO berichtete am 24. November, dass die Arbeitsgruppe am 29. Oktober erstmals in Port of Spain tagte. Sie soll eine Datengrundlage für die Überprüfung der Kreativwirtschaft erarbeiten und dabei über Aktivitäten rund um den Karneval hinausblicken.",
+    "body": [
+      {
+        "heading": "Wer wirkt mit?",
+        "paragraphs": [
+          "Das Ministerium für Handel, Investitionen und Tourismus und das nationale Amt für geistiges Eigentum führen gemeinsam den Vorsitz. Die Gruppe bringt politische Entscheidungsträger, datenliefernde Stellen, Branchenförderer und Vertreter von Kulturschaffenden zusammen. Weitere relevante Institutionen können im Verlauf der Arbeit hinzukommen."
+        ]
+      },
+      {
+        "heading": "Was sollen die Daten zeigen?",
+        "paragraphs": [
+          "Beim ersten Treffen ging es um Branchendaten und die Rolle geistigen Eigentums für Einkommen und den Zugang zu Finanzierung. Die Überprüfung ist für das erste Halbjahr 2027 geplant. Die Ankündigung enthält keine neuen Messergebnisse."
+        ]
+      },
+      {
+        "heading": "Worauf ist zu achten?",
+        "paragraphs": [
+          "Behördenübergreifende Zusammenarbeit könnte dazu beitragen, kreative Tätigkeiten ausserhalb leicht messbarer Branchen zu erfassen. Ihr Nutzen hängt von einheitlichen Definitionen, ausreichender Datenabdeckung und der Berücksichtigung der Ergebnisse bei Förder- und Investitionsentscheidungen ab."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionelle Illustration zur Erfassung kreativer Tätigkeit"
+    ],
+    "referenceLabels": []
+  },
+  "google-lean-mach-luong-tu-2026": {
+    "title": "Google senkt mit KI und formaler Prüfung den geschätzten Ressourcenbedarf von Quantensimulationen",
+    "summary": "Google DeepMind und Google Quantum AI berichteten am 23. November über den Einsatz von Teams aus Gemini-4-Agenten zur Verbesserung von Quantenschaltkreisen. Bei einer Berechnung mit Bezug zur Kernfusion sank der geschätzte Rechenaufwand um den Faktor 11,8. Das ist keine gemessene Beschleunigung auf Hardware.",
+    "body": [
+      {
+        "heading": "Wonach die Agenten suchen und was Lean prüft",
+        "paragraphs": [
+          "Die Teams schlugen alternative Schaltkreise vor und prüften deren mathematische Korrektheit und Ressourcenbedarf mit Lean, bevor sie erfolgreiche Ansätze weitergaben. Sie tauschten alle vier Stunden Ideen aus. Die Aufwandsschätzung für das Fusionsproblem verbindet den Bedarf an Qubits und Operationen. Sie ist keine Stromrechnung oder Schätzung der Betriebskosten."
+        ]
+      },
+      {
+        "heading": "Weiterhin mehr als viertausend fehlerkorrigierte Qubits",
+        "paragraphs": [
+          "Beim Fusionsproblem sank der geschätzte Speicherbedarf von 5’650 auf 4’338 fehlerkorrigierte Qubits. Für ein photochemisches Problem meldet das Team eine achtfache Verbesserung. Die Faktoren sind nicht direkt vergleichbar, wenn Aufgaben oder Aufwandskennzahlen voneinander abweichen."
+        ]
+      },
+      {
+        "heading": "Bedeutung und Grenzen",
+        "paragraphs": [
+          "Das Vorgehen könnte Forschungsteams helfen, mehr Schaltkreisvarianten zu untersuchen und zugleich formal zu prüfen. Der experimentelle Nutzen hängt weiterhin von der Rechnergrösse, der Fehlerkorrektur und der Ausführung der vollständigen Simulation ab. Laut Autoren überschreiten die Aufgaben weiterhin die erwarteten Ressourcen früher fehlerkorrigierter Rechner."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionelle Illustration: geschätzter Aufwand um den Faktor 11,8 gesenkt"
+    ],
+    "referenceLabels": []
+  },
+  "esa-rome-huong-nghien-cuu-tham-hiem": {
+    "title": "ESA sucht Forschungsprioritäten für Missionen vom niedrigen Erdorbit bis zum Mars",
+    "summary": "Die Europäische Weltraumorganisation (ESA) und die italienische Raumfahrtagentur halten vom 24. bis 26. November in Rom einen Workshop zur Explorationsforschung ab. Auf dem Programm stehen die Überprüfung von Explore2040 und Beiträge zu künftigen Forschungsprioritäten.",
+    "body": [
+      {
+        "heading": "Von wissenschaftlichen Fragen zu Instrumenten",
+        "paragraphs": [
+          "Ausgewählte Präsentationen betreffen die robotergestützte Verarbeitung von Proben vor Ort, die Charakterisierung flüchtiger Stoffe auf dem Mond vor der Landung und die Bewertung der Strahlenbelastung für die Abschirmung. Das sind aufgeführte Forschungsthemen, keine von der ESA bestätigten Ergebnisse."
+        ]
+      },
+      {
+        "heading": "Warum früh Rückmeldungen sammeln?",
+        "paragraphs": [
+          "Probenorte, erforderliche Messungen und die Handhabung von Proben beeinflussen den Instrumentenentwurf lange vor dem Start. Beiträge aus der Forschung können somit Entwicklungsprioritäten prägen. Eine Workshop-Empfehlung allein bindet keine Mittel und legt keinen Starttermin fest."
+        ]
+      },
+      {
+        "heading": "Wie geht es weiter?",
+        "paragraphs": [
+          "Für den dritten Tag ist eine Diskussion mit der Fachgemeinschaft vorgesehen. Die Anmeldung ist geschlossen; die ESA gibt aber Hinweise zur Online-Übertragung. Aufschlussreich werden Empfehlungen nach dem Workshop und formelle Forschungsausschreibungen sein."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionelle Illustration: vom Erdorbit zum Mars"
+    ],
+    "referenceLabels": []
+  },
+  "anh-thuy-si-dong-tai-tro-rd-2026": {
+    "title": "Wie Grossbritannien und die Schweiz gemeinsame Innovationsförderung organisieren",
+    "summary": "Innosuisse und Innovate UK wollen die Teilnehmenden ihrer gemeinsamen Ausschreibung am 30. November über die Entscheide informieren. Beide Stellen nutzen eine gemeinsame Rangliste, finanzieren aber jeweils förderfähige Kosten im eigenen Land.",
+    "body": [
+      {
+        "heading": "Ein Vorschlag, zwei Finanzierungswege",
+        "paragraphs": [
+          "Im Mittelpunkt stehen Halbleiter, Lebenswissenschaften und Engineering Biology. Für die gesamte Ausschreibung stellen Grossbritannien bis zu drei Millionen Pfund und die Schweiz bis zu drei Millionen Franken bereit, nicht je Projekt. Projekte dauern 18–36 Monate; jedes Land muss 30–70 Prozent der gesamten Personenmonate beitragen."
+        ]
+      },
+      {
+        "heading": "Rechte am geistigen Eigentum im Antrag berücksichtigen",
+        "paragraphs": [
+          "Üblicherweise sind je ein Unternehmen pro Land und mindestens ein Forschungsinstitut beteiligt. Für Schweizer Start-ups vor dem Markteintritt ist unter bestimmten Bedingungen eine Ausnahme möglich. Antragstellende reichen einen Entwurf des Konsortialvertrags ein, der die Rechte am geistigen Eigentum regelt. Die Richtlinien erlauben keine grenzüberschreitende Finanzierung von Kosten."
+        ]
+      },
+      {
+        "heading": "Ein Modell zur Prüfung, keine Einladung an Vietnam",
+        "paragraphs": [
+          "Eine gemeinsame Rangliste kann das Risiko senken, dass die Förderstellen unterschiedliche Projekte auswählen. Ihre Haushaltszyklen und nationalen Regeln müssen dennoch zusammenpassen. Vietnam könnte das Modell für ein eigenes bilaterales Programm prüfen. Diese Ausschreibung ist auf britische und schweizerische Partner begrenzt und endete am 3. September."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionelle Illustration: ein Projekt, zwei Budgets"
+    ],
+    "referenceLabels": []
+  },
+  "wto-amis-gia-gao-ngu-coc-2026": {
+    "title": "WTO: Reis verteuerte sich im Oktober, Weizen, Mais und Sojabohnen wurden günstiger",
+    "summary": "Bei ihrer Genfer Sitzung am 23. und 24. November hörte die Global Food Market Information Group, dass die Versorgung vergleichsweise gut sei, während Wetter, Schifffahrt und politische Massnahmen die Aussichten trübten.",
+    "body": [
+      {
+        "heading": "Vier Agrarrohstoffe, zwei Preisrichtungen",
+        "paragraphs": [
+          "Die G20 rief das Agrarmarkt-Informationssystem AMIS 2011 für mehr Transparenz ins Leben. Laut WTO-Bericht zur 30. Sitzung der Gruppe fielen im Oktober die internationalen Preise für Weizen, Mais und Sojabohnen, während Reis teurer wurde. Die Anbaubedingungen waren überwiegend günstig, doch ein stärker werdendes El-Niño-Phänomen erhöhte die Risiken."
+        ]
+      },
+      {
+        "heading": "Was Exporteure beobachten können",
+        "paragraphs": [
+          "Der Bericht nennt auch Risiken bei Transport, Versicherung und politischen Massnahmen. Für Reisexporteure kann die Preisbewegung Anlass sein, Verträge und Lieferkosten zu prüfen. Sie zeigt aber nicht, dass die Preise weiter steigen. Der monatliche AMIS-Marktbericht hilft, spätere Entwicklungen zu verfolgen."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionelle Illustration: Reispreise steigen gegen den Trend"
+    ],
+    "referenceLabels": []
+  }
+}

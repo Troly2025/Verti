@@ -1,0 +1,260 @@
+{
+  "tsmc-khoi-cong-nha-may-thu-nam-arizona": {
+    "title": "TSMC setzt den Spatenstich für sein fünftes Chipwerk in Arizona",
+    "summary": "Der neue Meilenstein in Phoenix ist der Spatenstich und die offizielle Vorstellung des erweiterten Südcampus am 4. Dezember, nicht der Produktionsbeginn im fünften Werk.",
+    "body": [
+      {
+        "heading": "Was geschah in Phoenix?",
+        "paragraphs": [
+          "Am 4. Dezember 2026 setzte TSMC in Arizona den Spatenstich für sein fünftes hochmodernes Halbleiterwerk und stellte den erweiterten Südcampus vor. Der Meilenstein betrifft den TSMC-Fertigungskomplex in Phoenix, nicht die separaten Flächen- oder Stromversorgungsentscheide für ein SpaceX-Rechenzentrum in Cochise."
+        ]
+      },
+      {
+        "heading": "Welche Zahlen beziehen sich auf den gesamten Standort?",
+        "paragraphs": [
+          "TSMC beziffert die gemeinsame Fläche von Nord- und Südcampus auf rund 2’000 Acres. Für den Gesamtkomplex nennt das Unternehmen 4 nm, 3 nm, 2 nm und A14 sowie fortgeschrittene Chipmontage. Die Mitteilung ordnet diese Prozesse nicht dem fünften Werk zu und nennt weder dessen Kapazität noch den Produktionsstart."
+        ]
+      },
+      {
+        "heading": "Was Zulieferer als Nächstes beobachten sollten",
+        "paragraphs": [
+          "Ein Spatenstich ist ein Baufortschritt. Er sagt nicht, wann Linien installiert, qualifiziert oder bereit für die Chipfertigung sind. Vergabemitteilungen, Qualifizierungskriterien, geplante Anlageninstallation und bestätigte Mengenprognosen sind besser für die Geschäftsplanung. Ein Auftrag mit Beteiligung Vietnams wurde hier nicht angekündigt."
+        ]
+      },
+      {
+        "heading": "Primärquelle",
+        "paragraphs": [
+          "Unternehmensmitteilung mit zugehörigem PDF: https://pr.tsmc.com/english/news/3358"
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration einer Halbleiterbaustelle in einer Wüstenlandschaft, kein Foto des Standorts"
+    ],
+    "referenceLabels": []
+  },
+  "nhat-ban-satas-tim-doi-tac-dong-goi-chip": {
+    "title": "Japans SATAS sucht Partner für die Automatisierung von Chipmontage und -prüfung",
+    "summary": "Ein am 4. Dezember von NEDO publizierter Messebeitrag nennt die gesuchten Partner. Das Pilotprojekt in Kameyama läuft noch nicht; die Einladung ist keine Ausschreibung.",
+    "body": [
+      {
+        "heading": "Wer sucht Partner?",
+        "paragraphs": [
+          "Der japanische Forschungsverbund SATAS sucht Auftragsdienstleister für Montage und Test, integrierte Halbleiterhersteller sowie Firmen oder Forschungseinrichtungen für Chipentwurf, Anlagen, Materialien, Automatisierung und Steuerung. NEDO veröffentlichte die Messeunterlage am 4. Dezember 2026. Sie nennt keine Frist, Nationalitätsregeln oder Mittelzuteilung für neue Partner."
+        ]
+      },
+      {
+        "heading": "Was soll das Pilotprojekt testen?",
+        "paragraphs": [
+          "Das Vorhaben soll modulare Maschinen über Standardschnittstellen verbinden und den Materialtransport automatisieren. SATAS wählte Sharps Standort in Kameyama in der Präfektur Mie. Der Pilotbetrieb ist für das Geschäftsjahr 2027 vorgesehen, erste praktische Anwendungen ab 2028. Die 20 Milliarden Yen auf der Messetafel sind das Gesamtbudget vor der Prüfung und kein Zuschuss für neue Partner."
+        ]
+      },
+      {
+        "heading": "Ein praktischer Test für Zulieferer",
+        "paragraphs": [
+          "Ein vietnamesischer Packaging-Betrieb und ein Schweizer Anlagenanbieter könnten untersuchen, wie sich eine einzelne Charge über Maschinen zweier Hersteller verfolgen lässt. Dafür müssten Datenzugriff, Validierung und Eigentum an den Ergebnissen vereinbart werden. Das ist ein redaktionelles Beispiel, keine gemeldete Partnerschaft oder Feststellung der Teilnahmeberechtigung."
+        ]
+      },
+      {
+        "heading": "Veranstaltung und weitere Informationen",
+        "paragraphs": [
+          "Die SATAS-Sitzung findet am 9. Dezember von 13:30 bis 15:00 Uhr Tokioter Zeit (05:30–07:00 Uhr in Genf; 11:30–13:00 Uhr in Vietnam) im Tokyo Big Sight, Conference Tower, Ebene 6, statt. Die kostenlose Sitzung erfordert keine separate Buchung. Melden Sie sich für die Messe an und bringen Sie den ausgedruckten Ausweis mit: https://www.semiconjapan.org/en/about/pricing-and-register",
+          "Programm: https://www.semiconjapan.org/en/standard",
+          "Englische Messetafel: https://www.nedo.go.jp/content/800076897.pdf",
+          "Sekretariat: https://satas-cip.jp/contact/"
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration: Ein Roboter bewegt in einem Reinraum einen Bauteilträger zwischen zwei Maschinen"
+    ],
+    "referenceLabels": []
+  },
+  "anh-proqure-mua-sam-may-tinh-luong-tu": {
+    "title": "Grossbritannien wählt elf Teams aus, um Quantencomputer vor einer breiten Beschaffung zu testen",
+    "summary": "Am 5. Dezember kündigte Grossbritannien für die erste ProQure-Phase rund 140 Millionen Pfund an. Mehrere Technologien werden parallel erprobt; die Auswahl steht unter dem Vorbehalt endgültiger Verträge.",
+    "body": [
+      {
+        "heading": "Mittel für belastbare Nachweise",
+        "paragraphs": [
+          "Die britische Regierung wählte elf Unternehmen mit Sitz in Grossbritannien für ProQure Phase 1 aus. Innovate UK setzt das Programm über UK Research and Innovation in Abstimmung mit dem National Quantum Computing Centre und dem National Physical Laboratory um. Laut Mitteilung stehen die Zusagen unter dem Vorbehalt endgültiger Verträge. Die rund 140 Millionen Pfund der ersten Phase sind getrennt vom möglichen Beschaffungsbudget von bis zu einer Milliarde Pfund nach 2030."
+        ]
+      },
+      {
+        "heading": "Mehrere Architekturen, noch kein Gewinner",
+        "paragraphs": [
+          "Aegiq arbeitet an einem modularen photonischen Prototyp; ORCA plant, eine photonische Testumgebung mit Hochleistungsrechnern zu verbinden. Quantum Motion setzt auf industriell gefertigte Silizium-Spin-Qubits. Auch Ionenfallen, neutrale Atome und supraleitende Ansätze sind vertreten. Rigettis geplantes System mit 108 Qubits in Harwell ist eine vorgeschlagene Lieferung, kein nachgewiesener Betrieb."
+        ]
+      },
+      {
+        "heading": "Welche Messgrössen sind aussagekräftig?",
+        "paragraphs": [
+          "Die Zahl physischer Qubits sagt nicht, welche Aufgaben ein Rechner lösen kann. Relevant sind Fehlerraten bei vergleichbaren Aufgaben, Leistung mit Fehlerkorrektur, Laufzeit und externer Zugang. Die Ausschreibung verlangte einen Plan für Zugang zu einer betriebsbereiten Testumgebung vor Juli 2028 oder, falls früher, drei Monate vor Projektende. Das garantiert keine Lieferung eines kommerziellen Systems zu diesem Datum."
+        ]
+      },
+      {
+        "heading": "Eine Möglichkeit für Vietnam",
+        "paragraphs": [
+          "Ein Pilot könnte eine konkrete Aufgabe wie Materialsimulation festlegen, einheitliche Bewertungskriterien veröffentlichen und die Ergebnisse vor der Plattformwahl mit klassischen Rechnern vergleichen. Ein weiterer Meilenstein ist das Ziel der Quantum Growth Alliance, bis Sommer 2027 Herausforderungen der Industrie zu benennen. Eine Teilnahme oder Förderung eines vietnamesischen Teams wurde nicht angekündigt."
+        ]
+      },
+      {
+        "heading": "Primärdokumente",
+        "paragraphs": [
+          "Ausschreibung von Innovate UK: https://apply-for-innovation-funding.service.gov.uk/competition/2439/overview/06423ffe-b763-4cac-b83b-f80208dfe2f2",
+          "Erklärung der Alliance: https://www.gov.uk/government/publications/uk-quantum-growth-alliance-plans-to-accelerate-quantum-adoption/quantum-growth-alliance-statement-of-intent"
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration eines Labors mit photonischem Versuchsaufbau und Quantenkühlsystem"
+    ],
+    "referenceLabels": []
+  },
+  "pin-the-ran-duong-ion-92-phan-tram": {
+    "title": "Festkörperbatterien: Ionenpfade bei 92 Prozent Aktivmaterial erhalten",
+    "summary": "Ein südkoreanisches Team nutzte drei Partikelgruppen, um die Ionenpfade bei hohem Aktivmaterialanteil in der Kathode aufrechtzuerhalten. Die Ergebnisse zu hoher Beladung, Zyklen und Pouch-Zelle stammen aus verschiedenen Tests.",
+    "body": [
+      {
+        "heading": "Der Engpass in der Kathode",
+        "paragraphs": [
+          "Mehr energiespeicherndes Material kann die Wege des Festelektrolyten unterbrechen, auf denen die Ionen wandern. Seung Woo Nam, Yejin Shim und ihr Team nutzten Modelle der Partikelpackung und drei Partikelgruppen, um die Transportwege bei 92 Gewichtsprozent Aktivmaterial zu erhalten."
+        ]
+      },
+      {
+        "heading": "Drei Tests, drei Bedingungen",
+        "paragraphs": [
+          "Eine hoch beladene Kathode erreichte 10,3 mAh/cm². Ein separater Zyklenversuch mit Lithiumtitanat ergab nach 2’000 Zyklen bei 2,9 mAh/cm² und 8,7 mA/cm² noch 80,5 Prozent. Eine andere Pouch-Zelle behielt nach 100 Zyklen bei 4 MPa 87,3 Prozent ihrer Kapazität aus dem zweiten Zyklus. Das sind keine Spezifikationen für ein und dieselbe Zelle."
+        ]
+      },
+      {
+        "heading": "Was für die Fertigung noch wichtig ist",
+        "paragraphs": [
+          "Die Ergebnisse deuten darauf hin, dass die Anordnung der Partikel neben der Materialwahl zum Ionentransport beiträgt. Bevor sich kommerzielle Schlüsse ziehen lassen, müssen grössere Elektroden, Wiederholbarkeit über Produktionschargen und ein niedrigerer Betriebsdruck untersucht werden."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionelle Illustration: Ionenpfade in Festkörperbatterien bei 92 Prozent Aktivmaterial"
+    ],
+    "referenceLabels": []
+  },
+  "crashtral-mo-phong-va-cham-o-to": {
+    "title": "Crashtral: Wie stark kann KI die Simulation von Fahrzeugunfällen beschleunigen?",
+    "summary": "Mistral AI trainierte ein Modell mit 40’000 numerischen Simulationen, um Verformungen bei Frontalaufprallen vorherzusagen. Die Ergebnisse weisen auf eine schnellere Vorauswahl von Entwürfen hin, nicht auf einen Ersatz für Sicherheitstests.",
+    "body": [
+      {
+        "heading": "Von der Simulation zur Vorhersage",
+        "paragraphs": [
+          "Der Preprint vom 2. Dezember 2026 beschreibt eine grösste Variante mit 1,5 Milliarden Parametern, vortrainiert mit Simulationen von acht Fahrzeugentwürfen. Das Modell sagt Verformungen auf dem Simulationsnetz vorher; die Auswertung dauert laut Studie Sekunden."
+        ]
+      },
+      {
+        "heading": "Was die 18-fache Verringerung bedeutet",
+        "paragraphs": [
+          "Bei einem Versuch mit feinerem Simulationsnetz brauchte das Modell nach Angaben der Autoren ungefähr 18-mal weniger Daten für die Anpassung. Das ist keine allgemeine Senkung von Kosten, Zeit- oder Datenbedarf. Verglichen wurden numerische Simulationen und keine physischen Crashtests."
+        ]
+      },
+      {
+        "heading": "Was das Ergebnis nutzbar machen würde",
+        "paragraphs": [
+          "Ein sinnvoller erster Einsatz wäre die Reihung möglicher Entwürfe vor der vollständigen Simulation. Unabhängige Tests sollten unbekannte Fahrzeuge, andere Aufprallarten und Fehler in sicherheitskritischen Verformungszonen prüfen. Die Modellgewichte sollen im Januar 2027 veröffentlicht werden; ein genauer Termin wurde nicht genannt. Ankündigung: https://mistral.ai/news/mistral-crash-dynamics/."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionelle Illustration: Wie stark kann Crashtral die Simulation von Fahrzeugunfällen beschleunigen?"
+    ],
+    "referenceLabels": []
+  },
+  "sccr49-be-mac-phat-song-ba-moc-gop-y": {
+    "title": "SCCR/49 endet ohne Rundfunkeinigung und mit drei Aufrufen zu Eingaben im Februar",
+    "summary": "In der Schlusssitzung am 4. Dezember in Genf skizzierte der amtierende Vorsitz die Weiterarbeit am Rundfunkvertrag und drei Eingabeaufforderungen bis 15. Februar 2027. Die nächste Tagung wurde für den 26. bis 30. April 2027 angekündigt.",
+    "body": [
+      {
+        "heading": "Rundfunk: weitere Arbeit, kein vereinbarter Text",
+        "paragraphs": [
+          "Die Zusammenfassung des amtierenden Vorsitzes verzeichnete keine Einigung über die Artikel 3.6, 4, 6.2, 7, 8, 10 und 11 des Entwurfs SCCR/49/3. Vorsitz und Moderationsteams aktualisieren das Optionenpapier SCCR/49/4. Offen sind unter anderem der Schutz ausschliesslich online übertragener Signale, die Behandlung ausländischer Rechteinhaber, Aufzeichnungsrechte und der Schutz von Signalen zur Bereitstellung gespeicherter Sendungen. Die Streichung beider Artikel 7 und 8 ist eine Diskussionsoption, kein Beschluss."
+        ]
+      },
+      {
+        "heading": "Drei Eingabeaufforderungen bis 15. Februar 2027",
+        "paragraphs": [
+          "Das Datum gilt für Eingaben zu Schranken und Ausnahmen in SCCR/49/5, für Vorschläge zur weiteren Arbeit an neuen Urheberrechtsfragen und für weitere Stellungnahmen zur Studie über KI-Training SCCR/49/6. Davon zu trennen ist der 15. Januar 2027, den das Sekretariat am 3. Dezember für sachliche Korrekturen und Ergänzungen zur Studie nannte. Die Schlusszusammenfassung hob diese frühere Frist nicht auf."
+        ]
+      },
+      {
+        "heading": "Technische Normen: ein separater Fragebogen",
+        "paragraphs": [
+          "Das Sekretariat wird über die Gruppenkoordination einen freiwilligen Fragebogen zu technischen Normen verteilen, die in Rechtsvorschriften aufgenommen sind. Laut Zusammenfassung sollen Antworten binnen drei Monaten vorliegen. Vor dem Versand lässt sich daraus keine Kalenderfrist ableiten. Die Studie stellte nicht fest, dass solche Normen frei zugänglich sein müssen."
+        ]
+      },
+      {
+        "heading": "Was vor SCCR/50 zu beachten ist",
+        "paragraphs": [
+          "Rundfunkanbieter, Bibliotheken und Forschungseinrichtungen müssen unterschiedliche Arbeitsunterlagen im Blick behalten. Der Ausschuss nahm die Zusammenfassung des amtierenden Vorsitzes zur Kenntnis; sie wurde ihm nicht zur Genehmigung unterbreitet. Es wurde kein neuer Vertrag verabschiedet."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionelle Illustration mit Arbeitspapieren, Mikrofon und Markern"
+    ],
+    "referenceLabels": []
+  },
+  "hawaexpo-2027-noi-that-viet-nguoi-mua-thuy-si-pefc": {
+    "title": "HawaExpo 2027: Lieferanten finden und bei PEFC Fragen zu Holznachweisen klären",
+    "summary": "Die Möbelmesse in Ho-Chi-Minh-Stadt hat die Besucheranmeldung für den 3. bis 6. März 2027 geöffnet. Importeure können nach Lieferanten suchen. Vietnamesische Unternehmen können mit einem Genfer Aussteller über Nachweise zur Verarbeitungskette sprechen.",
+    "body": [
+      {
+        "heading": "Wie nimmt man teil?",
+        "paragraphs": [
+          "Die HawaExpo findet vom 3. bis 6. März täglich von 09:00 bis 17:00 Uhr Ortszeit im SECC, 799 Nguyen Van Linh, Tan My Ward, Ho-Chi-Minh-Stadt, statt. Nutzen Sie das offizielle Besucherformular. Ein separates Programm wählt internationale Käufer mit konkretem Beschaffungsbedarf aus. Zugelassene Käufer können Vermittlung, Werksbesuche und zwei Hotelübernachtungen erhalten; sie müssen mindestens zwei Tage teilnehmen. Die Besucheranmeldung bestätigt keine Aufnahme in dieses Programm."
+        ]
+      },
+      {
+        "heading": "Was Schweizer Unternehmen vorbereiten können",
+        "paragraphs": [
+          "Bringen Sie ein Beschaffungsprofil mit Produktspezifikationen, Materialien, Richtmengen, Zielpreisen und Zielmarkt mit. Fragen Sie Aussteller vor Terminvereinbarungen nach Lieferfristen und produktspezifischen Unterlagen. Weder eine Bestellung noch die Teilnahme eines bestimmten Schweizer Importeurs wurde bestätigt."
+        ]
+      },
+      {
+        "heading": "Was vietnamesische Zulieferer am Stand B16 fragen können",
+        "paragraphs": [
+          "PEFC International mit Sitz in Genf ist in Halle B1 am Stand B16 verzeichnet. Bringen Sie ein Beispielprodukt mit und fragen Sie, wie sich eine Sendung mit Holzart, Einschlagsort und Nachweisen der Produktkette verknüpfen lässt. PEFC ist ein Ansprechpartner für Zertifizierung, kein Käufer. Bei Holzprodukten unter Schweizer Recht bleibt die Sorgfaltsprüfung zur Legalität beim Marktteilnehmer, der sie erstmals in der Schweiz in Verkehr bringt."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration von Holzmöbeln und einem Wald"
+    ],
+    "referenceLabels": []
+  },
+  "sccr49-nghien-cuu-huan-luyen-ai-gop-y-15-01": {
+    "title": "WIPO nimmt bis 15. Januar sachliche Korrekturen zur Urheberrechtsstudie über KI-Training entgegen",
+    "summary": "Im SCCR/49-Plenum am 3. Dezember in Genf nannte das WIPO-Sekretariat eine Frist für sachliche Korrekturen an der Studie SCCR/49/6. Es geht um die Überprüfung von Fakten, nicht um Konsultationen zu einem Vertrag.",
+    "body": [
+      {
+        "heading": "Welche Rückmeldungen bittet die WIPO einzureichen?",
+        "paragraphs": [
+          "Bei der Vorstellung der Studie im Plenum erklärte das Sekretariat, sachliche Korrekturen und Ergänzungen könnten bis 15. Januar 2027 an copyright.mail@wipo.int gesendet werden. Die Aufforderung steht rund 22 Minuten nach Beginn der Aufzeichnung. Die Plenarvorstellung war von der späteren Informationsrunde der Mitgliedstaaten getrennt."
+        ]
+      },
+      {
+        "heading": "Was lohnt sich zu prüfen?",
+        "paragraphs": [
+          "Die Studie ordnet Urheberrechtsfragen im Zusammenhang mit der Nutzung von Trainingsdaten. Eine hilfreiche Korrektur nennt Seite, Absatz, Gesetz oder Beispiel genau, gibt das einschlägige Datum an und verlinkt die zugrunde liegende Quelle. Die Erlaubnis, ein Werk zu lesen oder darauf zuzugreifen, ist von der Erlaubnis zur Nutzung für Training zu unterscheiden."
+        ]
+      },
+      {
+        "heading": "Was nicht entschieden wurde",
+        "paragraphs": [
+          "Die Frist schafft keine neue Ausnahme, signalisiert keine Einigung zur Lizenzierung und ist keine Vertragskonsultation. Nutzen Sie die maschinelle Abschrift, um die Stelle zu finden, und prüfen Sie den genauen Wortlaut anhand der Originalaufnahme."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration eines offenen Buches und von Datenströmen für die Analyse"
+    ],
+    "referenceLabels": []
+  }
+}

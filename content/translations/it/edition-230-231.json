@@ -1,0 +1,46 @@
+{
+  "canada-nop-don-pct-qua-epct": {
+    "title": "Dal 18 gennaio 2027 il Canada accetterà il deposito diretto delle domande PCT tramite ePCT",
+    "summary": "I richiedenti non dovranno più scaricare un fascicolo di deposito da ePCT e caricarlo sul portale canadese. L’Ufficio canadese della proprietà intellettuale resta l’ufficio ricevente.",
+    "body": [
+      {
+        "heading": "Che cosa cambia",
+        "paragraphs": [
+          "Secondo l’Organizzazione mondiale della proprietà intellettuale (OMPI), chi sceglie il Canada come ufficio ricevente potrà preparare e presentare direttamente in ePCT le domande ai sensi del Trattato di cooperazione in materia di brevetti (PCT). Il Canada ha ricevuto 1.787 domande PCT nel 2025; secondo l’OMPI il 99% è passato da ePCT."
+        ]
+      },
+      {
+        "heading": "Che cosa resta uguale",
+        "paragraphs": [
+          "Le tasse vanno ancora versate all’ufficio canadese con i metodi di pagamento accettati e non cambiano i requisiti per il deposito. L’OMPI e il Canada hanno annunciato webinar in inglese e francese prima della transizione."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Deposito diretto tramite ePCT"
+    ],
+    "referenceLabels": []
+  },
+  "wipo-2026-3-9-trieu-don-sang-che": {
+    "title": "L’OMPI conta più di 3,9 milioni di domande di brevetto nel 2025",
+    "summary": "Gli indicatori mondiali della proprietà intellettuale 2026 rilevano un aumento del 6% rispetto all’anno precedente, con gran parte della crescita concentrata in poche economie asiatiche.",
+    "body": [
+      {
+        "heading": "Da dove viene l’aumento",
+        "paragraphs": [
+          "I depositi globali sono aumentati di circa 224.000 domande rispetto al 2024. La Cina ha rappresentato oltre metà dell’aumento, con 113.693 domande aggiuntive, seguita per crescita in termini assoluti da Giappone, India e Repubblica di Corea."
+        ]
+      },
+      {
+        "heading": "Che cosa misurano i dati",
+        "paragraphs": [
+          "Si tratta di domande, non di brevetti concessi o di invenzioni commercializzate. Nel confronto fra Paesi va distinto l’ufficio che ha ricevuto la domanda dal luogo di residenza del richiedente."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Più di 3,9 milioni di depositi"
+    ],
+    "referenceLabels": []
+  }
+}

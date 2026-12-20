@@ -1,0 +1,37 @@
+{
+  "eu-de-xuat-dao-luat-luong-tu": {
+    "title": "L’UE propose un règlement sur le quantique pour ouvrir des infrastructures partagées et rapprocher la recherche du marché",
+    "summary": "Le 25 novembre à Bruxelles, la Commission européenne a proposé un cadre reliant programmes de recherche, infrastructures d’essai et fabrication quantique. Une idée marquante est de mutualiser l’accès à du matériel, des logiciels et des équipements hors de portée de nombreux laboratoires et entreprises pris individuellement. Il s’agit d’une proposition, pas d’un texte en vigueur.",
+    "body": [
+      {
+        "heading": "Au-delà de la construction d’ordinateurs quantiques",
+        "paragraphs": [
+          "La Commission cherche à aligner les programmes européens et nationaux, de la recherche aux essais puis à la fabrication. La proposition couvre l’informatique, les communications, les capteurs et la métrologie quantiques. Une plateforme de services scientifiques et industriels améliorerait l’accès à du matériel et à des logiciels partagés. Des pôles spécialisés appuieraient les essais et le changement d’échelle."
+        ]
+      },
+      {
+        "heading": "Là où la mutualisation pourrait aider",
+        "paragraphs": [
+          "Une équipe compétente qui manque d’équipements d’essai, d’opérateurs formés ou de processus de validation peut mettre longtemps à savoir comment une conception se comporte hors de son laboratoire. Avec des règles d’accès transparentes, des mesures comparables et des capacités suffisantes, des infrastructures partagées pourraient l’aider à tester sur différents équipements et à préparer la fabrication. Il s’agit d’un avantage possible, pas d’un résultat mesuré."
+        ]
+      },
+      {
+        "heading": "Proposer un fonds n’est pas attribuer un financement",
+        "paragraphs": [
+          "La Commission a également proposé un fonds souverain d’investissement technologique en fonds propres pour aider certaines entreprises à se développer et à changer d’échelle. Cela ne signifie pas que le fonds fonctionne, qu’il a un budget arrêté ou qu’il reçoit des candidatures. Le règlement doit encore suivre la procédure législative de l’UE et l’annonce ne crée aucun droit d’accès pour les équipes hors de l’UE."
+        ]
+      },
+      {
+        "heading": "Ce qu’il faudra suivre",
+        "paragraphs": [
+          "Trois indicateurs utiles : quelles infrastructures participent, qui peut les utiliser et combien de temps les équipes attendent pour disposer des équipements. Quand ces éléments seront publics, on pourra mieux juger si le réseau relie réellement recherche, essais et fabrication, plutôt que seulement sur le papier."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration éditoriale : deux chercheurs et un réfrigérateur à dilution dans un laboratoire quantique.",
+      "Schéma de la recherche à la montée en puissance de la fabrication, en passant par les installations d’essai partagées."
+    ],
+    "referenceLabels": []
+  }
+}

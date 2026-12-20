@@ -1,0 +1,240 @@
+{
+  "wipo-epct-5-0-nop-don-quoc-te-11-buoc": {
+    "title": "L’OMPI déploie ePCT 5.0 avec un assistant de dépôt en 11 étapes",
+    "summary": "Lancé le 8 décembre, ePCT 5.0 guide les déposants en 11 étapes et permet d’enregistrer et de prévisualiser des brouillons. Un nouveau statut rend visibles les contrôles de sécurité nationale en attente.",
+    "body": [
+      {
+        "heading": "Avant le dépôt",
+        "paragraphs": [
+          "L’assistant permet de revenir aux rubriques précédentes, d’enregistrer un brouillon et de le prévisualiser. Un brouillon enregistré ne constitue pas un dépôt. Après l’envoi, conservez la confirmation et le récépissé de l’office récepteur."
+        ]
+      },
+      {
+        "heading": "Après le dépôt",
+        "paragraphs": [
+          "Le tableau de bord combine les filtres de colonnes et sépare les commandes d’accès, de portefeuille et d’archivage. Le japonais rejoint l’anglais et le français dans le convertisseur du corps de la demande ; la mise à jour n’annonce pas la prise en charge du vietnamien."
+        ]
+      },
+      {
+        "heading": "Contrôle de sécurité en attente",
+        "paragraphs": [
+          "Ce nouveau statut s’applique lorsqu’un office récepteur doit effectuer des contrôles de sécurité nationale. Les personnes déjà autorisées conservent l’accès au dossier. Il n’est pas possible de demander de nouveaux droits d’accès avant l’autorisation de l’office. Le statut ne constitue pas un refus."
+        ]
+      },
+      {
+        "heading": "Vérifier quels messages ne seront plus envoyés",
+        "paragraphs": [
+          "Lorsqu’un office de propriété intellectuelle envoie ses propres notifications officielles, le destinataire peut désactiver l’envoi en double des notifications anticipées du Bureau international. Cette option s’applique à tous les dossiers liés à l’adresse électronique. La mise à jour ne modifie ni les délais de dépôt ni les règles de sécurité nationale."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique explicatif de Verti"
+    ],
+    "referenceLabels": []
+  },
+  "epfl-matinvent-ai-thiet-ke-vat-lieu": {
+    "title": "L’EPFL teste un raccourci par l’IA pour chercher de nouveaux matériaux",
+    "summary": "Avec un même budget de 250 calculs de propriétés, MatInvent a trouvé 43 structures cristallines candidates à proximité de la largeur de bande interdite visée, contre 11 pour MatterGen. Ce sont des résultats de calcul, pas des matériaux fabriqués en laboratoire.",
+    "body": [
+      {
+        "heading": "Partir d’une propriété cible",
+        "paragraphs": [
+          "Le groupe de Philippe Schwaller à l’EPFL associe un modèle de diffusion, qui propose des structures cristallines, et l’apprentissage par renforcement, qui exploite les retours de l’évaluation. Le système conserve les structures utiles et limite les propositions répétées."
+        ]
+      },
+      {
+        "heading": "Que mesure le rapport de 43 à 11 ?",
+        "paragraphs": [
+          "Les deux systèmes disposaient de 250 calculs pour rechercher une bande interdite proche de 3 eV. Les chiffres comptent les candidats stables en calcul, distincts et nouveaux selon les critères de l’étude. Ils ne traduisent pas une accélération générale : un essai distinct sur des aimants sans terres rares a donné 14 contre 11, avec 200 calculs."
+        ]
+      },
+      {
+        "heading": "La prochaine étape passe par le laboratoire",
+        "paragraphs": [
+          "L’approche pourrait aider à présélectionner des matériaux pour l’électronique et l’énergie lorsque les données annotées sont rares. Il reste à synthétiser les candidats et à mesurer leurs propriétés. L’EPFL a présenté l’étude le 7 décembre ; l’article original a été publié le 26 novembre : https://doi.org/10.1038/s42256-026-01334-5"
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique explicatif de Verti"
+    ],
+    "referenceLabels": []
+  },
+  "wipo-emadrid-quan-ly-nhan-hieu-quoc-te": {
+    "title": "L’OMPI explique comment gérer les marques internationales dans eMadrid",
+    "summary": "Selon l’OMPI, près de 45 000 utilisateurs dans 200 pays gèrent dans eMadrid plus des trois quarts des enregistrements internationaux en vigueur. La plateforme ne remplace pas l’examen dans chaque marché désigné.",
+    "body": [
+      {
+        "heading": "Avant le dépôt",
+        "paragraphs": [
+          "eMadrid oriente les déposants vers la voie de dépôt prise en charge par leur office d’origine. Il permet aussi d’estimer les taxes, de consulter les procédures des membres du système de Madrid, de préparer la liste de produits et services et de rechercher des marques existantes."
+        ]
+      },
+      {
+        "heading": "Après l’enregistrement",
+        "paragraphs": [
+          "Le tableau de bord affiche le statut dans chaque marché, les renouvellements, les modifications et l’historique des opérations. Certains changements peuvent être appliqués en bloc lorsque les enregistrements partagent l’adresse électronique du titulaire. Si un dossier manque, comparez l’adresse au registre avec celle du compte OMPI. Certaines modifications nécessitent une authentification ou une signature."
+        ]
+      },
+      {
+        "heading": "200 CHF constituent un dépôt prépayé, pas une taxe de dépôt",
+        "paragraphs": [
+          "L’OMPI indique que le dépôt minimal pour son portefeuille prépayé est passé de 2 000 à 200 CHF, avec un minimum de quatre opérations annuelles. Les frais de demande dépendent toujours des marchés et des produits ou services visés."
+        ]
+      },
+      {
+        "heading": "Pour les déposants qui désignent les États-Unis",
+        "paragraphs": [
+          "Le webinaire en anglais de l’OMPI du 8 décembre, de 16 h à 17 h à Genève (de 22 h à 23 h au Viet Nam), porte sur l’examen par l’USPTO. Il ne modifie pas les règles d’obtention de la protection. Détails : https://www.wipo.int/meetings/en/details.jsp?meeting_id=95068"
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration éditoriale de Verti, et non photographie documentaire"
+    ],
+    "referenceLabels": []
+  },
+  "nsf-x-labs-bay-nhom-thiet-bi-khoa-hoc": {
+    "title": "La NSF compte retenir sept équipes pour une première phase de financement d’instruments plafonnée à 10 millions de dollars",
+    "summary": "La phase de neuf mois vise à éprouver la faisabilité des projets. Les équipes proposent des capteurs à diamant, des microscopes à reconstruction numérique et des caméras à photon unique. La NSF n’annonce ici ni résultats techniques ni attributions individuelles.",
+    "body": [
+      {
+        "heading": "Ce que trois équipes veulent mesurer",
+        "paragraphs": [
+          "Lucid Matter veut détecter de faibles signaux magnétiques neuronaux à l’aide de défauts dans le diamant. L’équipe de l’université du Colorado à Boulder étudie les rayons X mous ou les faisceaux d’électrons avec reconstruction numérique pour la microscopie 3D. L’équipe de Yale veut détecter et dater l’arrivée de photons individuels. Ce sont des objectifs de conception, pas des performances validées."
+        ]
+      },
+      {
+        "heading": "Un financement par étapes, pas une somme fixe par équipe",
+        "paragraphs": [
+          "Le 7 décembre, la National Science Foundation des États-Unis a indiqué qu’elle comptait retenir sept équipes parmi plus de 300 propositions. Le plafond de 10 millions de dollars couvre l’ensemble du volet Phase 0. Les financements ultérieurs dépendent des progrès, des jalons atteints et des futures dotations."
+        ]
+      },
+      {
+        "heading": "Ce que le Viet Nam peut suivre",
+        "paragraphs": [
+          "Cette progression est une référence utile pour les infrastructures scientifiques : démontrer la mesure, puis vérifier sa reproductibilité et la possibilité de faire utiliser l’instrument par plusieurs équipes. L’annonce n’ouvre pas un nouvel appel, ne cite pas de participant vietnamien et ne fixe pas de date publique pour un prototype."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration éditoriale de Verti, et non photographie documentaire"
+    ],
+    "referenceLabels": []
+  },
+  "wto-ra-soat-tfa-19-khuyen-nghi": {
+    "title": "L’OMC adopte 19 recommandations sur la facilitation des échanges. Que devrait mesurer le Viet Nam ?",
+    "summary": "Le Comité de la facilitation des échanges a achevé son deuxième examen le 4 décembre. Ses recommandations concernent le traitement avant arrivée, les guichets uniques, les paiements électroniques et les études sur le temps nécessaire à la mainlevée des marchandises.",
+    "body": [
+      {
+        "heading": "Ce dont les membres sont convenus",
+        "paragraphs": [
+          "Le 4 décembre 2026, les membres de l’Organisation mondiale du commerce (OMC) ont adopté 19 recommandations relatives à l’Accord sur la facilitation des échanges et aux travaux du comité. Outre le partage de pratiques de numérisation, ils ont encouragé la coopération entre administrations frontalières et décidé de poursuivre les discussions sur l’assistance technique au premier trimestre 2027. Les recommandations ne modifient pas les obligations de l’accord."
+        ]
+      },
+      {
+        "heading": "Des engagements ne sont pas des délais d’attente",
+        "paragraphs": [
+          "Selon l’OMC, le taux mondial des engagements notifiés de mise en œuvre est passé de 71,6 % fin 2021 à 89,6 %. Pour les pays les moins avancés, il est passé de 34,2 % à 72,3 %. Le profil vietnamien indique 100 % selon le calendrier notifié jusqu’en décembre 2024. Ces taux n’indiquent ni le temps d’attente d’un envoi donné ni l’éventuelle demande de pièces supplémentaires."
+        ]
+      },
+      {
+        "heading": "Un essai que le Viet Nam pourrait mener",
+        "paragraphs": [
+          "Le décret 336/2026/ND-CP, en vigueur depuis le 15 octobre 2026, fixe le cadre national des procédures des guichets uniques vietnamien et de l’ASEAN. Choisir une catégorie de produits et un point de passage, mesurer le délai entre l’arrivée réelle et la libération physique, puis distinguer traitement des documents, inspection spécialisée et décision. Publier la période, le nombre d’envois et l’état des dossiers plutôt que d’extrapoler à partir d’un retard isolé. Cet article ne vérifie aucune mesure de performance postérieure au décret."
+        ]
+      },
+      {
+        "heading": "Sources primaires",
+        "paragraphs": [
+          "https://www.wto.org/english/news_e/news26_e/fac_04dec26_576_e.htm · https://tfadatabase.org/en/members/viet-nam · https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-336-2026-nd-cp-470341.htm"
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schéma éditorial des documents, des inspections et de la mainlevée, et non photographie d’une frontière"
+    ],
+    "referenceLabels": []
+  },
+  "dnp-dau-tu-de-loi-thuy-tinh-kuki": {
+    "title": "DNP prévoit une ligne de substrats à cœur de verre de 43 milliards de yens au Japon",
+    "summary": "La ligne de Kuki, dans la préfecture de Saitama, doit démarrer en 2028. Dai Nippon Printing vise la production de masse pour l’exercice 2030, et non 2028.",
+    "body": [
+      {
+        "heading": "Au-delà de la ligne pilote",
+        "paragraphs": [
+          "Dai Nippon Printing (DNP) a annoncé le 3 décembre 2026 son intention d’investir 43 milliards de yens sur les exercices 2026 à 2028. Les travaux débuteront en 2027 à côté de sa ligne pilote de Kuki. Le site d’environ 10 000 m² comprend des bureaux et des entrepôts. Le démarrage de la ligne est prévu en 2028."
+        ]
+      },
+      {
+        "heading": "À quoi sert un via traversant le verre ?",
+        "paragraphs": [
+          "Le cœur de verre se trouve à l’intérieur du substrat d’un boîtier de semi-conducteur. Les vias traversants constituent des chemins électriques à travers ce cœur. DNP s’attend à ce que le matériau permette de concevoir des boîtiers plus grands. L’annonce porte sur un investissement productif ; elle ne révèle pas le rendement et ne démontre pas que le verre remplacera tous les substrats organiques."
+        ]
+      },
+      {
+        "heading": "Trois jalons distincts",
+        "paragraphs": [
+          "DNP distingue les travaux à partir de 2027, le démarrage de la ligne en 2028 et l’objectif de production de masse pour l’exercice 2030. L’objectif de chiffre d’affaires de 30 milliards de yens pour l’exercice 2032 est une projection de l’entreprise. L’annonce ne précise ni acheteur, ni prix, ni volumes engagés, ni achats ouverts aux fournisseurs vietnamiens."
+        ]
+      },
+      {
+        "heading": "Ce que les équipes vietnamiennes pourraient suivre",
+        "paragraphs": [
+          "Les équipes chargées du boîtier, des essais et de la métrologie peuvent suivre le contrôle de la planéité, la fiabilité thermique et la régularité électrique des vias. Les données de lots pilotes ou une qualification par des clients renseigneraient mieux sur la maturité. L’annonce ne prévoit pas d’engagement d’investissement, de fourniture ou de transfert de technologie au Viet Nam."
+        ]
+      },
+      {
+        "heading": "Sources primaires",
+        "paragraphs": [
+          "https://www.global.dnp/en/news/detail/2026/12/03/ · https://www.global.dnp/en/news/detail/2025/12/1216_20177773/"
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Coupe éditoriale d’un cœur de verre avec vias traversants, et non photo d’un produit DNP"
+    ],
+    "referenceLabels": []
+  },
+  "wipo-bac-kinh-co-van-so-huu-tri-tue-cong-nghe-xanh": {
+    "title": "L’OMPI ouvre à Pékin une clinique de propriété intellectuelle pour 25 entreprises des technologies vertes",
+    "summary": "La troisième édition met les entreprises en relation avec des experts pour élaborer des stratégies de propriété intellectuelle. L’OMPI a annoncé le 7 décembre le lancement du 26 novembre. Il ne s’agit pas d’un appel international à candidatures.",
+    "body": [
+      {
+        "heading": "Une troisième clinique s’ouvre à Pékin",
+        "paragraphs": [
+          "L’Organisation mondiale de la propriété intellectuelle (OMPI) et ses partenaires ont ouvert la clinique à Pékin le 26 novembre 2026. L’OMPI a relayé le lancement le 7 décembre. C’est la troisième édition du projet pilote WIPO GREEN City Acceleration Beijing, coordonné avec la Bluetech Clean Air Alliance."
+        ]
+      },
+      {
+        "heading": "Un accompagnement adapté à chaque entreprise",
+        "paragraphs": [
+          "L’OMPI prévoit de mettre en relation avec des experts 25 petites entreprises et jeunes pousses chinoises des technologies vertes. Les séances individuelles portent sur l’identification, la protection et la gestion de la propriété intellectuelle en vue de la commercialisation, de l’investissement et de l’accès à de nouveaux marchés. Ce n’est pas un appel international à candidatures."
+        ]
+      },
+      {
+        "heading": "Ce que disent les chiffres des éditions précédentes",
+        "paragraphs": [
+          "Selon l’OMPI, la cohorte 2024–2025 a déposé plus de 560 nouvelles demandes de brevet, dont des demandes au titre du Traité de coopération en matière de brevets. Environ 70 % ont commencé à déposer des marques et plus de 60 % se sont développées à l’étranger. Ce sont des résultats déclarés par le programme, pas des nombres de brevets délivrés ni la preuve que l’accompagnement a, à lui seul, produit la croissance."
+        ]
+      },
+      {
+        "heading": "Comment le Viet Nam pourrait tester ce format",
+        "paragraphs": [
+          "Un programme comparable pourrait demander à chaque entreprise d’apporter une technologie et un marché cible, puis de repartir avec un état des droits, des options de protection sur ce marché et la liste des étapes à accomplir avant de rencontrer des investisseurs. C’est une piste, pas un engagement de l’OMPI à tenir une clinique au Viet Nam."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "paragraphs": [
+          "OMPI, 7 décembre 2026 : https://www.wipo.int/en/web/business/w/news/2026/wipo-launches-third-china-green-technology-ip-management-clinic-in-beijing . Partenaire de mise en œuvre Bluetech Clean Air Alliance : https://en.cleanairchina.org/product/12713.html ."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration de documents de brevet, de feuilles et de connexions, et non photographie de l’événement"
+    ],
+    "referenceLabels": []
+  }
+}

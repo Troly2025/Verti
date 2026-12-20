@@ -1,0 +1,36 @@
+{
+  "oecd-viet-nam-thu-nghiem-chip": {
+    "title": "L’OCSE raccomanda di ampliare l’accesso alla prototipazione dei chip in Viet Nam",
+    "summary": "Un rapporto OCSE pubblicato il 25 novembre descrive il consolidato settore vietnamita dell’assemblaggio, del collaudo e del packaging dei semiconduttori. Per sviluppare capacità a maggiore intensità di ricerca raccomanda di migliorare l’accesso ai prototipi, rafforzare i rapporti tra università e imprese e potenziare l’esame dei brevetti.",
+    "body": [
+      {
+        "heading": "La posizione del Viet Nam nella filiera",
+        "paragraphs": [
+          "Il rapporto descrive un segmento consolidato di assemblaggio, collaudo e packaging, con investimenti esteri di lunga data. Secondo le stime OCSE, le esportazioni legate ai semiconduttori sono passate da circa 3,2 miliardi di dollari nel 2012 a 28 miliardi nel 2024, a prezzi costanti del 2010. Le esportazioni, da sole, non misurano il valore aggiunto nazionale."
+        ]
+      },
+      {
+        "heading": "Un modo per ridurre il costo di prova dei progetti",
+        "paragraphs": [
+          "Un lotto multi-progetto riunisce diversi progetti su un solo wafer, la fetta di semiconduttore usata per fabbricare i chip. I gruppi condividono un lotto produttivo invece di acquistare un wafer intero ciascuno. L’OCSE rileva che il Viet Nam ha già una struttura nazionale per wafer multi-progetto. Ampliare l’accesso non equivale a partire da zero. I risultati dipendono da compatibilità dei processi, pianificazione e accesso al collaudo dopo la fabbricazione."
+        ]
+      },
+      {
+        "heading": "Come leggere l’indicatore sui brevetti",
+        "paragraphs": [
+          "La figura 2.39 usa le famiglie internazionali legate ai cinque grandi uffici per la proprietà intellettuale (IP5) e le domande previste dal Trattato di cooperazione in materia di brevetti (PCT), con conteggio frazionario secondo la metodologia OCSE. Non comprende tutte le invenzioni nazionali. Il rapporto raccomanda anche di formare esaminatori specializzati in semiconduttori e rafforzare i legami di ricerca tra università e imprese."
+        ]
+      },
+      {
+        "heading": "Una misura che vada oltre la partecipazione ai corsi",
+        "paragraphs": [
+          "Per valutare un programma si potrebbero monitorare i prototipi collaudabili, i tempi e i costi dalla progettazione alla misurazione e quanti prototipi le imprese portano a ulteriori prove. È un criterio di valutazione proposto, non una previsione OCSE né un impegno a investire."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione: un tecnico verifica i layout dei prototipi su un wafer in laboratorio."
+    ],
+    "referenceLabels": []
+  }
+}

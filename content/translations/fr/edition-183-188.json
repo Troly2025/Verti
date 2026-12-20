@@ -1,0 +1,201 @@
+{
+  "wipo-dao-tao-tinh-nguyen-vien-sang-che": {
+    "title": "L’OMPI exonère les spécialistes bénévoles des brevets admissibles des frais d’un cours avancé par an",
+    "summary": "Le Programme d’aide aux inventeurs exonère ses bénévoles admissibles de la totalité des frais d’un cours en ligne encadré. Ils doivent être inscrits sur sa plateforme et avoir contribué à au moins un dossier.",
+    "body": [
+      {
+        "heading": "Qui peut en bénéficier ?",
+        "paragraphs": [
+          "L’OMPI a annoncé cette mesure le 26 novembre pour reconnaître le travail bénévole de spécialistes qui aident les inventeurs et les petites entreprises. Il faut être inscrit sur la plateforme du Programme d’aide aux inventeurs et avoir apporté son concours à au moins un dossier. C’est un avantage de formation pour les bénévoles admissibles, pas une bourse ouverte aux inventeurs."
+        ]
+      },
+      {
+        "heading": "Quels frais, et à quel moment ?",
+        "paragraphs": [
+          "Les bénévoles admissibles peuvent choisir chaque année un cours avancé ou spécialisé de propriété intellectuelle en ligne et encadré par un tuteur. L’accès dépend toujours du calendrier, de la langue et des prérequis. L’OMPI indique que son Académie contactera les bénévoles admissibles au début de janvier."
+        ]
+      },
+      {
+        "heading": "L’intérêt de la mesure",
+        "paragraphs": [
+          "La dispense peut aider des professionnels qui donnent déjà de leur temps à actualiser leurs compétences. Son effet dépendra du nombre de participants, de la pertinence des cours et de l’application des acquis aux dossiers. L’annonce n’étend pas le programme à de nouveaux pays et ne garantit aucune délivrance de brevet."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration d’un projet de demande de brevet sur un bureau"
+    ],
+    "referenceLabels": []
+  },
+  "egmof-ai-thiet-ke-khung-co-kim": {
+    "title": "L’IA propose des réseaux poreux pour capter l’hydrogène, mais les résultats restent informatiques",
+    "summary": "Seunghee Han et ses collègues séparent la conception en deux étapes : la propriété recherchée, puis la structure. L’article évalué par les pairs est paru le 28 novembre 2026 après une prépublication arXiv en 2025.",
+    "body": [
+      {
+        "heading": "Partir d’une propriété cible",
+        "paragraphs": [
+          "Un réseau métallo-organique (MOF) est un cristal composé de nœuds métalliques reliés par des ligands organiques. Ses pores peuvent capter des molécules de gaz. Pourtant, une grande partie des structures envisageables ne dispose pas de données mesurées ou annotées. EGMOF traduit d’abord la propriété cible en descripteurs chimiques à l’aide d’un modèle de diffusion, puis utilise un Transformer pour proposer une structure compatible."
+        ]
+      },
+      {
+        "heading": "Ce que mesurent les deux pourcentages",
+        "paragraphs": [
+          "Sur un jeu de données concernant la captation d’hydrogène, l’équipe a annoncé plus de 94 % de structures valides selon ses contrôles et un taux de réussite de 90 % selon sa propre métrique. Le système fonctionnait encore avec 1 000 exemples d’entraînement. Les auteurs ont aussi testé la génération conditionnelle sur 29 jeux de données portant sur des propriétés distinctes. Les chiffres liés à l’hydrogène ne garantissent pas les performances pour d’autres propriétés."
+        ]
+      },
+      {
+        "heading": "Ce qu’exigerait une utilisation réelle",
+        "paragraphs": [
+          "La captation prédite et la validité structurelle servent à présélectionner des candidats ; elles ne prouvent pas qu’un matériau peut être fabriqué ou fonctionner dans un dispositif. La suite utile serait de synthétiser des candidats, de mesurer la captation aux température, pression et humidité visées, puis de vérifier la libération du gaz et la durabilité sur plusieurs cycles."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration d’un pore dans un réseau moléculaire hypothétique, et non d’une structure de l’étude"
+    ],
+    "referenceLabels": []
+  },
+  "innowwide-thuy-si-viet-nam-khao-sat-thi-truong-2026": {
+    "title": "Innowwide est encore ouvert : les PME suisses peuvent choisir le Viet Nam pour une étude de faisabilité",
+    "summary": "L’appel d’Eureka ferme le 1er décembre 2026. Un candidat suisse qui choisit le marché vietnamien peut demander jusqu’à 60 000 € pour un projet de six mois avec un sous-traitant indépendant au Viet Nam.",
+    "body": [
+      {
+        "heading": "Un appel vérifié, pas une commande",
+        "paragraphs": [
+          "Le cinquième appel Innowwide d’Eureka court du 1er octobre au 1er décembre 2026 à 14 h, heure d’Europe centrale, soit 20 h au Viet Nam. Il soutient des projets de six mois consacrés à la faisabilité d’une solution innovante dans un marché cible. Le périmètre géographique permet à un candidat suisse de choisir le Viet Nam. Ce n’est pas un programme bilatéral spécifique ; aucun acheteur ni contrat n’ont été annoncés."
+        ]
+      },
+      {
+        "heading": "Entreprises suisses : qui dépose et qui est financé ?",
+        "paragraphs": [
+          "Les PME innovantes admissibles doivent avoir été légalement constituées au 1er décembre 2024 et n’avoir bénéficié d’aucun financement des appels Innowwide 2022–2025. La subvention peut atteindre 60 000 €, dans la limite de 70 % des coûts admissibles, qui doivent totaliser au moins 86 000 €. Les candidatures sont en anglais. Les projets peuvent tester la faisabilité technique ou commerciale et les conditions locales ; la subvention ne sert pas à ouvrir une usine."
+        ]
+      },
+      {
+        "heading": "Entreprises vietnamiennes : quel rôle pour le partenaire local ?",
+        "paragraphs": [
+          "Si le Viet Nam est retenu, le dossier doit comprendre un sous-traitant principal indépendant établi sur place. Selon le cas, l’entité locale pourra être rémunérée pour étudier la clientèle, tester une adaptation ou analyser le marché. Elle doit confirmer son engagement sur la plateforme. Eureka finance uniquement le candidat ; le partenaire vietnamien n’est pas partie à la convention de financement et doit préciser le périmètre, les droits sur les données et le paiement dans son contrat."
+        ]
+      },
+      {
+        "heading": "Que vérifier avant de préparer le dossier ?",
+        "paragraphs": [
+          "Consultez les critères complets et le modèle de plan de travail d’Eureka, ainsi que la page d’Innosuisse sur l’accompagnement suisse. Vu le peu de temps restant, l’appel est surtout accessible aux équipes qui disposent déjà d’un partenaire, d’un plan de travail et d’un cofinancement. Au 29 novembre, la sélection d’aucun binôme suisse et vietnamien n’a été vérifiée pour cette édition. Le financement n’est pas garanti."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration d’ingénieurs discutant d’un prototype dans un atelier"
+    ],
+    "referenceLabels": [
+      "Avis suisse : Innosuisse",
+      "Consignes et critères du cinquième appel"
+    ]
+  },
+  "arizona-spacex-cochise-du-lieu-giay-phep-va-cap-dien": {
+    "title": "Le centre de données de SpaceX en Arizona dépend de décisions distinctes sur le foncier et l’électricité",
+    "summary": "La procureure générale de l’Arizona veut faire reporter la décision d’affectation du sol. SpaceX demande de maintenir l’audience et de soumettre les étapes du projet à des autorisations distinctes. La coopérative d’électricité dit que son accord n’est pas conclu.",
+    "body": [
+      {
+        "heading": "Le comté examine l’affectation du sol",
+        "paragraphs": [
+          "La demande SU26-22 vise à autoriser l’utilisation d’environ 747 acres (302 hectares) près de la route fédérale US 191 pour un ensemble de centres de données et de stockage sur batteries. Le demandeur est Tombstone Resources LLC, présentée dans une lettre du 24 novembre comme une filiale entièrement détenue par SpaceX. Selon cette lettre, SpaceX construirait, détiendrait et exploiterait le site si le projet aboutissait. La proposition prévoit jusqu’à neuf bâtiments en quatre phases. Le comté ne l’a pas autorisée."
+        ]
+      },
+      {
+        "heading": "Reporter la décision ou fixer des conditions ?",
+        "paragraphs": [
+          "Le 19 novembre, la procureure générale Kris Mayes a pressé le comté de différer sa décision le temps d’éclaircir les questions d’électricité, d’eau, de circulation et de sécurité. SpaceX a demandé de maintenir l’audience du 9 décembre et proposé que ses engagements par étape deviennent des conditions opposables de l’autorisation. Ce sont des propositions de l’entreprise, pas des conditions adoptées par le comté. Une décision d’affectation du sol ne remplace pas les permis de construire."
+        ]
+      },
+      {
+        "heading": "L’électricité fait l’objet d’une procédure distincte",
+        "paragraphs": [
+          "La coopérative de distribution SSVEC estime la charge à 1,5 GW pour la première phase. Les 6 GW au maximum correspondent à la demande estimée à plein développement, pas à une fourniture garantie. SSVEC indique que l’accord de desserte avec la coopérative de production et de transport AEPCO et le promoteur n’est pas finalisé et doit être approuvé par l’Arizona Corporation Commission. SpaceX estime à environ 3,6 milliards de dollars les travaux sur le transport et les postes électriques et propose un prépaiement. Aucun contrat définitif n’a été confirmé."
+        ]
+      },
+      {
+        "heading": "Quelles suites surveiller ?",
+        "paragraphs": [
+          "Si le 9 décembre est maintenu, le comté prévoit de publier les pièces de ses services dans le dossier de l’ordre du jour une semaine avant l’audience. Ce dossier devrait montrer les conditions effectivement recommandées. Un dépôt propre au volet électrique auprès du régulateur de l’État marquerait une étape distincte. Le projet concerne un site terrestre, pas un centre de données en orbite."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration d’un paysage désertique d’Arizona traversé par des lignes électriques"
+    ],
+    "referenceLabels": [
+      "Procureure générale de l’Arizona · 19 novembre 2026",
+      "Lettre de SpaceX · 24 novembre 2026",
+      "Coopérative d’électricité SSVEC"
+    ]
+  },
+  "vernier-bang-xep-hang-mo-hinh-du-bao-chuoi-thoi-gian": {
+    "title": "Vernier : une place au classement ne signifie pas forcément une meilleure prévision",
+    "summary": "Une prépublication sur les séries temporelles constate que l’écart entre modèles voisins peut être inférieur à ce que le classement permet de distinguer. Mieux vaut donc regarder les données d’essai et l’incertitude que le seul rang.",
+    "body": [
+      {
+        "heading": "97 configurations ne signifient pas 97 sources indépendantes",
+        "paragraphs": [
+          "Dans une prépublication du 23 novembre, Arya Sikder et Sriram Pillutla proposent Vernier, un outil qui estime l’écart qu’un classement de prévisions de séries temporelles peut distinguer. GIFT-Eval contient 97 configurations issues de seulement 28 jeux de données. Les résultats des configurations qui partagent le même jeu peuvent évoluer ensemble. La méthode tient compte de cette dépendance pour comparer les prévisions sur des jeux inédits."
+        ]
+      },
+      {
+        "heading": "Les rangs voisins ne sont pas toujours distincts",
+        "paragraphs": [
+          "Pour GIFT-Eval, les auteurs estiment une résolution de 6,8 places en unités de rang moyen, alors que l’écart médian entre voisins du top 10 est de 0,91. Après correction des comparaisons multiples, aucune paire voisine ne se distingue dans les tests rapportés. L’absence de différence décelable ne prouve pas l’égalité des performances."
+        ]
+      },
+      {
+        "heading": "Les conditions d’essai peuvent modifier les résultats",
+        "paragraphs": [
+          "Dans un autre essai sur 70 configurations, utiliser un historique de 512 pas au lieu du contexte documenté a augmenté de 15,3 % la moyenne géométrique de l’erreur mise à l’échelle de deux modèles, et de 6,2 % celle d’un troisième. Les auteurs n’ont pas établi d’effet pour le quatrième. BOOM fait exception parmi les classements étudiés : traiter ses 2 554 séries comme indépendantes a amélioré la résolution en tête du classement. Ces estimations dépendent des échantillons et des hypothèses."
+        ]
+      },
+      {
+        "heading": "Ce qu’un acheteur peut faire",
+        "paragraphs": [
+          "Pour prévoir les ventes ou la charge, on peut tester les solutions proches sur des données locales, avec le même historique et des critères d’évaluation convenus. L’étude ne désigne pas le meilleur choix pour un organisme donné."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration de deux analystes comparant des courbes de prévision"
+    ],
+    "referenceLabels": []
+  },
+  "oecd-ban-do-cong-nghe-dong-goi-ban-dan": {
+    "title": "L’OCDE propose de cartographier les capacités de mise en boîtier des semi-conducteurs",
+    "summary": "L’OCDE classe 13 types de boîtiers pour circuits intégrés et propose de suivre les capacités d’assemblage, d’essai et de mise en boîtier jusqu’aux lignes de production. Il s’agit d’un cadre de mesure, pas d’une carte achevée des capacités nationales.",
+    "body": [
+      {
+        "heading": "Plus qu’une enveloppe protectrice",
+        "paragraphs": [
+          "Le boîtier protège la puce, fournit des connexions d’alimentation et de signal et peut réunir plusieurs puces dans un module. Dans un rapport du 25 novembre 2026, l’Organisation de coopération et de développement économiques (OCDE) classe 13 grandes familles de boîtiers pour circuits intégrés. Elle examine le degré d’intégration, la complexité des procédés et les besoins propres aux composants de puissance, aux capteurs, à la photonique et aux radiofréquences."
+        ]
+      },
+      {
+        "heading": "Comment les puces sont placées et reliées",
+        "paragraphs": [
+          "Les boîtiers 2D classiques peuvent utiliser des fils de connexion ou une puce montée face active contre le substrat. Le rapport distingue les variantes 2D assemblées à l’échelle d’une tranche ou d’un panneau. En 2,5D, les puces côte à côte communiquent par un interposeur ou un pont ; en 3D, elles sont empilées. Une intégration plus poussée n’est pas systématiquement préférable : il faut aussi considérer la puissance, la chaleur, la bande passante et le coût."
+        ]
+      },
+      {
+        "heading": "Pourquoi cartographier à l’échelle de la ligne ?",
+        "paragraphs": [
+          "L’OCDE propose de cartographier entreprises, sites et lignes. Un site capable de fabriquer plusieurs types de boîtiers ne dispose pas forcément d’une ligne dédiée à chacun. Additionner les capacités nominales de chaque type peut compter deux fois un équipement partagé. Compter les boîtiers sans préciser les dimensions ni le procédé peut aussi masquer de fortes différences entre lignes."
+        ]
+      },
+      {
+        "heading": "Ce que cette méthode pourrait établir au Viet Nam",
+        "paragraphs": [
+          "Une application pratique consisterait à demander aux entreprises quelles étapes elles réalisent, à quelle échelle, avec quelles capacités d’essai et sur une ligne expérimentale ou de production. On distinguerait ainsi l’assemblage conventionnel de l’intégration à forte densité sans présumer qu’un procédé est toujours préférable. C’est une application du cadre, pas une nouvelle mesure des usines vietnamiennes ni une prévision d’investissement."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration d’un ingénieur observant un outil de placement des puces à un poste de mise en boîtier"
+    ],
+    "referenceLabels": []
+  }
+}

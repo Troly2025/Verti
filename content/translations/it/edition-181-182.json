@@ -1,0 +1,58 @@
+{
+  "drbench-pro-ai-nghien-cuu-bo-sot": {
+    "title": "Gli agenti di ricerca approfondita possono riportare fatti corretti e comunque perdere ciò che conta",
+    "summary": "Il migliore tra i 16 strumenti testati su DRBench Pro ha ottenuto il 57,04% nell’indicatore di copertura delle conoscenze degli autori. La metrica misura ciò che il rapporto tratta, non la frequenza delle affermazioni errate.",
+    "body": [
+      {
+        "heading": "Un rapporto scorrevole può tralasciare un intero filone di indagine",
+        "paragraphs": [
+          "In un preprint del 25 novembre 2026, ricercatori della Zhejiang University e di Tencent, in Cina, hanno costruito 144 casi in 24 ambiti, con 44.102 criteri di valutazione. Hanno costruito alberi di riferimento da voci correlate di Wikipedia e hanno presentato le domande di ricerca agli agenti senza rivelare la griglia di valutazione."
+        ]
+      },
+      {
+        "heading": "Che cosa misura il 57,04%?",
+        "paragraphs": [
+          "Gli autori valutano separatamente l’ampiezza, ossia i principali filoni seguiti, e la profondità, ossia fino a che punto viene percorsa ciascuna catena di evidenze connesse. Il punteggio complessivo è la loro media geometrica. Il migliore dei 16 agenti ha raggiunto il 57,04%. Non significa né che il 42,96% delle frasi fosse errato né che il dato valga per ogni tema di ricerca."
+        ]
+      },
+      {
+        "heading": "Come utilizzare un rapporto prodotto dall’IA senza darne per scontata la completezza",
+        "paragraphs": [
+          "Chiedete allo strumento di elencare i filoni trattati, le principali fonti primarie e le lacune rimaste. Per lavori di politica pubblica o sui brevetti, confrontate l’elenco con banche dati specializzate. È un suggerimento editoriale pratico, non un effetto dimostrato dal preprint: il benchmark usa alberi di conoscenza derivati da Wikipedia e non dimostra che un approccio funzioni per ogni incarico."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione redazionale: una persona confronta un documento con una mappa della conoscenza al computer."
+    ],
+    "referenceLabels": []
+  },
+  "acap-robot-hai-tay-phoi-hop": {
+    "title": "Un robot, più unità di controllo: ACAP riduce le attese nei test in laboratorio",
+    "summary": "Due bracci robotici possono lavorare in parallelo se non devono aspettarsi. Nei test degli autori, il preprint di ACAP rileva una riduzione del 28,2% in una metrica temporale rispetto al controllo unico.",
+    "body": [
+      {
+        "heading": "I due bracci non devono sempre aspettarsi",
+        "paragraphs": [
+          "In un preprint diffuso il 23 novembre 2026, ricercatori della Nanyang Technological University, dell’Università di Oxford e di ACE Robotics hanno diviso il controllo di un robot tra più agenti software. Quando i due bracci hanno compiti separati, uno può proseguire senza aspettare l’agente che gestisce l’altro. Per sollevare insieme un oggetto, un coordinatore può riassegnare il controllo affinché i bracci agiscano di concerto."
+        ]
+      },
+      {
+        "heading": "A che cosa si riferisce il 28,2%?",
+        "paragraphs": [
+          "Il gruppo riferisce 72 prove su robot fisici in 25 combinazioni di compito e configurazione. Nella metrica temporale bilanciata per compito, ACAP ha ridotto il tempo del 28,2% rispetto a un singolo agente che controllava il robot. Il risultato non dimostra un incremento della produttività di una fabbrica né un risparmio misurato per ogni singolo compito."
+        ]
+      },
+      {
+        "heading": "Dalla dimostrazione alla linea produttiva",
+        "paragraphs": [
+          "Gli autori fanno notare che manca un livello separato di verifica delle collisioni per i movimenti. Una dimostrazione di coordinamento non stabilisce dunque che il robot sia sicuro vicino ai lavoratori. Le prove in fabbrica dovrebbero inoltre misurare errori, tempi di ripristino e supervisione umana su più turni. Si tratta di aspetti da verificare, non di risultati dimostrati."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione redazionale: due bracci robotici maneggiano un pezzo di tessuto."
+    ],
+    "referenceLabels": []
+  }
+}

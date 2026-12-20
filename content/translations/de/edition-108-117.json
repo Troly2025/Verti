@@ -1,0 +1,291 @@
+{
+  "rut-nuoc-phong-phan-ung-co2-methanol": {
+    "title": "Warum kann Wasserentzug die Methanolproduktion in einem Reaktor erhöhen?",
+    "summary": "Eine am 11. Dezember 2026 veröffentlichte Studie setzte beim Umwandeln von CO₂ in Methanol eine selektive Membran ein, um Wasser zu entfernen. Das Ergebnis gilt für den Versuchsaufbau, nicht für die Effizienz einer ganzen Anlage.",
+    "body": [
+      {
+        "heading": "Auch Wasser entsteht bei der Reaktion",
+        "paragraphs": [
+          "Wenn CO₂ mit Wasserstoff zu Methanol reagiert, entsteht auch Wasser. Entzieht man der Reaktionszone einen Teil eines Produkts, kann sich das Gleichgewicht zugunsten der Produktbildung verschieben. Mit der Membran findet die Trennung bereits im Reaktor statt, nicht erst am Schluss."
+        ]
+      },
+      {
+        "heading": "Was messen die Werte 219 und 126?",
+        "paragraphs": [
+          "Die Studie nennt bis zu 219 Gramm Methanol je Kilogramm Katalysator und Stunde, gegenüber 126 beim Vergleich im Festbett. Das sind Produktionsraten der verglichenen Systeme, keine Umsetzungsgrade oder Angaben zur Energieeinsparung."
+        ]
+      },
+      {
+        "heading": "Was bei der Skalierung zu klären ist",
+        "paragraphs": [
+          "Die Lebensdauer der Membran, die Produkttrennung, der Energiebedarf der gesamten Anlage und die langfristigen Kosten müssen in grösserem Massstab geprüft werden. Die Klimabilanz hängt auch von der Versorgung mit Wasserstoff, Strom und CO₂ ab. Eine schnellere Reaktion allein belegt kein emissionsarmes Methanol."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Verti-Grafik: Warum kann Wasserentzug die Methanolproduktion in einem Reaktor erhöhen?"
+    ],
+    "referenceLabels": []
+  },
+  "wipo-dominica-so-huu-tri-tue-phan-mem-thue-ngoai": {
+    "title": "Wenn ein Unternehmen Software entwickeln lässt: Welche Rechte erhält es am Code?",
+    "summary": "Eine WIPO-Beratung half 25 Unternehmen in der Dominikanischen Republik, immaterielle Vermögenswerte und Eigentumsklauseln zu prüfen. Die zentrale Lehre: Wer eine Datei erhält, erhält nicht automatisch alle Rechte, die das Unternehmen für deren Nutzung braucht.",
+    "body": [
+      {
+        "heading": "Drei Fragen getrennt beantworten",
+        "paragraphs": [
+          "Wer hat die Software oder das Design geschaffen? Wem gehören die Rechte an den einzelnen Bestandteilen? Erlaubt der Vertrag Nutzung, Änderung, Übertragung oder Unterlizenzierung? Für neu in Auftrag gegebenen Code, Bibliotheken Dritter und bereits vorhandene Vermögenswerte des Auftragnehmers können unterschiedliche Regeln gelten."
+        ]
+      },
+      {
+        "heading": "Ein Beispiel praktischer Unterstützung",
+        "paragraphs": [
+          "Die WIPO berichtete am 11. Dezember, dass 25 von 74 Bewerbern ausgewählt wurden. Die Beratung verband fünf Online-Workshops mit individueller Begleitung. Teilnehmende berichteten von klareren Eigentums- und Vertraulichkeitsklauseln und formalisierten Vereinbarungen mit Partnern. Das sind erste gemeldete Änderungen, kein Nachweis steigender Umsätze."
+        ]
+      },
+      {
+        "heading": "Vor einer Kapitalaufnahme prüfen",
+        "paragraphs": [
+          "Führen Sie eine Übersicht der Komponenten und Zulieferer und bewahren Sie unterzeichnete Verträge, Bibliothekslizenzen und Übergabeverpflichtungen auf. Massgeblich sind das anwendbare Recht und der konkrete Vertrag. Das Beispiel aus der Dominikanischen Republik ersetzt keine Beratung zu einem vietnamesischen Vertrag."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Verti-Grafik: Welche Rechte erhält ein Unternehmen am ausgelagerten Softwarecode?"
+    ],
+    "referenceLabels": []
+  },
+  "wipo-indonesia-cam-nang-xet-xu-sang-che": {
+    "title": "Indonesien stellt ein Praxishandbuch für Patentverfahren vor",
+    "summary": "Das am 8. Dezember in Jakarta vorgestellte Handbuch entstand in Zusammenarbeit des Obersten Gerichts Indonesiens, der WIPO und des Federal Court of Australia. Es ist eine Orientierungshilfe, kein neues Gesetz.",
+    "body": [
+      {
+        "heading": "Einheitlichere Begründungen, nicht identische Urteile",
+        "paragraphs": [
+          "Das Handbuch bietet einen gemeinsamen Bezugspunkt für die Auslegung von Ansprüchen, die Würdigung technischer Beweise und Gutachten sowie die Prüfung von Gültigkeit und Rechtsbehelfen. Jeder Fall hängt weiterhin von seinen eigenen Tatsachen und Beweisen ab."
+        ]
+      },
+      {
+        "heading": "Unterschiedliche Verfahrensstufen und Gerichte",
+        "paragraphs": [
+          "Es beschreibt Verfahren an fünf bestehenden Handelsgerichten: Zentral-Jakarta, Semarang, Surabaya, Medan und Makassar. Die Publikation schafft kein neues Gericht. Sie unterscheidet zudem vorläufige Massnahmen, Verfahren vor Handelsgerichten und die Kassation nach indonesischem Recht."
+        ]
+      },
+      {
+        "heading": "Wie geht es weiter?",
+        "paragraphs": [
+          "Nach Angaben des Obersten Gerichts werden Schulungsmodule und Workshops vorbereitet; Termine wurden nicht genannt. Der 8. Dezember bezeichnet die Vorstellung in Jakarta, der WIPO-Katalog nennt das Publikationsjahr der Download-Ausgabe. Das Handbuch ist kein Verfahrensleitfaden für Vietnam."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafische Darstellung von Prüfungsschritten in Patentstreitigkeiten"
+    ],
+    "referenceLabels": [
+      "Das Oberste Gericht Indonesiens bestätigt den Vorstellungstermin"
+    ]
+  },
+  "psiquantum-globalfoundries-gia-han-chip-quang-luong-tu": {
+    "title": "PsiQuantum und GlobalFoundries verlängern ihre Partnerschaft für photonische Chips um drei Jahre",
+    "summary": "Die Mitteilung vom 9. Dezember baut die Zusammenarbeit in der Siliziumphotonik-Fertigung aus. Rund 360 Millionen US-Dollar sind PsiQuantums erwartete Investition bis Ende 2029, keine bisherigen Ausgaben oder ein veröffentlichter Auftragswert.",
+    "body": [
+      {
+        "heading": "Wie teilen die Partner die Arbeit auf?",
+        "paragraphs": [
+          "PsiQuantum entwickelt photonische Quantencomputersysteme. GlobalFoundries unterstützt die Prozessentwicklung und Herstellung integrierter photonischer und elektronischer Chips in New York. Die Vereinbarung verlängert eine bestehende Fertigungspartnerschaft und meldet keinen einmaligen Komponentenkauf."
+        ]
+      },
+      {
+        "heading": "Chips für Zwischentests",
+        "paragraphs": [
+          "Die Mitteilung beschreibt Bauteile für Zwischentestsysteme in Milpitas und Chicago. Chipfertigung und Modulintegration sind zwei getrennte Meilensteine. Keiner belegt, dass ein vollständiger fehlertoleranter Computer in Betrieb ist."
+        ]
+      },
+      {
+        "heading": "Was das Modell zeigt",
+        "paragraphs": [
+          "Eine Partnerschaft kann Entwurf, Prozesstechnik und Systemtests in einem Programm zusammenbringen. Moduldaten und Tests des Gesamtsystems sind aussagekräftigere Fortschrittssignale als der Investitionsschätzwert allein."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafik von der Siliziumphotonik zu Zwischentestsystemen"
+    ],
+    "referenceLabels": []
+  },
+  "phycoder-robot-giam-gio-gpu-huan-luyen": {
+    "title": "Robotertraining: Spart ein kürzerer Interaktionsverlauf GPU-Stunden?",
+    "summary": "Der Phycoder-Preprint meldet rund 3’100 H100-GPU-Stunden und 75,0 Prozent Erfolg auf LIBERO. Das sind Vergleichstestwerte der Autoren, keine Fabrikergebnisse.",
+    "body": [
+      {
+        "heading": "Bei jedem Schritt weniger Informationen mitführen",
+        "paragraphs": [
+          "Das System lernt in der Simulation anhand von Belohnungen. Die Steuerung nutzt aktuelle Beobachtungen statt eines ständig wachsenden Interaktionsverlaufs. Die Autoren ändern auch andere Teile des Trainingsablaufs. Die Einsparung lässt sich deshalb nicht einer einzelnen Änderung zuschreiben."
+        ]
+      },
+      {
+        "heading": "Unterschiedlicher Rechenaufwand, ähnliche Testwerte",
+        "paragraphs": [
+          "Die Autoren melden für Phycoder rund 3’100 H100-GPU-Stunden und 75,0 Prozent Erfolg, gegenüber 33’000 Stunden und 74,4 Prozent für PEAR. Daraus ergibt sich keine Kostenzusage für andere Roboter. Die Erfolgsquoten liegen deutlich näher beieinander als die gemeldeten Rechenbudgets."
+        ]
+      },
+      {
+        "heading": "Was wiederholt werden sollte",
+        "paragraphs": [
+          "Der Preprint wurde am 9. Dezember eingereicht. Sinnvolle Folgetests würden Verfahren mit gleichem Rechenbudget vergleichen und Versuche an physischen Robotern wiederholen. Ausgewählte Demos belegen keine Erfolgsquote an einer Produktionslinie."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafik zum Vergleich von GPU-Stunden und Erfolgsquoten im Benchmark"
+    ],
+    "referenceLabels": []
+  },
+  "wto-ra-soat-eu-truy-xuat-eudr-cbam": {
+    "title": "WTO-Mitglieder bitten die EU, nationale Rückverfolgungssysteme zu berücksichtigen",
+    "summary": "Die Überprüfung der EU-Handelspolitik in Genf endete am 10. Dezember. Der Vorsitz verzeichnete Anliegen zur Rückverfolgbarkeit und zu CO₂-Massnahmen der Handelspartner, kündigte aber keinen Anerkennungsentscheid an.",
+    "body": [
+      {
+        "heading": "Zwei Anliegen unter unterschiedlichen Vorschriften",
+        "paragraphs": [
+          "In Absatz 14 hielt der Vorsitz Anliegen fest, die EU möge nationale Rückverfolgungs- und Zertifizierungssysteme im Rahmen ihrer Entwaldungsverordnung (EUDR) anerkennen. Beim separaten CO₂-Grenzausgleichssystem (CBAM) baten Mitglieder darum, Massnahmen von Drittländern zu berücksichtigen. Ein Anliegen unter der einen Regelung überträgt sich nicht auf die andere."
+        ]
+      },
+      {
+        "heading": "Was sagte die EU?",
+        "paragraphs": [
+          "EU-Botschafterin María Martin-Prat legte die Haltung der EU zu Umweltmassnahmen und zum Dialog mit ihren Handelspartnern dar. Weder ihre Erklärung noch die Schlussbemerkungen des Vorsitzes kündigen die Anerkennung eines vietnamesischen Systems an. Weitere Gespräche über Stahlzollkontingente sind ein anderes Thema und kein CBAM-Zugeständnis."
+        ]
+      },
+      {
+        "heading": "Worauf ist zu achten?",
+        "paragraphs": [
+          "Die Überprüfung der Handelspolitik schafft Transparenz, ändert aber die Vorschriften nicht. Exporteure sollten Nachweise nach den geltenden Anforderungen weiter vorbereiten. Entscheidend sind schriftliche EU-Antworten und allfällige spätere formelle Leitlinien zum Umfang einer Anerkennung."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafik zum Unterschied zwischen einem Anliegen und einem Beschluss in der WTO-Überprüfung"
+    ],
+    "referenceLabels": [
+      "EU-Erklärung am zweiten Sitzungstag"
+    ]
+  },
+  "aixtron-renesas-don-hang-thiet-bi-gan": {
+    "title": "Renesas bestellt weitere GaN-Anlagen, während die KI-Nachfrage Leistungshalbleiter antreibt",
+    "summary": "Laut AIXTRON bestellte Renesas erneut Fertigungssysteme für Galliumnitrid (GaN), darunter erstmals ein G10-GaN-Clustersystem. Aus der Anlagenbestellung gehen keine Produktionsmengen hervor.",
+    "body": [
+      {
+        "heading": "Die Stromversorgung von Rechenzentren",
+        "paragraphs": [
+          "Rechenzentren brauchen neben Prozessoren und Speicher mehrere Stufen der Stromumwandlung. GaN ist ein Halbleitermaterial für Leistungsbauelemente, dessen schnelle Schaltvorgänge manche Wandler kleiner machen können. Dies ist keine Bestellung von KI-Prozessoren."
+        ]
+      },
+      {
+        "heading": "Eine Bestellung ist noch keine Produktion",
+        "paragraphs": [
+          "AIXTRON teilte am 8. Dezember mit, dass die Bestellung auf frühere Lieferungen von G5+C-Anlagen folgt. G10-GaN bezeichnet eine Fertigungsanlage, kein Leistungsbauelement für Endkunden. Die Mitteilung nennt weder Auftragswert noch Ausbeute."
+        ]
+      },
+      {
+        "heading": "Worauf ist zu achten?",
+        "paragraphs": [
+          "Installation, Übertragung bestehender Prozesse, Produktqualifizierung und Serienlieferungen sind getrennte Meilensteine. Für Zulieferer sind gemessener Durchsatz und qualifizierte Produktionsmengen nützlicher als allgemeine Prognosen zur Nachfrage aus Rechenzentren."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafik zu GaN-Anlagen und Stromumwandlung im Rechenzentrum"
+    ],
+    "referenceLabels": []
+  },
+  "wipo-uruguay-ke-hoach-so-huu-cong-nghiep": {
+    "title": "Uruguay nimmt die Weiterbildung zu Patentanmeldungen in seine Strategie für gewerbliches Eigentum auf",
+    "summary": "WIPO und Uruguay unterzeichneten in Montevideo eine Absichtserklärung zur Schulung im Ausarbeiten von Patentanmeldungen. Sie stützt den nationalen Plan, kündigt aber weder Anmeldungen noch eine finanzierte Ausschreibung an.",
+    "body": [
+      {
+        "heading": "Welche Kompetenzen will der Plan stärken?",
+        "paragraphs": [
+          "Uruguay stellte den Plan nach eigenen Angaben am 30. November vor. Er soll den Zugang zu Technologieinformationen verbessern und gewerbliches Eigentum für die Unterscheidung von Produkten, Technologietransfer und wirtschaftliche Verwertung von Forschung nutzbar machen."
+        ]
+      },
+      {
+        "heading": "Die Dokumente verfolgen unterschiedliche Ziele",
+        "paragraphs": [
+          "Laut WIPO unterzeichneten Generaldirektor Daren Tang und Ministerin Fernanda Cardona eine Absichtserklärung zur Schulung im Ausarbeiten von Patentanmeldungen. Zwei weitere Absichtserklärungen betreffen die soziale Wiedereingliederung durch Kreislaufwirtschaft und Schulungen zum geistigen Eigentum für Diplomaten und Handelsunterhändler."
+        ]
+      },
+      {
+        "heading": "Auf die Umsetzung achten",
+        "paragraphs": [
+          "Die WIPO-Mitteilung vom 9. Dezember nennt weder Schulungstermine noch Budget oder Teilnehmerzahl. Aussagekräftig werden der Anbieter, der Teilnehmerkreis und die Methode zur Qualitätsprüfung der entworfenen Patentanmeldungen sein."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafik zum Weg von der Forschung zur Patentanmeldung in Uruguay"
+    ],
+    "referenceLabels": [
+      "Uruguays Mitteilung zum nationalen Plan"
+    ]
+  },
+  "wipo-kieu-dang-hologram-thuc-te-ao-phvar": {
+    "title": "Wie könnte das Designrecht projizierte Tastaturen und Hologramme schützen?",
+    "summary": "Die WIPO veröffentlichte einen Fragebogenentwurf zu projizierten und holografischen Designs sowie zu Designs in virtueller und erweiterter Realität. Vietnam war eines von elf Mitgliedern mit Stellungnahmen. Der Entwurf schafft keine neuen Schutzvorschriften.",
+    "body": [
+      {
+        "heading": "Eine Frage zu Designs ohne feste physische Form",
+        "paragraphs": [
+          "Denken Sie an eine auf den Tisch projizierte Tastatur oder eine dreidimensionale medizinische Darstellung. Würde ein Amt für geistiges Eigentum eine Darstellung ohne Bindung an ein bestimmtes physisches Produkt als schutzfähiges Design betrachten? Das Dokument SCT/50/3 stellt die Frage, statt dieselbe Antwort in allen Ländern anzunehmen."
+        ]
+      },
+      {
+        "heading": "Wo sind die vietnamesischen Hinweise eingeflossen?",
+        "paragraphs": [
+          "Der Entwurf fragt getrennt, ob der Produktbegriff nichtphysische Produkte und ob er virtuelle Umgebungen erfasst. Die Fussnoten 9 und 10 führen diese Fragen auf Hinweise aus Vietnam zurück. Fussnote 12 erläutert, dass jede antwortende Partei die Bezüge zu anderen Schutzgegenständen nach ihrem eigenen Recht auslegt."
+        ]
+      },
+      {
+        "heading": "Der Ausschuss berät über den Fragebogen",
+        "paragraphs": [
+          "Das Sekretariatspapier vom 10. Dezember 2026 steht vom 2. bis 5. März 2027 auf der Tagesordnung des Ständigen Ausschusses der WIPO in Genf. Die Fragen betreffen Verfügbarkeit, Voraussetzungen und Umfang des Schutzes sowie Beispiele und Statistiken. Sie begründen weder neue Pflichten noch eine Feststellung zum vietnamesischen Recht."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration einer projizierten Tastatur, kein Produktfoto"
+    ],
+    "referenceLabels": []
+  },
+  "eu-50-trieu-euro-cong-cu-chip-luong-tu": {
+    "title": "Vorgeschlagene 50 Millionen Euro für zwei Bausteine der Quantenchiptechnik",
+    "summary": "Das Gemeinsame Unternehmen für Chips eröffnete zwei Ausschreibungen mit Richtbudgets der EU: 20 Millionen Euro für Entwurfswerkzeuge und 30 Millionen für unterstützende Technik wie kryogene Elektronik und Gehäuseintegration.",
+    "body": [
+      {
+        "heading": "Gemeinsame Werkzeuge für den Entwurf",
+        "paragraphs": [
+          "Die erste Ausschreibung soll validierte Quantenentwurfswerkzeuge auf einer Cloud-Plattform vereinen. Teams sollen entwerfen, simulieren und zusammenarbeiten können, statt dieselben Werkzeuge wiederholt neu zu erstellen."
+        ]
+      },
+      {
+        "heading": "Förderung für die Technik rund um den Chip",
+        "paragraphs": [
+          "Die zweite Ausschreibung betrifft kryogene Elektronik, Gehäuseintegration und weitere Komponenten für verschiedene Plattformen. Das Gemeinsame Unternehmen unterscheidet diese unterstützende Technik von der Herstellung von Quantenchips oder Qubits. Es erwartet eine führende Rolle der Industrie bei der Entwicklung."
+        ]
+      },
+      {
+        "heading": "Die wichtigsten Termine",
+        "paragraphs": [
+          "Beide Ausschreibungen öffneten am 1. Dezember 2026 und schliessen am 31. März 2027. Vollanträge werden in einer einzigen Stufe eingereicht. Eine Online-Veranstaltung am 16. Dezember behandelt Themenumfang und Fördervoraussetzungen. Die 50 Millionen Euro sind ein EU-Richtbudget, keine Förderzusage. Interessierte sollten Konsortialregeln und nationale Mitfinanzierung prüfen."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionelle Grafik mit den Richtbudgets von 20 und 30 Millionen Euro"
+    ],
+    "referenceLabels": [
+      "Ausschreibung für unterstützende Technologien",
+      "Informationsveranstaltung am 16. Dezember"
+    ]
+  }
+}

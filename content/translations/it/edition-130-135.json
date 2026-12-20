@@ -1,0 +1,206 @@
+{
+  "epfl-matinvent-ai-thiet-ke-vat-lieu": {
+    "title": "L’EPFL prova una scorciatoia basata sull’IA per cercare nuovi materiali",
+    "summary": "Con lo stesso budget di 250 calcoli delle proprietà, MatInvent ha individuato 43 strutture cristalline candidate vicine alla banda proibita obiettivo, contro 11 per MatterGen. Sono risultati computazionali, non materiali prodotti in laboratorio.",
+    "body": [
+      {
+        "heading": "Partire dalla proprietà desiderata",
+        "paragraphs": [
+          "Il gruppo EPFL di Philippe Schwaller combina un modello di diffusione che propone strutture cristalline con l’apprendimento per rinforzo, che sfrutta i riscontri delle valutazioni. Conserva le strutture utili e scoraggia proposte ripetute."
+        ]
+      },
+      {
+        "heading": "Che cosa confrontano i numeri 43 e 11",
+        "paragraphs": [
+          "Entrambi i sistemi disponevano di 250 calcoli per una prova con una banda proibita vicina a 3 eV. I numeri riguardano candidati unici, nuovi e stabili secondo i calcoli e i criteri dello studio. Non sono una misura di accelerazione generale: in un’altra prova, su magneti senza terre rare, si sono ottenuti 14 candidati contro 11 con 200 calcoli."
+        ]
+      },
+      {
+        "heading": "La prova successiva è in laboratorio",
+        "paragraphs": [
+          "L’approccio potrebbe aiutare a selezionare materiali per l’elettronica e l’energia quando scarseggiano i dati etichettati, ma occorre ancora sintetizzare e misurare i candidati. L’EPFL ha riferito dello studio il 7 dicembre; l’articolo originale è stato pubblicato il 26 novembre: https://doi.org/10.1038/s42256-026-01334-5"
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafica esplicativa di Verti"
+    ],
+    "referenceLabels": []
+  },
+  "wipo-emadrid-quan-ly-nhan-hieu-quoc-te": {
+    "title": "L’OMPI spiega come gestire i marchi internazionali con eMadrid",
+    "summary": "Secondo l’OMPI, quasi 45.000 utenti in 200 Paesi usano eMadrid per amministrare oltre tre quarti delle registrazioni internazionali attive. La piattaforma non sostituisce l’esame in ogni mercato designato.",
+    "body": [
+      {
+        "heading": "Prima del deposito",
+        "paragraphs": [
+          "eMadrid indirizza i richiedenti alla procedura di deposito supportata dall’ufficio d’origine. Consente anche di stimare le tasse, verificare le procedure dei membri del sistema di Madrid, preparare l’elenco di prodotti e servizi e cercare i marchi esistenti."
+        ]
+      },
+      {
+        "heading": "Dopo la registrazione",
+        "paragraphs": [
+          "La schermata di lavoro mostra stato, rinnovi, modifiche e cronologia delle operazioni, mercato per mercato. Alcune modifiche si possono applicare in blocco a registrazioni associate allo stesso indirizzo e-mail del titolare. Se manca una pratica, confrontate l’indirizzo nel registro con quello dell’account OMPI; alcune modifiche richiedono l’autenticazione o una firma."
+        ]
+      },
+      {
+        "heading": "I 200 franchi sono un deposito prepagato, non una tassa di domanda",
+        "paragraphs": [
+          "L’OMPI afferma che il deposito minimo per il portafoglio prepagato è sceso da 2.000 a 200 franchi, con un minimo di quattro operazioni l’anno. Il costo della domanda dipende ancora dai mercati e dai prodotti o servizi interessati."
+        ]
+      },
+      {
+        "heading": "Per chi designa gli Stati Uniti",
+        "paragraphs": [
+          "Il webinar in inglese dell’OMPI dell’8 dicembre, dalle 16:00 alle 17:00 a Ginevra (dalle 22:00 alle 23:00 in Vietnam), riguarda l’esame dell’USPTO. Non modifica le norme per ottenere la protezione. Dettagli dell’evento: https://www.wipo.int/meetings/en/details.jsp?meeting_id=95068"
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione redazionale di Verti, non una fotografia documentaria"
+    ],
+    "referenceLabels": []
+  },
+  "nsf-x-labs-bay-nhom-thiet-bi-khoa-hoc": {
+    "title": "La NSF conta di selezionare sette gruppi per una prima fase da un massimo di 10 milioni di dollari dedicata agli strumenti scientifici",
+    "summary": "La fase di nove mesi verifica la fattibilità dei progetti proposti dai gruppi. Le proposte comprendono sensori a diamante, microscopi computazionali e fotocamere a singolo fotone. Nel comunicato la NSF non annuncia risultati tecnici né assegnazioni individuali.",
+    "body": [
+      {
+        "heading": "Che cosa vogliono misurare tre gruppi",
+        "paragraphs": [
+          "Lucid Matter mira a rilevare deboli segnali magnetici neuronali con difetti nel diamante. Il gruppo della University of Colorado Boulder studia raggi X molli o fasci di elettroni e la ricostruzione computazionale per la microscopia 3D. Il gruppo di Yale punta a rilevare singoli fotoni e misurarne il tempo di arrivo. Sono obiettivi di progetto, non prestazioni convalidate."
+        ]
+      },
+      {
+        "heading": "Un bilancio a tappe, non una somma fissa per gruppo",
+        "paragraphs": [
+          "Il 7 dicembre la National Science Foundation degli Stati Uniti ha annunciato che intende selezionare sette gruppi tra oltre 300 proposte. Il limite di 10 milioni di dollari riguarda l’intera fase 0 di questo tema. I fondi successivi dipendono dai progressi, dai traguardi raggiunti e dagli stanziamenti futuri."
+        ]
+      },
+      {
+        "heading": "Che cosa può seguire il Vietnam",
+        "paragraphs": [
+          "Il percorso a tappe è un termine di confronto per le infrastrutture scientifiche: dimostrare la misurazione, poi verificare se è riproducibile e utilizzabile da più gruppi. L’annuncio non apre un altro bando, non indica partecipanti vietnamiti e non fissa una data pubblica per i prototipi."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione redazionale di Verti, non una fotografia documentaria"
+    ],
+    "referenceLabels": []
+  },
+  "wto-ra-soat-tfa-19-khuyen-nghi": {
+    "title": "L’OMC adotta 19 raccomandazioni sull’agevolazione degli scambi. Che cosa dovrebbe misurare il Vietnam?",
+    "summary": "Il comitato per l’agevolazione degli scambi ha concluso il secondo riesame il 4 dicembre. Le raccomandazioni riguardano il trattamento prima dell’arrivo, gli sportelli unici, i pagamenti elettronici e gli studi sui tempi di svincolo delle merci.",
+    "body": [
+      {
+        "heading": "Su che cosa si sono accordati i membri",
+        "paragraphs": [
+          "Il 4 dicembre 2026 i membri dell’Organizzazione mondiale del commercio (OMC) hanno adottato 19 raccomandazioni sull’Accordo sull’agevolazione degli scambi e sul lavoro del comitato. Oltre a condividere pratiche di digitalizzazione, hanno incoraggiato la cooperazione tra autorità di frontiera e concordato di proseguire le discussioni sull’assistenza tecnica nel primo trimestre del 2027. Le raccomandazioni non modificano gli obblighi dell’accordo."
+        ]
+      },
+      {
+        "heading": "Gli impegni non misurano i tempi di attesa",
+        "paragraphs": [
+          "Secondo l’OMC, la quota globale di impegni di attuazione notificati è salita dal 71,6% di fine 2021 all’89,6%. Per i membri meno sviluppati è passata dal 34,2% al 72,3%. Il Vietnam risulta al 100% secondo il calendario notificato fino a dicembre 2024. Questi numeri non indicano quanto attenda una spedizione né se vengano richiesti altri documenti."
+        ]
+      },
+      {
+        "heading": "Una verifica che il Vietnam potrebbe condurre",
+        "paragraphs": [
+          "Il decreto 336/2026/ND-CP, in vigore dal 15 ottobre 2026, definisce il quadro nazionale per lo sportello unico nazionale e quello dell’ASEAN. Scegliete una categoria di prodotti e un valico, rilevate il tempo fra arrivo effettivo e svincolo fisico e distinguete gli intervalli per i documenti, l’ispezione specialistica e la decisione. Indicate il periodo, il numero di spedizioni e lo stato dei fascicoli, invece di estrapolare da un solo ritardo. L’articolo non verifica misurazioni successive al decreto."
+        ]
+      },
+      {
+        "heading": "Fonti primarie",
+        "paragraphs": [
+          "https://www.wto.org/english/news_e/news26_e/fac_04dec26_576_e.htm · https://tfadatabase.org/en/members/viet-nam · https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-336-2026-nd-cp-470341.htm"
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schema redazionale su documenti, ispezioni e svincolo, non una foto della frontiera"
+    ],
+    "referenceLabels": []
+  },
+  "dnp-dau-tu-de-loi-thuy-tinh-kuki": {
+    "title": "DNP prevede una linea da 43 miliardi di yen per substrati con nucleo in vetro in Giappone",
+    "summary": "La linea di Kuki, nella prefettura di Saitama, dovrebbe entrare in esercizio nel 2028. Dai Nippon Printing punta alla produzione di massa nell’esercizio 2030, non nel 2028.",
+    "body": [
+      {
+        "heading": "Oltre la linea pilota",
+        "paragraphs": [
+          "Il 3 dicembre 2026 Dai Nippon Printing (DNP) ha annunciato l’intenzione di investire 43 miliardi di yen negli esercizi 2026–2028. La ristrutturazione comincerà nel 2027 accanto alla linea pilota esistente a Kuki. La struttura, che misura circa 10.000 metri quadrati, comprende uffici e depositi. L’avvio della linea è previsto nel 2028."
+        ]
+      },
+      {
+        "heading": "A che cosa serve una via passante nel vetro",
+        "paragraphs": [
+          "Il nucleo in vetro si trova all’interno del substrato del package di un semiconduttore. Le vie passanti nel vetro sono collegamenti elettrici attraverso il nucleo. DNP si aspetta che il materiale consenta package più grandi. L’annuncio riguarda investimenti produttivi: non rivela la resa e non dimostra che il vetro sostituirà tutti i substrati organici."
+        ]
+      },
+      {
+        "heading": "Tre tappe distinte",
+        "paragraphs": [
+          "DNP distingue la ristrutturazione dal 2027, l’avvio della linea nel 2028 e l’obiettivo di produzione di massa nell’esercizio 2030. L’obiettivo di ricavi pari a 30 miliardi di yen nell’esercizio 2032 è una proiezione aziendale. L’annuncio non indica acquirenti, prezzi, volumi garantiti o appalti aperti ai fornitori vietnamiti."
+        ]
+      },
+      {
+        "heading": "Che cosa potrebbero seguire i gruppi in Vietnam",
+        "paragraphs": [
+          "I gruppi di packaging, collaudo e metrologia possono seguire il controllo della planarità, l’affidabilità termica e l’uniformità elettrica delle vie passanti. I dati di lotti pilota o la qualifica da parte dei clienti darebbero indicazioni più solide sulla maturità. L’annuncio non impegna a investimenti, forniture o trasferimenti di tecnologia in Vietnam."
+        ]
+      },
+      {
+        "heading": "Fonti primarie",
+        "paragraphs": [
+          "https://www.global.dnp/en/news/detail/2026/12/03/ · https://www.global.dnp/en/news/detail/2025/12/1216_20177773/"
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Sezione redazionale di un nucleo in vetro con vie passanti, non una foto di un prodotto DNP"
+    ],
+    "referenceLabels": []
+  },
+  "wipo-bac-kinh-co-van-so-huu-tri-tue-cong-nghe-xanh": {
+    "title": "L’OMPI avvia a Pechino un programma di consulenza sulla proprietà intellettuale per 25 imprese di tecnologie verdi",
+    "summary": "La terza edizione mette in contatto aziende di tecnologie verdi ed esperti per elaborare strategie di proprietà intellettuale. L’OMPI ha riferito il 7 dicembre dell’avvio del 26 novembre: non è un bando internazionale.",
+    "body": [
+      {
+        "heading": "Apre a Pechino il terzo programma di consulenza",
+        "paragraphs": [
+          "L’Organizzazione mondiale della proprietà intellettuale (OMPI) e i suoi partner hanno avviato il programma a Pechino il 26 novembre 2026. L’OMPI ne ha dato notizia il 7 dicembre. È la terza edizione del progetto pilota WIPO GREEN City Acceleration Beijing, coordinato con la Bluetech Clean Air Alliance."
+        ]
+      },
+      {
+        "heading": "Un tutoraggio su misura per ogni azienda",
+        "paragraphs": [
+          "L’OMPI prevede di mettere in contatto 25 piccole imprese e startup cinesi di tecnologie verdi con esperti. Le sessioni individuali affrontano l’individuazione, la protezione e la gestione della proprietà intellettuale ai fini di commercializzazione, investimenti ed espansione sui mercati. Non è un invito internazionale a candidarsi."
+        ]
+      },
+      {
+        "heading": "Che cosa indicano i risultati dei gruppi precedenti",
+        "paragraphs": [
+          "L’OMPI riferisce che i partecipanti del 2024–2025 hanno depositato più di 560 nuove domande di brevetto, comprese domande presentate in base al Trattato di cooperazione in materia di brevetti. Circa il 70% ha iniziato a depositare marchi e oltre il 60% si è espanso all’estero. Sono esiti riportati dal programma: non indicano brevetti concessi e non dimostrano che il tutoraggio, da solo, abbia causato la crescita."
+        ]
+      },
+      {
+        "heading": "Come il Vietnam potrebbe provare questo formato",
+        "paragraphs": [
+          "Un programma simile potrebbe chiedere a ogni impresa di portare una tecnologia e un mercato obiettivo, per concludere con una mappa delle titolarità, opzioni di protezione nel mercato e attività da completare prima di incontrare gli investitori. È un suggerimento, non un impegno dell’OMPI a organizzare il programma in Vietnam."
+        ]
+      },
+      {
+        "heading": "Fonti",
+        "paragraphs": [
+          "OMPI, 7 dicembre 2026: https://www.wipo.int/en/web/business/w/news/2026/wipo-launches-third-china-green-technology-ip-management-clinic-in-beijing . Partner per l’attuazione Bluetech Clean Air Alliance: https://en.cleanairchina.org/product/12713.html ."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione con documenti brevettuali, foglie e collegamenti, non una fotografia dell’evento"
+    ],
+    "referenceLabels": []
+  }
+}

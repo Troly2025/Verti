@@ -1,0 +1,372 @@
+{
+  "chip-quang-hyperon-64-to-hop": {
+    "title": "La puce photonique HyperON a testé 64 combinaisons, mais pas toutes à la fois",
+    "summary": "Le 24 novembre, Nature Communications a diffusé un manuscrit accepté de Yun-Long Nie et de ses collègues consacré à HyperON. L’équipe, qui comprend des chercheurs de l’université Jiao Tong de Shanghai, a testé quatre longueurs d’onde sur 16 unités de traitement. Les mesures couvrent les combinaisons, pas un essai simultané de toute la matrice.",
+    "body": [
+      {
+        "heading": "Comment la lumière effectue une multiplication",
+        "paragraphs": [
+          "Les modulateurs changent l’intensité des signaux optiques pour représenter entrées et poids. La conception répartit le travail de deux façons : plusieurs longueurs d’onde traversent une unité et plusieurs unités physiques partagent une puce. L’électronique intervient encore, notamment pour l’accumulation lors du filtrage d’images."
+        ]
+      },
+      {
+        "heading": "64 combinaisons ne signifient pas 64 canaux actifs simultanément",
+        "paragraphs": [
+          "Dans la figure 4e, les chercheurs ont injecté simultanément quatre longueurs d’onde dans une unité, puis parcouru 16 unités. Une autre démonstration de filtrage utilisait une longueur d’onde et une seule unité à 64 Gbauds. Le Gbaud indique un débit de symboles, non de bits ou de calculs par seconde."
+        ]
+      },
+      {
+        "heading": "Seule la dernière couche du test de chiffres tournait sur la puce",
+        "paragraphs": [
+          "L’essai a classé 500 images de chiffres manuscrits avec 91,8 % de précision, contre 96,2 % en simulation. Seule la dernière couche entièrement connectée tournait sur la puce photonique ; les couches précédentes étaient électroniques. Le réseau n’a donc pas fonctionné entièrement en optique."
+        ]
+      },
+      {
+        "heading": "Que devrait mesurer un essai à plus grande échelle ?",
+        "paragraphs": [
+          "Le résultat montre que l’on peut tester la précision des combinaisons sur la même architecture. Pour comparer aux accélérateurs électroniques, il faut faire fonctionner les unités ensemble et mesurer vitesse, énergie et précision du système entier, sources lumineuses et conversion incluses. Les estimations maximales des auteurs ne remplacent pas cet essai."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration d’un chercheur guidant de la lumière colorée sur une puce photonique"
+    ],
+    "referenceLabels": []
+  },
+  "pin-kem-70000-chu-ky-phong-thi-nghiem": {
+    "title": "Une cellule au zinc a atteint 70 000 cycles à courant élevé en laboratoire : que montre le chiffre ?",
+    "summary": "Une équipe de Singapour a testé une électrode positive en oxyde de vanadium amorphe fluoré pour batteries aqueuses au zinc. Son manuscrit accepté dans Nature Communications rapporte 70 000 cycles à courant élevé en laboratoire. Cela montre une durabilité expérimentale, non une durée de service établie dans le commerce.",
+    "body": [
+      {
+        "heading": "Ce que les chercheurs ont modifié",
+        "paragraphs": [
+          "Haobin Song et ses collègues de l’Université nationale de Singapour et de l’Université de technologie et de design de Singapour ont incorporé du fluor dans l’oxyde de vanadium amorphe de l’électrode positive. Selon eux, les liaisons vanadium–fluor limitent la dissolution dans l’électrolyte aqueux tout en conservant des chemins pour les ions zinc. L’éditeur a publié le manuscrit accepté le 23 novembre 2026."
+        ]
+      },
+      {
+        "heading": "Comment les 70 000 cycles ont été mesurés",
+        "paragraphs": [
+          "À un courant massique de 100 A/g, la cellule a fourni 138,1 mAh/g après 70 000 cycles, proche de la capacité initiale du même essai. Un test de régime séparé a donné 155,6 mAh/g à 200 A/g. Les valeurs sont rapportées à la matière active de l’électrode positive, non à la masse de la batterie entière."
+        ]
+      },
+      {
+        "heading": "Six remplacements du côté zinc pendant un essai d’environ six mois",
+        "paragraphs": [
+          "Un autre essai a utilisé une charge surfacique positive plus élevée de 20 mg/cm² à 0,1 A/g et a duré environ six mois, soit 500 cycles. Les méthodes signalent six remplacements de l’électrode négative en zinc et de la membrane voisine à cause de la corrosion et des dendrites, avec un léger appoint d’électrolyte chaque fois. L’électrode positive est restée en place. Ce ne sont pas 500 cycles sans remplacement."
+        ]
+      },
+      {
+        "heading": "Ce que confirme, ou non, le prototype plus grand",
+        "paragraphs": [
+          "Un autre prototype empilé a culminé à 1,41 Ah au 16e cycle et fourni en moyenne environ 1,09 Ah sur quelque 190 cycles. Les observations étayent une meilleure durabilité de l’électrode positive dans les conditions testées ; la corrosion côté zinc reste un défi. Il faudrait tester une batterie complète, sans remplacement et avec les charges et cycles d’usage prévus, avant d’extrapoler sa durée de service."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration d’un technicien examinant une cellule au zinc et ses couches d’électrodes en laboratoire"
+    ],
+    "referenceLabels": []
+  },
+  "bepicolombo-hop-tac-chau-au-nhat-ban": {
+    "title": "BepiColombo atteint l’orbite de Mercure : comment l’Europe et le Japon partagent le travail",
+    "summary": "Après huit ans de voyage, BepiColombo est entré en orbite bien qu’une poussée se soit arrêtée prématurément. L’Agence spatiale européenne (ESA) et l’Agence japonaise d’exploration aérospatiale (JAXA) ont confirmé que la sonde était en sécurité. La séparation des deux orbiteurs scientifiques est toujours prévue le 9 décembre en Allemagne, le 10 au Japon.",
+    "body": [
+      {
+        "heading": "Un voyage, deux missions scientifiques",
+        "paragraphs": [
+          "L’orbiteur MPO de l’ESA étudiera la planète de sa surface à son intérieur. Mio, de la JAXA, se concentrera sur la magnétosphère. Les partenaires ont partagé le trajet interplanétaire, puis exploiteront leurs orbiteurs séparément. Leurs données sur la planète et son environnement peuvent se compléter."
+        ]
+      },
+      {
+        "heading": "L’anomalie a montré une dépendance commune",
+        "paragraphs": [
+          "Selon l’ESA, la poussée du 21 novembre a produit environ 77 % du changement de vitesse prévu. La période orbitale initiale était de 75 heures au lieu de 58. Les contrôleurs ont modifié les manœuvres restantes. D’après les mises à jour des 23–24 novembre, la date de séparation de Mio restait inchangée. Les expertises sont distinctes, mais avant la séparation les deux missions dépendent des mêmes opérations."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration d’une sonde et de deux trajectoires orbitales autour de Mercure"
+    ],
+    "referenceLabels": []
+  },
+  "euclid-quasar-vu-tru-som": {
+    "title": "Euclid découvre un quasar datant d’un Univers âgé de seulement 630 millions d’années",
+    "summary": "Le 24 novembre, l’Agence spatiale européenne (ESA) a annoncé le quasar J1504+6252. Le télescope spatial James Webb a contribué à estimer la masse de son trou noir central à quelque 360 millions de masses solaires. Un objet aussi massif à une époque si précoce pose la question de la croissance des premiers trous noirs.",
+    "body": [
+      {
+        "heading": "Observer large, puis en profondeur",
+        "paragraphs": [
+          "Euclid a utilisé des données infrarouges à grand champ pour repérer des candidats rares. Des observations au sol et avec Hubble et Webb ont établi la nature de la source. Son décalage vers le rouge de 8,13 remonte à environ 13,1 milliards d’années. Les 630 millions d’années désignent l’âge de l’Univers lors de l’émission lumineuse, pas celui du trou noir."
+        ]
+      },
+      {
+        "heading": "Un cas qui ouvre une piste de recherche",
+        "paragraphs": [
+          "Le quasar accrétait de la matière assez lentement lors de l’observation. Cela ne révèle pas directement sa croissance antérieure. Trouver d’autres quasars rares et comparer leur accrétion pourrait aider à départager les modèles sans dépendre d’un objet unique."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration d’un quasar et de son disque d’accrétion lumineux sur fond étoilé"
+    ],
+    "referenceLabels": []
+  },
+  "kiem-chung-ban-chung-minh-riemann-lean": {
+    "title": "Une proposition de preuve de l’hypothèse de Riemann passe plusieurs vérifications automatisées",
+    "summary": "Dans un point daté du 24 novembre, le mathématicien du MIT Andrew Sutherland a fait état de vérifications indépendantes d’une preuve formelle de l’hypothèse de Riemann. C’est une étape importante, non une décision d’attribution du prix du millénaire.",
+    "body": [
+      {
+        "heading": "Qu’a-t-on vérifié ?",
+        "paragraphs": [
+          "Les évaluateurs ont compilé 175 187 modules Lean et les ont tous vérifiés par le noyau de preuve. Deux noyaux écrits indépendamment ont également accepté l’export complet. Les évaluateurs ont vérifié les énoncés attendus des cinq principaux théorèmes, dont l’hypothèse de Riemann telle que définie dans Mathlib, pas seulement l’exécution du code."
+        ]
+      },
+      {
+        "heading": "Un périmètre précis",
+        "paragraphs": [
+          "Les énoncés généralisés vérifiés portent sur les fonctions L de Dirichlet et non sur toutes les généralisations. Les fichiers publics permettent de revoir et de reproduire les vérifications ; le nombre de modules ne dit pas quelle idée mathématique a été décisive."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration d’un mathématicien au tableau et de deux ordinateurs qui vérifient une preuve"
+    ],
+    "referenceLabels": []
+  },
+  "eu-dieu-tra-vat-lieu-composite": {
+    "title": "L’UE ouvre une enquête de sauvegarde sur certains matériaux composites intermédiaires",
+    "summary": "Le 23 novembre, l’Union européenne (UE) a notifié à l’Organisation mondiale du commerce (OMC) l’ouverture, le jour même, d’une enquête de sauvegarde sur les importations de certains intrants composites. Deux délais distincts courent à partir de cette ouverture.",
+    "body": [
+      {
+        "heading": "Quinze jours pour se manifester",
+        "paragraphs": [
+          "Dans la notification G/SG/N/6/EU/6, les parties intéressées peuvent se faire connaître auprès de la Commission européenne dès que possible et au plus tard 15 jours après l’ouverture. Le courriel est privilégié. L’avis d’ouverture précise les produits visés et la procédure de dépôt."
+        ]
+      },
+      {
+        "heading": "Vingt et un jours pour fournir des informations ou demander une audience",
+        "paragraphs": [
+          "Réponses au questionnaire, observations écrites et pièces justificatives doivent être déposées dans les 21 jours suivant l’ouverture. Les parties peuvent demander une audience dans le même délai. L’enquête examine si la hausse des importations cause ou menace de causer un dommage grave à l’industrie intérieure. L’OMC annonce l’ouverture, sans annoncer de droit ni de contingent."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration de techniciens d’usine examinant un échantillon de matériau"
+    ],
+    "referenceLabels": []
+  },
+  "g20-thuong-mai": {
+    "title": "En six mois, le G20 a ouvert ses marchés tout en dressant de nouvelles barrières",
+    "summary": "Les économies du G20 ont adopté 282 mesures de facilitation des échanges au premier semestre 2026, davantage que sur toute l’année 2025. Pourtant, à l’importation, les nouvelles mesures restrictives ou autrement non facilitatrices ont couvert bien plus d’échanges en valeur, selon le rapport du 23 novembre de l’Organisation mondiale du commerce (OMC).",
+    "body": [
+      {
+        "heading": "Davantage de mesures dans les deux sens",
+        "paragraphs": [
+          "L’OMC a recensé 206 nouvelles mesures restrictives ou autres mesures non facilitatrices, contre 194 sur toute l’année 2025, et 282 mesures de facilitation, contre 225. Les périodes ne sont pas de même durée. Une mesure peut concerner un seul produit ou plusieurs secteurs : ce seul décompte renseigne peu l’exportateur sur l’effet global pour son activité."
+        ]
+      },
+      {
+        "heading": "La valeur des importations concernées",
+        "paragraphs": [
+          "Au premier semestre 2026, les nouvelles mesures à l’importation non facilitatrices couvraient environ 2 000 milliards de dollars, soit 12,9 % des importations du G20. Les nouvelles mesures de facilitation des importations couvraient environ 977 milliards, soit 6,4 %. Sur la période depuis 2009, les mesures restrictives ou autres mesures non facilitatrices encore en vigueur au 30 juin couvraient 29,6 % des importations, contre 27,9 % fin 2025. Ces données mesurent les échanges couverts, pas les droits payés."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration d’un navire de fret, de grues et d’un travailleur dans un port à conteneurs"
+    ],
+    "referenceLabels": []
+  },
+  "drovid-nhan-hieu": {
+    "title": "De la Patagonie à 57 marchés, Drovid exporte une marque chilienne",
+    "summary": "Une randonnée en 2014 a amené Cristian León Ibarra à se demander si l’on pouvait repérer plus tôt les risques d’incendie de forêt. Quand Drovid a trouvé un client pour sa technologie, un autre défi s’est posé : protéger la marque sur les marchés ciblés.",
+    "body": [
+      {
+        "heading": "Des signaux aériens à un engagement d’achat",
+        "paragraphs": [
+          "Dans le parc national Torres del Paine, Ibarra a vu les suites d’un incendie ancien. Son équipe a ensuite développé un logiciel qui traite à bord de drones des données permettant d’identifier fumée, feu et facteurs de risque. Un essai commercial sur 2 500 hectares de forêt mixte au Chili a amené une entreprise forestière à s’engager à acheter. Cela montre l’intérêt d’un client, mais pas un taux de détection sur des terrains variés."
+        ]
+      },
+      {
+        "heading": "Un dépôt international, des décisions distinctes",
+        "paragraphs": [
+          "Ibarra a enregistré la marque au Chili en 2020 et obtenu un accord pour son nom de domaine principal en 2021. En août 2025, Drovid s’est appuyé sur l’enregistrement chilien pour demander la protection par le système de Madrid de l’OMPI. Sur les 57 marchés désignés, 33 avaient accordé la protection lors du rapport de l’OMPI. La Chine, la Nouvelle-Zélande, l’Ukraine et les États-Unis avaient opposé des refus provisoires. Il faut donc distinguer marchés désignés et protections obtenues."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration d’un drone surveillant la fumée au-dessus d’une vallée boisée de Patagonie"
+    ],
+    "referenceLabels": []
+  },
+  "panama-ita-ii-2026": {
+    "title": "Le Panama demande à participer à l’élargissement de l’ATI et prépare des engagements tarifaires",
+    "summary": "Lors d’une réunion du 19 novembre 2026, les membres de l’OMC ont appris que le Panama demandait à rejoindre l’élargissement de 2015 de l’Accord sur les technologies de l’information (ATI II). C’est le début des travaux sur les engagements, pas une adhésion achevée ni une suppression immédiate des droits sur tous les produits supplémentaires.",
+    "body": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Lors d’une réunion du 19 novembre 2026, les membres de l’OMC ont appris que le Panama demandait à rejoindre l’élargissement de 2015 de l’Accord sur les technologies de l’information (ATI II). C’est le début des travaux sur les engagements, pas une adhésion achevée ni une suppression immédiate des droits sur tous les produits supplémentaires."
+        ]
+      },
+      {
+        "heading": "Préparer un projet de liste d’engagements",
+        "paragraphs": [
+          "Le Panama a déposé sa note diplomatique le 26 octobre et préparera un projet de liste tarifaire par un groupe de travail interinstitutions. L’ambassadeur Alfredo Suescum a relié l’initiative à une économie plus avancée sur les plans du savoir, de l’innovation et de la technologie. Les membres ont accueilli la demande et attendent le projet."
+        ]
+      },
+      {
+        "heading": "Ce que signifie l’élargissement",
+        "paragraphs": [
+          "Le Panama participe déjà à l’ATI initial. L’ATI II ajoute 201 produits, dont écrans tactiles, appareils de navigation et certains équipements médicaux. Les concessions tarifaires de l’ATI sont accordées selon la clause de la nation la plus favorisée, au bénéfice de pays au-delà des participants.",
+          "L’OMC indique que le Viet Nam a demandé à rejoindre l’ATI II plus tôt en 2026. Une demande n’est pas une adhésion achevée."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "wto-101-students-2026": {
+    "title": "Plus de 200 étudiants discutent des règles commerciales et de la réforme de l’OMC",
+    "summary": "La rencontre « WTO 101: Trade Rules! », le 18 novembre 2026 à Genève, a présenté les enjeux fondamentaux du commerce à plus de 200 étudiants. Deux débats ont rapproché les règles existantes des questions sur l’évolution du système.",
+    "body": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "La rencontre « WTO 101: Trade Rules! », le 18 novembre 2026 à Genève, a présenté les enjeux fondamentaux du commerce à plus de 200 étudiants. Deux débats ont rapproché les règles existantes des questions sur l’évolution du système."
+        ]
+      },
+      {
+        "heading": "Règles et réforme",
+        "paragraphs": [
+          "Le compte rendu de l’OMC du 19 novembre présente un premier débat sur le cadre qui favorise des échanges ouverts, équitables et prévisibles pour entreprises et consommateurs. Le second portait sur les politiques et pratiques nécessaires pour maintenir la pertinence de l’OMC. Ces discussions du Secrétariat ne constituent pas un ensemble de réformes adopté."
+        ]
+      },
+      {
+        "heading": "Un format accessible",
+        "paragraphs": [
+          "Six jeunes professionnels de l’OMC ont expliqué des thèmes dans un langage accessible et partagé leur expérience. La directrice générale adjointe Johanna Hill a encouragé l’esprit critique et les idées pour les politiques commerciales futures. Une réception de réseautage soutenue par la Fédération mondiale de l’industrie des articles de sport a clos l’événement."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "wipo-wto-senior-officials-2027": {
+    "title": "L’OMPI et l’OMC ouvrent les candidatures au programme de propriété intellectuelle pour hauts fonctionnaires",
+    "summary": "L’OMPI et l’OMC acceptent les candidatures à un programme à Genève du 1er au 12 février 2027. Vingt places sont ouvertes à des candidats qualifiés provenant de bénéficiaires de l’assistance technique. Date limite : 30 novembre 2026, à 23 h 59, heure d’Europe centrale, selon l’annonce publique de l’OMPI.",
+    "body": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "L’OMPI et l’OMC acceptent les candidatures à un programme à Genève du 1er au 12 février 2027. Vingt places sont ouvertes à des candidats qualifiés provenant de bénéficiaires de l’assistance technique. Date limite : 30 novembre 2026, à 23 h 59, heure d’Europe centrale, selon l’annonce publique de l’OMPI."
+        ]
+      },
+      {
+        "heading": "Un programme pluridisciplinaire",
+        "paragraphs": [
+          "Les thèmes comprennent propriété intellectuelle et commerce numérique ; brevets, innovation et transfert de technologie ; propriété intellectuelle, commerce et santé. Le programme associe formation et échanges professionnels dans les deux organisations."
+        ]
+      },
+      {
+        "heading": "Admissibilité et sélection",
+        "paragraphs": [
+          "Les candidats doivent être de hauts fonctionnaires chargés de propriété intellectuelle ou de politiques connexes, avoir une vaste expérience pratique et un excellent anglais, et être proposés par leur gouvernement. L’OMC exige le cours en ligne sur les aspects des droits de propriété intellectuelle qui touchent au commerce (ADPIC), ou des connaissances ou une expérience professionnelle équivalentes dûment établies.",
+          "L’admissibilité et le dépôt ne garantissent pas la sélection. Les vingt places constituent la capacité du programme, non un contingent par pays."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "accessible-books-kazakhstan-2026": {
+    "title": "Manuels accessibles et compétences numériques ouvrent de nouvelles possibilités d’apprentissage au Kazakhstan",
+    "summary": "Un projet associant manuels universitaires et technologies de lecture favorise l’autonomie des personnes déficientes visuelles au Kazakhstan. Le rapport de l’OMPI du 3 novembre 2026 souligne la nécessité de former producteurs, lecteurs et bibliothèques en parallèle à la conversion des livres.",
+    "body": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Un projet associant manuels universitaires et technologies de lecture favorise l’autonomie des personnes déficientes visuelles au Kazakhstan. Le rapport de l’OMPI du 3 novembre 2026 souligne la nécessité de former producteurs, lecteurs et bibliothèques en parallèle à la conversion des livres."
+        ]
+      },
+      {
+        "heading": "Des manuels, mais aussi les compétences pour s’en servir",
+        "paragraphs": [
+          "La Société kazakhe des aveugles met en œuvre le projet avec le Consortium pour des livres accessibles (ABC) dirigé par l’OMPI, avec le financement de la République de Corée. La production de manuels accessibles va de pair avec la formation des étudiants, enseignants et bibliothécaires aux appareils et applications de lecture.",
+          "Le personnel a été formé à la production accessible par un spécialiste désigné par le Consortium DAISY. La Société estime que plus de 1 000 étudiants déficients visuels pourraient en bénéficier."
+        ]
+      },
+      {
+        "heading": "Relier accessibilité et développement professionnel",
+        "paragraphs": [
+          "L’OMPI présente Anel Akhmetkanova, éditrice de braille dans un centre de réadaptation d’Almaty, qui a travaillé sur une cinquantaine de livres. Le projet lui a appris à utiliser des manuels numériques accessibles et des technologies de lecture tout en se préparant à des études d’édition.",
+          "Son parcours lie supports d’apprentissage, compétences et autonomie.",
+          "https://www.wipo.int/en/web/abc/w/news/2026/beyond-the-textbook-building-independent-lives-in-kazakhstan\n(Source : OMPI)"
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "cach-doc-tin-tren-verti": {
+    "title": "Comment lire les actualités de cette page",
+    "summary": "Cette page indépendante traite de technologie, de propriété intellectuelle et de commerce mondial, en vietnamien et en anglais. Nos articles répondent à trois questions : qu’y a-t-il de nouveau, pourquoi est-ce important et que reste-t-il à éclaircir ?",
+    "body": [
+      {
+        "heading": "À propos de VERTI",
+        "paragraphs": [
+          "Cette page indépendante traite de technologie, de propriété intellectuelle et de commerce mondial, en vietnamien et en anglais. Nos articles répondent à trois questions : qu’y a-t-il de nouveau, pourquoi est-ce important et que reste-t-il à éclaircir ?",
+          "La page ne représente ni l’Organisation Mondiale de la Propriété Intellectuelle (OMPI), ni l’Organisation mondiale du commerce (OMC), ni une administration publique."
+        ]
+      }
+    ],
+    "imageAlts": [],
+    "referenceLabels": []
+  },
+  "wipo-co-so-du-lieu-luat-sang-che-2026": {
+    "title": "L’OMPI lance une base pour comparer les droits des brevets selon les juridictions",
+    "summary": "La même divulgation publique peut influer différemment sur une demande de brevet selon la juridiction. Le nouvel outil de l’OMPI aide à repérer les différences avant une lecture détaillée des règles.",
+    "body": [
+      {
+        "heading": "Quatre thèmes déjà disponibles",
+        "paragraphs": [
+          "La base rassemble les informations soumises par les membres du Comité permanent du droit des brevets de l’OMPI. La recherche et le filtrage portent sur l’état de la technique, la nouveauté, l’activité inventive et les mécanismes de divulgation non préjudiciable, tels les délais de grâce."
+        ]
+      },
+      {
+        "heading": "Trouver les règles à vérifier",
+        "paragraphs": [
+          "L’OMPI renvoie, lorsqu’ils existent, à des directives d’examen, manuels d’offices et décisions de justice. Avant tout dépôt, il faut vérifier le droit et la pratique de la juridiction concernée.",
+          "En 2027, l’OMPI prévoit d’entamer des ajouts sur la suffisance de la divulgation, les exclusions de la brevetabilité et les exceptions et limitations aux droits de brevet. Ces rubriques sont prévues, pas encore disponibles."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration présentant la base comparative de droit des brevets de l’OMPI",
+      "Quatre thèmes : état de la technique, nouveauté, activité inventive et divulgation non préjudiciable"
+    ],
+    "referenceLabels": []
+  },
+  "wipo-doi-thoai-tai-chinh-tai-san-vo-hinh-2026": {
+    "title": "Un dialogue de l’OMPI examine comment les prêteurs peuvent intégrer les actifs immatériels au crédit",
+    "summary": "Le dialogue du 24 novembre à Genève a adopté le point de vue des prêteurs : l’évaluation importe, mais aussi la trésorerie, la qualité des informations et les suites possibles d’un prêt en difficulté.",
+    "body": [
+      {
+        "heading": "Des projets pilotes à la décision de crédit",
+        "paragraphs": [
+          "Le matin, entreprises et prêteurs ont partagé leurs expériences, du recours aux marques à l’expérimentation financière adossée à la propriété intellectuelle (PI). L’OMPI a présenté des travaux sur les capacités d’évaluation, l’amélioration de la communication d’informations et des projets pilotes avec des banques."
+        ]
+      },
+      {
+        "heading": "La transparence suppose des informations comparables",
+        "paragraphs": [
+          "L’après-midi, les débats ont porté sur la visibilité, auprès des prêteurs et investisseurs, d’actifs imparfaitement reflétés dans les états financiers. Des informations volontaires apportent un complément, mais comparabilité et qualité restent en jeu. Les conclusions ont privilégié l’apprentissage par des opérations réelles plutôt que l’attente d’un cadre parfait."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique original sur le financement adossé à la propriété intellectuelle"
+    ],
+    "referenceLabels": []
+  }
+}

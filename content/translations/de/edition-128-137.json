@@ -1,0 +1,348 @@
+{
+  "samsung-100-doanh-nghiep-viet": {
+    "title": "Samsung und Vietnams Industriebehörde wollen rund 100 Hersteller unterstützen",
+    "summary": "Eine am 8. Dezember in Hanoi unterzeichnete Vereinbarung stellt intelligente Fabriken, Formenbau und Automatisierung in den Mittelpunkt der Zusammenarbeit von 2026 bis 2030. Rund 100 Unternehmen sind das Förderziel, nicht die Zahl unterzeichneter Verträge.",
+    "body": [
+      {
+        "heading": "Wer übernimmt welche Aufgabe?",
+        "paragraphs": [
+          "Die Industriebehörde koordiniert die Arbeit und beauftragte ihr Industrial Development Center (IDC) mit der Umsetzung. Samsung Vietnam stellt koreanische und vietnamesische Fachleute für Beratung und Schulung. Das Programm soll lokale Unternehmen auch mit Samsung und seinen direkten Zulieferern vernetzen."
+        ]
+      },
+      {
+        "heading": "Die Chance liegt in besseren Fertigungsfähigkeiten",
+        "paragraphs": [
+          "Für Komponentenhersteller ist Beratung besonders nützlich, wenn sie messbar weniger Fehler oder zuverlässigere Lieferungen bewirkt. So kann ein Unternehmen die Anforderungen eines Käufers eher erfüllen; die Lieferantenqualifizierung wird dadurch nicht ersetzt."
+        ]
+      },
+      {
+        "heading": "Was folgt?",
+        "paragraphs": [
+          "Samsung hat bereits lokale Vereinbarungen mit Bac Ninh und Hai Phong. Das Ministerium beabsichtigt weitere Kooperationen mit Ho-Chi-Minh-Stadt, Phu Tho und Thai Nguyen. Die Mitteilung nennt keine Anmeldetermine, Teilnahmevoraussetzungen oder Anmeldelinks."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Roboterarm an einer Bauteilprüfstation; redaktionelle Illustration"
+    ],
+    "referenceLabels": []
+  },
+  "wipo-epct-5-0-nop-don-quoc-te-11-buoc": {
+    "title": "WIPO führt ePCT 5.0 mit einer Anleitung in elf Schritten ein",
+    "summary": "Das am 8. Dezember veröffentlichte ePCT 5.0 führt Anmeldende in elf Schritten durch die Einreichung, mit speicherbaren Entwürfen und Vorschau. Ein neuer Status zeigt ausstehende nationale Sicherheitsprüfungen an.",
+    "body": [
+      {
+        "heading": "Vor der Einreichung",
+        "paragraphs": [
+          "Der Assistent erlaubt es, zu früheren Abschnitten zurückzukehren, einen Entwurf zu speichern und ihn in der Vorschau anzusehen. Ein gespeicherter Entwurf ist keine Anmeldung. Bewahren Sie nach der Einreichung die Bestätigung und die Empfangsquittung des Anmeldeamts auf."
+        ]
+      },
+      {
+        "heading": "Nach der Einreichung",
+        "paragraphs": [
+          "Die Arbeitsoberfläche kombiniert Spaltenfilter und bietet separate Schaltflächen für Zugriffsrechte, Portfolio und Archivierung. Die Konvertierung der Anmeldungsunterlagen unterstützt neben Englisch und Französisch neu auch Japanisch. Vietnamesisch wurde nicht angekündigt."
+        ]
+      },
+      {
+        "heading": "Ausstehende Sicherheitsfreigabe",
+        "paragraphs": [
+          "Der Status gilt, wenn das Anmeldeamt nationale Sicherheitsprüfungen durchführen muss. Bereits berechtigte Personen können den Vorgang weiter einsehen; neue Zugriffsrechte lassen sich erst nach Freigabe des Amts beantragen. Der Status ist keine Zurückweisung."
+        ]
+      },
+      {
+        "heading": "Prüfen, welche Nachrichten ausbleiben",
+        "paragraphs": [
+          "Versendet ein Amt für geistiges Eigentum eigene amtliche Mitteilungen, kann der Empfänger doppelte Vorabnachrichten des Internationalen Büros deaktivieren. Die Einstellung gilt für alle mit der E-Mail-Adresse verknüpften Vorgänge. Die Version ändert weder Anmeldefristen noch nationale Sicherheitsvorschriften."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Erklärgrafik von Verti"
+    ],
+    "referenceLabels": []
+  },
+  "epfl-matinvent-ai-thiet-ke-vat-lieu": {
+    "title": "EPFL testet eine KI-Abkürzung bei der Suche nach neuen Materialien",
+    "summary": "Mit demselben Budget von 250 Eigenschaftsberechnungen fand MatInvent 43 Kristallstrukturen nahe der gesuchten Bandlücke. MatterGen fand 11. Die Ergebnisse stammen aus Berechnungen, nicht von im Labor hergestellten Materialien.",
+    "body": [
+      {
+        "heading": "Mit einer gesuchten Eigenschaft beginnen",
+        "paragraphs": [
+          "Die EPFL-Gruppe von Philippe Schwaller verbindet ein Diffusionsmodell, das Kristallstrukturen vorschlägt, mit bestärkendem Lernen, das Rückmeldungen aus der Bewertung nutzt. Das System behält nützliche Strukturen und vermeidet wiederholte Vorschläge."
+        ]
+      },
+      {
+        "heading": "Was 43 gegenüber 11 misst",
+        "paragraphs": [
+          "Beide Systeme hatten für den Test einer Bandlücke nahe 3 eV ein Budget von 250 Berechnungen. Die Zahlen bezeichnen nach den Kriterien der Studie rechnerisch stabile, einmalige und neuartige Kandidaten. Sie belegen keine allgemeine Beschleunigung: Bei einem separaten Test für Magnete ohne seltene Erden lautete das Ergebnis bei 200 Berechnungen 14 gegenüber 11."
+        ]
+      },
+      {
+        "heading": "Der nächste Test findet im Labor statt",
+        "paragraphs": [
+          "Der Ansatz könnte bei der Suche nach Elektronik- und Energiematerialien helfen, wenn gekennzeichnete Daten knapp sind. Die Kandidaten müssen aber noch synthetisiert und vermessen werden. Die EPFL berichtete am 7. Dezember; die Studie erschien ursprünglich am 26. November: https://doi.org/10.1038/s42256-026-01334-5"
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Erklärgrafik von Verti"
+    ],
+    "referenceLabels": []
+  },
+  "wipo-emadrid-quan-ly-nhan-hieu-quoc-te": {
+    "title": "WIPO erläutert, wie sich internationale Marken in eMadrid verwalten lassen",
+    "summary": "Laut WIPO nutzen fast 45’000 Personen in 200 Ländern eMadrid, um mehr als drei Viertel aller aktiven internationalen Registrierungen zu verwalten. Die Plattform ersetzt die Prüfung in den einzelnen benannten Märkten nicht.",
+    "body": [
+      {
+        "heading": "Vor der Anmeldung",
+        "paragraphs": [
+          "eMadrid führt die Anmeldenden zum Einreichungsweg ihres Ursprungsamts. Zudem können sie Gebühren schätzen, Verfahren der Madrider Verbandsmitglieder prüfen, ihr Waren- und Dienstleistungsverzeichnis vorbereiten und nach bestehenden Marken suchen."
+        ]
+      },
+      {
+        "heading": "Nach der Registrierung",
+        "paragraphs": [
+          "Die Arbeitsoberfläche zeigt für jeden Markt Status, Verlängerungen, Änderungen und den Transaktionsverlauf. Bestimmte Änderungen lassen sich gesammelt vornehmen, wenn Registrierungen dieselbe E-Mail-Adresse des Inhabers verwenden. Fehlt ein Eintrag, gleichen Sie die Adresse im Register mit dem WIPO-Konto ab. Manche Änderungen erfordern Authentifizierung oder Unterschrift."
+        ]
+      },
+      {
+        "heading": "200 Franken sind ein Guthaben, keine Anmeldegebühr",
+        "paragraphs": [
+          "Die WIPO hat den Mindestbetrag für das vorausbezahlte Wallet nach eigenen Angaben von 2’000 auf 200 Franken gesenkt; erforderlich bleiben mindestens vier Transaktionen pro Jahr. Die Anmeldekosten hängen weiterhin von den Märkten und den erfassten Waren oder Dienstleistungen ab."
+        ]
+      },
+      {
+        "heading": "Für Anmeldungen mit Benennung der USA",
+        "paragraphs": [
+          "Das englischsprachige WIPO-Webinar am 8. Dezember von 16 bis 17 Uhr Genfer Zeit (22–23 Uhr in Vietnam) behandelt die Prüfung durch das US-Patent- und Markenamt. Es ändert die Schutzvoraussetzungen nicht. Veranstaltungsdetails: https://www.wipo.int/meetings/en/details.jsp?meeting_id=95068"
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionelle Illustration von Verti, kein Dokumentarfoto"
+    ],
+    "referenceLabels": []
+  },
+  "nsf-x-labs-bay-nhom-thiet-bi-khoa-hoc": {
+    "title": "NSF will sieben Teams und bis zu 10 Millionen US-Dollar für die erste Phase neuer Messinstrumente auswählen",
+    "summary": "Die neunmonatige Phase prüft die Machbarkeit. Vorgeschlagen sind Diamantsensoren, rechnergestützte Mikroskope und Einzelphotonenkameras. Die NSF hat mit dieser Mitteilung weder technische Ergebnisse noch individuelle Förderzusagen bekanntgegeben.",
+    "body": [
+      {
+        "heading": "Was drei Teams messen wollen",
+        "paragraphs": [
+          "Lucid Matter will mithilfe von Defekten in Diamant schwache neuronale Magnetsignale erfassen. Das Team der University of Colorado Boulder untersucht weiche Röntgen- oder Elektronenstrahlen und rechnergestützte Rekonstruktion für 3D-Mikroskopie. Das Yale-Team will einzelne Photonen nachweisen und zeitlich erfassen. Das sind Entwicklungsziele, keine bestätigten Leistungswerte."
+        ]
+      },
+      {
+        "heading": "Ein Budget in Etappen, kein fester Betrag pro Team",
+        "paragraphs": [
+          "Am 7. Dezember kündigte die US-amerikanische National Science Foundation an, sieben Teams aus über 300 Vorschlägen auswählen zu wollen. Die Obergrenze von 10 Millionen US-Dollar gilt für das gesamte Thema der Phase 0. Weitere Mittel hängen von Fortschritten, Meilensteinen und künftigen Bewilligungen ab."
+        ]
+      },
+      {
+        "heading": "Was Vietnam beobachten kann",
+        "paragraphs": [
+          "Der gestufte Ansatz liefert einen Vergleich für Forschungsinfrastruktur: zunächst die Messung nachweisen, dann ihre Wiederholbarkeit und Nutzbarkeit für mehrere Gruppen prüfen. Die Mitteilung eröffnet keine weitere Ausschreibung, nennt keine vietnamesische Beteiligung und setzt keinen öffentlichen Prototyptermin."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionelle Illustration von Verti, kein Dokumentarfoto"
+    ],
+    "referenceLabels": []
+  },
+  "wto-ra-soat-tfa-19-khuyen-nghi": {
+    "title": "WTO verabschiedet 19 Empfehlungen zur Handelserleichterung. Was sollte Vietnam messen?",
+    "summary": "Der Ausschuss für Handelserleichterung schloss am 4. Dezember seine zweite Überprüfung ab. Die Empfehlungen betreffen Verfahren vor der Ankunft, zentrale Anlaufstellen, elektronische Zahlungen und Studien zur Dauer der Warenfreigabe.",
+    "body": [
+      {
+        "heading": "Worauf sich die Mitglieder einigten",
+        "paragraphs": [
+          "Am 4. Dezember 2026 verabschiedeten die Mitglieder der Welthandelsorganisation (WTO) 19 Empfehlungen zum Abkommen über Handelserleichterungen und zur Ausschussarbeit. Neben dem Austausch über Digitalisierung befürworteten sie die Zusammenarbeit der Grenzbehörden und vereinbarten weitere Gespräche über technische Hilfe im ersten Quartal 2027. Die Empfehlungen ändern keine Pflichten aus dem Abkommen."
+        ]
+      },
+      {
+        "heading": "Verpflichtungen messen keine Wartezeiten",
+        "paragraphs": [
+          "Laut WTO stieg der weltweite Anteil der gemeldeten Umsetzungsverpflichtungen von 71,6 Prozent Ende 2021 auf 89,6 Prozent. Bei den am wenigsten entwickelten Mitgliedern stieg er von 34,2 auf 72,3 Prozent. Vietnams Profil weist für den bis Dezember 2024 gemeldeten Zeitplan 100 Prozent aus. Diese Zahlen sagen nicht, wie lange eine Sendung wartet oder ob weitere Unterlagen verlangt werden."
+        ]
+      },
+      {
+        "heading": "Ein möglicher Test in Vietnam",
+        "paragraphs": [
+          "Das seit dem 15. Oktober 2026 geltende Dekret 336/2026/ND-CP schafft den nationalen Rahmen für die zentralen Verfahren Vietnams und des ASEAN-Raums. Für eine Warenklasse und einen Grenzübergang lässt sich die Zeit zwischen tatsächlicher Ankunft und physischer Freigabe messen, getrennt nach Dokumentenbearbeitung, Fachprüfung und Entscheidung. Statt aus einer Verzögerung zu verallgemeinern, sollten Zeitraum, Sendungszahl und Aktenstand offengelegt werden. Dieser Artikel bestätigt keine nach dem Dekret erhobene Leistungsmessung."
+        ]
+      },
+      {
+        "heading": "Primärquellen",
+        "paragraphs": [
+          "https://www.wto.org/english/news_e/news26_e/fac_04dec26_576_e.htm · https://tfadatabase.org/en/members/viet-nam · https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-336-2026-nd-cp-470341.htm"
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionelle Grafik zu Dokumenten, Prüfungen und Freigabe; kein Grenzfoto"
+    ],
+    "referenceLabels": []
+  },
+  "dnp-dau-tu-de-loi-thuy-tinh-kuki": {
+    "title": "DNP plant eine japanische Fertigungslinie für Glaskernsubstrate für 43 Milliarden Yen",
+    "summary": "Die Linie in Kuki in der Präfektur Saitama soll 2028 den Betrieb aufnehmen. Dai Nippon Printing strebt die Massenproduktion für das Geschäftsjahr 2030 an, nicht für 2028.",
+    "body": [
+      {
+        "heading": "Über die Pilotlinie hinaus",
+        "paragraphs": [
+          "Dai Nippon Printing (DNP) kündigte am 3. Dezember 2026 Investitionen von 43 Milliarden Yen in den Geschäftsjahren 2026–2028 an. Der Umbau soll 2027 neben der bestehenden Pilotlinie in Kuki beginnen. Die Anlage von rund 10’000 Quadratmetern umfasst Büros und Lager; der Linienbetrieb soll 2028 starten."
+        ]
+      },
+      {
+        "heading": "Wozu Durchkontaktierungen durch Glas dienen",
+        "paragraphs": [
+          "Ein Glaskern sitzt im Trägersubstrat eines Halbleitergehäuses. Durchkontaktierungen durch Glas stellen elektrische Verbindungen durch den Kern her. DNP erwartet, dass das Material grössere Gehäusedesigns ermöglicht. Die Ankündigung betrifft die Fertigungsinvestition, nennt keine Ausbeute und belegt nicht, dass Glas alle organischen Substrate ersetzen wird."
+        ]
+      },
+      {
+        "heading": "Drei unterschiedliche Meilensteine",
+        "paragraphs": [
+          "DNP unterscheidet zwischen dem Umbau ab 2027, dem Linienbetrieb 2028 und dem Ziel der Massenproduktion im Geschäftsjahr 2030. Das Umsatzziel von 30 Milliarden Yen im Geschäftsjahr 2032 ist eine Unternehmensprognose. Die Mitteilung nennt keine Käufer, Preise, fest zugesagten Mengen oder offenen Vergaben für vietnamesische Zulieferer."
+        ]
+      },
+      {
+        "heading": "Was Teams in Vietnam beobachten könnten",
+        "paragraphs": [
+          "Packaging-, Test- und Messtechnikteams können insbesondere die Prüfung der Ebenheit, die thermische Zuverlässigkeit und gleichbleibende elektrische Eigenschaften der Durchkontaktierungen verfolgen. Daten aus Pilotserien oder eine Kundenqualifizierung wären bessere Hinweise auf die Einsatzreife. Die Ankündigung enthält keine Zusage für Investitionen, Lieferungen oder Technologietransfer in Vietnam."
+        ]
+      },
+      {
+        "heading": "Primärquellen",
+        "paragraphs": [
+          "https://www.global.dnp/en/news/detail/2026/12/03/ · https://www.global.dnp/en/news/detail/2025/12/1216_20177773/"
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktioneller Querschnitt eines Glaskerns mit Durchkontaktierungen, kein DNP-Produktfoto"
+    ],
+    "referenceLabels": []
+  },
+  "wipo-bac-kinh-co-van-so-huu-tri-tue-cong-nghe-xanh": {
+    "title": "WIPO eröffnet in Peking eine Schutzrechtsberatung für 25 Grüne-Technologie-Unternehmen",
+    "summary": "Die dritte Ausgabe bringt Firmen für grüne Technologien mit Fachleuten zusammen, um Strategien zum geistigen Eigentum zu erarbeiten. Am 7. Dezember berichtete die WIPO über den Start am 26. November. Das Programm ist kein internationaler Bewerbungsaufruf.",
+    "body": [
+      {
+        "heading": "Dritte Beratungsrunde in Peking",
+        "paragraphs": [
+          "Die Weltorganisation für geistiges Eigentum (WIPO) und ihre Partner eröffneten das Angebot am 26. November 2026 in Peking. Die WIPO berichtete am 7. Dezember darüber. Es ist die dritte Ausgabe im Pilotprojekt WIPO GREEN City Acceleration Beijing, koordiniert mit der Bluetech Clean Air Alliance."
+        ]
+      },
+      {
+        "heading": "Beratung nach Bedarf jedes Unternehmens",
+        "paragraphs": [
+          "Die WIPO erwartet rund 25 chinesische Kleinunternehmen und Start-ups aus dem Bereich grüne Technologien. Einzelgespräche mit Fachleuten behandeln die Erkennung, den Schutz und die Verwaltung von geistigem Eigentum für Verwertung, Investitionen und neue Märkte. Es ist keine internationale Ausschreibung."
+        ]
+      },
+      {
+        "heading": "Was frühere Teilnehmerzahlen aussagen",
+        "paragraphs": [
+          "Laut WIPO reichte der Jahrgang 2024–2025 über 560 neue Patentanmeldungen ein, darunter Anmeldungen nach dem Patentzusammenarbeitsvertrag. Rund 70 Prozent begannen mit Markenanmeldungen, und über 60 Prozent expandierten ins Ausland. Das sind vom Programm gemeldete Ergebnisse, keine erteilten Patente und kein Beweis, dass die Beratung allein das Wachstum bewirkte."
+        ]
+      },
+      {
+        "heading": "Wie Vietnam dieses Format erproben könnte",
+        "paragraphs": [
+          "Ein vergleichbares Programm könnte jede Firma bitten, eine Technologie und einen Zielmarkt einzubringen. Am Ende hätte sie eine Übersicht über Rechteinhaber, Schutzoptionen im Zielmarkt und Schritte, die vor Investorengesprächen nötig sind. Das ist ein Vorschlag, keine Zusage der WIPO für eine Beratungsrunde in Vietnam."
+        ]
+      },
+      {
+        "heading": "Quellen",
+        "paragraphs": [
+          "WIPO, 7. Dezember 2026: https://www.wipo.int/en/web/business/w/news/2026/wipo-launches-third-china-green-technology-ip-management-clinic-in-beijing . Umsetzungspartner Bluetech Clean Air Alliance: https://en.cleanairchina.org/product/12713.html ."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration mit Patentunterlagen, Blättern und Verbindungen; kein Veranstaltungsfoto"
+    ],
+    "referenceLabels": []
+  },
+  "sipearl-axelera-may-chu-ai-chau-au": {
+    "title": "SiPearl und Axelera kombinieren Prozessor und Beschleuniger für einen europäischen KI-Server",
+    "summary": "Französische und niederländische Chipentwickler kündigten einen Server mit SiPearls Rhea1-Prozessor und Axeleras Europa-Beschleuniger an. Erste Auslieferungen erwarten sie binnen Tagen und breitere Verfügbarkeit ab 2027. Preise und Systembenchmarks wurden nicht veröffentlicht.",
+    "body": [
+      {
+        "heading": "Was steuert jeder Partner bei?",
+        "paragraphs": [
+          "Die gemeinsame Mitteilung vom 3. Dezember 2026 verbindet SiPearls Hauptprozessor Rhea1 mit dem Europa-Beschleuniger von Axelera AI. Die Partnerschaft wurde am 2. Dezember am Tech Creators Summit im Élysée-Palast in Paris angekündigt. Frankreichs Präsidialamt bestätigt, dass Präsident Emmanuel Macron und der niederländische Ministerpräsident Rob Jetten gemeinsam den Vorsitz führten."
+        ]
+      },
+      {
+        "heading": "Eine Ankündigung ist kein Liefernachweis",
+        "paragraphs": [
+          "Die Firmen erwarten binnen Tagen nach der Ankündigung eine erste Serie für ein Plattformangebot, das Kunden mehr Kontrolle geben soll. Ab 2027 soll das System in Europa und international breiter verfügbar sein. Erste Kunden, Lieferungen, Verkaufskonfigurationen und Preise sind nicht unabhängig bestätigt."
+        ]
+      },
+      {
+        "heading": "Europäisches Design ist nicht europäische Fertigung",
+        "paragraphs": [
+          "SiPearl beschreibt den Rhea1 als 80-Kern-CPU mit Arm Neoverse V1. Beide Firmen entwerfen Chips ohne eigene Fertigungswerke. Die Mitteilung stellt weder fest, wo alle Komponenten hergestellt werden, noch belegt sie unabhängig Sicherheit oder Leistung des Systems."
+        ]
+      },
+      {
+        "heading": "Was Betreiber in Vietnam prüfen könnten",
+        "paragraphs": [
+          "Ein Rechenzentrum könnte dasselbe Modell auf dem neuen und einem bestehenden System betreiben und Durchsatz, Latenz und gesamten Stromverbrauch am Netzanschluss vergleichen. Anschliessend wären Softwareunterstützung, Wartung und Datenkontrolle zu prüfen. Das ist ein möglicher Beschaffungstest, kein Beleg für einen Auftrag oder Partner in Vietnam."
+        ]
+      },
+      {
+        "heading": "Quellen",
+        "paragraphs": [
+          "Gemeinsame Mitteilung von SiPearl und Axelera AI (3. Dezember 2026): https://sipearl.com/wp-content/uploads/2026/12/PR_SiPearl_Axelera_Ai_first_AI_European_server_VEN.pdf . Bericht des französischen Präsidialamts zum Gipfel (2. Dezember 2026): https://www.elysee.fr/en/emmanuel-macron/2026/12/02/tech-creators-summit-in-paris ."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration von CPU- und Beschleunigermodulen in einem Server, kein Produktfoto"
+    ],
+    "referenceLabels": []
+  },
+  "timotion-mo-nha-may-truyen-dong-dien-vsip-iii": {
+    "title": "TiMOTION eröffnet in Vietnam ein Werk für elektrische Antriebssysteme. Produktionsziel ist das zweite Quartal 2027",
+    "summary": "Die Anlage in Ho-Chi-Minh-Stadt hat rund 33’000 Quadratmeter Geschossfläche. Sie soll Linearantriebe, Hubsäulen und Steuerungen herstellen. Mit der Eröffnung beginnt nicht schon die Massenproduktion.",
+    "body": [
+      {
+        "heading": "Das Werk ist eröffnet, die Produktion steigt stufenweise",
+        "paragraphs": [
+          "In der Mitteilung vom 3. Dezember kündigte TiMOTION die Anlage im Vietnam–Singapore Industrial Park III an. Das Gelände umfasst rund 30’000 Quadratmeter. Das Unternehmen strebt die erste Phase der Massenproduktion für das zweite Quartal 2027 an, ohne einen genauen Starttag oder jährliche Stückzahlen zu nennen."
+        ]
+      },
+      {
+        "heading": "Was die Komponenten leisten",
+        "paragraphs": [
+          "Ein Linearantrieb wandelt die Drehung eines Motors in eine Schub- oder Zugbewegung um. Zusammen mit Hubsäulen und Steuerboxen können solche Systeme Pflegebetten, höhenverstellbare Tische oder Automatisierungstechnik bewegen. Nicht jede in der Mitteilung genannte Produktkategorie ist für die Fertigung im VSIP III bestätigt."
+        ]
+      },
+      {
+        "heading": "Der Kapazitätszuwachs ist eine Konzernprognose",
+        "paragraphs": [
+          "Sind alle Linien fertig und voll ausgelastet, erwartet TiMOTION eine konzernweite Kapazitätssteigerung von über 20 Prozent. Das ist nicht die aktuelle Produktion im vietnamesischen Werk. Das Netzwerk aus Taiwan, China und Vietnam soll laut Firma mehr Spielraum bei der Verteilung der Produktion schaffen."
+        ]
+      },
+      {
+        "heading": "Worauf sollten Zulieferer achten?",
+        "paragraphs": [
+          "Die Qualifizierung der Linien oder ein formeller Lieferantenaufruf wären stärkere Geschäftssignale. Kauft das Unternehmen vor Ort ein, könnten Maschinenbau- und Elektronikzulieferer Toleranzen, Haltbarkeit und Chargenrückverfolgung nachweisen müssen. Die Mitteilung kündigt weder eine Ausschreibung noch einen lokalen Beschaffungsanteil oder neue Kunden an."
+        ]
+      },
+      {
+        "heading": "Primärquelle",
+        "paragraphs": [
+          "TiMOTION-Mitteilung vom 3. Dezember 2026: https://www.timotion.com/en/news-and-articles/timotion-vietnam-manufacturing-facility-opening"
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionelle Grafik zu elektrischem Linearantrieb und Steuerung, kein Fabrikfoto"
+    ],
+    "referenceLabels": []
+  }
+}

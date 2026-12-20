@@ -1,0 +1,37 @@
+{
+  "pin-the-ran-giam-khe-ho-khi-xa": {
+    "title": "Une interface texturée permet à une batterie tout-solide de laboratoire de supporter des courants de décharge plus élevés",
+    "summary": "Dans un article paru le 23 novembre dans Nature Energy, une équipe dirigée depuis Oxford a donné un relief microscopique à l’interface entre le lithium métallique et un électrolyte céramique. À 30 °C et sous 2 MPa de pression d’empilement, la densité de courant de décharge à l’apparition de vides est passée de 0,2 à 2 mA/cm². C’est un seuil mesuré en laboratoire, et non une multiplication par dix de la puissance d’une batterie de véhicule.",
+    "body": [
+      {
+        "heading": "Pourquoi le contact compte",
+        "paragraphs": [
+          "Pendant la décharge, le lithium quitte l’électrode négative. S’il ne se déplace pas assez vite pour combler l’espace laissé à l’interface, des vides peuvent apparaître. La zone encore en contact supporte une plus grande part du courant et la tension peut chuter plus fortement. Les chercheurs ont utilisé des gabarits imprimés en 3D pour donner à l’électrolyte céramique Li₆PS₅Cl un relief arrondi rappelant une boîte à œufs."
+        ]
+      },
+      {
+        "heading": "Les images et le seuil proviennent d’essais différents",
+        "paragraphs": [
+          "Les coupes aux rayons X de la figure 1a comparent trois géométries de surface. Elles ne constituent pas la preuve directe du facteur dix : le seuil à 2 MPa et 30 °C est présenté séparément dans la figure 3. L’équipe a retenu comme début de formation des vides le moment où la polarisation en tension pendant le retrait du lithium avait augmenté de 2 mV."
+        ]
+      },
+      {
+        "heading": "Une charge de conduite simulée, pas un essai sur route",
+        "paragraphs": [
+          "Un essai distinct a utilisé un profil de courant dérivé de la procédure WLTP pour véhicules légers, avec des pointes d’environ 9 mA/cm². À 2 MPa et 60 °C, une cellule texturée à trois électrodes a supporté la séquence, alors que le témoin plat présentait une forte polarisation. Ce protocole et cette température diffèrent de ceux de la comparaison de seuil à 30 °C, et le profil a été appliqué à une cellule de laboratoire."
+        ]
+      },
+      {
+        "heading": "Ce que le passage à l’échelle doit encore démontrer",
+        "paragraphs": [
+          "Le relief a retardé la formation des vides et limité leur croissance pendant les essais, sans supprimer les interstices. Il reste notamment à vérifier l’uniformité et le coût du traitement de grandes surfaces, les performances à des pressions d’empilement plus faibles et la durabilité des cellules complètes sur de nombreux cycles. Les résultats actuels ne répondent pas à ces questions à l’échelle commerciale."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Coupe illustrée du lithium métallique en contact avec une surface céramique texturée.",
+      "Trois coupes tomographiques aux rayons X comparant des géométries de surface, avec le relief arrondi au milieu ; ce n’est pas une image de l’essai du seuil à 2 MPa."
+    ],
+    "referenceLabels": []
+  }
+}

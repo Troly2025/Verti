@@ -1,0 +1,314 @@
+{
+  "wipo-dao-tao-tinh-nguyen-vien-sang-che": {
+    "title": "WIPO erlässt berechtigten ehrenamtlichen Patentfachleuten jährlich die Gebühr für einen Aufbaukurs",
+    "summary": "Das Inventor Assistance Program übernimmt für berechtigte Freiwillige die volle Gebühr eines betreuten Online-Kurses. Voraussetzung sind die Registrierung auf der Programmplattform und die Mitarbeit an mindestens einem Fall.",
+    "body": [
+      {
+        "heading": "Wer ist berechtigt?",
+        "paragraphs": [
+          "Die WIPO kündigte die Vergünstigung am 26. November als Anerkennung für Freiwillige an, die Erfindende und kleine Unternehmen unentgeltlich unterstützen. Berechtigte müssen auf der IAP-Plattform registriert sein und mindestens einen Fall begleitet haben. Es ist eine Weiterbildungshilfe für Freiwillige, kein offenes Stipendium für Erfindende."
+        ]
+      },
+      {
+        "heading": "Was wird übernommen, und wann?",
+        "paragraphs": [
+          "Berechtigte Freiwillige können jedes Jahr einen betreuten fortgeschrittenen oder spezialisierten Online-Kurs zum geistigen Eigentum wählen. Die Verfügbarkeit richtet sich nach Kursplan, Sprache und Voraussetzungen. Die WIPO-Akademie will die Berechtigten Anfang Januar kontaktieren."
+        ]
+      },
+      {
+        "heading": "Warum das wichtig ist",
+        "paragraphs": [
+          "Der Gebührenerlass kann die Fachkenntnisse von Personen erhalten, die bereits kostenlose Unterstützung leisten. Seine Wirkung hängt von der Nutzung, passenden Kursen und der Anwendung des Gelernten in realen Fällen ab. Die Ankündigung weitet das Programm nicht auf neue Länder aus und garantiert keine Patenterteilungen."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration eines Patentanmeldungsentwurfs auf einem Schreibtisch"
+    ],
+    "referenceLabels": []
+  },
+  "egmof-ai-thiet-ke-khung-co-kim": {
+    "title": "KI schlägt poröse Gerüststrukturen zur Wasserstoffaufnahme vor. Die Nachweise sind noch rein rechnerisch",
+    "summary": "Seunghee Han und Kollegen teilten die Entwurfsaufgabe in zwei Schritte auf: Zielmerkmal und Struktur. Nach einem arXiv-Preprint 2025 erschien die begutachtete Studie am 28. November 2026.",
+    "body": [
+      {
+        "heading": "Von der gewünschten Eigenschaft rückwärts denken",
+        "paragraphs": [
+          "Ein metallorganisches Gerüst (MOF) ist ein Kristall aus Metallknoten und organischen Verbindungselementen. Seine Poren können Gasmoleküle aufnehmen. Für weite Teile des Entwurfsraums fehlen Messwerte oder gekennzeichnete Daten. Bei EGMOF übersetzt ein Diffusionsmodell zunächst eine Zieleigenschaft in chemische Deskriptoren. Ein Transformer schlägt anschliessend eine dazu passende Struktur vor."
+        ]
+      },
+      {
+        "heading": "Was die beiden Prozentwerte bedeuten",
+        "paragraphs": [
+          "Bei einem Datensatz zur Wasserstoffaufnahme erreichte das Team nach seinen Kriterien über 94 Prozent strukturelle Gültigkeit und 90 Prozent Trefferquote. Das System funktionierte auch mit 1’000 Trainingsbeispielen. Die Autoren prüften ausserdem die bedingte Generierung in 29 Eigenschaftsdatensätzen. Die Wasserstoffergebnisse sind keine Leistungszusagen für andere Eigenschaften."
+        ]
+      },
+      {
+        "heading": "Was für eine Nutzung nötig wäre",
+        "paragraphs": [
+          "Vorhergesagte Aufnahme und strukturelle Gültigkeit sind Vorauswahlergebnisse. Sie beweisen weder die Herstellbarkeit noch die Funktion in einem Gerät. Als Nächstes wären Kandidaten zu synthetisieren, ihre Aufnahme bei vorgesehener Temperatur, Druck und Feuchte zu messen und Gasabgabe sowie Haltbarkeit über mehrere Zyklen zu testen."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration einer Pore in einem hypothetischen Molekülnetz; keine Struktur aus der Studie"
+    ],
+    "referenceLabels": []
+  },
+  "innowwide-thuy-si-viet-nam-khao-sat-thi-truong-2026": {
+    "title": "Innowwide ist noch offen: Schweizer KMU können Vietnam für eine Machbarkeitsstudie wählen",
+    "summary": "Die Eureka-Ausschreibung schliesst am 1. Dezember 2026. Schweizer Bewerber können bei Wahl des vietnamesischen Marktes bis zu 60’000 Euro für ein sechsmonatiges Projekt mit einem unabhängigen Unterauftragnehmer in Vietnam beantragen.",
+    "body": [
+      {
+        "heading": "Eine geprüfte Ausschreibung, kein Auftrag",
+        "paragraphs": [
+          "Die fünfte Innowwide-Ausschreibung von Eureka läuft vom 1. Oktober bis zum 1. Dezember 2026 um 14 Uhr MEZ, entsprechend 20 Uhr in Vietnam. Sie fördert sechsmonatige Machbarkeitsprojekte für innovative Lösungen in einem Zielmarkt. Schweizer Bewerber können Vietnam als Zielmarkt auswählen. Es handelt sich nicht um ein eigenes bilaterales Programm; ein Käufer oder Vertrag wurde nicht angekündigt."
+        ]
+      },
+      {
+        "heading": "Schweizer Unternehmen: Wer stellt den Antrag und erhält das Geld?",
+        "paragraphs": [
+          "Antragsberechtigt sind innovative KMU, die spätestens am 1. Dezember 2024 rechtlich gegründet wurden und aus den Innowwide-Ausschreibungen 2022–2025 keine Förderung erhalten haben. Der Zuschuss beträgt höchstens 60’000 Euro und höchstens 70 Prozent der förderfähigen Kosten, die mindestens 86’000 Euro betragen müssen. Anträge sind auf Englisch einzureichen. Projekte können technische oder wirtschaftliche Machbarkeit und lokale Bedingungen prüfen; der Zuschuss dient nicht der Eröffnung einer Fabrik."
+        ]
+      },
+      {
+        "heading": "Vietnamesische Unternehmen: die Rolle des lokalen Partners",
+        "paragraphs": [
+          "Bei Wahl Vietnams muss der Antrag einen unabhängigen Hauptunterauftragnehmer mit Sitz im Land nennen. Je nach Projekt kann dieser gegen Bezahlung Kundenrecherchen, Anpassungstests oder Marktanalysen durchführen. Er muss seine Mitwirkung auf der Plattform bestätigen. Eureka finanziert nur den Antragsteller. Der vietnamesische Partner ist nicht Vertragspartei der Fördervereinbarung und sollte Leistungsumfang, Datenrechte und Bezahlung im eigenen Vertrag klären."
+        ]
+      },
+      {
+        "heading": "Vor der Einreichung prüfen",
+        "paragraphs": [
+          "Nutzen Sie die vollständigen Eureka-Teilnahmebedingungen und die Arbeitsplanvorlage sowie die Angaben zur Schweizer Unterstützung von Innosuisse. Angesichts der kurzen Restzeit eignet sich die Ausschreibung vor allem für Teams mit vorhandenem Partner, Arbeitsplan und Mitfinanzierung. Bei der Prüfung am 29. November war kein für diese Runde ausgewähltes Schweiz-Vietnam-Team nachweisbar. Die Förderung ist nicht garantiert."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration: Fachleute besprechen einen Prototyp in einer Werkstatt"
+    ],
+    "referenceLabels": [
+      "Schweizer Ausschreibungsmitteilung von Innosuisse",
+      "Richtlinien und Kriterien der fünften Ausschreibung"
+    ]
+  },
+  "arizona-spacex-cochise-du-lieu-giay-phep-va-cap-dien": {
+    "title": "Das SpaceX-Rechenzentrum in Arizona braucht getrennte Entscheide zu Landnutzung und Stromversorgung",
+    "summary": "Arizonas Generalstaatsanwältin will den Landnutzungsentscheid verschieben. SpaceX will die Anhörung beibehalten und einzelne Ausbaustufen an separate Genehmigungen knüpfen. Laut Stromgenossenschaft ist die Stromvereinbarung noch nicht endgültig.",
+    "body": [
+      {
+        "heading": "Der Bezirk prüft die Landnutzung",
+        "paragraphs": [
+          "Der Antrag SU26-22 betrifft rund 747 Acres (302 Hektaren) nahe dem U.S. Highway 191 für einen Rechenzentrumscampus mit Batteriespeicher. Antragsteller ist Tombstone Resources LLC. Laut Schreiben vom 24. November ist die Firma vollständig im Besitz von SpaceX, das den Campus bei einer Umsetzung bauen, besitzen und betreiben würde. Der Vorschlag sieht bis zu neun Gebäude in vier Phasen vor. Der Bezirk hat ihn nicht genehmigt."
+        ]
+      },
+      {
+        "heading": "Entscheid verschieben oder Auflagen festlegen?",
+        "paragraphs": [
+          "Am 19. November bat Arizonas Generalstaatsanwältin Kris Mayes den Bezirk um einen Aufschub, bis Fragen zu Strom, Wasser, Verkehr und Sicherheit geklärt sind. SpaceX bat darum, die Anhörung am 9. Dezember beizubehalten, und bot an, stufenbezogene Verpflichtungen als vollziehbare Auflagen der Genehmigung festzuschreiben. Das sind Firmenvorschläge, keine vom Bezirk beschlossenen Bedingungen. Ein Landnutzungsentscheid ersetzt keine Baugenehmigungen."
+        ]
+      },
+      {
+        "heading": "Für den Strom ist ein separates Verfahren nötig",
+        "paragraphs": [
+          "Die Verteilgenossenschaft SSVEC schätzt die Last der ersten Phase auf 1,5 GW. Die im Vorschlag genannten bis zu 6 GW sind ein geschätzter Bedarf beim Vollausbau, keine zugesicherte Versorgung. Die Stromvereinbarung mit der Erzeugungs- und Übertragungsgenossenschaft AEPCO und dem Projektträger sei laut SSVEC nicht endgültig und bedürfe der Zustimmung der Arizona Corporation Commission. SpaceX schätzt den Ausbau von Leitungen und Umspannwerken auf rund 3,6 Milliarden US-Dollar und schlägt eine Vorauszahlung vor. Ein Endvertrag ist nicht bestätigt."
+        ]
+      },
+      {
+        "heading": "Worauf ist als Nächstes zu achten?",
+        "paragraphs": [
+          "Sofern der 9. Dezember bestehen bleibt, erwartet der Bezirk eine Veröffentlichung der Fachunterlagen im Sitzungspaket eine Woche vor der Anhörung. Daraus sollte hervorgehen, welche Auflagen die Verwaltung tatsächlich empfiehlt. Ein projektspezifisches Stromgesuch bei der staatlichen Regulierungsbehörde wäre ein separater Meilenstein. Es handelt sich um ein terrestrisches Projekt, nicht um Pläne für ein Rechenzentrum in der Erdumlaufbahn."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration einer Wüstenlandschaft in Arizona mit Übertragungsleitungen"
+    ],
+    "referenceLabels": [
+      "Generalstaatsanwaltschaft Arizona · 19. November 2026",
+      "Schreiben von SpaceX · 24. November 2026",
+      "Stromgenossenschaft SSVEC"
+    ]
+  },
+  "vernier-bang-xep-hang-mo-hinh-du-bao-chuoi-thoi-gian": {
+    "title": "Vernier: Ein Platz mehr in der Rangliste bedeutet nicht zwingend eine bessere Prognose",
+    "summary": "Ein Preprint zu Zeitreihenprognosen kommt zum Schluss, dass Unterschiede zwischen benachbarten Modellen kleiner sein können als die Auflösung der Rangliste. Statt sich allein auf die Platzierung zu stützen, lohnt sich die Prüfung von Testdaten und Unsicherheit.",
+    "body": [
+      {
+        "heading": "97 Konfigurationen sind keine 97 unabhängigen Datenquellen",
+        "paragraphs": [
+          "In einem Preprint vom 23. November stellen Arya Sikder und Sriram Pillutla Vernier vor. Das Werkzeug schätzt, welche Unterschiede eine Rangliste für Zeitreihenprognosen überhaupt auflösen kann. GIFT-Eval verwendet 97 Konfigurationen aus nur 28 Datensätzen. Ergebnisse verschiedener Konfigurationen desselben Datensatzes können sich gemeinsam verändern. Das Verfahren berücksichtigt diese Abhängigkeit beim Vergleich von Vorhersagen für unbekannte Datensätze."
+        ]
+      },
+      {
+        "heading": "Benachbarte Plätze sind nicht immer unterscheidbar",
+        "paragraphs": [
+          "Für GIFT-Eval schätzen die Autoren eine Auflösung von 6,8 Einheiten im mittleren Rang; bei den besten zehn beträgt der Medianabstand zwischen Nachbarn 0,91. Nach Korrektur für Mehrfachvergleiche liess sich mit den berichteten Tests keines der benachbarten Paare trennen. Nicht unterscheidbar bedeutet nicht gleich leistungsfähig."
+        ]
+      },
+      {
+        "heading": "Testbedingungen können Ergebnisse verschieben",
+        "paragraphs": [
+          "In einem separaten Test über 70 Konfigurationen erhöhten 512 frühere Zeitschritte statt des dokumentierten Kontextes den geometrischen mittleren skalierten Fehler bei zwei Modellen um 15,3 Prozent und bei einem dritten um 6,2 Prozent. Für das vierte Modell wurde kein Effekt festgestellt. BOOM war die Ausnahme: Behandelte man seine 2’554 Reihen als unabhängige Quellen, ergab sich an der Spitze eine feinere Auflösung. Die Schätzungen hängen von Stichproben und Annahmen ab."
+        ]
+      },
+      {
+        "heading": "Was Käufer tun können",
+        "paragraphs": [
+          "Für Absatz- oder Lastprognosen kann man ähnlich platzierte Modelle mit lokalen Daten, demselben historischen Zeitfenster und vereinbarten Bewertungskriterien testen. Die Studie bestimmt nicht das beste Modell für eine bestimmte Organisation."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration zweier Personen beim Vergleich von Prognosekurven"
+    ],
+    "referenceLabels": []
+  },
+  "oecd-ban-do-cong-nghe-dong-goi-ban-dan": {
+    "title": "OECD schlägt vor, Fähigkeiten im Halbleiter-Packaging systematisch zu erfassen",
+    "summary": "Die OECD unterscheidet 13 Gehäusegrundtypen für integrierte Schaltungen. Sie schlägt vor, Fähigkeiten zur Montage, Prüfung und Gehäuseintegration bis auf die Ebene einzelner Fertigungslinien zu erfassen. Das ist ein Messrahmen, keine fertige Länderkarte der Kapazitäten.",
+    "body": [
+      {
+        "heading": "Mehr als eine Schutzhülle",
+        "paragraphs": [
+          "Ein Halbleitergehäuse schützt das Chipplättchen, stellt Strom- und Signalverbindungen her und kann mehrere Chipplättchen in einem Modul vereinen. Ein Bericht der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung (OECD) vom 25. November 2026 unterscheidet 13 Grundtypen. Er berücksichtigt Integrationsgrad, Prozesskomplexität und besondere Anforderungen für Leistungshalbleiter, Sensorik, Photonik und Hochfrequenzanwendungen."
+        ]
+      },
+      {
+        "heading": "Wie Chipplättchen platziert und verbunden werden",
+        "paragraphs": [
+          "Konventionelle 2D-Gehäuse können Drahtverbindungen oder mit der Vorderseite nach unten auf einem Substrat montierte Chipplättchen verwenden. Der Bericht unterscheidet auf Wafer- oder Paneelebene montierte 2D-Varianten. Bei 2,5D liegen die Chipplättchen nebeneinander und sind über einen Zwischenträger oder eine Brücke verbunden. Bei 3D werden sie senkrecht gestapelt. Höhere Integration ist nicht automatisch besser: Strombedarf, Wärme, Bandbreite und Kosten zählen ebenfalls."
+        ]
+      },
+      {
+        "heading": "Warum Fertigungslinien einzeln erfasst werden sollten",
+        "paragraphs": [
+          "Die OECD schlägt vor, Unternehmen, Standorte und Linien zu erfassen. Kann ein Standort mehrere Gehäusetypen herstellen, hat er nicht zwingend für jeden eine eigene Linie. Beim Zusammenzählen nomineller Kapazitäten kann gemeinsam genutzte Ausrüstung doppelt erfasst werden. Auch eine blosse Stückzahl ohne Grössen- oder Prozessangabe kann grosse Unterschiede verdecken."
+        ]
+      },
+      {
+        "heading": "Was das für Vietnam klären könnte",
+        "paragraphs": [
+          "Unternehmen könnten ihre Arbeitsschritte, den Montagemassstab, Prüfmöglichkeiten und den Stand der Linie als Versuch oder Produktion angeben. So liessen sich etablierte Montagetätigkeiten von hochdichter Integration unterscheiden, ohne die eine stets für besser zu halten. Das ist eine Anwendung des Rahmens, keine neue Messung vietnamesischer Betriebe oder Investitionsprognose."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration: Eine Fachkraft beobachtet eine Chipplatzierungsanlage an einer Packaging-Station"
+    ],
+    "referenceLabels": []
+  },
+  "soi-quang-loi-rong-do-axetilen-ap-suat": {
+    "title": "Hohlkernfaser weist Acetylen bei 6,2 Teilen pro Milliarde nach",
+    "summary": "Ein Team unter Leitung der Hong Kong Polytechnic University erreichte in einer 73 cm langen Hohlkernfaser nach 200 Sekunden eine Acetylen-Nachweisgrenze von 6,2 Teilen pro Milliarde. In einem separaten Versuch verfolgte dieselbe Plattform Druckänderungen mit Erfassungsintervallen von 80 Millisekunden.",
+    "body": [
+      {
+        "heading": "Schall aus der Lichtabsorption eines Gases auslesen",
+        "paragraphs": [
+          "In der Studie vom 27. November erzeugten zwei optische Frequenzkämme eine Reihe modulierter Schwebungen. Die Lichtabsorption im Gas erzeugt Schall, der nahe der Resonanz von Glaskapillaren um den Hohlkern verstärkt wird. Die Signalstärke gibt Auskunft über die Gasabsorption. Lage und Breite der Resonanz enthalten mechanische Informationen."
+        ]
+      },
+      {
+        "heading": "Zwei Zahlen für verschiedene Tests",
+        "paragraphs": [
+          "Tabelle 1 nennt bei 1’531 nm nach 200 Sekunden eine Nachweisgrenze von 6,2 Teilen pro Milliarde Acetylen. Das 80-Millisekunden-Intervall bezeichnet die Spektralerfassung bei der Verfolgung akustischer Resonanzen unter wechselndem Druck, nicht die Zeit bis zur Nachweisgrenze. Für den gesamten akustischen Bereich musste der Laboraufbau einzelne Spektren zusammenfügen."
+        ]
+      },
+      {
+        "heading": "Was als Nächstes zu testen ist",
+        "paragraphs": [
+          "Die Technik könnte zur Spurengasüberwachung nützlich sein. Nachgewiesen ist sie für einen bestimmten Laboraufbau und eine Gasprobe. Selektivität bei Gasgemischen, Kalibrierung bei wechselnden Temperaturen und Leistung in einem kompakten Gerät bleiben praktische Prüfungen."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration: Acetylen-Nachweis mit einer Hohlkernfaser bei 6,2 Teilen pro Milliarde"
+    ],
+    "referenceLabels": []
+  },
+  "wipo-spark-sang-che-startup-giay-phep": {
+    "title": "Fast die Hälfte der forschungsintensiven Start-ups in der WIPO-Stichprobe hatte veröffentlichte Patentanmeldungen",
+    "summary": "Für den SPARK-Bericht untersuchte die WIPO 24’490 forschungsintensive Start-ups mit Risikokapital. Er beleuchtet Patentanmeldungen und eine statistische Lücke: Eine Lizenz muss in Unterlagen über Eigentumswechsel nicht erscheinen.",
+    "body": [
+      {
+        "heading": "49,7 Prozent in der Stichprobe",
+        "paragraphs": [
+          "Bis März 2026 hatten 49,7 Prozent der forschungsintensiven Start-ups in der Stichprobe mindestens eine veröffentlichte Anmeldung, gegenüber 15,4 Prozent in der Vergleichsgruppe ausserhalb dieser Kategorie. Der Bericht verbindet Dealroom-WIPO-Daten mit Patentfamilien von Patsnap und erfasst Gründungen von 2010 bis 2025. Eine veröffentlichte Anmeldung ist kein erteiltes Patent. Die Stichprobe risikokapitalfinanzierter Unternehmen deckt nicht alle Start-ups ab."
+        ]
+      },
+      {
+        "heading": "Eigentumsübertragungen sind keine Lizenzen",
+        "paragraphs": [
+          "Eine Hochschule kann Inhaberin einer Erfindung bleiben und einer Ausgründung deren Nutzung erlauben. Geht das Eigentum nicht über, erscheint die Lizenz nicht im Übertragungsregister. Die Zahl der Übertragungen bildet somit nicht jeden Marktzugang ab."
+        ]
+      },
+      {
+        "heading": "Was neben Patenten erfasst werden kann",
+        "paragraphs": [
+          "Vietnamesische Hochschulen und Institute könnten Eigentum, Lizenzumfang des Unternehmens und überprüfbare Meilensteine wie einen Kundenversuch oder einen Lizenzvertrag separat erfassen. Das ist ein Vorschlag zur Messung. Die unterschiedlichen Anmeldequoten der Stichprobe beweisen nicht, dass Patentanmeldungen die Finanzierung verursachen."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration: Fast die Hälfte der forschungsintensiven Start-ups in der WIPO-Stichprobe hatte veröffentlichte Anmeldungen"
+    ],
+    "referenceLabels": []
+  },
+  "my-qatar-hop-tac-ai-khoang-san-quan-trong": {
+    "title": "USA und Katar unterzeichnen Abkommen zu KI und kritischen Rohstoffen",
+    "summary": "Beim strategischen Dialog am 23. November in Washington unterzeichneten die Länder eine Partnerschaft zur Beschleunigung der KI und eine Absichtserklärung zum Abbau und zur Verarbeitung kritischer Rohstoffe. Die Ankündigungen belegen kein laufendes Projekt.",
+    "body": [
+      {
+        "heading": "Zwei getrennte Arbeitsbereiche",
+        "paragraphs": [
+          "Laut Katars Mitteilung vom 25. November erfasst das KI-Abkommen fortgeschrittene Halbleiter und digitale Infrastruktur und soll private Investitionen fördern. Die Rohstoffvereinbarung soll Bezugsquellen für kritische Rohstoffe und seltene Erden breiter abstützen und Zusammenarbeit bei Abbau und Verarbeitung ermöglichen. Beide Texte wurden am Rande des achten strategischen Dialogs unterzeichnet."
+        ]
+      },
+      {
+        "heading": "Kein laufendes Projekt bestätigt",
+        "paragraphs": [
+          "Katar ordnet die Instrumente in die bestehende Pax-Silica-Kooperation ein. Die Unterzeichnung ist kein Beitritt Katars zu dieser Initiative. Das Ministerium bestätigt Unterschriften und Ziele, nennt aber keine laufende Verarbeitungsanlage, vertraglich vereinbarte Produktionsmenge oder Finanzierungsbedingungen."
+        ]
+      },
+      {
+        "heading": "Was die Umsetzung zeigen würde",
+        "paragraphs": [
+          "Aussagekräftig wären benannte Unternehmen, Bedingungen für den Technologiezugang, Rohstoffquellen und Verarbeitungsstandorte, Investitionsbedingungen und Abnahmeverträge. Aus vietnamesischer Sicht zeigt das Beispiel, wie digitale Zusammenarbeit und diversifizierte Lieferketten im selben Dialog behandelt werden können. Vietnam hat sich dadurch zu keiner Vereinbarung verpflichtet."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration zur Unterzeichnung der Abkommen zwischen den USA und Katar über KI und kritische Rohstoffe"
+    ],
+    "referenceLabels": []
+  },
+  "wipo-st94-trao-doi-du-lieu-shtt": {
+    "title": "WIPO beschliesst ST.94-Empfehlungen für den Austausch von Daten zum geistigen Eigentum",
+    "summary": "Am 23.–27. November 2026 verabschiedete der WIPO-Normenausschuss in Genf die Empfehlungen ST.94 zum Austausch und zur Nutzung von Daten zum geistigen Eigentum. Er beauftragte eine Arbeitsgruppe, eine mögliche globale Austauschplattform zu prüfen, richtete aber keine ein.",
+    "body": [
+      {
+        "heading": "Zwei unterschiedliche Entscheide in Genf",
+        "paragraphs": [
+          "Laut Zusammenfassung des Vorsitzes verabschiedete der Ausschuss ST.94 gemäss dem Anhang des überarbeiteten Dokuments CWS/14/13 Rev. Die Empfehlungen betreffen den Austausch und die Nutzung von Daten zum geistigen Eigentum.",
+          "Eine Delegation schlug vor, bestehende Repositorien, Suchplattformen und Verbreitungsdienste nicht unnötig zu duplizieren, wenn die Informationen bereits wirksam zugänglich sind. Der Ausschuss nahm die Frage in den Arbeitsplan der Gruppe auf, nicht in die Norm selbst."
+        ]
+      },
+      {
+        "heading": "Von Empfehlungen zur Umsetzung",
+        "paragraphs": [
+          "Die Arbeitsgruppe soll ST.94 pflegen und technische Möglichkeiten prüfen. Dazu gehören der Austausch bewährter Verfahren zur Datenqualität und die Prüfung einer möglichen globalen Austauschplattform. Das ist ein technischer Arbeitsauftrag, kein Startentscheid für ein neues System."
+        ]
+      },
+      {
+        "heading": "Worauf lässt sich in Vietnam achten?",
+        "paragraphs": [
+          "Eine praktische Frage lautet, welche Daten ein Amt unter welchen Qualitäts- und Nutzungsbedingungen austauschen kann und welche vorhandene Infrastruktur es weiterverwenden kann. Das ist eine analytische Überlegung, kein vietnamesischer Umsetzungsplan. Die Zusammenfassung richtet keine Plattform ein und nennt kein Anschlussdatum für Vietnam."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration: WIPO verabschiedet ST.94 zum Austausch von Daten zum geistigen Eigentum"
+    ],
+    "referenceLabels": []
+  }
+}

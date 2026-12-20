@@ -1,0 +1,153 @@
+{
+  "dhqghn-vsv-uom-tao-spin-off": {
+    "title": "VNU Hanoi e Vietnam Silicon Valley sperimentano un modello di spin-off universitario",
+    "summary": "Il progetto pilota, avviato il 23 novembre, punta ad almeno dieci gruppi. I 500 milioni di dong per progetto selezionato rappresentano il valore dei servizi di incubazione, non un contributo in contanti. I partecipanti si impegnano a riconoscere a VNU Hanoi il 10% del capitale in base all’accordo di incubazione; un investimento successivo è una decisione distinta.",
+    "body": [
+      {
+        "heading": "Come si completano i partner",
+        "paragraphs": [
+          "Il parco per l’alta tecnologia e l’innovazione di VNU Hanoi e Vietnam Silicon Valley intendono accompagnare gruppi di ricerca e fondatori in un pilota da dicembre 2026 a marzo 2027. L’offerta comprende sviluppo della clientela e del prodotto, modello di business, proprietà intellettuale e contatti con aziende e investitori. Il lancio fissa un obiettivo di almeno dieci progetti, non il numero già selezionato."
+        ]
+      },
+      {
+        "heading": "Due decisioni separate",
+        "paragraphs": [
+          "Il pacchetto in natura valuta a 500 milioni di dong per progetto selezionato formazione, tutoraggio, sviluppo del prodotto e accesso al mercato. L’impegno a riconoscere il 10% del capitale a VNU Hanoi è legato all’accordo di incubazione, indipendentemente da eventuali investimenti futuri del VNU Fund. Qualunque finanziamento successivo è soggetto a verifiche e condizioni distinte."
+        ]
+      },
+      {
+        "heading": "Chiarire i diritti prima di firmare",
+        "paragraphs": [
+          "I gruppi che usano ricerca o proprietà intellettuale istituzionale devono chiarire titolarità, sfruttamento e diritti di trasferimento prima di firmare l’accordo. È una questione distinta dal verificare se un prodotto possa essere utilizzato senza violare diritti di terzi. L’OMPI indica che il centro di trasferimento VNU offre ricerche e consulenza sulle licenze; il potere di decidere sui diritti resta alle parti interessate."
+        ]
+      },
+      {
+        "heading": "Misurare gli esiti anziché il numero di incontri",
+        "paragraphs": [
+          "Una valutazione utile conterebbe le questioni di titolarità risolte, i gruppi con prove presso clienti effettivi, le licenze o cessioni firmate e le prime adozioni a pagamento. Dovrebbe anche chiedere quali diritti accompagnano la quota di capitale e chi sostiene il costo delle trattative prolungate. Sono domande per valutare il modello, non risultati dichiarati."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione di un gruppo di ricerca che spiega un prototipo a un partner",
+      "Illustrazione di due persone che esaminano insieme un prototipo"
+    ],
+    "referenceLabels": []
+  },
+  "epo-hoan-phi-tra-cuu-pct": {
+    "title": "L’UEB amplia i rimborsi delle tasse di ricerca per alcune domande PCT",
+    "summary": "La newsletter PCT dell’OMPI del 25 novembre segnala una modifica presso l’Ufficio europeo dei brevetti (UEB): una ricerca precedente può ridurre il costo effettivo se l’UEB ne riutilizza il rapporto nella ricerca internazionale. È un rimborso condizionato, non uno sconto generale al deposito.",
+    "body": [
+      {
+        "heading": "Quando si applica la decisione",
+        "paragraphs": [
+          "La decisione del 2 novembre 2026 si applica ai rapporti di ricerca internazionale redatti da quella data dall’UEB in veste di autorità di ricerca internazionale ai sensi del Trattato di cooperazione in materia di brevetti (PCT). L’UEB deve aver redatto un precedente rapporto di ricerca su una domanda di cui si rivendica la priorità e deve averlo poi utilizzato nella ricerca internazionale."
+        ]
+      },
+      {
+        "heading": "Non tutti i rapporti precedenti danno lo stesso rimborso",
+        "paragraphs": [
+          "La decisione amplia i tipi di ricerche precedenti potenzialmente ammissibili. La newsletter OMPI indica Irlanda, Montenegro e Svizzera fra i nuovi Paesi per cui le ricerche nazionali condotte dall’UEB per conto dell’ufficio nazionale possono essere ammissibili. L’entità del rimborso dipende dal tipo di rapporto, dalla presenza di un parere scritto e dalla possibilità per l’UEB di riutilizzarlo in tutto o in parte. Il rimborso non è sempre integrale."
+        ]
+      },
+      {
+        "heading": "Che cosa verificare prima di predisporre il bilancio",
+        "paragraphs": [
+          "I gruppi che dispongono di una ricerca precedente dovrebbero verificare chi l’ha svolta, quale domanda è alla base della rivendicazione di priorità e se l’UEB può utilizzare i risultati. Aver commissionato una ricerca non basta per presumere un rimborso. L’aggiornamento non modifica l’elenco delle autorità di ricerca competenti per una singola domanda."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione di uno specialista in brevetti che confronta disegni tecnici",
+      "Una ricerca precedente può dare diritto a un rimborso?"
+    ],
+    "referenceLabels": []
+  },
+  "slic-toi-uu-mach-tuong-tu": {
+    "title": "SLIC permette a un piccolo modello di IA di migliorare circuiti analogici una simulazione alla volta",
+    "summary": "In un preprint di novembre, un gruppo guidato dal MIT e i suoi partner hanno addestrato un modello da quattro miliardi di parametri a regolare i parametri dei circuiti e a leggere i risultati delle simulazioni. Le prestazioni su topologie non familiari sono risultate peggiori che su quelle già incontrate.",
+    "body": [
+      {
+        "heading": "Il modello propone, il simulatore verifica",
+        "paragraphs": [
+          "Un amplificatore analogico deve soddisfare più obiettivi contemporaneamente. Cambiare corrente, dimensioni dei dispositivi o punti di lavoro per aumentare il guadagno può peggiorare altri aspetti. SLIC riceve un obiettivo, modifica i parametri, esegue una simulazione e usa il risultato per scegliere la modifica seguente. Il benchmark aperto copre 41 topologie di amplificatori."
+        ]
+      },
+      {
+        "heading": "Tre cifre, tre condizioni di prova",
+        "paragraphs": [
+          "Entro otto interazioni, SLIC–Random ha rispettato tutte e quattro le specifiche al primo tentativo nell’87,1% delle prove all’interno della distribuzione. Con topologie escluse dall’addestramento, SLIC–Softmax ha raggiunto il 72,6%. Con un kit di progettazione per il processo commerciale TSMC a 65 nm, SLIC–Random ha raggiunto il 49,9% sulle topologie escluse. Questi numeri non descrivono una sola variante su un solo insieme di prova."
+        ]
+      },
+      {
+        "heading": "L’inferenza locale è utile, ma non sostituisce la verifica",
+        "paragraphs": [
+          "Un modello eseguito in locale può aiutare i gruppi che non possono inviare kit di progettazione proprietari a un servizio di IA esterno. I tassi di superamento delle simulazioni, però, non sono rese di chip fabbricati. Lo studio non dimostra prestazioni su silicio prodotto e non elimina le verifiche ingegneristiche."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione di sonde e di un die su un banco di prova, non di un prototipo SLIC",
+      "L’IA regola il circuito. Chi verifica il suo lavoro?"
+    ],
+    "referenceLabels": []
+  },
+  "cern-iris-thu-ai-ha-tang-nghien-cuu": {
+    "title": "Il CERN porta energia, acqua e materiali nell’agenda delle infrastrutture di ricerca",
+    "summary": "Il 25 novembre il CERN ha annunciato che iRIS proverà strumenti di IA e metodi per misurare gli impatti ambientali delle grandi infrastrutture di ricerca. L’UE mette a disposizione circa 5 milioni di euro in quattro anni: sono fondi di progetto, non risparmi già conseguiti.",
+    "body": [
+      {
+        "heading": "Usare i grandi impianti come banchi di prova",
+        "paragraphs": [
+          "La fase finanziata dall’UE era già iniziata al CERN prima dell’annuncio del 25 novembre. Secondo il progetto, il CERN coordina 24 organizzazioni di Europa e Giappone. Acceleratori di particelle e osservatori di onde gravitazionali sono banchi di prova utili perché funzionano per decenni e devono conciliare uso del suolo, elettricità e acqua di raffreddamento con esigenze scientifiche."
+        ]
+      },
+      {
+        "heading": "Non solo ridurre la bolletta elettrica",
+        "paragraphs": [
+          "Il gruppo vuole testare il monitoraggio dei carichi per migliorare l’efficienza energetica. Altri filoni esaminano la lavorazione per il riuso dei materiali da costruzione e demolizione e il ripristino del suolo. Il progetto intende inoltre sviluppare valutazioni, dati e modelli riutilizzabili condivisi per confrontare scelte progettuali e operative."
+        ]
+      },
+      {
+        "heading": "Misurare rispetto al modo precedente di lavorare",
+        "paragraphs": [
+          "Un modo per valutare i risultati sarà confrontare i consumi prima e dopo a condizioni operative simili, senza limitarsi all’accuratezza delle previsioni dell’IA. Gallerie, fabbriche e centri dati potrebbero trarre insegnamenti dal progetto, ma l’annuncio non documenta risparmi di elettricità, acqua o materiali."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione di un ingegnere ambientale all’ingresso di una galleria tecnica",
+      "Un acceleratore può aiutare a verificare come ridurre gli sprechi?"
+    ],
+    "referenceLabels": []
+  },
+  "thuy-si-an-do-quy-thu-nghiem-explore": {
+    "title": "Svizzera e India aprono il bando Explore per sperimentare idee di ricerca congiunta",
+    "summary": "Il 25 novembre i due Paesi hanno aperto un bando per progetti di ricerca di base di nove-dodici mesi. Ogni proposta ha un candidato in ciascun Paese. I due enti valutano le proposte insieme, ma finanziano il lavoro nei rispettivi Paesi.",
+    "body": [
+      {
+        "heading": "Finanziamenti per capire se un’idea merita di essere approfondita",
+        "paragraphs": [
+          "Il Fondo nazionale svizzero per la ricerca scientifica (FNS) e il Dipartimento indiano di scienza e tecnologia (DST) hanno fatto di Explore il primo bando del nuovo quadro di ricerca indo-svizzero. Il bando è aperto a tutte le discipline della ricerca di base. I gruppi possono verificare la fattibilità, concordare metodi o preparare dati condivisi senza impegnarsi subito in un progetto pluriennale."
+        ]
+      },
+      {
+        "heading": "Una proposta, due bilanci",
+        "paragraphs": [
+          "Ogni proposta richiede un responsabile idoneo in Svizzera e uno in India. Entrambi i bilanci passano dal portale del FNS, ma il FNS finanzia la parte svizzera e il DST quella indiana. Il bilancio svizzero deve essere compreso fra 50.000 e 100.000 franchi; quello indiano non può superare 1,5 milioni di rupie. Le decisioni seguono valutazioni indipendenti e un esame congiunto. Si possono sostenere fino a 20 progetti. Le domande si chiudono il 26 febbraio 2027 alle 17:00, ora svizzera."
+        ]
+      },
+      {
+        "heading": "L’obiettivo è assumere un primo rischio più limitato",
+        "paragraphs": [
+          "Due gruppi potrebbero concordare un metodo di misura e applicarlo agli stessi campioni per capire se i risultati si confermano in laboratori diversi. In caso contrario, imparerebbero comunque che cosa correggere prima di chiedere fondi più consistenti. È un possibile vantaggio del formato, non sono ancora disponibili risultati sui progetti successivi. Explore non garantisce finanziamenti futuri e il bando non è aperto a gruppi con sede soltanto in Vietnam."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione redazionale di due ricercatori che provano uno strumento ottico in laboratorio",
+      "Schema con due bilanci distinti, una proposta e una valutazione congiunta"
+    ],
+    "referenceLabels": []
+  }
+}

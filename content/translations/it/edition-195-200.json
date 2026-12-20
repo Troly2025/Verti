@@ -1,0 +1,178 @@
+{
+  "pin-mat-troi-deo-perovskite-cigs-hieu-suat": {
+    "title": "Una piccola cella solare flessibile ha raggiunto il 27,58%. Che cosa succede con una cella più grande?",
+    "summary": "In uno studio pubblicato il 27 novembre, un gruppo guidato dalla Westlake University ha ottenuto un’efficienza certificata del 27,58% con una cella solare flessibile da 0,0749 cm². Una cella da 1,010 cm² ha raggiunto il 25,19% certificato. Entrambe sono celle di laboratorio, non moduli commerciali.",
+    "body": [
+      {
+        "heading": "DUE ASSORBITORI E UN’INTERFACCIA DIFFICILE",
+        "paragraphs": [
+          "La struttura sovrappone una perovskite a un assorbitore di seleniuro di rame, indio e gallio (CIGS) così che i due strati sfruttino parti diverse dello spettro solare. La superficie rugosa del CIGS ostacola la disposizione uniforme degli strati molecolari di contatto più comuni e lascia difetti che possono ridurre l’efficienza.",
+          "Gli autori hanno progettato una molecola rigida chiamata Py6 per formare uno strato intermedio più ordinato. Secondo lo studio, questa molecola favorisce la crescita di una pellicola di perovskite più densa e migliora l’allineamento energetico all’interfaccia."
+        ]
+      },
+      {
+        "heading": "IL 27,58% E IL 25,19% PROVENGONO DA CELLE DI DIMENSIONI DIVERSE",
+        "paragraphs": [
+          "La migliore misura per la cella da 0,0749 cm² è stata del 28,21%; il valore certificato era del 27,58%. La cella da 1,010 cm² ha raggiunto il 25,19% di efficienza certificata e il 25,16% di efficienza stabilizzata certificata. L’area era circa 13,5 volte maggiore e l’efficienza certificata inferiore di 2,39 punti percentuali. Il confronto non dimostra che l’area spieghi l’intera differenza."
+        ]
+      },
+      {
+        "heading": "CHE COSA NON DIMOSTRANO LE PROVE",
+        "paragraphs": [
+          "Lo studio riporta il 93,8% dell’efficienza iniziale dopo 400 ore di funzionamento continuo a un sole e il 94,2% dopo 5.000 cicli di flessione. Sono prove distinte di laboratorio, non misure della durata di servizio all’aperto.",
+          "Resta da capire se il contatto può essere depositato in modo uniforme e mantenere le prestazioni in un modulo più grande, esposto a calore, umidità e flessioni ripetute. L’articolo pubblicato in anteprima non dimostra la produzione di massa."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione di una cella solare flessibile curva alla luce",
+      "Confronto fra aree delle celle ed efficienze certificate"
+    ],
+    "referenceLabels": []
+  },
+  "wipo-singapore-dao-tao-so-huu-tri-tue-thuc-hanh": {
+    "title": "A Singapore gli istituti di formazione in proprietà intellettuale discutono come insegnare competenze pratiche",
+    "summary": "Il 27 novembre 2026 l’OMPI ha riferito che gli istituti di otto Paesi, tra cui il Vietnam, e il Segretariato dell’ASEAN si sono riuniti a Singapore dal 19 al 21 ottobre. L’Accademia dell’OMPI e IPOS International hanno riunito 17 partecipanti.",
+    "body": [
+      {
+        "heading": "DALLA SENSIBILIZZAZIONE ALLE COMPETENZE PRATICHE",
+        "paragraphs": [
+          "I partecipanti hanno confrontato modi per ampliare il gruppo dei formatori, adattare i contenuti dei corsi ed estendere la formazione online. Il programma comprendeva due laboratori e un dibattito sui partenariati. Fra le competenze discusse figurano la valorizzazione commerciale e la valutazione della proprietà intellettuale."
+        ]
+      },
+      {
+        "heading": "CHE COSA POTREBBE PROVARE IL VIETNAM",
+        "paragraphs": [
+          "Una possibilità è insegnare attraverso brevi casi di studio. Oltre a imparare come presentare una domanda di brevetto, un gruppo di ricerca potrebbe fare pratica nella redazione di una scheda tecnologica, nell’individuazione di potenziali partner e nell’illustrare le ipotesi della propria valutazione. È un suggerimento, non un impegno della delegazione vietnamita."
+        ]
+      },
+      {
+        "heading": "SU CHE COSA SI SONO ACCORDATI I PARTECIPANTI",
+        "paragraphs": [
+          "Secondo l’OMPI, i partecipanti hanno concordato di mantenere i contatti e valutare modi per condividere esperienze, esperti e risorse didattiche. L’annuncio non descrive un fondo comune, un corso congiunto già aperto agli studenti o un accordo vincolante."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione generata con l’IA di formatori che si scambiano idee",
+      "Incontro di Singapore: date, partecipanti e temi"
+    ],
+    "referenceLabels": []
+  },
+  "pin-lithium-ion-chat-dien-phan-nhiet-do-thap": {
+    "title": "Batterie agli ioni di litio a basse temperature: dalle celle di laboratorio al modulo da 48 V",
+    "summary": "I ricercatori hanno provato un nuovo elettrolita dalle celle a bottone a un modulo da 48 V/30 Ah. L’articolo riporta il funzionamento elettrochimico sperimentale fino a −50 °C; la prova su strada dello scooter con modulo da 48 V si è svolta a −10 °C.",
+    "body": [
+      {
+        "heading": "PERCHÉ IL FREDDO RALLENTA GLI IONI DI LITIO",
+        "paragraphs": [
+          "In una batteria agli ioni di litio, gli ioni attraversano l’elettrolita e si liberano delle molecole che li circondano prima di entrare nell’elettrodo. Il freddo può rallentare entrambe le fasi. Jia-Yan Liang e colleghi hanno cambiato l’ambiente chimico attorno agli ioni di litio per agevolare il movimento e il passaggio all’interfaccia con l’elettrodo."
+        ]
+      },
+      {
+        "heading": "DALLE CELLE DI LABORATORIO ALLA PROVA SU STRADA",
+        "paragraphs": [
+          "I formati spaziavano dalle celle a bottone a un modulo da 48 V/30 Ah. I −50 °C si riferiscono al funzionamento elettrochimico riportato negli esperimenti. Un video supplementare documenta un’altra prova: uno scooter con il modulo di seconda generazione ha circolato su strada a −10 °C il 6 febbraio 2026. L’articolo non mostra che lo scooter abbia funzionato a −50 °C."
+        ]
+      },
+      {
+        "heading": "CHE COSA RESTA DA MISURARE",
+        "paragraphs": [
+          "Rispetto a una cella a bottone, un modulo avvicina il lavoro a un dispositivo. Una sola prova su strada, però, non determina l’autonomia né la durata durante l’inverno. Sarebbe utile misurare energia disponibile, velocità di ricarica sicura al freddo e durata dopo cicli ripetuti."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione generata con l’IA di una prova invernale di batteria",
+      "Condizioni delle prove elettrochimiche e su strada"
+    ],
+    "referenceLabels": []
+  },
+  "laser-hong-ngoai-vi-dia-nhiet-do-phong": {
+    "title": "Un laser a microdisco emette luce infrarossa continua a temperatura ambiente",
+    "summary": "I ricercatori hanno dimostrato l’emissione laser infrarossa continua a temperatura ambiente con un microdisco di 5,5 µm di diametro. Nature Communications ha pubblicato il lavoro il 27 novembre.",
+    "body": [
+      {
+        "heading": "DUE NUMERI CON SIGNIFICATI DIVERSI",
+        "paragraphs": [
+          "Haotian Zeng e colleghi hanno riportato un’emissione laser continua monomodale a 2,064 µm a temperatura ambiente. Il disco sospeso aveva un diametro di 5,5 µm. Non è la dimensione dell’intero apparato ottico."
+        ]
+      },
+      {
+        "heading": "CHE COSA FANNO I PUNTI QUANTICI",
+        "paragraphs": [
+          "La regione attiva impiega cinque strati di punti quantici di arseniuro di indio su fosfuro di indio. I punti confinano i portatori di carica, aiutando a mantenerli nella regione attiva quando il dispositivo si scalda. Ciò indica una possibile strada verso sorgenti infrarosse compatte per circuiti fotonici."
+        ]
+      },
+      {
+        "heading": "IL RISULTATO A 110 °C È STATO OTTENUTO A IMPULSI",
+        "paragraphs": [
+          "I ricercatori hanno osservato emissione laser fino a 110 °C con eccitazione a impulsi, non in funzionamento continuo. Per il rilevamento ottico pratico restano da verificare potenza di uscita utile, accoppiamento alle guide d’onda e stabilità dopo l’incapsulamento."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione generata con l’IA di un laboratorio di fotonica e di un microdisco",
+      "Dimensioni, lunghezza d’onda e temperatura di prova"
+    ],
+    "referenceLabels": []
+  },
+  "nedo-nhat-ban-thu-nghiem-thu-giu-co2": {
+    "title": "Il Giappone prevede due linee di finanziamento per la cattura industriale della CO₂",
+    "summary": "Il 27 novembre 2026 l’agenzia giapponese NEDO ha preannunciato un bando per avvicinare all’impiego industriale sorbenti solidi e sistemi a membrana per la cattura della CO₂. L’apertura è attesa a fine dicembre; le domande non sono ancora aperte.",
+    "body": [
+      {
+        "heading": "DUE VIE PER I GAS DI SCARICO INDUSTRIALI",
+        "paragraphs": [
+          "NEDO prevede finanziamenti distinti per sorbenti solidi e sistemi a membrana. I primi catturano la CO₂ su un materiale solido per recuperarla in seguito; i secondi la concentrano su un lato quando il gas attraversa la membrana. Entrambe le linee riguardano flussi gassosi con oltre il 10% di CO₂. NEDO cita fra le industrie interessate centrali termoelettriche, chimica, cemento e acciaio."
+        ]
+      },
+      {
+        "heading": "L’ATTENZIONE È SULL’INTERO SISTEMA",
+        "paragraphs": [
+          "NEDO vuole che i gruppi ottimizzino progettazione delle apparecchiature e condizioni di esercizio, non solo un materiale isolato. In un cementificio, per esempio, conterebbero l’energia per tonnellata catturata, la stabilità al variare delle impurità e la facilità d’integrazione dell’unità. Sono modi per valutare un progetto, non impegni di prestazione annunciati da NEDO."
+        ]
+      },
+      {
+        "heading": "CHE COSA SEGUIRE",
+        "paragraphs": [
+          "NEDO prevede circa tre anni per ciascuna linea dall’esercizio 2027, subordinatamente alle decisioni giapponesi di bilancio e di indirizzo. Accetta richieste di consultazione preliminare fino a mezzogiorno, ora giapponese, del 22 dicembre. I requisiti completi saranno pubblicati all’apertura del bando. L’avviso indica una direzione di ricerca industriale, ma non stabilisce se possano candidarsi imprese fuori dal Giappone."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione di un ingegnere che ispeziona un’apparecchiatura di cattura della CO₂",
+      "Le due linee per la cattura della CO₂ nell’avviso NEDO"
+    ],
+    "referenceLabels": []
+  },
+  "eu-cptpp-canh-bao-som-chuoi-cung-ung-ha-noi": {
+    "title": "UE e CPTPP avviano ad Hanoi una rete di allerta precoce per le filiere",
+    "summary": "Nel secondo dialogo su commercio e investimenti del 26 novembre 2026, l’UE e i membri del CPTPP hanno lanciato una rete per individuare e scambiare tempestivamente segnali di interruzione delle filiere. La prima riunione è attesa all’inizio del 2027.",
+    "body": [
+      {
+        "heading": "CHE COSA FA LA RETE",
+        "paragraphs": [
+          "Secondo la Commissione europea, la rete riunirà i funzionari governativi per valutare i rischi, accelerare lo scambio d’informazioni ed esaminare gli effetti a catena delle interruzioni. Permetterà anche di condividere le possibili risposte. È un meccanismo di coordinamento, non un impegno di accesso al mercato, una riduzione dei dazi o una garanzia di accesso delle imprese a una piattaforma dati."
+        ]
+      },
+      {
+        "heading": "CHE COSA PUÒ SEGUIRE IL VIETNAM",
+        "paragraphs": [
+          "L’utilità pratica dipenderà dalla capacità di far arrivare gli avvisi in tempo alle persone giuste per riprogrammare le spedizioni, cambiare percorso o trovare altre forniture. Se una rotta di trasporto si interrompe, per esempio, agli esportatori serve sapere a quale percorso e a quali date si riferisca l’avviso. È un possibile impiego, non una funzione annunciata al lancio."
+        ]
+      },
+      {
+        "heading": "CHE COSA NON SI SA ANCORA",
+        "paragraphs": [
+          "L’annuncio non specifica le soglie di allerta, i campi dati minimi o come le imprese riceverebbero le informazioni. Il dialogo di Hanoi ha affrontato anche commercio digitale, scambio di informazioni sulle misure ambientali connesse al commercio e preparazione di un documento di riferimento sulla filiera e sui servizi logistici. Sono filoni distinti, non condizioni della rete di allerta."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione generata con l’IA di addetti alla logistica davanti a un porto fluviale, non una fotografia documentaria",
+      "Schema illustrativo: individuare, scambiare informazioni, coordinare"
+    ],
+    "referenceLabels": []
+  }
+}
