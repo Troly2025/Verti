@@ -1,6 +1,339 @@
 {
   "articles": [
     {
+      "slug": "viet-nam-han-ngach-trung-gia-cam-2027-to-khai",
+      "category": "wto-news",
+      "originalSourceDate": "2026-12-15",
+      "title": {
+        "vi": "Ai được nhập trứng theo hạn ngạch? Việt Nam đề xuất xếp theo giờ tờ khai",
+        "en": "Who gets Vietnam’s egg import quota, and which declaration comes first?"
+      },
+      "summary": {
+        "vi": "Bộ Công Thương đề xuất phân giao hạn ngạch thuế quan nhập khẩu trứng gia cầm năm 2027 cho thương nhân trực tiếp dùng trứng làm nguyên liệu sản xuất. Dự thảo được Việt Nam thông báo tại WTO ngày 15/12/2026; các thành viên có thể góp ý đến 13/02/2027.",
+        "en": "Vietnam’s Ministry of Industry and Trade proposes allocating its 2027 poultry-egg tariff-rate quota to traders that use the eggs directly in production. Vietnam circulated the draft at the WTO on 15 December 2026; members can comment until 13 February 2027."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Ai thuộc diện được phân giao?",
+            "paragraphs": [
+              "Dự thảo áp dụng với thương nhân trực tiếp sử dụng trứng gia cầm làm nguyên liệu sản xuất. Đây là tiêu chí tiếp cận hạn ngạch thuế quan, không phải một lệnh cấm mọi hình thức nhập khẩu ngoài hạn ngạch."
+            ]
+          },
+          {
+            "heading": "Xét theo tờ khai hải quan",
+            "paragraphs": [
+              "Thứ tự đăng ký tờ khai là căn cứ ưu tiên, không phải ngày doanh nghiệp gửi thư xin hạn ngạch. Theo hồ sơ đánh giá, phần đã khai được trừ vào hạn ngạch; phần không thực nhập hoặc tờ khai không còn giá trị được cộng lại. Dự thảo dẫn chiếu khoản 3 Điều 10 Thông tư 48/2026/TT-BCT."
+            ]
+          },
+          {
+            "heading": "Hạn góp ý không phải ngày mở hạn ngạch",
+            "paragraphs": [
+              "Mốc 13/02/2027 là hạn góp ý trong thông báo WTO. Theo dự thảo, phân giao bắt đầu khi Thông tư có hiệu lực, nhưng ngày hiệu lực còn để trống. Verti không nêu lượng vì các phần hồ sơ công bố dùng đơn vị không nhất quán."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Who would qualify?",
+            "paragraphs": [
+              "The draft limits quota allocation to traders that use poultry eggs directly as production inputs. This is a condition for access to the tariff-rate quota, not a general ban on out-of-quota imports."
+            ]
+          },
+          {
+            "heading": "Priority follows customs registration",
+            "paragraphs": [
+              "The order in which customs declarations are registered determines priority, not the date a trader writes to request quota. The supporting review says declared quantities are deducted and unused amounts return to the balance. The draft refers to Article 10(3) of Circular 48/2026/TT-BCT."
+            ]
+          },
+          {
+            "heading": "The comment deadline is not the opening date",
+            "paragraphs": [
+              "13 February 2027 is the WTO comment deadline. The draft says allocation would begin on its effective date, which it leaves blank. Verti has not quoted the volume because the published documents use inconsistent units."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Bộ Công Thương",
+        "url": "https://moit.gov.vn/upload/2005517/20261209/1_BCT_2026_10635_d9d81.pdf#page=28"
+      },
+      "references": [
+        {
+          "label": {
+            "vi": "Thông báo WTO G/TBT/N/VNM/468",
+            "en": "WTO notification G/TBT/N/VNM/468"
+          },
+          "url": "https://eping.wto.org/en/Search?countryIds=C704&viewData=G%2FTBT%2FN%2FVNM%2F468"
+        },
+        {
+          "label": {
+            "vi": "Thông tư 48/2026/TT-BCT",
+            "en": "Circular 48/2026/TT-BCT"
+          },
+          "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-48-2026-tt-bct-470460.htm"
+        }
+      ],
+      "status": "published",
+      "date": "2026-12-21",
+      "images": [
+        {
+          "src": "/images/viet-nam-han-ngach-trung-gia-cam-2027-to-khai.jpg",
+          "alt": {
+            "vi": "Sắp trứng vào khay, ảnh minh họa tại Uganda, không phải lô hàng tại Việt Nam",
+            "en": "Eggs being arranged in trays in Uganda, illustrative, not a Vietnamese shipment"
+          },
+          "credit": "MUKAAYA ROGERS / Wikimedia Commons, public domain. Resized without cropping."
+        }
+      ]
+    },
+    {
+      "slug": "science-hub-denmark-mo-rong-tuyen-nha-nghien-cuu-quoc-te",
+      "category": "cooperation",
+      "originalSourceDate": "2026-12-16",
+      "title": {
+        "vi": "Đan Mạch gom cơ hội nghiên cứu vào một cổng: ứng viên được lợi gì?",
+        "en": "What do researchers gain when Danish universities share a recruitment hub?"
+      },
+      "summary": {
+        "vi": "Ba quỹ tư nhân gia hạn Science Hub Denmark thêm 3 năm và mở rộng từ 4 lên 6 lĩnh vực. Thay vì phải tự rà từng trường, nhà nghiên cứu có một điểm bắt đầu để tìm nhóm và vị trí đang tuyển.",
+        "en": "Three foundations are extending Science Hub Denmark for three years and expanding it from four to six fields. The shared portal gives researchers one place to begin looking for groups and open positions instead of searching each university separately."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Các trường chia sẻ khâu tìm ứng viên",
+            "paragraphs": [
+              "Đây là cổng chung để giới thiệu môi trường nghiên cứu và đưa người quan tâm đến thông tin tuyển dụng của các trường. Trí tuệ nhân tạo và y sinh là hai lĩnh vực được bổ sung. Quyết định gia hạn duy trì hoạt động của cổng, không tự mở một vị trí ở mọi lĩnh vực. Lundbeck Foundation, Novo Nordisk Foundation và Villum Fonden tài trợ giai đoạn tiếp theo đến 2029."
+            ]
+          },
+          {
+            "heading": "Tạo hồ sơ không đồng nghĩa với ứng tuyển",
+            "paragraphs": [
+              "Theo Quỹ Villum, hơn 300.000 người đã ghé website và gần 18.000 nhà nghiên cứu tạo hồ sơ để nhận thông tin cơ hội. Đó không phải số đơn ứng tuyển hay số người được tuyển."
+            ]
+          },
+          {
+            "heading": "Ứng viên nên xem gì?",
+            "paragraphs": [
+              "Dùng cổng để tìm nhóm, sau đó đối chiếu thông báo tuyển dụng chính thức của trường về chức danh, điều kiện, hạn nộp và hồ sơ. Đây không phải học bổng tập trung hay một đợt tuyển duy nhất."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Universities share the discovery stage",
+            "paragraphs": [
+              "The portal introduces research environments and connects prospective applicants with university vacancies. Artificial intelligence and biomedicine are the two additional fields. Extending the portal does not automatically create vacancies in each discipline. The Lundbeck Foundation, Novo Nordisk Foundation and Villum Foundation are funding the next phase through 2029."
+            ]
+          },
+          {
+            "heading": "Creating a profile is not applying for a job",
+            "paragraphs": [
+              "The Villum Foundation reports more than 300,000 visitors and almost 18,000 researchers creating profiles to stay informed. These are not job applications or appointments."
+            ]
+          },
+          {
+            "heading": "Where applicants should check next",
+            "paragraphs": [
+              "Use the hub to identify a group, then check the actual university vacancy for its role, eligibility, deadline and documents. The hub is neither a central scholarship nor a single recruitment round."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Villum Fonden",
+        "url": "https://villumfonden.dk/en/nyhed/danish-universities-attract-international-research-talent-science-hub-denmark-extended"
+      },
+      "references": [
+        {
+          "label": {
+            "vi": "Cổng Science Hub Denmark",
+            "en": "Science Hub Denmark portal"
+          },
+          "url": "https://research.state-of-denmark.com/about"
+        }
+      ],
+      "status": "published",
+      "date": "2026-12-21",
+      "images": [
+        {
+          "src": "/images/science-hub-denmark-mo-rong-tuyen-nha-nghien-cuu-quoc-te.jpg",
+          "alt": {
+            "vi": "Tòa nhà Đại học Copenhagen, ảnh minh họa, không phải sự kiện công bố",
+            "en": "University of Copenhagen building, illustrative, not the announcement event"
+          },
+          "credit": "Orf3us / Wikimedia Commons, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Resized without cropping."
+        }
+      ]
+    },
+    {
+      "slug": "snis-2027-nhom-viet-tham-gia-nghien-cuu-thuy-si",
+      "category": "cooperation",
+      "title": {
+        "vi": "Nhóm nghiên cứu Việt Nam có thể tham gia đề tài SNIS ở Thụy Sĩ thế nào?",
+        "en": "How can a Vietnamese research team join a Swiss-led SNIS project?"
+      },
+      "summary": {
+        "vi": "Đợt SNIS 2027 nhận hồ sơ sơ bộ đến 13:00 giờ Genève ngày 20/01/2027. Nhóm Việt Nam có thể tham gia một liên danh phù hợp do đầu mối đủ điều kiện tại Thụy Sĩ dẫn dắt, nhưng đây không phải chương trình dành riêng cho Việt Nam.",
+        "en": "The SNIS 2027 call takes preliminary proposals until 13:00 Geneva time on 20 January 2027. A Vietnamese team can participate in a suitable consortium led by an eligible Swiss institution, but the call is not reserved for Vietnam."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Ai đứng đơn và đề tài cần gì?",
+            "paragraphs": [
+              "Chương trình dành cho nhà nghiên cứu từ bậc sau tiến sĩ. Đề tài do một cơ sở Thụy Sĩ đủ điều kiện chủ trì; điều phối viên và đồng điều phối viên phải có việc làm tại cơ sở giáo dục đại học Thụy Sĩ với tỷ lệ tối thiểu 40%, ngoài công việc của dự án. Đề tài phải có tính liên ngành, liên quan nghiên cứu quốc tế và có ít nhất một thành viên từ tổ chức quốc tế hoặc tổ chức phi chính phủ. Hồ sơ viết bằng tiếng Anh."
+            ]
+          },
+          {
+            "heading": "Tài trợ và hai mốc nộp",
+            "paragraphs": [
+              "Khoản tài trợ dự kiến từ 100.000 đến 300.000 CHF cho 24 tháng; chương trình yêu cầu đồng tài trợ bằng tiền hoặc hiện vật ít nhất 25% số xin tài trợ. Mốc 20/01 là hồ sơ sơ bộ. Chỉ nhóm được mời mới nộp bản đầy đủ, với hạn 13:00 giờ Genève ngày 12/05/2027."
+            ]
+          },
+          {
+            "heading": "Tiền lệ có đối tác Việt Nam",
+            "paragraphs": [
+              "SNIS đã công bố dự án PyroScale có một thành viên chính từ Viện Thổ nhưỡng Nông hóa Việt Nam. Tiền lệ này cho thấy khả năng tham gia nhóm nghiên cứu, không bảo đảm quyền đứng đơn hoặc một khoản ngân sách riêng cho đối tác Việt Nam."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Who leads, and what must the project include?",
+            "paragraphs": [
+              "Eligible applicants are postdoctoral-level or more senior researchers. An eligible Swiss institution hosts the project; its coordinator and co-coordinator must each hold at least 40% employment outside the project at a Swiss higher-education institution. Proposals must be interdisciplinary and internationally relevant, include at least one team member from an international organisation or NGO, and be submitted in English."
+            ]
+          },
+          {
+            "heading": "Funding and two separate deadlines",
+            "paragraphs": [
+              "Awards range from CHF 100,000 to CHF 300,000 for 24 months, with cash or in-kind co-funding of at least 25% of the amount requested. 20 January is for preliminary proposals. Only invited teams submit full proposals, by 13:00 Geneva time on 12 May 2027."
+            ]
+          },
+          {
+            "heading": "A precedent involving Vietnam",
+            "paragraphs": [
+              "The SNIS project PyroScale includes a principal team member from Vietnam’s Soil and Fertilizer Institute. This demonstrates participation in a research consortium; it does not establish eligibility to lead the application or guarantee a separate allocation to a Vietnamese partner."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Swiss Network for International Studies",
+        "url": "https://www.snis.ch/funding/"
+      },
+      "references": [
+        {
+          "label": {
+            "vi": "Điều kiện và lịch tại EPFL",
+            "en": "Eligibility and dates at EPFL"
+          },
+          "url": "https://memento.epfl.ch/event/snis-research-funding-2027/"
+        },
+        {
+          "label": {
+            "vi": "Dự án PyroScale",
+            "en": "PyroScale project"
+          },
+          "url": "https://www.snis.ch/projects-details/2025-meylan/r/QMBLjrHAONdmUt"
+        }
+      ],
+      "status": "published",
+      "date": "2026-12-21",
+      "images": [
+        {
+          "src": "/images/snis-2027-nhom-viet-tham-gia-nghien-cuu-thuy-si.jpg",
+          "alt": {
+            "vi": "Tòa nhà chính Đại học Bern, ảnh minh họa; đại học này thực hiện một dự án SNIS với thành viên Việt Nam",
+            "en": "Main building of the University of Bern, illustrative; the university participates in a past SNIS project with a Vietnamese team member"
+          },
+          "credit": "Woudloper / Wikimedia Commons, public domain. Resized without cropping."
+        }
+      ]
+    },
+    {
+      "slug": "empa-go-phat-sang-do-ben-2026",
+      "category": "future-research",
+      "originalSourceDate": "2026-12-18",
+      "title": {
+        "vi": "Gỗ phát sáng có còn bền? Nhóm Empa thử trên nguyên mẫu nhỏ",
+        "en": "Can glowing wood stay strong? Empa examines a small prototype"
+      },
+      "summary": {
+        "vi": "Nhóm của Francis Schwarze tại Empa, Thụy Sĩ, nghiên cứu sự đánh đổi giữa độ phát sáng và tính cơ học của gỗ. Bài báo đăng trực tuyến ngày 18/12/2026 đi kèm hình ảnh nguyên mẫu trang trí nhỏ, không phải một thiết bị chiếu sáng thương mại.",
+        "en": "Francis Schwarze’s team at Empa in Switzerland examined the trade-off between visible light emission and the mechanical properties of wood. The paper, published online on 18 December 2026, shows a small decorative prototype, not a commercial lighting device."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Câu hỏi không chỉ là có sáng hay không",
+            "paragraphs": [
+              "Vật liệu phát ánh sáng nhìn thấy trong bóng tối, nhưng công dụng thực tế còn phụ thuộc độ bền và mức sáng. Nghiên cứu mới xem hai đặc tính cùng nhau thay vì chỉ trình diễn hiệu ứng quang học."
+            ]
+          },
+          {
+            "heading": "Nguyên mẫu nhỏ cho thấy điều gì?",
+            "paragraphs": [
+              "Cảnh của nhóm nghiên cứu cho thấy một vật trang trí phát sáng trong môi trường tối. Hình ảnh minh họa khả năng tạo hiệu ứng thị giác; không chứng minh hiệu suất chiếu sáng, tuổi thọ trong điều kiện sử dụng thực tế hay khả năng chịu tải."
+            ]
+          },
+          {
+            "heading": "Chỗ còn phải kiểm",
+            "paragraphs": [
+              "Muốn đánh giá ứng dụng quy mô lớn cần so sánh độ ổn định và cơ tính ở điều kiện dùng thật. Chưa có cơ sở gọi mẫu này là nguồn sáng thay bóng đèn hoặc vật liệu kết cấu."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "The question is not just whether it glows",
+            "paragraphs": [
+              "Light visible in darkness is one property; strength and useful brightness are others. The new study examines them together rather than treating the optical demonstration as proof of practical performance."
+            ]
+          },
+          {
+            "heading": "What the small prototype shows",
+            "paragraphs": [
+              "The research footage shows a decorative item glowing in a dark setting. That demonstrates a visual effect, not lighting efficiency, service life under practical conditions or load-bearing capability."
+            ]
+          },
+          {
+            "heading": "What remains to be established",
+            "paragraphs": [
+              "Larger-scale use would require testing stability and mechanical performance under real conditions. The prototype is not established as a replacement light source or a structural material."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Matter & Light",
+        "url": "https://doi.org/10.1016/j.matlit.2026.100169"
+      },
+      "references": [
+        {
+          "label": {
+            "vi": "Bài báo và tư liệu bổ sung",
+            "en": "Paper and supplementary media"
+          },
+          "url": "https://www.sciencedirect.com/science/article/pii/S3117584826001699"
+        }
+      ],
+      "status": "published",
+      "date": "2026-12-21",
+      "images": [
+        {
+          "src": "/images/empa-go-phat-sang-do-ben-2026.jpg",
+          "alt": {
+            "vi": "Khung hình thực nghiệm nguyên mẫu trang trí bằng gỗ phát sáng, trích video quay tua nhanh của nhóm nghiên cứu",
+            "en": "Experimental glowing wood ornament, frame from the researchers’ time-lapse"
+          },
+          "credit": "Schwarze and colleagues / Matter & Light, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Time-lapse frame, resized."
+        }
+      ]
+    },
+    {
       "slug": "epfl-lignin-tu-go-lam-giay",
       "status": "published",
       "date": "2026-12-21",
