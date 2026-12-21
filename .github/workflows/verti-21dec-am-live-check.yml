@@ -1,0 +1,44 @@
+name: 'Verti - 21 December read-only live recheck'
+on:
+  push:
+    branches: [main]
+    paths: ['.github/releases/verti-21dec-am-live-check.json']
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Read and compare the live pages without deploying
+        run: |
+          npm run build
+          python3 - <<'PY'
+          from concurrent.futures import ThreadPoolExecutor
+          import hashlib,json,subprocess,re
+          from pathlib import Path
+          paths=json.loads(Path('.github/releases/verti-21dec-am-live-check.json').read_text())['routes']
+          def check(dp):
+              host,p=dp
+              expected=(Path('dist')/p/'index.html').read_bytes()
+              response=subprocess.run(['curl','-SLsS','--max-time','10','-w','\\n%{http_code}',f'https://{host}/{p}?release-recheck=3c37f7f6'],capture_output=True)
+              html,sep,status=response.stdout.rpartition(b'\n')
+              yes=status==b'200' and html==expected
+              lang=p.split('/')[0]
+              actual_lang=bool(re.search(b'<html lang="'+lang.encode()+b'"',html))
+              return host,p,status.decode(errors='replace'),actual_lang,yes
+          needs=[(d,p) for d in ('verti.ch','verti.vn') for p in paths]
+          with ThreadPoolExecutor(max_workers=6) as pool:
+              rows=list(pool.map(check,needs))
+          for row in rows:
+              print(*row,sep=' | ')
+          print('EXACT',sum(row[-1] for row in rows),'OF',len(rows))
+          if not all(row[-1] for row in rows):raise SystemExit(1)
+          PY
