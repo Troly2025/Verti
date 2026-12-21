@@ -1,6 +1,839 @@
 {
   "articles": [
     {
+      "slug": "epfl-lignin-tu-go-lam-giay",
+      "status": "published",
+      "date": "2026-12-21",
+      "originalSourceDate": "2026-12-16",
+      "category": "future-research",
+      "title": {
+        "vi": "Làm giấy rồi, gỗ còn cho được gì?",
+        "en": "What else can wood become?"
+      },
+      "summary": {
+        "vi": "Ở Lausanne, Thụy Sĩ, nhóm của Jeremy Luterbacher tại EPFL đã thử cách giữ lignin không biến đổi quá mạnh khi tách bột giấy. Kết quả công bố trên Nature ngày 16/12/2026, với sự tham gia của Empa, Đại học British Columbia và Đại học Wageningen.",
+        "en": "In Lausanne, Switzerland, Jeremy Luterbacher’s team at EPFL tested a way to preserve lignin during papermaking. The study, published in Nature on 16 December 2026, also involved Empa, the University of British Columbia and Wageningen University."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Phần gỗ thường đem đốt",
+            "paragraphs": [
+              "Lignin là chất kết dính tự nhiên trong thành tế bào gỗ. Khi dăm gỗ được nấu trong môi trường kiềm để tách sợi làm giấy, lignin thường thay đổi cấu trúc và khó dùng làm nguyên liệu hóa học. Nhà máy thường tận dụng phần này để thu năng lượng. Nhóm nghiên cứu dùng axit boric để bảo vệ tạm thời một số vị trí trong lignin trong bước tách bột."
+            ]
+          },
+          {
+            "heading": "Mẫu thử cho thấy điều gì?",
+            "paragraphs": [
+              "Trên 4 loại gỗ, phần lignin được bảo vệ cho lượng phân tử phenolic thu được sau xử lý cao gấp khoảng 2–3 lần mẫu đối chứng không được bảo vệ, theo bài báo. Giấy làm từ bột thu được có độ bền kéo tương đương mẫu giấy Kraft tham chiếu. Nhóm cũng thử dùng lignin thu hồi làm keo gỗ."
+            ]
+          },
+          {
+            "heading": "Chưa phải quy trình thương mại",
+            "paragraphs": [
+              "Đó là thử nghiệm phòng thí nghiệm. Một nhà máy vẫn cần kiểm tra khả năng thu hồi hóa chất, kiểm soát dư lượng và mức tiêu thụ năng lượng ở quy mô lớn. Kết quả không chứng minh nhà máy sẽ giảm chi phí hay phát thải."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What paper mills often burn",
+            "paragraphs": [
+              "Lignin binds wood fibres. In alkaline pulping it can change structure, making it harder to use as chemical feedstock. Mills often use this fraction for energy. The researchers used boric acid to temporarily protect parts of the lignin during pulping."
+            ]
+          },
+          {
+            "heading": "What the samples showed",
+            "paragraphs": [
+              "Across four woods, protected lignin yielded about two to three times as many phenolic building blocks after further processing as unprotected controls, the study reports. Paper made from the recovered pulp showed tensile strength comparable to the Kraft reference. The team also tested recovered lignin as a wood adhesive."
+            ]
+          },
+          {
+            "heading": "Not yet a mill process",
+            "paragraphs": [
+              "The researchers worked at laboratory scale. A mill would still need to verify chemical recovery, residues and energy requirements. The work does not demonstrate lower industrial costs or emissions."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "EPFL",
+        "url": "https://actu.epfl.ch/news/a-new-way-to-get-more-valuable-materials-from-wood/"
+      },
+      "images": [
+        {
+          "src": "/images/epfl-lignin-tu-go-lam-giay.jpg",
+          "alt": {
+            "vi": "Gỗ, bột giấy và lignin trong nghiên cứu của EPFL",
+            "en": "Wood, paper pulp and lignin in the EPFL study"
+          },
+          "credit": "Adrien Buttier / EPFL · CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Resized without crop."
+        }
+      ],
+      "references": [
+        {
+          "label": {
+            "vi": "Nature",
+            "en": "Nature"
+          },
+          "url": "https://www.nature.com/articles/s41586-026-11372-z"
+        }
+      ]
+    },
+    {
+      "slug": "st-almae-laser-quang-aws-ai",
+      "status": "published",
+      "date": "2026-12-21",
+      "originalSourceDate": "2026-12-16",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Vì sao trung tâm dữ liệu AI cần laser? Tín hiệu từ thỏa thuận ST–AWS",
+        "en": "Why AI data centers need lasers: what the ST–AWS deal signals"
+      },
+      "summary": {
+        "vi": "Ngày 16/12/2026 tại Genève, STMicroelectronics công bố thỏa thuận tiếp nhận năng lực laser từ Almae Technologies của Pháp và giới thiệu ST Lumiere. Cùng ngày, hãng công bố thỏa thuận riêng với Amazon Web Services để cung ứng laser cho kết nối quang trong trung tâm dữ liệu AI.",
+        "en": "On 16 December 2026 in Geneva, STMicroelectronics announced a deal to add laser capabilities from France’s Almae Technologies and launched ST Lumiere. A separate announcement the same day covered a laser supply agreement with Amazon Web Services for data-center optical connections."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Điểm nghẽn nằm giữa các máy",
+            "paragraphs": [
+              "Một cụm AI không chỉ cần chíp tính toán nhanh. Máy còn phải chuyển dữ liệu cho nhau đủ nhanh để không chờ. Liên kết quang mang tín hiệu bằng ánh sáng: laser tạo nguồn sáng, mạch quang điều chế tín hiệu, sợi quang vận chuyển và bộ thu chuyển tín hiệu về dạng điện. Dây đồng vẫn hữu ích ở nhiều đường truyền ngắn; quang học không thay tất cả kết nối."
+            ]
+          },
+          {
+            "heading": "ST lấy thêm năng lực gì từ Almae?",
+            "paragraphs": [
+              "Theo ST, thỏa thuận đưa nhân sự nghiên cứu chuyên môn, quyền sử dụng công nghệ độc quyền và năng lực sản xuất hiện có của Almae vào hệ thống của hãng. ST định mở rộng năng lực tại phòng sạch phía nam Paris rồi chuẩn bị sản xuất laser indium phosphide quy mô lớn tại Tours. Hãng cũng đang phát triển đóng gói tiên tiến ở Crolles. Đây không phải thông báo mua toàn bộ công ty Almae."
+            ]
+          },
+          {
+            "heading": "Thỏa thuận thương mại không phải số liệu vận hành",
+            "paragraphs": [
+              "ST mô tả hợp đồng laser với AWS là thỏa thuận thứ hai giữa hai bên, trị giá nhiều tỷ USD và kéo dài nhiều năm, nhưng không nêu giá trị chính xác, sản lượng hoặc lịch giao trong thông cáo. Đây là cam kết cung ứng linh kiện, không phải chứng cứ tất cả trung tâm dữ liệu AWS đã chuyển sang quang, cũng chưa phải số liệu tiết kiệm điện được đo ở các cơ sở đó."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "The bottleneck is between machines",
+            "paragraphs": [
+              "An AI cluster needs more than fast processors. It also needs to move data fast enough to keep them busy. In an optical connection, a laser generates light, an optical circuit modulates it, a fiber carries the signal and a receiver converts it back to electricity. Copper remains useful over many short connections; optics does not replace every cable."
+            ]
+          },
+          {
+            "heading": "What ST is adding from Almae",
+            "paragraphs": [
+              "ST says the agreement brings specialist researchers, an exclusive technology license and existing production capacity into its optical business. It plans to expand capacity at Almae’s cleanroom south of Paris and prepare high-volume production of indium phosphide lasers in Tours, France. Advanced packaging is being developed at Crolles. The announcement does not say ST bought Almae outright."
+            ]
+          },
+          {
+            "heading": "A supply agreement, not operating data",
+            "paragraphs": [
+              "ST describes its second commercial agreement with AWS as a multiyear, multibillion-dollar engagement, without giving an exact value, shipment volumes or a delivery schedule in the release. It is a commitment to supply components, not evidence that every AWS data center has switched to optics or that specific energy savings have been measured there."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Official source",
+        "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-acquires-laser-capabilities-from-almae-and-unveils-st-lumiere-2026-c3430.html"
+      },
+      "images": [
+        {
+          "src": "/images/st-almae-laser-quang-aws-ai.jpg",
+          "alt": {
+            "vi": "Ánh sáng qua cáp quang đơn mode, ảnh minh họa, không phải thiết bị của ST hay AWS",
+            "en": "Light through a single-mode fiber-optic cable, illustrative image, not ST or AWS equipment"
+          },
+          "credit": "Bquast / Wikimedia Commons · CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)"
+        }
+      ],
+      "references": [
+        {
+          "label": {
+            "vi": "Official source",
+            "en": "Official source"
+          },
+          "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers-2026-c3431.html"
+        }
+      ]
+    },
+    {
+      "slug": "twintrial-robot-mo-phong-419-lan",
+      "status": "published",
+      "date": "2026-12-21",
+      "originalSourceDate": "2026-12-16",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Mô phỏng xếp hạng robot đúng, vì sao vẫn phán sai 46%?",
+        "en": "A simulation ranked the robots correctly. Why were 46% of its verdicts wrong?"
+      },
+      "summary": {
+        "vi": "Ngày 16/12/2026, nhóm Qin Zhao cùng các cộng sự tại Đại học Chiết Giang, Ant Group và các trường đối tác đăng bản thảo TwinTrial trên arXiv. Họ ghép từng lần chạy mô phỏng với 419 lần chạy thật để xem nhận định đúng đến đâu, ngoài bảng xếp hạng tổng.",
+        "en": "On 16 December 2026, Qin Zhao and colleagues affiliated with Zhejiang University, Ant Group and partner universities posted TwinTrial on arXiv. The study matched computer simulations against 419 physical robot trials to test whether a good overall ranking meant reliable verdicts on individual attempts."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Thử hai lần bắt đầu từ cùng một tình huống",
+            "paragraphs": [
+              "Nhóm dùng một cánh tay Franka Research 3 trong thiết lập DROID, kiểm ba phương án điều khiển trên bảy tác vụ với các loại vật thể khác nhau. Mỗi lượt mô phỏng dùng hình ảnh đầu của lượt thật tương ứng, vì thế nhóm đối chiếu được kết quả thành công hay thất bại của từng cặp. Các tác giả không nêu một địa điểm phòng thí nghiệm cụ thể trong phần thiết lập chính; tên các cơ quan là thông tin về đơn vị của tác giả, không phải địa chỉ thử nghiệm."
+            ]
+          },
+          {
+            "heading": "Hạng đúng không bảo đảm từng phán quyết đúng",
+            "paragraphs": [
+              "Một mô hình xếp đúng thứ tự ba phương án nhưng đánh giá sai 46% kết quả từng lượt trong phép so sánh được báo cáo. Hai việc khác nhau: mô phỏng có thể nhận ra phương án nào nhìn chung tốt hơn, nhưng vẫn dự báo sai khi một thao tác cụ thể sẽ thành công. Không áp tỷ lệ 46% cho mọi mô hình hay mọi loại robot."
+            ]
+          },
+          {
+            "heading": "Khi nào cần quay lại robot thật?",
+            "paragraphs": [
+              "Mô phỏng có thể giúp sàng lọc phương án trước khi dành thời gian cho thiết bị thật. Nhưng nếu cần quyết định một thao tác riêng có đáng tin cậy hay không, phép thử từng lượt ngoài thực tế vẫn có giá trị. Đây là bản thảo chưa phản biện; kết luận giới hạn trong các mô hình, tác vụ và thiết lập nhóm đã kiểm tra."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Start from the same situation twice",
+            "paragraphs": [
+              "The team evaluated three control policies on seven manipulation tasks using a Franka Research 3 arm in a DROID setup. Each simulated run was paired with a physical trial and started from its initial images. That enabled the researchers to compare success or failure on matching attempts. The main setup description does not identify the lab’s physical location; author affiliations are not a substitute for it."
+            ]
+          },
+          {
+            "heading": "The right ranking can conceal wrong verdicts",
+            "paragraphs": [
+              "One model ranked all three policies in the right order but got 46% of individual verdicts wrong in the reported comparison. The distinction matters: a model may tell which policy tends to do better without being able to say whether a particular attempt succeeded. The 46% figure does not apply to all simulators or every kind of robot."
+            ]
+          },
+          {
+            "heading": "Where real-robot checks still matter",
+            "paragraphs": [
+              "Simulation can help shortlist policies before committing time to equipment. If the decision depends on whether a specific action is reliable, an actual paired trial still matters. This is a preprint, not peer-reviewed evidence that all simulation benchmarks fail; it concerns the models, tasks and setup examined."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Official source",
+        "url": "https://arxiv.org/html/2612.26425v1"
+      },
+      "images": [
+        {
+          "src": "/images/twintrial-robot-mo-phong-419-lan.jpg",
+          "alt": {
+            "vi": "Cánh tay robot Dobot minh họa, không phải robot của nhóm TwinTrial",
+            "en": "Dobot robotic arm for illustration, not the TwinTrial robot"
+          },
+          "credit": "DangerAlpha / Wikimedia Commons · CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)"
+        }
+      ]
+    },
+    {
+      "slug": "luxembourg-sysforming-thu-bo-nghich-luu-luoi-dien",
+      "status": "published",
+      "date": "2026-12-21",
+      "originalSourceDate": "2026-12-17",
+      "category": "future-research",
+      "title": {
+        "vi": "Ai thử các bộ nghịch lưu cùng giữ nhịp lưới điện?",
+        "en": "Who tests whether grid-forming inverters can work together?"
+      },
+      "summary": {
+        "vi": "Quỹ Nghiên cứu Quốc gia Luxembourg (FNR) công bố ngày 17/12/2026 khoản cam kết 295.000 EUR cho SysForming, do Pedro Rodriguez chủ trì tại Viện Khoa học và Công nghệ Luxembourg (LIST). Dự án dự kiến 18 tháng để chuẩn bị dịch vụ thử nghiệm khả năng phối hợp của thiết bị tạo lưới.",
+        "en": "On 17 December 2026, Luxembourg’s National Research Fund (FNR) announced a €295,000 commitment to SysForming, led by Pedro Rodriguez at the Luxembourg Institute of Science and Technology (LIST). The proposed 18-month project aims to turn existing laboratory capability into a service that tests how grid-forming equipment works together."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Vì sao thử từng thiết bị chưa đủ?",
+            "paragraphs": [
+              "Khi nhiều nguồn tái tạo và pin nối vào lưới qua bộ biến đổi điện, một số bộ nghịch lưu tạo lưới có thể duy trì tham chiếu điện áp và tần số. Nhưng các bộ điều khiển của nhiều nhà cung cấp không nhất thiết phản ứng giống nhau khi điện áp hay tần số thay đổi. Hiệu năng của từng thiết bị riêng không tự động bảo đảm hành vi tốt của cả hệ thống."
+            ]
+          },
+          {
+            "heading": "LIST đề xuất thử ở cấp hệ thống",
+            "paragraphs": [
+              "SysForming sẽ phát triển từ năng lực đã kiểm trong phòng thí nghiệm, mức độ sẵn sàng công nghệ 5 (TRL 5), lên mục tiêu dịch vụ thử lặp lại ở TRL 6. Nhóm muốn kết nối thiết bị thật hoặc bộ điều khiển thật với lưới mô phỏng theo thời gian thực, rồi ghi lại hành vi dưới các tình huống thử nhất quán. Dự án dự kiến có diễn tập và một thử nghiệm với khách hàng bên ngoài trong môi trường kiểm soát."
+            ]
+          },
+          {
+            "heading": "Chưa phải dịch vụ chứng nhận",
+            "paragraphs": [
+              "Con số 295.000 EUR là cam kết của FNR trong bảng kết quả có cột ghi kèm khoản MECO EiR; không cộng thêm một khoản 50.000 EUR vào con số này. Khả năng đánh giá trước chứng nhận là mục tiêu dự án, không phải giấy chứng nhận, doanh thu hay bằng chứng dịch vụ đã bán ra."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Passing on its own is not enough",
+            "paragraphs": [
+              "When renewables and batteries connect through power electronics, some grid-forming inverters can establish voltage and frequency references. Controllers from different suppliers may respond differently when those signals shift. Passing a test as an individual device does not establish how the devices will behave as a system."
+            ]
+          },
+          {
+            "heading": "LIST wants to test at system level",
+            "paragraphs": [
+              "The project starts from a laboratory capability assessed at Technology Readiness Level 5 and targets a repeatable service at level 6. The team plans to couple physical equipment or controllers to a real-time grid simulation and measure their responses under comparable conditions. Rehearsals and an outside-customer sandbox pilot are part of the project plans."
+            ]
+          },
+          {
+            "heading": "Pre-certification is not certification",
+            "paragraphs": [
+              "The FNR results table lists €295,000 in a column that notes MECO EiR funding; do not add a further €50,000 to that published figure. A service to help prepare evidence for certification is the intended outcome. The award does not mean the service has launched, a device has been certified or sales have been made."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Official source",
+        "url": "https://www.fnr.lu/results-2026-2-trek-jump-call/"
+      },
+      "images": [
+        {
+          "src": "/images/luxembourg-sysforming-thu-bo-nghich-luu-luoi-dien.jpg",
+          "alt": {
+            "vi": "Bộ nghịch lưu điện mặt trời thương mại, ảnh minh họa, không phải thiết bị thử SysForming",
+            "en": "Commercial solar inverter, for illustration; not SysForming test equipment"
+          },
+          "credit": "Pedalito / Wikimedia Commons · CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)"
+        }
+      ]
+    },
+    {
+      "slug": "perovskite-lop-hai-chieu-chon-spin-yonsei",
+      "status": "published",
+      "date": "2026-12-21",
+      "originalSourceDate": "2026-12-20",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Một lớp chọn spin giúp pin perovskite đạt 25,13% trong phòng thí nghiệm",
+        "en": "A spin-selective layer lifts a lab perovskite cell to 25.13%"
+      },
+      "summary": {
+        "vi": "Nhóm Đại học Yonsei tại Seoul cùng Virginia Tech và Đại học Bắc Carolina tại Chapel Hill so sánh hai tế bào pin perovskite 3D/2D. Mẫu có lớp hai chiều chọn spin đạt hiệu suất 25,13%, cao hơn mẫu đối chứng 0,75 điểm phần trăm.",
+        "en": "A team at Yonsei University in Seoul, with Virginia Tech and the University of North Carolina at Chapel Hill, compared two 3D/2D perovskite cells. The spin-selective sample reached 25.13% efficiency, 0.75 percentage points above the control."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Một lớp mỏng, hai mẫu đối chứng",
+            "paragraphs": [
+              "Trong nghiên cứu đăng ngày 20/12/2026 trên Communications Materials, Junwoo Lee, Jaehyun Son và các đồng nghiệp so sánh hai cấu trúc pin perovskite lai 3D/2D. Khác biệt được chú ý nằm ở lớp perovskite hai chiều: một mẫu dùng lớp có tính đối quang, còn mẫu tương đương dùng lớp không có tính đối quang. Hai dạng đối quang có thể hình dung như bàn tay trái và bàn tay phải: là ảnh gương nhưng không chồng khít."
+            ]
+          },
+          {
+            "heading": "Vì sao điện tích thoát ra tốt hơn?",
+            "paragraphs": [
+              "Lớp hai chiều có thể là rào cản đối với dòng điện tích. Nhóm dùng phép đo quang phát quang phân giải theo thời gian với ánh sáng phân cực tròn để nghiên cứu vai trò của spin. Họ diễn giải rằng lớp chọn spin làm giảm một con đường tái hợp khiến điện tích không được thu về, nhờ đó thu điện tích hiệu quả hơn trong thiết kế họ thử."
+            ]
+          },
+          {
+            "heading": "25,13% nghĩa là gì?",
+            "paragraphs": [
+              "Hiệu suất chuyển đổi điện của mẫu đối quang là 25,13%, so với 24,38% ở đối chứng, chênh 0,75 điểm phần trăm. Nhóm báo cáo độ ổn định vận hành tốt hơn trong thử nghiệm. Đây là so sánh tế bào trong phòng thí nghiệm, không phải số đo tấm pin thương mại, kỷ lục mô-đun hay bằng chứng về tuổi thọ ngoài trời. Câu hỏi tiếp theo là lớp này có còn hiệu quả khi chế tạo trên diện tích lớn hay không."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "One thin layer, two test cells",
+            "paragraphs": [
+              "In a Communications Materials study published on 20 December 2026, Junwoo Lee, Jaehyun Son and colleagues compared two hybrid 3D/2D perovskite solar cells. The distinguishing feature was their two-dimensional layer: one cell used a chiral form and the counterpart an achiral one. Left and right hands are a useful analogy for chirality: mirror images that cannot be superimposed."
+            ]
+          },
+          {
+            "heading": "Why more charge reaches the contacts",
+            "paragraphs": [
+              "A thin two-dimensional layer can make it harder for charge carriers to pass. The team used time-resolved measurements of circularly polarized photoluminescence to examine the role of spin. The authors interpret their results as selective transport that suppresses a recombination pathway, allowing the cell to collect charge more effectively."
+            ]
+          },
+          {
+            "heading": "What 25.13% does and does not mean",
+            "paragraphs": [
+              "The chiral cell converted 25.13% of the incident light power to electricity, versus 24.38% for the control, a difference of 0.75 percentage points. The authors also found better operational stability in their tests. Neither result establishes a commercial-module record or outdoor lifetime; the study compared laboratory cells, and the effect still needs to be established at larger manufacturing scales."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Communications Materials / Lee, Son, Jang et al.",
+        "url": "https://www.nature.com/articles/s43246-026-01472-8"
+      },
+      "images": [
+        {
+          "src": "/images/perovskite-lop-hai-chieu-chon-spin-yonsei.jpg",
+          "alt": {
+            "vi": "Mẫu pin perovskite tại NREL, ảnh minh họa, không phải mẫu nghiên cứu Yonsei",
+            "en": "Illustrative NREL perovskite cell, not the Yonsei study specimen"
+          },
+          "credit": "ChalisaSom / Wikimedia Commons · CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), resized without crop."
+        }
+      ]
+    },
+    {
+      "slug": "oxit-crom-ky-uc-tren-nhiet-do-neel",
+      "status": "published",
+      "date": "2026-12-21",
+      "originalSourceDate": "2026-12-20",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "Tinh thể ôxit crôm giữ dấu vết điện trường ngay cả khi mất trật tự từ",
+        "en": "A chromium oxide crystal remembers an electric field above its magnetic ordering temperature"
+      },
+      "summary": {
+        "vi": "Đại học California tại Riverside cho thấy tinh thể Cr₂O₃ vẫn giữ dấu vết sau khi điện trường bị ngắt ở trên nhiệt độ Néel. Dấu vết ảnh hưởng đến hướng trật tự từ khi làm nguội.",
+        "en": "A University of California, Riverside team finds that a Cr₂O₃ crystal retains a reversible trace of an electric field above its Néel temperature, influencing how magnetic order returns on cooling."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Thí nghiệm ở Riverside",
+            "paragraphs": [
+              "Josiah Keagy, Sumukh Mahesh, Wei-Cheng Liao và Jing Shi tại Đại học California ở Riverside, Hoa Kỳ, công bố thí nghiệm ngày 20/12/2026 trên npj Quantum Materials. Đối tượng là tinh thể khối ôxit crôm Cr₂O₃. Trên nhiệt độ Néel, vật liệu không còn trật tự phản sắt từ dài hạn như ở nhiệt độ thấp hơn."
+            ]
+          },
+          {
+            "heading": "Điện trường để lại dấu vết nào?",
+            "paragraphs": [
+              "Ở trên ngưỡng này, nhóm đặt điện trường đủ mạnh rồi ngắt. Sau đó họ làm nguội trong từ trường, không còn điện trường ngoài, và đo đáp ứng từ điện của mẫu. Hướng trật tự khi nguội ngược với phép làm nguội trong cả điện trường lẫn từ trường theo cách thông thường. Trạng thái do điện trường gây ra có thể đảo và xóa, đồng thời dần suy giảm ở nhiệt độ cao."
+            ]
+          },
+          {
+            "heading": "Chưa phải ô nhớ điện tử",
+            "paragraphs": [
+              "Các tác giả cho rằng một trạng thái phân cực gần bề mặt có thể giải thích sai lệch nội tại, nhưng chưa khẳng định đó là cơ chế duy nhất. Công trình là phép đo trên tinh thể trong những điều kiện cụ thể: vẫn dùng từ trường ở bước làm nguội, chưa chế tạo chíp nhớ dùng được. Giá trị hiện tại là chỉ ra có thể định hướng trật tự từ ở một giai đoạn trước khi trật tự đó xuất hiện."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "A crystal tested in Riverside",
+            "paragraphs": [
+              "On 20 December 2026, Josiah Keagy, Sumukh Mahesh, Wei-Cheng Liao and Jing Shi of the University of California, Riverside published their bulk Cr₂O₃ crystal results in npj Quantum Materials. Above the Néel temperature, the crystal lacks the long-range antiferromagnetic order present below it."
+            ]
+          },
+          {
+            "heading": "An electric field leaves a trace",
+            "paragraphs": [
+              "The researchers applied a sufficiently strong electric field above that threshold, then switched it off. They cooled the crystal in a magnetic field without an applied electric field, and read its magnetoelectric response. The ordered orientation was opposite to the one obtained by the usual cooling procedure with both fields applied. The induced state was reversible and erasable, and relaxed at elevated temperatures."
+            ]
+          },
+          {
+            "heading": "Why this is not a memory chip",
+            "paragraphs": [
+              "A metastable, surface-associated polar state is consistent with the data, but the study does not establish it as the only possible cause. The experiment still used a magnetic field during cooling; it is not a demonstration of a finished memory chip. It reveals that the later magnetic ordering can be influenced before that order has formed."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "npj Quantum Materials / Keagy, Mahesh, Liao & Shi",
+        "url": "https://www.nature.com/articles/s41535-026-00972-7"
+      },
+      "images": [
+        {
+          "src": "/images/oxit-crom-ky-uc-tren-nhiet-do-neel.jpg",
+          "alt": {
+            "vi": "Sơ đồ phép đo Cr₂O₃, không phải bộ nhớ thương mại",
+            "en": "Cr₂O₃ measurement diagram, not a commercial memory device"
+          },
+          "credit": "Sơ đồ gốc Verti / Original Verti diagram, based on the cited study."
+        }
+      ]
+    },
+    {
+      "slug": "mace-mdp-du-doan-pho-phan-tu-vat-lieu",
+      "status": "published",
+      "date": "2026-12-21",
+      "originalSourceDate": "2026-12-20",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "AI dự đoán dấu vân tay quang phổ của vật liệu hữu cơ như thế nào?",
+        "en": "How can AI predict the spectral fingerprints of organic materials?"
+      },
+      "summary": {
+        "vi": "Nhóm Đại học Bayreuth, Viện Fritz Haber và UCL xây dựng một mô hình cho hai dạng đáp ứng điện của phân tử. Bộ dữ liệu hơn 1,8 triệu phép tính cho phép thử dự đoán phổ và phân biệt dạng tinh thể mà không đồng nghĩa với 1,8 triệu phép đo thực.",
+        "en": "Researchers at Bayreuth, the Fritz Haber Institute and UCL built a model for two forms of molecular electric response. Its dataset of more than 1.8 million calculated responses supports tests of spectral and crystal-form prediction, not a claim of 1.8 million measurements."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Từ đáp ứng điện tới phổ vật liệu",
+            "paragraphs": [
+              "Nature Communications đăng nghiên cứu của Nils Gönnheimer, Karsten Reuter, Venkat Kapil và Johannes T. Margraf ngày 20/12/2026. Nhóm liên kết Trung tâm Công nghệ Pin bang Bayern ở Bayreuth, Viện Fritz Haber tại Berlin và University College London. Họ xây dựng MACE-MDP để ước tính mômen lưỡng cực và khả năng đám mây điện tử bị biến dạng khi có điện trường, kể cả khi đáp ứng thay đổi theo hướng."
+            ]
+          },
+          {
+            "heading": "Hơn 1,8 triệu dữ liệu đến từ đâu?",
+            "paragraphs": [
+              "Bộ dữ liệu SPICE-α bao gồm hơn 1,8 triệu phép tính đáp ứng điện trường trên các môi trường phân tử và pha ngưng tụ. Đó là dữ liệu mô phỏng từ các phép tính vật lý, không phải 1,8 triệu mẫu đã đo trong phòng thí nghiệm. Nhóm kiểm tra khả năng chuyển từ phân tử nhỏ sang các phân tử lớn hơn và tinh thể phân tử."
+            ]
+          },
+          {
+            "heading": "Dùng để sàng lọc, không thay phép đo",
+            "paragraphs": [
+              "Các phép thử do tác giả báo cáo cho thấy mô hình có thể hỗ trợ dự đoán phổ hồng ngoại, phổ Raman và nhận biết các cách sắp xếp tinh thể khác nhau của cùng một chất. Phổ giống như một dấu vân tay dùng để phân biệt cấu trúc. Ứng dụng có thể là chọn ứng viên cho nghiên cứu vật liệu chức năng trước khi đo thật. Kết quả không chứng minh mọi vật liệu đều được dự đoán đúng, hay tự nó cải thiện hiệu năng pin."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "From electrical response to a spectral fingerprint",
+            "paragraphs": [
+              "Nature Communications published the study by Nils Gönnheimer, Karsten Reuter, Venkat Kapil and Johannes T. Margraf on 20 December 2026. The work connects the Bavarian Center for Battery Technology in Bayreuth, the Fritz Haber Institute in Berlin and University College London. Their MACE-MDP model estimates both the separation of charge within a molecule and how easily its electron cloud is displaced by an electric field, including directional differences."
+            ]
+          },
+          {
+            "heading": "Where 1.8 million data points come from",
+            "paragraphs": [
+              "SPICE-α contains more than 1.8 million electric-field response calculations covering molecular and condensed-phase environments. The records are outputs of physics calculations, not 1.8 million measurements on physical specimens. The authors tested how far the model could transfer from smaller molecules to larger systems and molecular crystals."
+            ]
+          },
+          {
+            "heading": "Screen first, measure next",
+            "paragraphs": [
+              "The team reports that the model can predict infrared and Raman spectra and help distinguish structures in which the same molecules pack differently. A spectrum can act as a fingerprint for a material structure. The practical promise is to shortlist functional materials for follow-up analysis. The study does not show universal predictive accuracy, replace measurements or demonstrate an improvement in battery performance."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Nature Communications / Gönnheimer, Reuter, Kapil & Margraf",
+        "url": "https://www.nature.com/articles/s41467-026-80460-5"
+      },
+      "images": [
+        {
+          "src": "/images/mace-mdp-du-doan-pho-phan-tu-vat-lieu.jpg",
+          "alt": {
+            "vi": "Máy quang phổ Raman, ảnh minh họa; không phải thiết bị nhóm MACE-MDP dùng để tạo dữ liệu",
+            "en": "Illustrative Raman spectrometer; not an instrument used to produce the model's training data"
+          },
+          "credit": "IOM Leipzig / Wikimedia Commons · CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)."
+        }
+      ]
+    },
+    {
+      "slug": "openai-etched-toi-uu-xu-ly-ai-mot-phep-tinh",
+      "status": "published",
+      "date": "2026-12-21",
+      "originalSourceDate": "2026-12-18",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "AI tối ưu phần mềm cho chíp Etched: 97% là trần của phép tính nào?",
+        "en": "AI optimizes software for Etched chips: what does 97% actually measure?"
+      },
+      "summary": {
+        "vi": "Ngày 18/12/2026, OpenAI công bố thử nghiệm cùng Etched: một đoạn tính toán đạt 97% trần ước tính sau 28 giờ. Một thử nghiệm khác tăng 14,2% thông lượng xử lý đầu vào mỗi chíp, không phải mức tăng của toàn hệ thống.",
+        "en": "On 18 December 2026, OpenAI reported a test with Etched: one inference operation reached 97% of its estimated ceiling after 28 hours. In a separate test, input-processing throughput per chip rose 14.2%; neither figure measures whole-system gains."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Hai hãng thử gì?",
+            "paragraphs": [
+              "OpenAI ngày 18/12/2026 công bố kết quả phối hợp với Etched, hãng phát triển phần cứng xử lý AI. Hai bên dùng mô hình AI để phát triển và tối ưu phần mềm suy luận trên kiến trúc Etched. Nguồn công bố không nêu địa điểm thử nghiệm. Công việc được mô tả như một thử nghiệm phát triển, không phải dữ liệu vận hành của trung tâm dữ liệu."
+            ]
+          },
+          {
+            "heading": "Hai phép thử, hai mẫu số",
+            "paragraphs": [
+              "Trong phép thử đầu, một đoạn tính toán liên quan đến Kimi-K3 đạt 97% mức trần hiệu năng ước tính của chính khối lượng công việc đó sau 28 giờ. Đây là trần theo giới hạn tính toán và băng thông bộ nhớ, không phải tốc độ của cả chíp. Trong một bài thử riêng trên phần mềm Kimi-K3 đã được tối ưu trước, hãng báo thông lượng xử lý đầu vào trên mỗi chíp tăng 14,2% sau 30 giờ. Xử lý đầu vào là giai đoạn đọc phần yêu cầu trước khi tạo câu trả lời."
+            ]
+          },
+          {
+            "heading": "Điều còn phải kiểm",
+            "paragraphs": [
+              "Các số liệu do bên tham gia tự công bố và gắn với phần cứng, phần mềm và phép thử cụ thể. Không cộng hai tỷ lệ, cũng không suy ra câu trả lời nhanh hơn 97%, điện năng giảm tương ứng hoặc tất cả mô hình đều được lợi. Giá trị đáng theo dõi nằm ở việc phần mềm có thể được điều chỉnh nhanh cho một thiết kế chíp chưa quen, chứ không phải lời hứa về tốc độ dịch vụ."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What OpenAI and Etched tested",
+            "paragraphs": [
+              "On 18 December 2026, OpenAI published results of a collaboration with Etched, an AI hardware developer. They used AI to develop and tune inference software for Etched’s architecture. The announcement did not identify the test location. It described development tests, not data from the operation of a customer data centre."
+            ]
+          },
+          {
+            "heading": "Two tests with different baselines",
+            "paragraphs": [
+              "In the first test, one part of Kimi-K3’s computation reached 97% of the estimated performance ceiling for that workload after 28 hours. The ceiling reflects limits on available computation and memory bandwidth; it is not a whole-chip speed measure. In a separate test starting from previously optimized Kimi-K3 software, input-processing throughput per chip increased by 14.2% after 30 hours. Input processing, or prefill, is the phase that handles the prompt before the model generates an answer."
+            ]
+          },
+          {
+            "heading": "What the benchmarks do not establish",
+            "paragraphs": [
+              "The companies are reporting their own results for specified hardware, software and tests. The percentages cannot be added, and do not show a 97% reduction in response time, a corresponding energy saving or gains for every model. The finding to watch is whether software can be brought up to speed more quickly for a new chip design, not a promise of faster service."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "OpenAI / From better models to faster inference with Etched",
+        "url": "https://openai.com/index/faster-inference-with-etched/"
+      },
+      "images": [
+        {
+          "src": "/images/openai-etched-toi-uu-xu-ly-ai-mot-phep-tinh.jpg",
+          "alt": {
+            "vi": "Máy chủ NASA, ảnh minh họa; không phải phần cứng Etched",
+            "en": "Illustrative NASA server racks, not Etched hardware"
+          },
+          "credit": "NASA C-2006-1850 · Public domain."
+        }
+      ]
+    },
+    {
+      "slug": "google-model-specializer-76-phan-tram-luot-thu",
+      "status": "published",
+      "date": "2026-12-21",
+      "originalSourceDate": "2026-12-18",
+      "category": "frontier-tech",
+      "title": {
+        "vi": "AI giúp chỉnh AI: 76% trong phép thử của Google nghĩa là gì?",
+        "en": "AI helps tune AI: what did Google’s 76% actually count?"
+      },
+      "summary": {
+        "vi": "Ngày 18/12/2026, Peggy Bui và Andy Gao của Google Research giới thiệu Model Specializer trên trang của nhóm. Trong thí nghiệm mô phỏng, kết quả trên dữ liệu kiểm tra tốt lên ở 76% số lượt chạy của 5 tác vụ chính. Đây không phải độ chính xác 76%, cũng không phải mức tăng hiệu năng 76%.",
+        "en": "On 18 December 2026, Google Research’s Peggy Bui and Andy Gao introduced Model Specializer on the group’s blog. In simulated experiments, results on held-out data improved in 76% of runs on five main tasks. That does not mean 76% accuracy or a 76% increase in performance."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Một nguyên mẫu dành cho chuyên gia lĩnh vực",
+            "paragraphs": [
+              "Nhóm Google Research thử cách giúp người am hiểu một lĩnh vực điều chỉnh mô hình ngôn ngữ cho bài toán của mình. Model Specializer là nguyên mẫu nghiên cứu hỗ trợ rà dữ liệu và đánh giá liệu bản điều chỉnh có tốt hơn mô hình ban đầu hay không. Ví dụ, nếu một loại bình luận có hại rất hiếm, một mô hình có thể có điểm chính xác tổng thể cao chỉ vì gần như luôn đoán bình luận là an toàn. Điểm cao như vậy không chứng minh nó làm được việc cần làm."
+            ]
+          },
+          {
+            "heading": "13 bộ dữ liệu không phải mẫu số của 76%",
+            "paragraphs": [
+              "Blog Google Research và phần phương pháp của bản thảo mô tả 13 bộ dữ liệu trong môi trường phát triển mô phỏng. Trong đó, 5 tác vụ chính được chạy tổng cộng 50 lượt. Nhóm báo cáo rằng ở 76% số lượt này, bản điều chỉnh cho kết quả tốt hơn mô hình chưa điều chỉnh trên dữ liệu để riêng cho kiểm tra. Một lượt «tốt hơn» có thể tăng ít hoặc nhiều; 76% không cho biết mức tăng."
+            ]
+          },
+          {
+            "heading": "Chưa phải kết quả triển khai thực tế",
+            "paragraphs": [
+              "Những người dùng trong thử nghiệm được mô phỏng. Các con số do nhóm phát triển báo cáo, chưa cho thấy nguyên mẫu sẽ cải thiện với tỷ lệ tương tự khi chuyên gia dùng dữ liệu của một cơ quan thật. Bản thảo trên arXiv là báo cáo nghiên cứu, không phải đánh giá độc lập hay chứng nhận cho một sản phẩm."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "A research prototype for domain experts",
+            "paragraphs": [
+              "Google Research explored whether people who know a subject can get help adapting a language model to a specific problem. Model Specializer is a research prototype that checks the data and evaluates whether an adjusted model beats the original. Consider harmful comments: if they are very rare, a model can score well on overall accuracy simply by calling almost everything safe. That score would tell us little about the job the model is meant to do."
+            ]
+          },
+          {
+            "heading": "The 13 datasets are not the denominator of 76%",
+            "paragraphs": [
+              "The Google Research post and the paper’s methods describe a simulated development environment with 13 datasets. The team reports 50 runs across five main tasks and says results on held-out data improved over the untuned baseline in 76% of those runs. A run can improve by a little or a lot; the 76% figure does not measure the size of that gain."
+            ]
+          },
+          {
+            "heading": "What a simulation cannot establish",
+            "paragraphs": [
+              "The study simulated its users. The developers’ own results do not establish that domain experts would see the same improvement rate with real organizational data. The arXiv preprint reports a research experiment, not an independent assessment or certification of a product."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Google Research",
+        "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/"
+      },
+      "images": [
+        {
+          "src": "/images/google-model-specializer-76-phan-tram-luot-thu.jpg",
+          "alt": {
+            "vi": "Phòng máy tại Universal AI University ở Karjat, Ấn Độ; ảnh minh họa, không phải phòng nghiên cứu Google",
+            "en": "Computer lab at Universal AI University in Karjat, India; illustrative photograph, not a Google laboratory"
+          },
+          "credit": "ManoBV16 / Wikimedia Commons · CC0 1.0"
+        }
+      ],
+      "references": [
+        {
+          "label": {
+            "vi": "Google Research",
+            "en": "Google Research"
+          },
+          "url": "https://arxiv.org/html/2612.25603v2"
+        }
+      ]
+    },
+    {
+      "slug": "thuy-si-thiet-bi-y-te-my-du-thao-fda",
+      "status": "published",
+      "date": "2026-12-21",
+      "originalSourceDate": "2026-12-14",
+      "category": "wto-news",
+      "title": {
+        "vi": "Có hồ sơ FDA, thiết bị y tế vào Thụy Sĩ được chưa?",
+        "en": "Does an FDA decision open the Swiss market?"
+      },
+      "summary": {
+        "vi": "Tại Bern, Hội đồng Liên bang Thụy Sĩ ngày 11/12/2026 mở tham vấn về một lối vào bổ sung cho thiết bị y tế đang bán hợp pháp ở Mỹ. Thụy Sĩ thông báo dự thảo tới WTO ngày 14/12. Đây không phải công nhận tự động và chưa có hiệu lực.",
+        "en": "In Bern on 11 December 2026, the Swiss Federal Council opened a consultation on an additional route for medical devices already legally marketed in the United States. Switzerland notified the draft to the WTO on 14 December. It does not provide automatic recognition and is not in force."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Một lối vào bổ sung, không thay dấu CE",
+            "paragraphs": [
+              "Cơ quan đánh giá ở Thụy Sĩ có thể xem xét kết quả đánh giá của Mỹ để tránh lặp lại công việc. Dự thảo không biến hồ sơ của FDA thành giấy phép Thụy Sĩ và không cấp quyền bán tại EU. Con đường theo dấu CE vẫn giữ nguyên."
+            ]
+          },
+          {
+            "heading": "Yêu cầu an toàn và hiệu năng vẫn áp dụng",
+            "paragraphs": [
+              "Phương án phân theo rủi ro. Nhà sản xuất tự công bố phù hợp cho nhóm rủi ro thấp; với nhóm rủi ro trung bình hoặc cao, một tổ chức được chỉ định tham gia đánh giá. Dự thảo không áp dụng cho thiết bị chẩn đoán in vitro."
+            ]
+          },
+          {
+            "heading": "Hai hạn góp ý khác nhau",
+            "paragraphs": [
+              "Thông báo G/TBT/N/CHE/311 có hạn góp ý WTO 12/02/2027 theo ePing. Tham vấn do Thụy Sĩ tổ chức kết thúc 25/03/2027. Không mốc nào là ngày hiệu lực. (Trích nguồn wto.org; đối chiếu FOPH và Fedlex.)"
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "An extra route, not a replacement for CE marking",
+            "paragraphs": [
+              "Swiss assessors could consider US findings to avoid duplicating work. The draft would not turn an FDA decision into Swiss clearance, confer a CE mark or allow sale in the European Union. The CE route would stay in place."
+            ]
+          },
+          {
+            "heading": "Safety and performance requirements remain",
+            "paragraphs": [
+              "The draft differentiates devices by risk. A manufacturer would declare conformity for lower-risk devices; a designated body would take part for medium- and higher-risk devices. In vitro diagnostic devices are outside this proposal."
+            ]
+          },
+          {
+            "heading": "Two separate comment deadlines",
+            "paragraphs": [
+              "The WTO ePing entry for G/TBT/N/CHE/311 lists 12 February 2027 for comments. The Swiss consultation runs until 25 March 2027. Neither is an effective date."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "WTO – dự thảo / draft",
+        "url": "https://members.wto.org/crnattachments/2026/TBT/CHE/26_06656_00_f.pdf"
+      },
+      "images": [
+        {
+          "src": "/images/thuy-si-thiet-bi-y-te-my-du-thao-fda.jpg",
+          "alt": {
+            "vi": "Màn hình thiết bị y tế trong buổi diễn tập, ảnh minh họa, không phải thiết bị trong dự thảo",
+            "en": "Illustrative monitor from a clinical exercise, not a device covered by the proposal"
+          },
+          "credit": "James Stenberg / US Navy · Public domain."
+        }
+      ],
+      "references": [
+        {
+          "label": {
+            "vi": "Swiss FOPH",
+            "en": "Swiss FOPH"
+          },
+          "url": "https://www.bag.admin.ch/en/md-motion-mueller"
+        },
+        {
+          "label": {
+            "vi": "Fedlex",
+            "en": "Fedlex"
+          },
+          "url": "https://fedlex.data.admin.ch/eli/dl/proj/2026/85/cons_1"
+        }
+      ]
+    },
+    {
+      "slug": "msca-staff-exchanges-2027-viet-nam-thuy-si",
+      "status": "published",
+      "date": "2026-12-21",
+      "originalSourceDate": "2026-12-15",
+      "category": "cooperation",
+      "title": {
+        "vi": "Việt Nam và Thụy Sĩ có thể trao đổi nhân sự nghiên cứu ra sao?",
+        "en": "Can Viet Nam and Switzerland exchange researchers?"
+      },
+      "summary": {
+        "vi": "Ngày 15/12/2026, Ủy ban châu Âu mở đợt Staff Exchanges 2027 thuộc chương trình Horizon Europe, với ngân sách dự kiến 95,15 triệu euro cho toàn đợt. Hạn nộp là 13/04/2027 lúc 17:00 giờ Genève và Brussels, tức 22:00 Việt Nam.",
+        "en": "On 15 December 2026 the European Commission opened the 2027 Staff Exchanges call under Horizon Europe. The indicative €95.15 million is for the whole call. Proposals are due on 13 April 2027 at 17:00 in Brussels and Geneva, or 22:00 in Viet Nam."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Liên danh chứ không phải hồ sơ cá nhân",
+            "paragraphs": [
+              "Ít nhất 3 pháp nhân độc lập ở 3 nước; trong đó có ít nhất 2 pháp nhân ở hai nước EU hoặc liên kết khác nhau. Cần đối chiếu cơ cấu học thuật và ngoài học thuật. Hình thức này có thể gồm nhà nghiên cứu và nhân sự hỗ trợ, cử đi 1–12 tháng rồi trở về tổ chức ban đầu."
+            ]
+          },
+          {
+            "heading": "Một cặp Việt Nam–Thụy Sĩ chưa đủ",
+            "paragraphs": [
+              "Thụy Sĩ liên kết với Horizon Europe. Việt Nam nằm trong nhóm nước có thể được tài trợ khi cử nhân sự sang EU hoặc nước liên kết, tùy điều kiện đợt gọi. Không được coi hai tổ chức ở hai nước là một liên danh tự đủ điều kiện."
+            ]
+          },
+          {
+            "heading": "Mốc cần đối chiếu",
+            "paragraphs": [
+              "Mã đợt gọi: HORIZON-MSCA-2027-SE-01-01. Trang của Ủy ban châu Âu nêu buổi hỏi đáp 01/02/2027; cần kiểm đường vào chính thức trước khi dự. Đợt tuyển đang mở không có nghĩa một dự án cụ thể đã được cấp vốn."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "The consortium applies",
+            "paragraphs": [
+              "At least three independent legal entities in three countries are needed, including two in different EU Member States or Associated Countries. Academic and non-academic composition matters. Outgoing researchers and project support staff can be seconded for 1–12 months and then return to their sending organisation."
+            ]
+          },
+          {
+            "heading": "A Swiss–Vietnamese pair alone is not enough",
+            "paragraphs": [
+              "Switzerland is associated to Horizon Europe. Viet Nam is listed among countries eligible for support to send staff to an EU or Associated Country, subject to the call conditions. A pair of institutions in these two countries alone does not meet the minimum."
+            ]
+          },
+          {
+            "heading": "What to check",
+            "paragraphs": [
+              "The topic is HORIZON-MSCA-2027-SE-01-01. The European Commission lists a Q&A on 1 February 2027; confirm the access link before relying on it. An open call is not a funding award."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "European Commission – Staff Exchanges 2027",
+        "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/funding/msca-staff-exchanges-2027"
+      },
+      "images": [
+        {
+          "src": "/images/msca-staff-exchanges-2027-viet-nam-thuy-si.jpg",
+          "alt": {
+            "vi": "Nhà nghiên cứu xem tài liệu cùng nhau, ảnh tư liệu minh họa",
+            "en": "Illustrative archive photograph of researchers reviewing documents"
+          },
+          "credit": "Rhoda Baer / US National Cancer Institute · Public domain."
+        }
+      ],
+      "references": [
+        {
+          "label": {
+            "vi": "Horizon Europe – participation list",
+            "en": "Horizon Europe – participation list"
+          },
+          "url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/list-3rd-country-participation_horizon-euratom_en.pdf"
+        }
+      ]
+    },
+    {
       "slug": "wto-tro-cap-nghe-ca-bay-tuan-dam-phan-2027",
       "status": "published",
       "date": "2026-12-20",
