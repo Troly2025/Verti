@@ -1,0 +1,321 @@
+{
+  "epfl-lignin-tu-go-lam-giay": {
+    "title": "Che cos’altro si può ricavare dal legno?",
+    "summary": "A Losanna, in Svizzera, il gruppo di Jeremy Luterbacher all’EPFL ha sperimentato un modo per preservare la lignina durante la produzione della carta. Lo studio, pubblicato su Nature il 16 dicembre 2026, ha coinvolto anche l’Empa, l’Università della Columbia Britannica e l’Università di Wageningen.",
+    "body": [
+      {
+        "heading": "Ciò che spesso le cartiere bruciano",
+        "paragraphs": [
+          "La lignina tiene unite le fibre del legno. Nel processo di separazione della pasta in ambiente alcalino, la sua struttura può cambiare e renderla più difficile da usare come materia prima chimica. Le cartiere impiegano spesso questa frazione per produrre energia. I ricercatori hanno usato acido borico per proteggere temporaneamente alcune parti della lignina durante l’estrazione della pasta."
+        ]
+      },
+      {
+        "heading": "Che cosa hanno mostrato i campioni",
+        "paragraphs": [
+          "Secondo lo studio, su quattro tipi di legno la lignina protetta ha prodotto, dopo un’ulteriore lavorazione, una quantità di composti fenolici di base pari a circa 2–3 volte quella dei campioni di controllo non protetti. La carta ricavata dalla pasta recuperata aveva una resistenza a trazione paragonabile a quella della carta kraft di riferimento. Il gruppo ha anche sperimentato la lignina recuperata come adesivo per il legno."
+        ]
+      },
+      {
+        "heading": "Non ancora un processo da cartiera",
+        "paragraphs": [
+          "I ricercatori hanno lavorato su scala di laboratorio. In cartiera andrebbero ancora verificati il recupero dei prodotti chimici, la gestione dei residui e il fabbisogno energetico. Lo studio non dimostra una riduzione dei costi industriali o delle emissioni."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Legno, pasta di cellulosa e lignina nello studio dell’EPFL"
+    ],
+    "referenceLabels": [
+      "Nature"
+    ]
+  },
+  "st-almae-laser-quang-aws-ai": {
+    "title": "Perché i centri dati per l’IA hanno bisogno di laser: il segnale dell’accordo ST–AWS",
+    "summary": "Il 16 dicembre 2026, a Ginevra, STMicroelectronics ha annunciato un accordo per integrare le competenze della francese Almae Technologies nel settore dei laser e ha lanciato ST Lumiere. In un annuncio separato lo stesso giorno, ha reso noto un accordo con Amazon Web Services per fornire laser destinati ai collegamenti ottici nei centri dati.",
+    "body": [
+      {
+        "heading": "Il collo di bottiglia è tra le macchine",
+        "paragraphs": [
+          "A un gruppo di calcolo per l’IA non bastano processori veloci: occorre trasferire i dati abbastanza rapidamente da mantenerli operativi. In un collegamento ottico il laser genera la luce, un circuito ottico la modula, una fibra trasporta il segnale e il ricevitore lo riconverte in segnale elettrico. Il rame resta utile per molti collegamenti a breve distanza: l’ottica non sostituisce ogni cavo."
+        ]
+      },
+      {
+        "heading": "Che cosa ST acquisisce da Almae",
+        "paragraphs": [
+          "Secondo ST, l’accordo porta nella sua attività nel settore ottico ricercatori specializzati, una licenza tecnologica esclusiva e capacità produttiva già esistente. L’azienda prevede di ampliare la capacità nella camera bianca di Almae a sud di Parigi e di preparare a Tours la produzione su larga scala di laser al fosfuro di indio. A Crolles è in sviluppo il packaging avanzato. L’annuncio non dice che ST abbia acquistato l’intera Almae."
+        ]
+      },
+      {
+        "heading": "Un accordo di fornitura, non dati operativi",
+        "paragraphs": [
+          "ST descrive il proprio secondo accordo commerciale con AWS come un impegno pluriennale da diversi miliardi di dollari, senza specificare nel comunicato il valore esatto, i volumi o il calendario delle consegne. È un impegno a fornire componenti, non la prova che tutti i centri dati di AWS siano passati alle connessioni ottiche o che in quei siti siano stati misurati specifici risparmi energetici."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Luce in un cavo in fibra ottica monomodale. Immagine illustrativa, non un dispositivo di ST o AWS."
+    ],
+    "referenceLabels": [
+      "Fonte ufficiale"
+    ]
+  },
+  "twintrial-robot-mo-phong-419-lan": {
+    "title": "La simulazione ha ordinato correttamente i metodi di controllo. Perché ha sbagliato il 46% dei singoli esiti?",
+    "summary": "Il 16 dicembre 2026 Qin Zhao e colleghi dell’Università dello Zhejiang, di Ant Group e di università partner hanno pubblicato TwinTrial su arXiv. Lo studio abbina le simulazioni a 419 prove con un robot reale per capire se una buona classifica complessiva implichi anche previsioni affidabili sui singoli tentativi.",
+    "body": [
+      {
+        "heading": "Partire due volte dalla stessa situazione",
+        "paragraphs": [
+          "Il gruppo ha valutato 3 strategie di controllo su 7 compiti di manipolazione con un braccio Franka Research 3 in una configurazione DROID. Ogni simulazione era abbinata a una prova fisica e partiva dalle immagini iniziali corrispondenti. I ricercatori potevano così confrontare successo e fallimento per ogni coppia di tentativi. La descrizione della configurazione non indica dove si trovasse il laboratorio: le affiliazioni degli autori non bastano a determinarlo."
+        ]
+      },
+      {
+        "heading": "Una classifica corretta può nascondere previsioni sbagliate",
+        "paragraphs": [
+          "Un modello ha ordinato correttamente tutte e tre le strategie, ma ha sbagliato il 46% degli esiti individuali nel confronto riportato. La differenza è importante: un modello può individuare la strategia che in generale funziona meglio senza saper dire se un tentativo specifico è andato a buon fine. Il 46% non vale per tutti i simulatori o per ogni tipo di robot."
+        ]
+      },
+      {
+        "heading": "Quando serve ancora una verifica con il robot reale",
+        "paragraphs": [
+          "La simulazione può restringere il numero di strategie da provare prima di impiegare l’attrezzatura. Se però la decisione dipende dall’affidabilità di una singola azione, conta ancora la verifica con la prova fisica abbinata. È un preprint, non una dimostrazione sottoposta a revisione paritaria del fallimento di tutti i test di simulazione: riguarda i modelli, i compiti e la configurazione esaminati."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Braccio robotico Dobot a scopo illustrativo, non il robot usato nello studio TwinTrial."
+    ],
+    "referenceLabels": []
+  },
+  "luxembourg-sysforming-thu-bo-nghich-luu-luoi-dien": {
+    "title": "Chi verifica se gli inverter che formano la rete riescono a lavorare insieme?",
+    "summary": "Il 17 dicembre 2026 il Fondo nazionale della ricerca del Lussemburgo (FNR) ha annunciato un impegno di 295.000 euro per SysForming, guidato da Pedro Rodriguez al Luxembourg Institute of Science and Technology (LIST). Il progetto proposto, della durata di 18 mesi, punta a trasformare una capacità di laboratorio già esistente in un servizio per verificare come interagiscono i dispositivi che formano la rete.",
+    "body": [
+      {
+        "heading": "Non basta superare il test da soli",
+        "paragraphs": [
+          "Quando fonti rinnovabili e batterie si collegano attraverso dispositivi di elettronica di potenza, alcuni inverter possono stabilire i riferimenti di tensione e frequenza della rete. I sistemi di controllo di produttori diversi possono reagire diversamente quando questi segnali cambiano. Il superamento di un test su un singolo dispositivo non dice come si comporterà l’insieme."
+        ]
+      },
+      {
+        "heading": "Il LIST vuole fare le prove a livello di sistema",
+        "paragraphs": [
+          "Il progetto parte da una capacità di laboratorio valutata al livello 5 di maturità tecnologica (TRL) e punta a un servizio ripetibile al livello 6. Il gruppo prevede di collegare apparecchiature fisiche o controllori a una rete simulata in tempo reale e misurarne le risposte in condizioni comparabili. I piani comprendono esercitazioni e una prova pilota in ambiente controllato con un cliente esterno."
+        ]
+      },
+      {
+        "heading": "La preparazione alla certificazione non è una certificazione",
+        "paragraphs": [
+          "Nella tabella dei risultati del FNR, i 295.000 euro compaiono in una colonna che menziona il contributo MECO EiR: al dato pubblicato non vanno aggiunti altri 50.000 euro. L’obiettivo è un servizio che aiuti a raccogliere evidenze per la certificazione. Il finanziamento non implica che il servizio sia già attivo, che un dispositivo sia certificato o che siano state effettuate vendite."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Inverter solare commerciale, a scopo illustrativo. Non è l’apparecchiatura di prova SysForming."
+    ],
+    "referenceLabels": []
+  },
+  "perovskite-lop-hai-chieu-chon-spin-yonsei": {
+    "title": "Uno strato selettivo per lo spin porta una cella in perovskite al 25,13% in laboratorio",
+    "summary": "Una squadra dell’Università Yonsei di Seul, con Virginia Tech e l’Università della Carolina del Nord a Chapel Hill, ha confrontato due celle in perovskite 3D/2D. Il campione selettivo per lo spin ha raggiunto un’efficienza del 25,13%, superiore di 0,75 punti percentuali al controllo.",
+    "body": [
+      {
+        "heading": "Uno strato sottile, due celle di prova",
+        "paragraphs": [
+          "In uno studio pubblicato il 20 dicembre 2026 su Communications Materials, Junwoo Lee, Jaehyun Son e colleghi hanno confrontato due celle solari ibride in perovskite 3D/2D. A distinguerle era lo strato bidimensionale: una cella usava una forma chirale, l’altra una forma achirale. Per capire la chiralità, si pensi alla mano destra e alla sinistra: sono immagini speculari che non si possono sovrapporre."
+        ]
+      },
+      {
+        "heading": "Perché più carica raggiunge i contatti",
+        "paragraphs": [
+          "Uno strato bidimensionale sottile può ostacolare il passaggio dei portatori di carica. Il gruppo ha usato misure di fotoluminescenza a polarizzazione circolare risolte nel tempo per studiare il ruolo dello spin. Secondo l’interpretazione degli autori, il trasporto selettivo attenua un meccanismo di ricombinazione e consente alla cella di raccogliere la carica in modo più efficiente."
+        ]
+      },
+      {
+        "heading": "Che cosa dice, e non dice, il 25,13%",
+        "paragraphs": [
+          "La cella chirale ha convertito in elettricità il 25,13% della potenza luminosa incidente, contro il 24,38% del controllo, con una differenza di 0,75 punti percentuali. Nelle loro prove, gli autori hanno anche riscontrato una maggiore stabilità operativa. Nessuno dei due risultati stabilisce un record per moduli commerciali o una durata in esterno: lo studio confronta celle di laboratorio e l’effetto resta da verificare su scala produttiva più ampia."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Cella in perovskite del NREL a scopo illustrativo, non il campione usato dal gruppo di Yonsei."
+    ],
+    "referenceLabels": []
+  },
+  "oxit-crom-ky-uc-tren-nhiet-do-neel": {
+    "title": "Un cristallo di ossido di cromo conserva la traccia di un campo elettrico oltre la temperatura di ordinamento magnetico",
+    "summary": "Un gruppo dell’Università della California a Riverside ha osservato che un cristallo di Cr₂O₃ conserva una traccia reversibile di un campo elettrico sopra la sua temperatura di Néel, influenzando il modo in cui l’ordine magnetico ritorna con il raffreddamento.",
+    "body": [
+      {
+        "heading": "Un cristallo studiato a Riverside",
+        "paragraphs": [
+          "Il 20 dicembre 2026 Josiah Keagy, Sumukh Mahesh, Wei-Cheng Liao e Jing Shi, dell’Università della California a Riverside, hanno pubblicato su npj Quantum Materials i risultati ottenuti su un cristallo massivo di Cr₂O₃. Sopra la temperatura di Néel, il cristallo perde l’ordine antiferromagnetico a lungo raggio presente sotto quella soglia."
+        ]
+      },
+      {
+        "heading": "Un campo elettrico lascia una traccia",
+        "paragraphs": [
+          "I ricercatori hanno applicato un campo elettrico abbastanza intenso sopra la soglia e poi lo hanno spento. Hanno raffreddato il cristallo in un campo magnetico, senza un campo elettrico applicato, e ne hanno misurato la risposta magnetoelettrica. L’orientamento dell’ordine risultava opposto a quello ottenuto con il raffreddamento abituale, in presenza di entrambi i campi. Lo stato indotto era reversibile, si poteva cancellare e svaniva gradualmente a temperature elevate."
+        ]
+      },
+      {
+        "heading": "Perché non è un chip di memoria",
+        "paragraphs": [
+          "Uno stato polare metastabile associato alla superficie è compatibile con i dati, ma lo studio non dimostra che sia l’unica spiegazione possibile. L’esperimento richiedeva ancora un campo magnetico durante il raffreddamento e non dimostra l’esistenza di un chip di memoria funzionante. Mostra che è possibile influenzare il successivo ordine magnetico prima che si formi."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schema di misura del Cr₂O₃, non un dispositivo di memoria commerciale."
+    ],
+    "referenceLabels": []
+  },
+  "mace-mdp-du-doan-pho-phan-tu-vat-lieu": {
+    "title": "Come può l’IA prevedere le impronte spettrali dei materiali organici?",
+    "summary": "Ricercatori di Bayreuth, dell’Istituto Fritz Haber e dell’University College London hanno sviluppato un modello per due tipi di risposta elettrica delle molecole. L’insieme di dati comprende oltre 1,8 milioni di risposte calcolate e consente di mettere alla prova le previsioni degli spettri e delle forme cristalline: non si tratta di 1,8 milioni di misure.",
+    "body": [
+      {
+        "heading": "Dalla risposta elettrica all’impronta spettrale",
+        "paragraphs": [
+          "Il 20 dicembre 2026 Nature Communications ha pubblicato lo studio di Nils Gönnheimer, Karsten Reuter, Venkat Kapil e Johannes T. Margraf. Il lavoro unisce il Centro bavarese per la tecnologia delle batterie di Bayreuth, l’Istituto Fritz Haber di Berlino e l’University College London. Il loro modello MACE-MDP stima sia la separazione delle cariche nella molecola sia quanto facilmente un campo elettrico ne sposti la nube elettronica, tenendo conto anche della direzione."
+        ]
+      },
+      {
+        "heading": "Da dove arrivano gli oltre 1,8 milioni di dati",
+        "paragraphs": [
+          "SPICE-α contiene oltre 1,8 milioni di risposte a campi elettrici calcolate per ambienti molecolari e in fase condensata. I dati sono il risultato di calcoli fisici, non di misure su 1,8 milioni di campioni reali. Gli autori hanno verificato fino a che punto il modello potesse passare da molecole più piccole a sistemi più grandi e a cristalli molecolari."
+        ]
+      },
+      {
+        "heading": "Prima la selezione, poi la misura",
+        "paragraphs": [
+          "Secondo il gruppo, il modello può prevedere spettri infrarossi e Raman e aiutare a distinguere strutture nelle quali le stesse molecole si dispongono in modo diverso. Uno spettro può fungere da impronta digitale della struttura di un materiale. L’uso più promettente è selezionare materiali funzionali da analizzare in seguito. Lo studio non dimostra una capacità predittiva universale, non sostituisce le misure e non prova che migliorino le prestazioni delle batterie."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Spettrometro Raman a scopo illustrativo, non lo strumento usato per produrre i dati di addestramento del modello."
+    ],
+    "referenceLabels": []
+  },
+  "openai-etched-toi-uu-xu-ly-ai-mot-phep-tinh": {
+    "title": "L’IA ottimizza il software dei chip Etched: che cosa misura davvero il 97%?",
+    "summary": "Il 18 dicembre 2026 OpenAI ha illustrato una prova con Etched: dopo 28 ore, un’operazione di inferenza ha raggiunto il 97% del proprio limite stimato. In un’altra prova, la capacità di elaborare l’input per unità di tempo e per chip è aumentata del 14,2%. Nessuno dei due dati misura il guadagno dell’intero sistema.",
+    "body": [
+      {
+        "heading": "Che cosa hanno provato OpenAI ed Etched",
+        "paragraphs": [
+          "Il 18 dicembre 2026 OpenAI ha pubblicato i risultati di una collaborazione con Etched, che sviluppa hardware per l’IA. I due gruppi hanno usato l’IA per sviluppare e ottimizzare il software d’inferenza per l’architettura di Etched. L’annuncio non specifica dove si siano svolte le prove. Si tratta di test di sviluppo, non di dati operativi provenienti dal centro dati di un cliente."
+        ]
+      },
+      {
+        "heading": "Due prove con riferimenti diversi",
+        "paragraphs": [
+          "Nella prima prova, una parte del calcolo di Kimi-K3 ha raggiunto dopo 28 ore il 97% del limite di prestazione stimato per quello specifico carico di lavoro. Il limite dipende dalla capacità di calcolo disponibile e dalla banda di memoria: non misura la velocità dell’intero chip. In una prova separata, partendo da software Kimi-K3 già ottimizzato, la capacità di elaborare l’input per unità di tempo e per chip è aumentata del 14,2% dopo 30 ore. L’elaborazione dell’input, detta prefill, è la fase che gestisce la richiesta prima che il modello generi una risposta."
+        ]
+      },
+      {
+        "heading": "Che cosa non dimostrano i benchmark",
+        "paragraphs": [
+          "Le aziende riportano risultati propri, relativi a hardware, software e prove specifici. Le percentuali non si possono sommare e non indicano una riduzione del 97% del tempo di risposta, un risparmio energetico corrispondente o un guadagno per tutti i modelli. Il dato interessante è la possibilità di adattare più rapidamente il software a un nuovo progetto di chip, non una promessa di servizio più veloce."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Rack di server della NASA a scopo illustrativo, non hardware di Etched."
+    ],
+    "referenceLabels": []
+  },
+  "google-model-specializer-76-phan-tram-luot-thu": {
+    "title": "L’IA aiuta a tarare l’IA: che cosa conta il 76% di Google?",
+    "summary": "Il 18 dicembre 2026 Peggy Bui e Andy Gao di Google Research hanno presentato Model Specializer sul blog del gruppo. Negli esperimenti simulati, i risultati su dati riservati al test sono migliorati nel 76% delle prove relative a 5 compiti principali. Non significa un’accuratezza del 76% né un aumento delle prestazioni del 76%.",
+    "body": [
+      {
+        "heading": "Un prototipo di ricerca per chi conosce la materia",
+        "paragraphs": [
+          "Google Research ha studiato se si possa aiutare chi ha competenze in un ambito ad adattare un modello linguistico a un problema specifico. Model Specializer è un prototipo che controlla i dati e valuta se il modello adattato superi quello originale. Prendiamo i commenti dannosi: se sono molto rari, un modello può ottenere un’accuratezza complessiva alta dichiarando innocuo quasi tutto. Quel punteggio direbbe poco sul compito che il modello dovrebbe svolgere."
+        ]
+      },
+      {
+        "heading": "I 13 insiemi di dati non sono il denominatore del 76%",
+        "paragraphs": [
+          "Il blog di Google Research e i metodi del preprint descrivono un ambiente di sviluppo simulato con 13 insiemi di dati. Il gruppo riporta 50 prove sui 5 compiti principali e afferma che, nel 76% di queste, i risultati sui dati riservati al test sono migliorati rispetto al modello non adattato. Una prova può migliorare di poco o di molto: il 76% non misura l’entità del miglioramento."
+        ]
+      },
+      {
+        "heading": "Che cosa non può dimostrare una simulazione",
+        "paragraphs": [
+          "Nello studio gli utenti erano simulati. I risultati riportati dagli stessi sviluppatori non dimostrano che specialisti del settore otterrebbero la stessa frequenza di miglioramento con i dati reali di un’organizzazione. Il preprint su arXiv riferisce un esperimento di ricerca, non una valutazione indipendente né una certificazione di prodotto."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Aula informatica della Universal AI University di Karjat, in India. Foto illustrativa, non un laboratorio di Google."
+    ],
+    "referenceLabels": [
+      "Google Research"
+    ]
+  },
+  "thuy-si-thiet-bi-y-te-my-du-thao-fda": {
+    "title": "Una decisione della FDA apre il mercato svizzero?",
+    "summary": "L’11 dicembre 2026, a Berna, il Consiglio federale svizzero ha aperto una consultazione su un percorso aggiuntivo per i dispositivi medici già commercializzati legalmente negli Stati Uniti. La Svizzera ha notificato il progetto all’Organizzazione mondiale del commercio (OMC) il 14 dicembre. Il testo non prevede il riconoscimento automatico e non è in vigore.",
+    "body": [
+      {
+        "heading": "Un percorso in più, non un’alternativa che sostituisce la marcatura CE",
+        "paragraphs": [
+          "Gli organismi di valutazione svizzeri potrebbero tenere conto dei risultati statunitensi per evitare duplicazioni. Il progetto non trasformerebbe una decisione della FDA in un’autorizzazione svizzera, non conferirebbe la marcatura CE e non consentirebbe la vendita nell’Unione europea. Il percorso della marcatura CE resterebbe in vigore."
+        ]
+      },
+      {
+        "heading": "Restano i requisiti di sicurezza e prestazione",
+        "paragraphs": [
+          "Il progetto distingue i dispositivi in base al rischio. Per quelli a rischio più basso, il fabbricante dichiarerebbe la conformità; per quelli a rischio medio o più alto parteciperebbe un organismo designato. I dispositivi medico-diagnostici in vitro non rientrano nella proposta."
+        ]
+      },
+      {
+        "heading": "Due scadenze distinte per le osservazioni",
+        "paragraphs": [
+          "La scheda ePing dell’OMC per la notifica G/TBT/N/CHE/311 indica il 12 febbraio 2027 quale termine per presentare osservazioni. La consultazione svizzera si chiude il 25 marzo 2027. Nessuna di queste date è una data di entrata in vigore."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Monitor in un’esercitazione clinica, a scopo illustrativo. Non è un dispositivo oggetto della proposta."
+    ],
+    "referenceLabels": [
+      "Ufficio federale della sanità pubblica (UFSP)",
+      "Fedlex"
+    ]
+  },
+  "msca-staff-exchanges-2027-viet-nam-thuy-si": {
+    "title": "Vietnam e Svizzera possono scambiarsi ricercatori?",
+    "summary": "Il 15 dicembre 2026 la Commissione europea ha aperto il bando Staff Exchanges 2027 nell’ambito di Orizzonte Europa. Il bilancio indicativo di 95,15 milioni di euro riguarda l’intero bando. Le proposte vanno presentate entro il 13 aprile 2027 alle 17:00 a Bruxelles e Ginevra, le 22:00 in Vietnam.",
+    "body": [
+      {
+        "heading": "La domanda la presenta il consorzio",
+        "paragraphs": [
+          "Servono almeno tre soggetti giuridici indipendenti in tre paesi. Di questi, almeno due devono avere sede in due paesi diversi, ciascuno Stato membro dell’UE o paese associato. Conta anche la composizione accademica e non accademica. Ricercatori e personale di supporto al progetto possono essere distaccati da 1 a 12 mesi e poi rientrare presso l’organizzazione di provenienza."
+        ]
+      },
+      {
+        "heading": "Due enti, uno svizzero e uno vietnamita, non bastano",
+        "paragraphs": [
+          "La Svizzera è associata a Orizzonte Europa. Il Vietnam figura tra i paesi ammissibili al sostegno per inviare personale in uno Stato membro dell’UE o in un paese associato, nel rispetto delle condizioni del bando. Due enti di questi due paesi, da soli, non raggiungono la soglia minima."
+        ]
+      },
+      {
+        "heading": "Che cosa verificare",
+        "paragraphs": [
+          "Il codice del bando è HORIZON-MSCA-2027-SE-01-01. La Commissione europea indica una sessione di domande e risposte il 1° febbraio 2027; prima di farvi affidamento, controllare il link ufficiale di accesso. Un bando aperto non è un finanziamento già assegnato."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Foto d’archivio a scopo illustrativo: ricercatori esaminano alcuni documenti."
+    ],
+    "referenceLabels": [
+      "Orizzonte Europa – elenco dei paesi partecipanti"
+    ]
+  }
+}

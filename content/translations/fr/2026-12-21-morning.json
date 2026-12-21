@@ -1,0 +1,321 @@
+{
+  "epfl-lignin-tu-go-lam-giay": {
+    "title": "Que peut-on tirer du bois, en plus du papier ?",
+    "summary": "À Lausanne, en Suisse, l’équipe de Jeremy Luterbacher à l’EPFL a testé une méthode pour préserver la lignine lors de la fabrication du papier. Publiée dans Nature le 16 décembre 2026, l’étude a également associé l’Empa, l’Université de la Colombie-Britannique et l’Université de Wageningue.",
+    "body": [
+      {
+        "heading": "Ce que les papeteries brûlent souvent",
+        "paragraphs": [
+          "La lignine lie les fibres du bois. Lors de la mise en pâte en milieu alcalin, sa structure peut changer, ce qui complique son utilisation comme matière première pour la chimie. Les papeteries utilisent souvent cette fraction pour produire de l’énergie. Les chercheurs ont utilisé de l’acide borique pour protéger temporairement certaines parties de la lignine pendant la mise en pâte."
+        ]
+      },
+      {
+        "heading": "Ce que montrent les échantillons",
+        "paragraphs": [
+          "Sur quatre types de bois, la lignine protégée a donné, après un traitement supplémentaire, environ deux à trois fois plus de molécules phénoliques servant de briques chimiques que les témoins non protégés, indique l’étude. Le papier fabriqué à partir de la pâte récupérée présentait une résistance à la traction comparable à celle du papier kraft de référence. L’équipe a aussi testé la lignine récupérée comme colle pour le bois."
+        ]
+      },
+      {
+        "heading": "Pas encore un procédé industriel",
+        "paragraphs": [
+          "Les chercheurs ont travaillé à l’échelle du laboratoire. Une papeterie devrait encore vérifier la récupération des produits chimiques, les résidus et les besoins énergétiques. Ces travaux ne démontrent pas de réduction des coûts industriels ni des émissions."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Bois, pâte à papier et lignine dans l’étude de l’EPFL"
+    ],
+    "referenceLabels": [
+      "Nature"
+    ]
+  },
+  "st-almae-laser-quang-aws-ai": {
+    "title": "Pourquoi les centres de données d’IA ont besoin de lasers : ce que révèle l’accord ST–AWS",
+    "summary": "Le 16 décembre 2026 à Genève, STMicroelectronics a annoncé un accord pour intégrer des capacités dans le domaine des lasers de l’entreprise française Almae Technologies et a lancé ST Lumiere. Une annonce distincte, le même jour, portait sur un accord de fourniture de lasers à Amazon Web Services pour les liaisons optiques de ses centres de données.",
+    "body": [
+      {
+        "heading": "Le goulet d’étranglement se situe entre les machines",
+        "paragraphs": [
+          "Une grappe de calcul pour l’IA ne se contente pas de processeurs rapides : il faut aussi déplacer les données assez vite pour les alimenter en continu. Dans une liaison optique, un laser émet de la lumière, un circuit optique la module, une fibre transporte le signal et un récepteur le convertit en signal électrique. Le cuivre reste utile pour de nombreuses liaisons courtes ; l’optique ne remplace pas tous les câbles."
+        ]
+      },
+      {
+        "heading": "Ce que ST intègre grâce à Almae",
+        "paragraphs": [
+          "Selon ST, l’accord apporte à ses activités optiques des chercheurs spécialisés, une licence technologique exclusive et des capacités de production existantes. L’entreprise prévoit d’augmenter les capacités de la salle blanche d’Almae au sud de Paris et de préparer la production à grande échelle de lasers en phosphure d’indium à Tours, en France. L’intégration avancée des composants est en cours de développement à Crolles. L’annonce ne dit pas que ST a racheté l’ensemble d’Almae."
+        ]
+      },
+      {
+        "heading": "Un accord de fourniture, pas des données d’exploitation",
+        "paragraphs": [
+          "ST présente son deuxième accord commercial avec AWS comme un engagement sur plusieurs années représentant plusieurs milliards de dollars, sans préciser le montant exact, les volumes d’expédition ni le calendrier de livraison. Il s’agit d’un engagement à fournir des composants, et non d’une preuve que tous les centres de données d’AWS sont passés à l’optique ou que des économies d’énergie précises y ont été mesurées."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Lumière dans un câble à fibre optique monomode ; image d’illustration, sans équipement de ST ni d’AWS"
+    ],
+    "referenceLabels": [
+      "Source officielle"
+    ]
+  },
+  "twintrial-robot-mo-phong-419-lan": {
+    "title": "La simulation a bien classé les méthodes de pilotage du robot. Pourquoi s’est-elle trompée dans 46 % de ses verdicts ?",
+    "summary": "Le 16 décembre 2026, Qin Zhao et ses collègues affiliés à l’Université du Zhejiang, à Ant Group et à des universités partenaires ont déposé TwinTrial sur arXiv. L’étude a confronté des simulations informatiques à 419 essais réalisés sur un robot pour savoir si un bon classement global permettait de juger chaque tentative de façon fiable.",
+    "body": [
+      {
+        "heading": "Repartir deux fois de la même situation",
+        "paragraphs": [
+          "L’équipe a évalué trois stratégies de commande sur sept tâches de manipulation, à l’aide d’un bras Franka Research 3 dans une configuration DROID. Chaque essai simulé était associé à un essai physique et partait des images prises au début de celui-ci. Les chercheurs ont ainsi pu comparer les réussites et les échecs sur des tentatives appariées. La description principale du dispositif n’indique pas où se trouve le laboratoire ; les affiliations des auteurs ne permettent pas de le déduire."
+        ]
+      },
+      {
+        "heading": "Un bon classement peut masquer des verdicts erronés",
+        "paragraphs": [
+          "L’un des modèles a classé les trois stratégies dans le bon ordre, mais s’est trompé dans 46 % de ses verdicts individuels dans la comparaison présentée. La distinction est importante : un modèle peut indiquer quelle stratégie tend à être la meilleure sans pouvoir déterminer si une tentative précise a réussi. Ce chiffre de 46 % ne vaut ni pour tous les simulateurs ni pour tous les types de robots."
+        ]
+      },
+      {
+        "heading": "Quand les essais sur un robot réel restent importants",
+        "paragraphs": [
+          "La simulation peut aider à présélectionner des stratégies avant de mobiliser du matériel. Si la décision dépend de la fiabilité d’une action précise, il reste utile de réaliser l’essai physique correspondant. Cette prépublication ne constitue pas une preuve évaluée par les pairs que tous les bancs d’essai en simulation échouent : elle porte sur les modèles, les tâches et le dispositif étudiés."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Bras robotisé Dobot présenté à titre d’illustration, et non le robot de TwinTrial"
+    ],
+    "referenceLabels": []
+  },
+  "luxembourg-sysforming-thu-bo-nghich-luu-luoi-dien": {
+    "title": "Qui vérifie si les onduleurs à formation de réseau peuvent fonctionner ensemble ?",
+    "summary": "Le 17 décembre 2026, le Fonds national de la recherche du Luxembourg (FNR) a annoncé un engagement de 295 000 € en faveur de SysForming, piloté par Pedro Rodriguez au Luxembourg Institute of Science and Technology (LIST). Ce projet prévu sur 18 mois vise à transformer une capacité de laboratoire existante en service d’essai pour vérifier comment les équipements à formation de réseau fonctionnent ensemble.",
+    "body": [
+      {
+        "heading": "Réussir seul ne suffit pas",
+        "paragraphs": [
+          "Lorsque les énergies renouvelables et les batteries sont raccordées par l’électronique de puissance, certains onduleurs à formation de réseau peuvent établir des références de tension et de fréquence. Les contrôleurs de différents fournisseurs peuvent réagir différemment aux variations de ces signaux. La réussite d’un essai individuel ne dit pas comment l’ensemble des appareils se comportera."
+        ]
+      },
+      {
+        "heading": "Le LIST veut mener les essais à l’échelle du système",
+        "paragraphs": [
+          "Le projet part d’une capacité de laboratoire évaluée au niveau de maturité technologique 5 et vise un service reproductible de niveau 6. L’équipe prévoit de relier des équipements ou des contrôleurs physiques à une simulation du réseau en temps réel et de mesurer leurs réponses dans des conditions comparables. Le projet prévoit aussi des répétitions et un pilote dans un environnement d’essai pour des clients externes."
+        ]
+      },
+      {
+        "heading": "La préparation à la certification n’est pas la certification",
+        "paragraphs": [
+          "Le tableau des résultats du FNR indique 295 000 € dans une colonne qui mentionne le financement MECO EiR ; il ne faut pas ajouter 50 000 € au montant publié. Le projet vise à créer un service qui aide à préparer les éléments nécessaires à la certification. L’attribution de ce financement ne signifie ni que le service a été lancé, ni qu’un appareil a été certifié, ni que des ventes ont été réalisées."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Onduleur solaire commercial à titre d’illustration ; ce n’est pas le matériel d’essai de SysForming"
+    ],
+    "referenceLabels": []
+  },
+  "perovskite-lop-hai-chieu-chon-spin-yonsei": {
+    "title": "Une couche sélective en spin porte le rendement d’une cellule de laboratoire en pérovskite à 25,13 %",
+    "summary": "Une équipe de l’Université Yonsei, à Séoul, a comparé deux cellules en pérovskite 3D/2D avec Virginia Tech et l’Université de Caroline du Nord à Chapel Hill. L’échantillon sélectif en spin a atteint un rendement de 25,13 %, soit 0,75 point de pourcentage de plus que le témoin.",
+    "body": [
+      {
+        "heading": "Une couche mince, deux cellules d’essai",
+        "paragraphs": [
+          "Dans une étude publiée par Communications Materials le 20 décembre 2026, Junwoo Lee, Jaehyun Son et leurs collègues ont comparé deux cellules solaires hybrides en pérovskite 3D/2D. La différence concernait leur couche bidimensionnelle : elle était chirale dans une cellule et achirale dans l’autre. Les deux mains illustrent bien la chiralité : elles sont l’image l’une de l’autre dans un miroir sans être superposables."
+        ]
+      },
+      {
+        "heading": "Pourquoi davantage de charges atteignent les contacts",
+        "paragraphs": [
+          "Une mince couche bidimensionnelle peut freiner le passage des porteurs de charge. Pour étudier le rôle du spin, l’équipe a mesuré la photoluminescence polarisée circulairement en fonction du temps. Selon l’interprétation des auteurs, un transport sélectif supprime une voie de recombinaison, ce qui permet à la cellule de recueillir les charges plus efficacement."
+        ]
+      },
+      {
+        "heading": "Ce que signifie ou non le rendement de 25,13 %",
+        "paragraphs": [
+          "La cellule à couche chirale a converti en électricité 25,13 % de la puissance lumineuse incidente, contre 24,38 % pour le témoin, soit un écart de 0,75 point de pourcentage. Les auteurs ont aussi observé une meilleure stabilité en fonctionnement lors de leurs essais. Aucun de ces résultats n’établit un record pour un module commercial ni sa durée de vie en extérieur : l’étude a comparé des cellules de laboratoire et l’effet reste à démontrer à plus grande échelle de fabrication."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Cellule en pérovskite du NREL présentée à titre d’illustration, et non l’échantillon de l’étude de l’Université Yonsei"
+    ],
+    "referenceLabels": []
+  },
+  "oxit-crom-ky-uc-tren-nhiet-do-neel": {
+    "title": "Un cristal d’oxyde de chrome garde la trace d’un champ électrique au-dessus de sa température de mise en ordre magnétique",
+    "summary": "Une équipe de l’Université de Californie à Riverside observe qu’un cristal de Cr₂O₃ garde une trace réversible d’un champ électrique au-dessus de sa température de Néel. Cette trace influe sur la manière dont l’ordre magnétique se rétablit au refroidissement.",
+    "body": [
+      {
+        "heading": "Un cristal testé à Riverside",
+        "paragraphs": [
+          "Le 20 décembre 2026, Josiah Keagy, Sumukh Mahesh, Wei-Cheng Liao et Jing Shi, de l’Université de Californie à Riverside, ont publié dans npj Quantum Materials leurs résultats sur un cristal massif de Cr₂O₃. Au-dessus de la température de Néel, le cristal ne présente plus l’ordre antiferromagnétique à longue portée qu’il possède en dessous de ce seuil."
+        ]
+      },
+      {
+        "heading": "Un champ électrique laisse une trace",
+        "paragraphs": [
+          "Les chercheurs ont appliqué un champ électrique suffisamment intense au-dessus de ce seuil, puis l’ont coupé. Ils ont refroidi le cristal dans un champ magnétique, sans champ électrique appliqué, avant de mesurer sa réponse magnétoélectrique. L’orientation de l’ordre obtenu était à l’opposé de celle observée lors du refroidissement habituel sous les deux champs. L’état induit était réversible et effaçable, et se relaxait à température élevée."
+        ]
+      },
+      {
+        "heading": "Pourquoi ce n’est pas une puce mémoire",
+        "paragraphs": [
+          "Un état polaire métastable associé à la surface est compatible avec les données, mais l’étude n’établit pas qu’il s’agit de la seule cause possible. L’expérience utilisait encore un champ magnétique au refroidissement : ce n’est pas une démonstration de puce mémoire achevée. Elle montre qu’il est possible d’influencer l’ordre magnétique avant qu’il se forme."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schéma de mesure du Cr₂O₃ ; il ne s’agit pas d’un dispositif de mémoire commercial"
+    ],
+    "referenceLabels": []
+  },
+  "mace-mdp-du-doan-pho-phan-tu-vat-lieu": {
+    "title": "Comment l’IA peut-elle prédire les signatures spectrales des matériaux organiques ?",
+    "summary": "Des chercheurs de Bayreuth, de l’Institut Fritz-Haber et de l’UCL ont conçu un modèle pour deux formes de réponse électrique moléculaire. Leur jeu de données, composé de plus de 1,8 million de réponses calculées, sert à tester la prédiction des spectres et des formes cristallines : il ne s’agit pas de 1,8 million de mesures.",
+    "body": [
+      {
+        "heading": "De la réponse électrique à la signature spectrale",
+        "paragraphs": [
+          "Nature Communications a publié le 20 décembre 2026 l’étude de Nils Gönnheimer, Karsten Reuter, Venkat Kapil et Johannes T. Margraf. Les travaux réunissent le Centre bavarois des technologies des batteries à Bayreuth, l’Institut Fritz-Haber à Berlin et University College London. Leur modèle MACE-MDP estime à la fois la séparation des charges au sein d’une molécule et la facilité avec laquelle un champ électrique déplace son nuage électronique, selon la direction du champ."
+        ]
+      },
+      {
+        "heading": "D’où viennent les 1,8 million de données ?",
+        "paragraphs": [
+          "SPICE-α comprend plus de 1,8 million de réponses à un champ électrique calculées pour des systèmes moléculaires et des milieux en phase condensée. Ces données sont le résultat de calculs physiques et non de 1,8 million de mesures sur des échantillons. Les auteurs ont évalué dans quelle mesure le modèle pouvait être appliqué à des systèmes plus grands et à des cristaux moléculaires à partir de molécules plus petites."
+        ]
+      },
+      {
+        "heading": "D’abord présélectionner, ensuite mesurer",
+        "paragraphs": [
+          "L’équipe indique que le modèle peut prédire les spectres infrarouges et Raman et aider à distinguer des structures où les mêmes molécules s’agencent différemment. Un spectre peut servir de signature à la structure d’un matériau. L’intérêt pratique serait de présélectionner des matériaux fonctionnels pour les étudier plus en détail. L’étude ne démontre pas une précision universelle, ne remplace pas les mesures et n’établit pas d’amélioration des performances d’une batterie."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Spectromètre Raman présenté à titre d’illustration ; cet instrument n’a pas servi à produire les données d’entraînement du modèle"
+    ],
+    "referenceLabels": []
+  },
+  "openai-etched-toi-uu-xu-ly-ai-mot-phep-tinh": {
+    "title": "L’IA optimise le logiciel des puces d’Etched : que mesurent vraiment les 97 % ?",
+    "summary": "Le 18 décembre 2026, OpenAI a annoncé les résultats d’un essai avec Etched : une opération d’inférence a atteint 97 % de son plafond de performance estimé après 28 heures. Dans un essai distinct, le débit de traitement des entrées par puce a progressé de 14,2 %. Aucun de ces chiffres ne mesure un gain à l’échelle de l’ensemble du système.",
+    "body": [
+      {
+        "heading": "Ce qu’OpenAI et Etched ont testé",
+        "paragraphs": [
+          "Le 18 décembre 2026, OpenAI a publié les résultats d’une collaboration avec Etched, qui développe du matériel pour l’IA. Les deux entreprises ont utilisé l’IA pour concevoir et ajuster le logiciel d’inférence destiné à l’architecture d’Etched. L’annonce ne précise pas où les essais ont été menés. Il s’agissait d’essais de développement, et non de données d’exploitation d’un centre de données client."
+        ]
+      },
+      {
+        "heading": "Deux essais avec des références différentes",
+        "paragraphs": [
+          "Dans le premier essai, une partie des calculs de Kimi-K3 a atteint, après 28 heures, 97 % du plafond de performance estimé pour cette charge de travail. Le plafond tient compte de la capacité de calcul et de la bande passante mémoire disponibles ; il ne mesure pas la vitesse de l’ensemble de la puce. Dans un essai distinct, mené à partir d’un logiciel Kimi-K3 déjà optimisé, le débit de traitement des entrées par puce a augmenté de 14,2 % après 30 heures. Le traitement des entrées, ou « prefill », est la phase où le modèle traite la requête avant de produire une réponse."
+        ]
+      },
+      {
+        "heading": "Ce que ces essais n’établissent pas",
+        "paragraphs": [
+          "Les entreprises présentent leurs propres résultats pour du matériel, un logiciel et des essais précis. On ne peut pas additionner les pourcentages. Ils n’établissent ni une réduction de 97 % du délai de réponse, ni une économie d’énergie correspondante, ni un gain pour tous les modèles. La question à suivre est de savoir si l’on peut optimiser plus vite le logiciel destiné à une nouvelle puce, et non de promettre un service plus rapide."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Baies de serveurs de la NASA présentées à titre d’illustration ; il ne s’agit pas de matériel d’Etched"
+    ],
+    "referenceLabels": []
+  },
+  "google-model-specializer-76-phan-tram-luot-thu": {
+    "title": "L’IA aide à adapter l’IA : que recouvrent vraiment les 76 % de Google ?",
+    "summary": "Le 18 décembre 2026, Peggy Bui et Andy Gao de Google Research ont présenté Model Specializer sur le blog de l’équipe. Lors d’expériences simulées, les résultats se sont améliorés sur des données mises de côté pour l’évaluation dans 76 % des essais portant sur cinq tâches principales. Ce chiffre ne signifie ni 76 % d’exactitude ni une hausse de performance de 76 %.",
+    "body": [
+      {
+        "heading": "Un prototype de recherche pour les spécialistes d’un domaine",
+        "paragraphs": [
+          "Google Research a voulu savoir s’il était possible d’aider des spécialistes à adapter un modèle de langage à un problème précis. Model Specializer est un prototype de recherche qui vérifie les données et évalue si le modèle ajusté fait mieux que l’original. Prenons les commentaires nuisibles : s’ils sont très rares, un modèle peut obtenir un bon score d’exactitude globale en classant presque tous les messages comme sans danger. Ce score renseignerait alors peu sur la tâche que le modèle doit accomplir."
+        ]
+      },
+      {
+        "heading": "Les 13 jeux de données ne sont pas le dénominateur des 76 %",
+        "paragraphs": [
+          "Le billet de Google Research et la partie méthodologique de l’article décrivent un environnement de développement simulé avec 13 jeux de données. L’équipe indique avoir effectué 50 essais sur cinq tâches principales et observé, dans 76 % des cas, de meilleurs résultats que le modèle non ajusté sur des données réservées à l’évaluation. Le gain peut être faible ou important selon l’essai : le chiffre de 76 % n’en mesure pas l’ampleur."
+        ]
+      },
+      {
+        "heading": "Ce que la simulation ne peut pas établir",
+        "paragraphs": [
+          "L’étude a simulé le comportement des utilisateurs. Les résultats obtenus par les concepteurs ne suffisent pas à montrer que des spécialistes observeraient la même fréquence d’amélioration avec les données réelles de leur organisation. La prépublication sur arXiv présente une expérience de recherche, pas une évaluation indépendante ni une certification de produit."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Salle informatique de l’Universal AI University à Karjat, en Inde ; photo d’illustration, et non un laboratoire de Google"
+    ],
+    "referenceLabels": [
+      "Google Research"
+    ]
+  },
+  "thuy-si-thiet-bi-y-te-my-du-thao-fda": {
+    "title": "Un feu vert de la FDA ouvre-t-il le marché suisse ?",
+    "summary": "À Berne, le 11 décembre 2026, le Conseil fédéral suisse a ouvert une consultation sur une voie supplémentaire pour les dispositifs médicaux déjà légalement commercialisés aux États-Unis. La Suisse a notifié le projet à l’OMC le 14 décembre. Le projet ne prévoit pas de reconnaissance automatique et n’est pas en vigueur.",
+    "body": [
+      {
+        "heading": "Une voie supplémentaire, pas un substitut au marquage CE",
+        "paragraphs": [
+          "Les évaluateurs suisses pourraient tenir compte des conclusions américaines pour éviter de répéter certains travaux. Le projet ne transformerait pas une décision de la FDA en autorisation suisse, ne conférerait pas le marquage CE et ne permettrait pas la vente dans l’Union européenne. La voie du marquage CE resterait en place."
+        ]
+      },
+      {
+        "heading": "Les exigences de sécurité et de performance sont maintenues",
+        "paragraphs": [
+          "Le projet distingue les dispositifs selon leur niveau de risque. Pour ceux à moindre risque, le fabricant déclarerait la conformité ; pour ceux dont le risque est moyen ou plus élevé, un organisme désigné interviendrait. Les dispositifs de diagnostic in vitro ne sont pas visés par cette proposition."
+        ]
+      },
+      {
+        "heading": "Deux dates limites distinctes pour les observations",
+        "paragraphs": [
+          "La fiche G/TBT/N/CHE/311 de la plateforme ePing de l’OMC indique le 12 février 2027 comme date limite pour présenter des observations. La consultation suisse est ouverte jusqu’au 25 mars 2027. Aucune de ces dates n’est une date d’entrée en vigueur."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Moniteur utilisé lors d’un exercice clinique, présenté à titre d’illustration ; il ne s’agit pas d’un dispositif visé par la proposition"
+    ],
+    "referenceLabels": [
+      "Office fédéral de la santé publique (OFSP)",
+      "Fedlex"
+    ]
+  },
+  "msca-staff-exchanges-2027-viet-nam-thuy-si": {
+    "title": "Le Viet Nam et la Suisse peuvent-ils organiser des échanges de chercheurs ?",
+    "summary": "Le 15 décembre 2026, la Commission européenne a ouvert l’appel Staff Exchanges 2027 d’Horizon Europe. Le budget indicatif de 95,15 millions d’euros concerne l’ensemble de l’appel. Les propositions doivent être déposées le 13 avril 2027 au plus tard, à 17 h à Bruxelles et à Genève, soit 22 h au Viet Nam.",
+    "body": [
+      {
+        "heading": "Le consortium dépose la candidature",
+        "paragraphs": [
+          "Il faut au moins trois entités juridiques indépendantes dans trois pays, dont deux établies dans des États membres de l’Union européenne ou des pays associés différents. La composition du consortium, qui fait intervenir les secteurs académique et non académique, compte aussi. Les chercheurs et le personnel d’appui au projet peuvent être détachés pendant 1 à 12 mois et retournent ensuite dans leur organisme d’origine."
+        ]
+      },
+      {
+        "heading": "Un partenaire suisse et un partenaire vietnamien ne suffisent pas",
+        "paragraphs": [
+          "La Suisse est associée à Horizon Europe. Le Viet Nam figure parmi les pays qui peuvent bénéficier d’un soutien pour envoyer du personnel dans un État membre de l’Union européenne ou un pays associé, sous réserve des conditions de l’appel. Deux établissements, l’un suisse et l’autre vietnamien, ne suffisent pas à remplir les conditions minimales."
+        ]
+      },
+      {
+        "heading": "Les points à vérifier",
+        "paragraphs": [
+          "La référence de l’appel est HORIZON-MSCA-2027-SE-01-01. La Commission européenne indique une séance de questions-réponses le 1er février 2027 ; il convient de vérifier le lien d’accès avant de s’y fier. L’ouverture d’un appel ne vaut pas attribution d’un financement."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Photographie d’archives de chercheurs examinant des documents, présentée à titre d’illustration"
+    ],
+    "referenceLabels": [
+      "Horizon Europe – liste des pays participants"
+    ]
+  }
+}

@@ -1,0 +1,288 @@
+{
+  "epfl-lignin-tu-go-lam-giay": {
+    "title": "Was kann aus Holz noch werden?",
+    "summary": "In Lausanne testete das Team von Jeremy Luterbacher an der Eidgenössischen Technischen Hochschule Lausanne (EPFL) ein Verfahren, das Lignin bei der Papierherstellung schützt. Die Studie erschien am 16. Dezember 2026 in Nature. Beteiligt waren auch die Empa, die University of British Columbia und die Universität Wageningen.",
+    "body": [
+      {
+        "heading": "Was Papierfabriken häufig verbrennen",
+        "paragraphs": [
+          "Lignin hält die Holzfasern zusammen. Beim alkalischen Aufschluss zur Zellstoffgewinnung kann sich seine Struktur verändern, sodass es sich schlechter als chemischer Rohstoff eignet. Papierfabriken nutzen diese Fraktion oft zur Energiegewinnung. Das Forschungsteam setzte Borsäure ein, um Teile des Lignins während des Aufschlusses vorübergehend zu schützen."
+        ]
+      },
+      {
+        "heading": "Was die Proben zeigten",
+        "paragraphs": [
+          "Bei vier untersuchten Holzarten lieferte das geschützte Lignin nach der Weiterverarbeitung laut Studie rund zwei- bis dreimal so viele phenolische Bausteine wie die ungeschützten Kontrollen. Papier aus dem gewonnenen Zellstoff erreichte eine ähnliche Zugfestigkeit wie die Referenz aus dem Kraft-Verfahren. Das Team prüfte ausserdem, ob sich das gewonnene Lignin als Holzklebstoff eignet."
+        ]
+      },
+      {
+        "heading": "Noch kein Verfahren für Papierfabriken",
+        "paragraphs": [
+          "Die Arbeit fand im Labormassstab statt. Eine Papierfabrik müsste noch prüfen, wie sich die eingesetzten Chemikalien zurückgewinnen lassen, welche Rückstände anfallen und wie hoch der Energiebedarf ist. Die Studie weist weder niedrigere Kosten noch geringere Emissionen im Industriebetrieb nach."
+        ]
+      }
+    ],
+    "imageAlts": ["Holz, Zellstoff und Lignin in der EPFL-Studie"],
+    "referenceLabels": ["Nature"]
+  },
+  "st-almae-laser-quang-aws-ai": {
+    "title": "Warum KI-Rechenzentren Laser brauchen: Was das Abkommen zwischen ST und AWS bedeutet",
+    "summary": "Am 16. Dezember 2026 kündigte STMicroelectronics in Genf eine Vereinbarung an, die seine Lasertechnik um Kapazitäten des französischen Unternehmens Almae Technologies erweitert. Zugleich stellte ST die Plattform ST Lumiere vor. In einer separaten Mitteilung vom selben Tag informierte das Unternehmen über einen Liefervertrag mit Amazon Web Services für Laser zur optischen Datenübertragung in Rechenzentren.",
+    "body": [
+      {
+        "heading": "Der Engpass liegt zwischen den Rechnern",
+        "paragraphs": [
+          "Ein KI-Cluster braucht nicht nur schnelle Prozessoren. Er muss die Daten auch schnell genug übertragen, damit die Prozessoren ausgelastet bleiben. Bei einer optischen Verbindung erzeugt ein Laser Licht, eine optische Schaltung moduliert es, eine Glasfaser überträgt das Signal, und ein Empfänger wandelt es wieder in ein elektrisches Signal um. Für viele kurze Verbindungen bleibt Kupfer sinnvoll. Die Optik ersetzt nicht jedes Kabel."
+        ]
+      },
+      {
+        "heading": "Was ST von Almae übernimmt",
+        "paragraphs": [
+          "Laut ST bringt die Vereinbarung Fachleute aus der Forschung, eine exklusive Technologielizenz und bestehende Produktionskapazitäten in sein Optikgeschäft ein. ST will die Kapazität im Reinraum von Almae südlich von Paris ausbauen und die Serienfertigung von Indiumphosphid-Lasern im französischen Tours vorbereiten. In Crolles entwickelt ST fortschrittliche Chip-Gehäusetechnik. Aus der Mitteilung geht nicht hervor, dass ST das gesamte Unternehmen Almae gekauft hat."
+        ]
+      },
+      {
+        "heading": "Ein Liefervertrag, keine Betriebsdaten",
+        "paragraphs": [
+          "ST bezeichnet die zweite kommerzielle Vereinbarung mit AWS als mehrjährige Zusammenarbeit im Wert von mehreren Milliarden Dollar. Einen genauen Betrag, Liefermengen oder einen Zeitplan nennt die Mitteilung nicht. Es geht um eine Verpflichtung zur Lieferung von Bauteilen, nicht um einen Nachweis dafür, dass alle AWS-Rechenzentren auf optische Verbindungen umgestellt wurden oder dort konkrete Energieeinsparungen gemessen worden sind."
+        ]
+      }
+    ],
+    "imageAlts": ["Licht in einer Singlemode-Glasfaser: Symbolbild, keine Ausrüstung von ST oder AWS"],
+    "referenceLabels": ["Offizielle Quelle"]
+  },
+  "twintrial-robot-mo-phong-419-lan": {
+    "title": "Die Simulation lag bei der Rangfolge richtig. Warum waren 46 % der Einzelurteile falsch?",
+    "summary": "Am 16. Dezember 2026 veröffentlichten Qin Zhao und Mitforschende von der Zhejiang University, der Ant Group und Partnerhochschulen TwinTrial auf arXiv. Sie glichen Computersimulationen mit 419 realen Roboterversuchen ab. Damit wollten sie prüfen, ob eine richtige Gesamtrangfolge auch verlässliche Urteile über einzelne Versuche bedeutet.",
+    "body": [
+      {
+        "heading": "Zweimal dieselbe Ausgangslage",
+        "paragraphs": [
+          "Das Team prüfte drei Steuerungsstrategien für sieben Manipulationsaufgaben mit einem Roboterarm vom Typ Franka Research 3 in einem DROID-Aufbau. Jeder Simulationslauf wurde einem realen Versuch zugeordnet und nutzte dessen Ausgangsbilder. So konnte das Team vergleichen, ob dieselben Versuche jeweils als Erfolg oder Misserfolg eingestuft wurden. Die Hauptbeschreibung des Versuchsaufbaus nennt den tatsächlichen Laborstandort nicht. Die Zugehörigkeit der Autorinnen und Autoren zu ihren Institutionen ist kein Ersatz dafür."
+        ]
+      },
+      {
+        "heading": "Die richtige Rangfolge kann falsche Einzelurteile verdecken",
+        "paragraphs": [
+          "Ein Modell ordnete alle drei Steuerungsstrategien richtig ein, lag im berichteten Vergleich jedoch bei 46 % der Einzelurteile falsch. Das ist ein wichtiger Unterschied: Ein Modell kann erkennen, welche Strategie tendenziell besser abschneidet, ohne zuverlässig angeben zu können, ob ein bestimmter Versuch gelungen ist. Die 46 % gelten nicht für sämtliche Simulationsmodelle oder jeden Robotertyp."
+        ]
+      },
+      {
+        "heading": "Wann reale Roboterversuche weiter wichtig sind",
+        "paragraphs": [
+          "Simulationen können helfen, geeignete Steuerungsstrategien auszuwählen, bevor Zeit an den Geräten eingeplant wird. Hängt eine Entscheidung davon ab, ob eine konkrete Handlung zuverlässig gelingt, bleibt ein passender realer Vergleichsversuch wichtig. Die noch nicht begutachtete Vorabveröffentlichung belegt nicht, dass alle Simulationsbenchmarks versagen. Sie bezieht sich auf die untersuchten Modelle, Aufgaben und den jeweiligen Aufbau."
+        ]
+      }
+    ],
+    "imageAlts": ["Dobot-Roboterarm als Symbolbild, nicht der Roboter aus TwinTrial"],
+    "referenceLabels": []
+  },
+  "luxembourg-sysforming-thu-bo-nghich-luu-luoi-dien": {
+    "title": "Wer prüft, ob netzbildende Wechselrichter zusammenarbeiten können?",
+    "summary": "Am 17. Dezember 2026 kündigte der Luxemburger Nationale Forschungsfonds (FNR) eine Zusage über 295.000 Euro für SysForming an. Das Projekt steht unter der Leitung von Pedro Rodriguez am Luxembourg Institute of Science and Technology (LIST). In den vorgesehenen 18 Monaten soll aus einer bereits vorhandenen Laborkapazität ein Prüfdienst für das Zusammenspiel netzbildender Geräte entstehen.",
+    "body": [
+      {
+        "heading": "Ein bestandener Einzeltest reicht nicht aus",
+        "paragraphs": [
+          "Sind erneuerbare Energien und Batteriespeicher über Leistungselektronik ans Netz angeschlossen, können manche netzbildenden Wechselrichter Referenzwerte für Spannung und Frequenz vorgeben. Steuerungen verschiedener Anbieter können auf Änderungen dieser Signale unterschiedlich reagieren. Ein bestandener Test für ein einzelnes Gerät sagt nicht aus, wie sich die Geräte im Verbund verhalten."
+        ]
+      },
+      {
+        "heading": "LIST will das Zusammenspiel auf Systemebene prüfen",
+        "paragraphs": [
+          "Das Projekt geht von einer Laborfähigkeit auf Technologiereifegrad 5 aus und strebt einen wiederholbar einsetzbaren Prüfdienst auf Stufe 6 an. Das Team will reale Geräte oder Steuerungen mit einer Netzsimulation in Echtzeit koppeln und ihre Reaktionen unter vergleichbaren Bedingungen messen. Probeläufe und ein Pilotversuch in einer Testumgebung mit einem externen Kunden sind Teil der Planung."
+        ]
+      },
+      {
+        "heading": "Vorbereitung auf die Zertifizierung ist keine Zertifizierung",
+        "paragraphs": [
+          "Die Ergebnistabelle des FNR nennt 295.000 Euro in einer Spalte mit einem Hinweis auf die Förderung MECO EiR. Zu der veröffentlichten Summe dürfen nicht weitere 50.000 Euro hinzugerechnet werden. Angestrebt ist ein Prüfdienst, der bei der Vorbereitung von Nachweisen für eine Zertifizierung hilft. Die Förderzusage bedeutet nicht, dass der Dienst bereits läuft, ein Gerät zertifiziert ist oder Verkäufe erfolgt sind."
+        ]
+      }
+    ],
+    "imageAlts": ["Handelsüblicher Solarwechselrichter als Symbolbild, keine SysForming-Prüfausrüstung"],
+    "referenceLabels": []
+  },
+  "perovskite-lop-hai-chieu-chon-spin-yonsei": {
+    "title": "Eine spinselektive Schicht steigert den Wirkungsgrad einer Perowskit-Laborzelle auf 25,13 %",
+    "summary": "Ein Team der Yonsei University in Seoul verglich gemeinsam mit Virginia Tech und der University of North Carolina at Chapel Hill zwei 3D/2D-Perowskit-Solarzellen. Die Probe mit spinselektiver Schicht erreichte einen Wirkungsgrad von 25,13 %, 0,75 Prozentpunkte mehr als die Kontrollzelle.",
+    "body": [
+      {
+        "heading": "Eine dünne Schicht, zwei Testzellen",
+        "paragraphs": [
+          "In einer am 20. Dezember 2026 in Communications Materials erschienenen Studie verglichen Junwoo Lee, Jaehyun Son und ihr Team zwei hybride 3D/2D-Perowskit-Solarzellen. Der Unterschied lag in der zweidimensionalen Schicht: Eine Zelle enthielt eine chirale, ihr Gegenstück eine achirale Variante. Linke und rechte Hand veranschaulichen Chiralität: Sie sind Spiegelbilder, lassen sich aber nicht zur Deckung bringen."
+        ]
+      },
+      {
+        "heading": "Warum mehr Ladung die Kontakte erreicht",
+        "paragraphs": [
+          "Eine dünne zweidimensionale Schicht kann den Durchtritt von Ladungsträgern erschweren. Das Team untersuchte die Rolle des Spins mit zeitaufgelösten Messungen der zirkular polarisierten Photolumineszenz. Die Autorinnen und Autoren deuten ihre Ergebnisse als Hinweis auf einen selektiven Transport, der einen Rekombinationsweg unterdrückt. Dadurch kann die Zelle Ladung wirksamer sammeln."
+        ]
+      },
+      {
+        "heading": "Was 25,13 % bedeuten, und was nicht",
+        "paragraphs": [
+          "Die chirale Zelle wandelte 25,13 % der einfallenden Lichtleistung in elektrische Leistung um, die Kontrollzelle 24,38 %. Das entspricht einem Unterschied von 0,75 Prozentpunkten. In den Versuchen zeigte sich auch eine bessere Stabilität im Betrieb. Keines der Ergebnisse belegt einen Rekord für kommerzielle Solarmodule oder deren Lebensdauer im Freien. Verglichen wurden Laborzellen; der Effekt muss bei grösserem Fertigungsmassstab noch bestätigt werden."
+        ]
+      }
+    ],
+    "imageAlts": ["Perowskit-Zelle des NREL als Symbolbild, nicht die untersuchte Probe der Yonsei University"],
+    "referenceLabels": []
+  },
+  "oxit-crom-ky-uc-tren-nhiet-do-neel": {
+    "title": "Ein Chromoxidkristall merkt sich ein elektrisches Feld oberhalb seiner magnetischen Ordnungstemperatur",
+    "summary": "Ein Team der University of California, Riverside, stellte fest, dass ein Cr₂O₃-Kristall oberhalb seiner Néel-Temperatur eine reversible Spur eines elektrischen Felds behält. Diese beeinflusst, wie sich beim Abkühlen die magnetische Ordnung wieder ausbildet.",
+    "body": [
+      {
+        "heading": "Ein Kristall unter der Lupe in Riverside",
+        "paragraphs": [
+          "Am 20. Dezember 2026 veröffentlichten Josiah Keagy, Sumukh Mahesh, Wei-Cheng Liao und Jing Shi von der University of California, Riverside, in npj Quantum Materials ihre Ergebnisse an einem Cr₂O₃-Volumenkristall. Oberhalb der Néel-Temperatur fehlt dem Kristall die langreichweitige antiferromagnetische Ordnung, die unterhalb dieser Schwelle vorliegt."
+        ]
+      },
+      {
+        "heading": "Ein elektrisches Feld hinterlässt eine Spur",
+        "paragraphs": [
+          "Das Team legte oberhalb dieser Temperaturschwelle ein ausreichend starkes elektrisches Feld an und schaltete es danach ab. Anschliessend kühlte es den Kristall in einem Magnetfeld, ohne ein elektrisches Feld anzulegen, und bestimmte seine magnetoelektrische Antwort. Die Ausrichtung der magnetischen Ordnung war derjenigen entgegengesetzt, die beim üblichen Abkühlen mit beiden angelegten Feldern entsteht. Der erzeugte Zustand war reversibel und löschbar und schwächte sich bei höheren Temperaturen mit der Zeit ab."
+        ]
+      },
+      {
+        "heading": "Warum das noch kein Speicherchip ist",
+        "paragraphs": [
+          "Ein metastabiler polarer Zustand an der Oberfläche ist mit den Daten vereinbar, aber die Studie weist ihn nicht als einzig mögliche Ursache nach. Beim Abkühlen kam weiterhin ein Magnetfeld zum Einsatz. Es handelt sich nicht um die Demonstration eines fertigen Speicherchips. Der Versuch zeigt, dass sich die spätere magnetische Ordnung beeinflussen lässt, bevor sie entstanden ist."
+        ]
+      }
+    ],
+    "imageAlts": ["Schema der Cr₂O₃-Messung, kein kommerzieller Speicherchip"],
+    "referenceLabels": []
+  },
+  "mace-mdp-du-doan-pho-phan-tu-vat-lieu": {
+    "title": "Wie kann KI die spektralen Fingerabdrücke organischer Materialien vorhersagen?",
+    "summary": "Forschende in Bayreuth, am Fritz-Haber-Institut und am UCL entwickelten ein Modell für zwei Formen der elektrischen Antwort von Molekülen. Der Datensatz mit mehr als 1,8 Millionen berechneten Antworten dient dazu, Vorhersagen von Spektren und Kristallformen zu prüfen. Er enthält nicht 1,8 Millionen Messungen.",
+    "body": [
+      {
+        "heading": "Von der elektrischen Antwort zum spektralen Fingerabdruck",
+        "paragraphs": [
+          "Nature Communications veröffentlichte die Studie von Nils Gönnheimer, Karsten Reuter, Venkat Kapil und Johannes T. Margraf am 20. Dezember 2026. Die Arbeit verbindet das Bayerische Zentrum für Batterietechnik in Bayreuth, das Fritz-Haber-Institut in Berlin und das University College London. Ihr Modell MACE-MDP schätzt sowohl die Ladungstrennung innerhalb eines Moleküls als auch, wie leicht sich dessen Elektronenwolke durch ein elektrisches Feld verschieben lässt. Es berücksichtigt auch Unterschiede je nach Richtung."
+        ]
+      },
+      {
+        "heading": "Woher die 1,8 Millionen Datenpunkte stammen",
+        "paragraphs": [
+          "SPICE-α enthält mehr als 1,8 Millionen Berechnungen zur Antwort auf elektrische Felder in molekularen und kondensierten Umgebungen. Es handelt sich um Ergebnisse physikalischer Berechnungen, nicht um 1,8 Millionen Messungen an realen Proben. Das Forschungsteam prüfte, inwieweit sich das Modell von kleineren Molekülen auf grössere Systeme und Molekülkristalle übertragen lässt."
+        ]
+      },
+      {
+        "heading": "Erst die Auswahl eingrenzen, dann messen",
+        "paragraphs": [
+          "Das Team berichtet, dass sein Modell Infrarot- und Raman-Spektren vorhersagen kann und hilft, Strukturen zu unterscheiden, in denen dieselben Moleküle unterschiedlich angeordnet sind. Ein Spektrum kann wie ein Fingerabdruck der Materialstruktur wirken. In der Praxis könnte das Modell helfen, Funktionsmaterialien für weitere Untersuchungen auszuwählen. Die Studie weist weder allgemeingültige Vorhersagegenauigkeit noch eine Verbesserung der Batterieleistung nach. Sie ersetzt auch keine Messungen."
+        ]
+      }
+    ],
+    "imageAlts": ["Raman-Spektrometer als Symbolbild, kein Instrument zur Erzeugung der Trainingsdaten des Modells"],
+    "referenceLabels": []
+  },
+  "openai-etched-toi-uu-xu-ly-ai-mot-phep-tinh": {
+    "title": "KI optimiert Software für Etched-Chips: Was messen die 97 % tatsächlich?",
+    "summary": "Am 18. Dezember 2026 berichtete OpenAI über einen Test mit Etched: Ein einzelner Inferenzvorgang erreichte nach 28 Stunden 97 % seiner geschätzten Leistungsobergrenze. In einem separaten Versuch stieg der Durchsatz bei der Eingabeverarbeitung pro Chip um 14,2 %. Keine der Zahlen misst den Gewinn für das Gesamtsystem.",
+    "body": [
+      {
+        "heading": "Was OpenAI und Etched getestet haben",
+        "paragraphs": [
+          "Am 18. Dezember 2026 veröffentlichte OpenAI Ergebnisse einer Zusammenarbeit mit dem KI-Hardwareentwickler Etched. Die Unternehmen setzten KI ein, um Inferenzsoftware für die Architektur von Etched zu entwickeln und zu optimieren. In der Mitteilung wurde der Teststandort nicht genannt. Beschrieben wurden Entwicklungstests, keine Betriebsdaten aus einem Kundenrechenzentrum."
+        ]
+      },
+      {
+        "heading": "Zwei Tests mit unterschiedlichen Ausgangswerten",
+        "paragraphs": [
+          "Im ersten Test erreichte ein Teilschritt der Berechnungen von Kimi-K3 nach 28 Stunden 97 % der geschätzten Leistungsobergrenze für diesen Vorgang. Diese Obergrenze berücksichtigt Beschränkungen der verfügbaren Rechenleistung und Speicherbandbreite. Sie ist kein Mass für die Geschwindigkeit des gesamten Chips. Ein separater Test ging von bereits optimierter Kimi-K3-Software aus. Nach 30 Stunden stieg dort der Durchsatz der Eingabeverarbeitung pro Chip um 14,2 %. Bei dieser Vorverarbeitung, auch Prefill genannt, verarbeitet das Modell die Eingabe, bevor es eine Antwort erzeugt."
+        ]
+      },
+      {
+        "heading": "Was die Benchmarks nicht belegen",
+        "paragraphs": [
+          "Die Unternehmen melden eigene Ergebnisse für die jeweils eingesetzte Hard- und Software und die genannten Tests. Die Prozentsätze lassen sich nicht addieren und belegen weder eine um 97 % kürzere Antwortzeit noch eine entsprechende Stromersparnis oder Vorteile für jedes Modell. Entscheidend ist, ob sich Software für ein neues Chipdesign schneller auf das angestrebte Leistungsniveau bringen lässt. Ein schnellerer Dienst ist damit nicht versprochen."
+        ]
+      }
+    ],
+    "imageAlts": ["NASA-Serverschränke als Symbolbild, keine Etched-Hardware"],
+    "referenceLabels": []
+  },
+  "google-model-specializer-76-phan-tram-luot-thu": {
+    "title": "KI hilft, KI anzupassen: Was genau hat Google bei den 76 % gezählt?",
+    "summary": "Am 18. Dezember 2026 stellten Peggy Bui und Andy Gao von Google Research den Model Specializer im Blog der Forschungsgruppe vor. In simulierten Experimenten verbesserten sich die Ergebnisse auf zurückgehaltenen Testdaten in 76 % der Läufe zu fünf Hauptaufgaben. Das bedeutet weder 76 % Genauigkeit noch einen Leistungszuwachs von 76 %.",
+    "body": [
+      {
+        "heading": "Ein Forschungsprototyp für Fachleute",
+        "paragraphs": [
+          "Google Research untersuchte, ob Fachleute Unterstützung dabei erhalten können, ein Sprachmodell an ein konkretes Problem anzupassen. Der Forschungsprototyp Model Specializer prüft die Daten und bewertet, ob das angepasste Modell besser abschneidet als das ursprüngliche. Bei schädlichen Kommentaren etwa kann ein Modell mit der Gesamtgenauigkeit gut abschneiden, indem es fast alles als unbedenklich einstuft, wenn solche Kommentare sehr selten sind. Diese Kennzahl würde wenig darüber aussagen, ob das Modell seine eigentliche Aufgabe erfüllt."
+        ]
+      },
+      {
+        "heading": "Die 13 Datensätze sind nicht die Bezugsgrösse der 76 %",
+        "paragraphs": [
+          "Der Beitrag von Google Research und der Methodenteil der Studie beschreiben eine simulierte Entwicklungsumgebung mit 13 Datensätzen. Das Team berichtet über 50 Läufe zu fünf Hauptaufgaben. In 76 % dieser Läufe waren die Ergebnisse auf den zurückgehaltenen Testdaten besser als beim nicht nachoptimierten Ausgangsmodell. Die Verbesserung innerhalb eines Laufs kann klein oder gross sein; die 76 % geben nicht die Höhe des Zugewinns an."
+        ]
+      },
+      {
+        "heading": "Was die Simulation nicht belegen kann",
+        "paragraphs": [
+          "In der Studie wurden die Nutzerinnen und Nutzer simuliert. Die Entwicklerergebnisse belegen nicht, dass Fachleute mit realen Organisationsdaten dieselbe Verbesserungsquote erreichen würden. Die arXiv-Vorabveröffentlichung berichtet über ein Forschungsexperiment, nicht über eine unabhängige Bewertung oder Zertifizierung eines Produkts."
+        ]
+      }
+    ],
+    "imageAlts": ["Computerlabor der Universal AI University in Karjat, Indien: Symbolbild, kein Google-Labor"],
+    "referenceLabels": ["Google Research"]
+  },
+  "thuy-si-thiet-bi-y-te-my-du-thao-fda": {
+    "title": "Öffnet ein FDA-Entscheid den Schweizer Markt?",
+    "summary": "Am 11. Dezember 2026 eröffnete der Schweizer Bundesrat in Bern eine Vernehmlassung zu einem zusätzlichen Weg für Medizinprodukte, die in den USA bereits rechtmässig in Verkehr sind. Die Schweiz notifizierte den Entwurf am 14. Dezember bei der WTO. Der Entwurf sieht keine automatische Anerkennung vor und ist noch nicht in Kraft.",
+    "body": [
+      {
+        "heading": "Ein zusätzlicher Weg, kein Ersatz für die CE-Kennzeichnung",
+        "paragraphs": [
+          "Die Schweizer Prüfstellen könnten US-Prüfergebnisse berücksichtigen, um Doppelarbeit zu vermeiden. Der Entwurf würde aus einem FDA-Entscheid keine Schweizer Marktzulassung machen, keine CE-Kennzeichnung verleihen und keinen Verkauf in der Europäischen Union erlauben. Der Weg über die CE-Kennzeichnung bliebe bestehen."
+        ]
+      },
+      {
+        "heading": "Anforderungen an Sicherheit und Leistung bleiben bestehen",
+        "paragraphs": [
+          "Der Entwurf unterscheidet Produkte nach Risiko. Bei Produkten mit geringerem Risiko würde der Hersteller die Konformität erklären; bei Produkten mit mittlerem und höherem Risiko wäre eine bezeichnete Stelle beteiligt. In-vitro-Diagnostika fallen nicht unter den Vorschlag."
+        ]
+      },
+      {
+        "heading": "Zwei unterschiedliche Fristen für Stellungnahmen",
+        "paragraphs": [
+          "Der WTO-ePing-Eintrag zu G/TBT/N/CHE/311 nennt den 12. Februar 2027 als Frist für Stellungnahmen. Die Schweizer Vernehmlassung läuft bis zum 25. März 2027. Keines der beiden Daten ist ein Inkrafttretensdatum."
+        ]
+      }
+    ],
+    "imageAlts": ["Monitor bei einer klinischen Übung als Symbolbild, kein vom Vorschlag erfasstes Medizinprodukt"],
+    "referenceLabels": ["Schweizer Bundesamt für Gesundheit (BAG)", "Fedlex"]
+  },
+  "msca-staff-exchanges-2027-viet-nam-thuy-si": {
+    "title": "Können Vietnam und die Schweiz Forschende austauschen?",
+    "summary": "Am 15. Dezember 2026 eröffnete die Europäische Kommission die Ausschreibung Staff Exchanges 2027 im Rahmen von Horizon Europe. Das vorläufige Budget von 95,15 Millionen Euro gilt für die gesamte Ausschreibung. Anträge müssen am 13. April 2027 bis 17:00 Uhr in Brüssel und Genf beziehungsweise bis 22:00 Uhr in Vietnam eingereicht werden.",
+    "body": [
+      {
+        "heading": "Das Konsortium stellt den Antrag",
+        "paragraphs": [
+          "Erforderlich sind mindestens drei unabhängige Rechtsträger in drei Ländern. Darunter müssen zwei Einrichtungen in unterschiedlichen EU-Mitgliedstaaten oder assoziierten Ländern sein. Die Zusammensetzung aus akademischen und nichtakademischen Einrichtungen ist wichtig. Forschende und Mitarbeitende der Projektunterstützung können für 1 bis 12 Monate entsandt werden und kehren danach zu ihrer entsendenden Einrichtung zurück."
+        ]
+      },
+      {
+        "heading": "Ein schweizerisch-vietnamesisches Tandem allein reicht nicht aus",
+        "paragraphs": [
+          "Die Schweiz ist an Horizon Europe assoziiert. Vietnam gehört zu den Ländern, die unter den Bedingungen der Ausschreibung Unterstützung für die Entsendung von Personal in einen EU-Mitgliedstaat oder ein assoziiertes Land erhalten können. Zwei Einrichtungen aus der Schweiz und Vietnam allein erfüllen die Mindestanforderung nicht."
+        ]
+      },
+      {
+        "heading": "Was noch zu prüfen ist",
+        "paragraphs": [
+          "Die Kennung des Themas lautet HORIZON-MSCA-2027-SE-01-01. Die Europäische Kommission führt für den 1. Februar 2027 eine Fragerunde auf. Der Zugangslink sollte vorab bestätigt werden. Eine offene Ausschreibung ist noch keine Förderzusage."
+        ]
+      }
+    ],
+    "imageAlts": ["Archivfoto zur Illustration: Forschende prüfen Unterlagen"],
+    "referenceLabels": ["Horizon Europe – Liste der teilnehmenden Länder"]
+  }
+}
