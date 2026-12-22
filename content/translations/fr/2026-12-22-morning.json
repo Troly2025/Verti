@@ -1,0 +1,32 @@
+{
+  "fpt-pasqal-may-tinh-luong-tu-140-qubit": {
+    "title": "FPT signe pour un ordinateur quantique de 140 qubits. Quand pourra-t-on l’utiliser au Vietnam ?",
+    "summary": "FPT et Pasqal ont annoncé le 21 décembre le déploiement prévu d’un Orion Gamma à la FPT AI Factory au Vietnam. La mise en service est visée en 2027, distincte du transfert de propriété prévu sous conditions au début du troisième trimestre 2033.",
+    "body": [
+      {
+        "heading": "Du protocole d’accord au contrat",
+        "paragraphs": [
+          "FPT, au Vietnam, et Pasqal, en France, ont signé le 18 décembre 2026. Le système à atomes neutres doit être intégré à l’infrastructure de calcul graphique de la FPT AI Factory. L’annonce ne confirme ni sa livraison ni sa réception."
+        ]
+      },
+      {
+        "heading": "Trois échéances distinctes",
+        "paragraphs": [
+          "La mise en service est visée en 2027. Selon Pasqal, un éventuel partage des recettes pourrait commencer en 2028 si les recettes effectives dépassent le seuil prévu au contrat. Le transfert juridique de propriété au début du troisième trimestre 2033 est soumis au paiement intégral et aux autorisations nécessaires."
+        ]
+      },
+      {
+        "heading": "Ce qui intéresse les équipes de recherche",
+        "paragraphs": [
+          "Les partenaires prévoient une initiation à distance pour les chercheurs et étudiants au Vietnam avant l’installation de la machine. Les conditions d’inscription et le prix d’accès ne sont pas annoncés. Les prochains éléments à suivre sont le calendrier de formation, les critères de réception et des essais comparés à des méthodes classiques. Le nombre de qubits ne démontre pas à lui seul un avantage sur une tâche donnée."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schéma Verti : machine de 140 qubits et échéances prévues en 2027 et 2033."
+    ],
+    "referenceLabels": [
+      "Déclaration Form 6-K de Pasqal du 21 décembre 2026"
+    ]
+  }
+}

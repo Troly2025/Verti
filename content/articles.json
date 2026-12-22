@@ -1,6 +1,86 @@
 {
   "articles": [
     {
+      "slug": "fpt-pasqal-may-tinh-luong-tu-140-qubit",
+      "category": "frontier-tech",
+      "originalSourceDate": "2026-12-21",
+      "date": "2026-12-22",
+      "status": "published",
+      "title": {
+        "vi": "FPT ký hợp đồng máy lượng tử 140 qubit: Khi nào nhóm nghiên cứu Việt Nam dùng được?",
+        "en": "FPT signs for a 140-qubit quantum computer. When could Vietnamese researchers use it?"
+      },
+      "summary": {
+        "vi": "FPT và Pasqal công bố ngày 21/12 rằng họ sẽ triển khai hệ thống Orion Gamma 140 qubit tại FPT AI Factory ở Việt Nam. Hai bên nhắm tới vận hành năm 2027. Hồ sơ của Pasqal nêu một mốc chuyển quyền sở hữu riêng, dự kiến đầu quý III/2033 và có điều kiện.",
+        "en": "FPT and Pasqal announced on 21 December that they would deploy a 140-qubit Orion Gamma at FPT AI Factory in Viet Nam. They target operation in 2027. Pasqal’s filing gives a separate, conditional target for legal ownership to transfer at the start of the third quarter of 2033."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Từ biên bản ghi nhớ đến hợp đồng",
+            "paragraphs": [
+              "FPT của Việt Nam và Pasqal của Pháp ký thỏa thuận ngày 18/12/2026, sau biên bản ghi nhớ trước đó. Theo thông cáo, hệ thống dùng nguyên tử trung hòa và dự kiến được tích hợp với hạ tầng bộ xử lý đồ họa (GPU) của FPT AI Factory. Đây là kế hoạch triển khai, không phải thông báo bàn giao hay nghiệm thu máy."
+            ]
+          },
+          {
+            "heading": "Vận hành, doanh thu và quyền sở hữu là ba mốc khác nhau",
+            "paragraphs": [
+              "Hai bên đặt mục tiêu vận hành năm 2027. Pasqal cho biết khoản chia sẻ doanh thu, nếu có, có thể bắt đầu từ 2028 và phụ thuộc vào doanh thu thực tế vượt mức tối thiểu của hợp đồng. Việc chuyển quyền sở hữu dự kiến vào đầu quý III/2033, với điều kiện thanh toán đầy đủ và có các giấy phép hoặc phê duyệt cần thiết."
+            ]
+          },
+          {
+            "heading": "Nhóm nghiên cứu theo dõi điều gì?",
+            "paragraphs": [
+              "Hai công ty dự kiến cho nhà nghiên cứu và sinh viên Việt Nam làm quen qua nền tảng đám mây của Pasqal trước khi máy được lắp. Thông cáo chưa công bố điều kiện đăng ký, học phí hay biểu giá truy cập. Các mốc hữu ích tiếp theo là lịch đào tạo, tiêu chí nghiệm thu và chương trình thử nghiệm có đối chứng với cách tính thông thường. Con số 140 qubit cho biết quy mô hệ thống, không tự chứng minh nó xử lý một bài toán cụ thể tốt hơn máy tính cổ điển."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "A contract follows the memorandum",
+            "paragraphs": [
+              "Viet Nam’s FPT and France’s Pasqal signed on 18 December 2026, following an earlier memorandum of understanding. Their announcement says the neutral-atom system is to be integrated with the graphics processing unit (GPU) infrastructure at FPT AI Factory. It announces a deployment plan, not delivery or acceptance of the machine."
+            ]
+          },
+          {
+            "heading": "Operation, revenue and ownership are separate milestones",
+            "paragraphs": [
+              "The parties target operation in 2027. Pasqal says revenue-sharing payments, if any, could begin in 2028 and depend on actual revenue clearing the contractual minimum. Legal title is scheduled to transfer at the start of the third quarter of 2033, subject to full payment and any necessary licenses or approvals."
+            ]
+          },
+          {
+            "heading": "What should research teams look for?",
+            "paragraphs": [
+              "Before installation, the companies plan to introduce researchers and students in Viet Nam to Pasqal’s cloud platform. The announcement does not publish enrollment conditions, training fees or access prices. The next useful signals are training dates, acceptance criteria and trial results against a classical baseline. The 140-qubit count describes the system’s scale. It does not establish an advantage over classical computing on a specific task."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "FPT Software / Pasqal",
+        "url": "https://fptsoftware.com/newsroom/news-and-press-releases/press-release/pasqal-and-fpt-to-deploy-vietnam-first-100-qubit-quantum-computer"
+      },
+      "references": [
+        {
+          "label": {
+            "vi": "Hồ sơ Form 6-K của Pasqal ngày 21/12/2026",
+            "en": "Pasqal’s 21 December 2026 Form 6-K"
+          },
+          "url": "https://www.sec.gov/Archives/edgar/data/2119292/000121390026131119/ea0316106-6k_pasqal.htm"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/fpt-pasqal-may-tinh-luong-tu-140-qubit.svg",
+          "alt": {
+            "vi": "Đồ họa Verti: kế hoạch máy lượng tử Pasqal 140 qubit; vận hành dự kiến 2027, chuyển sở hữu có điều kiện đầu quý III/2033.",
+            "en": "Verti graphic: planned Pasqal 140-qubit system, with a 2027 operational target and conditional transfer of ownership at the start of Q3 2033."
+          },
+          "credit": "Đồ họa Verti / Original Verti graphic; not a photograph of the machine."
+        }
+      ]
+    },
+    {
       "slug": "viet-nam-han-ngach-trung-gia-cam-2027-to-khai",
       "category": "wto-news",
       "originalSourceDate": "2026-12-15",

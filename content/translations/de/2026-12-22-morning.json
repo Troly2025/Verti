@@ -1,0 +1,32 @@
+{
+  "fpt-pasqal-may-tinh-luong-tu-140-qubit": {
+    "title": "FPT unterzeichnet einen Vertrag über einen Quantencomputer mit 140 Qubits",
+    "summary": "FPT und Pasqal kündigten am 21. Dezember ein Orion-Gamma-System für die FPT AI Factory in Vietnam an. Der Betrieb ist für 2027 geplant, der Eigentumsübergang unter Bedingungen für Anfang des dritten Quartals 2033.",
+    "body": [
+      {
+        "heading": "Von der Absichtserklärung zum Vertrag",
+        "paragraphs": [
+          "Das vietnamesische Unternehmen FPT und das französische Unternehmen Pasqal unterzeichneten am 18. Dezember 2026. Das Neutralatomsystem soll in die Infrastruktur mit Grafikprozessoren der FPT AI Factory integriert werden. Eine Lieferung oder Abnahme wurde nicht verkündet."
+        ]
+      },
+      {
+        "heading": "Betrieb, Erlöse und Eigentum",
+        "paragraphs": [
+          "Der Betrieb ist für 2027 vorgesehen. Eine mögliche Erlösbeteiligung könnte nach Angaben von Pasqal 2028 beginnen, sofern die tatsächlichen Erlöse das vereinbarte Minimum überschreiten. Der für Anfang des dritten Quartals 2033 vorgesehene Eigentumsübergang setzt die vollständige Zahlung und die erforderlichen Genehmigungen voraus."
+        ]
+      },
+      {
+        "heading": "Was Forschende im Blick behalten sollten",
+        "paragraphs": [
+          "Vor der Installation wollen die Partner Forschenden und Studierenden in Vietnam einen Einstieg über die Cloud anbieten. Teilnahmebedingungen und Preise wurden nicht veröffentlicht. Entscheidend sind Schulungstermine, Abnahmekriterien und Vergleichstests mit klassischen Verfahren. Die Zahl der Qubits allein belegt keinen Vorteil für eine konkrete Aufgabe."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Verti-Grafik: 140 Qubits und geplante Meilensteine 2027 und 2033."
+    ],
+    "referenceLabels": [
+      "Form 6-K von Pasqal vom 21. Dezember 2026"
+    ]
+  }
+}
