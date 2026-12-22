@@ -59,5 +59,38 @@
       "NIST: Überblick über Einzelphotonenquellen mit Quantenpunkten",
       "Experimentelle Untersuchung dreier Kenngrößen von Einzelphotonenquellen"
     ]
+  },
+  "jst-forest-2027-nha-nghien-cuu-viet-nam": {
+    "title": "Können Forschende aus Vietnam sich für Japans FOREST-Programm bewerben?",
+    "summary": "Die Japan Science and Technology Agency eröffnete die Ausschreibung für FOREST 2027 am 17. Dezember 2026. Vietnamesische Forschende, die die Voraussetzungen erfüllen, können sich aus dem Ausland bewerben. Nach einer Bewilligung muss das Vorhaben an einer geeigneten Forschungseinrichtung in Japan durchgeführt werden.",
+    "body": [
+      {
+        "heading": "Bewerbungsort und Forschungsort sind nicht dasselbe",
+        "paragraphs": [
+          "Bei der Bewerbung gibt es keine Einschränkung nach Staatsangehörigkeit oder Sitz der Einrichtung. Der Doktorgrad muss am 1. April 2027 vorliegen und darf in der Regel höchstens 15 Jahre zurückliegen; es gibt Ausnahmen. Die Regeln betreffen auch wissenschaftliche Selbstständigkeit oder den Weg dorthin, Erfahrung mit wettbewerblich vergebenen Mitteln als Projektleitung oder eine begründete Ausnahme sowie eine Schulung zu Forschungsethik. Verwaltungsverfahren auf Japanisch müssen selbst oder mit Unterstützung zu bewältigen sein. Bei einer Auslandsanstellung kann sich der Projektbeginn nach der Auswahl unter Voraussetzungen um bis zu zwei Jahre verschieben."
+        ]
+      },
+      {
+        "heading": "50 Millionen Yen sind die Obergrenze, keine Pauschale",
+        "paragraphs": [
+          "Die reguläre Obergrenze für direkte Kosten liegt bei 50 Millionen Yen über sieben Jahre, davon bis zu 20 Millionen für die ersten drei. Über die Fortsetzung der zweiten, vierjährigen Phase entscheidet eine Zwischenbewertung. JST plant ungefähr 250 Förderzusagen; die Zahl kann sich ändern."
+        ]
+      },
+      {
+        "heading": "Gastinstitution und Fristen früh prüfen",
+        "paragraphs": [
+          "Pro Person ist ein Antrag über e-Rad möglich, bis 12 Uhr japanischer Zeit am 28. Januar 2027 (10 Uhr in Vietnam, 4 Uhr in Genf). Japanischsprachige Zoom-Informationstermine finden am 24. Dezember 2026 und 13. Januar 2027 jeweils von 15 bis 16 Uhr in Japan statt (13 bis 14 Uhr in Vietnam, 7 bis 8 Uhr in Genf). Voranmeldung erforderlich, mit jeweils 500 Plätzen. Sinnvoll ist es, früh eine passende Gastinstitution und Unterstützung für Verwaltungsverfahren zu suchen."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Verti-Grafik: FOREST-Frist in Japan, Vietnam und Genf."
+    ],
+    "referenceLabels": [
+      "Offizielle JST-Bewerbungsrichtlinie (PDF auf Japanisch)",
+      "Anmeldung zum japanischsprachigen Termin am 24. Dezember 2026",
+      "Anmeldung zum japanischsprachigen Termin am 13. Januar 2027",
+      "Bewerbungsportal e-Rad"
+    ]
   }
 }

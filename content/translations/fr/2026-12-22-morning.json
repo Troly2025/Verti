@@ -59,5 +59,38 @@
       "NIST : étude de synthèse sur les sources à photon unique",
       "Étude expérimentale sur trois indicateurs des sources à photon unique"
     ]
+  },
+  "jst-forest-2027-nha-nghien-cuu-viet-nam": {
+    "title": "Un chercheur basé au Vietnam peut-il candidater au programme japonais FOREST ?",
+    "summary": "L’Agence japonaise pour la science et la technologie a ouvert l’appel FOREST 2027 le 17 décembre 2026. Un chercheur vietnamien remplissant les critères peut déposer son dossier depuis l’étranger. En cas de sélection, il doit mener le projet au sein d’un établissement de recherche admissible au Japon.",
+    "body": [
+      {
+        "heading": "Distinguer le lieu de candidature du lieu de recherche",
+        "paragraphs": [
+          "La nationalité et le lieu d’affiliation lors du dépôt ne sont pas des critères d’exclusion. Le doctorat doit être acquis au 1er avril 2027, en général depuis 15 ans au plus, avec des exceptions prévues. Le dossier doit satisfaire aux critères d’autonomie scientifique ou présenter un parcours crédible vers celle-ci. Les règles portent aussi sur l’expérience de financements compétitifs comme responsable, les exceptions justifiées et la formation à l’éthique. Les démarches administratives en japonais doivent pouvoir être assurées, au besoin avec un soutien. Une personne affiliée à l’étranger peut, sous conditions, différer le démarrage de deux ans au plus après la sélection."
+        ]
+      },
+      {
+        "heading": "50 millions de yens : un plafond, pas un montant garanti",
+        "paragraphs": [
+          "Les coûts directs sont en principe plafonnés à 50 millions de yens sur sept ans, dont 20 millions au maximum pour les trois premières années. Une évaluation conditionne l’accès à la deuxième phase de quatre ans. La JST prévoit environ 250 sélections, un nombre indicatif."
+        ]
+      },
+      {
+        "heading": "Repérer tôt l’établissement d’accueil et les échéances",
+        "paragraphs": [
+          "Une seule proposition est admise par personne, sur e-Rad, avant midi au Japon le 28 janvier 2027, soit 10 h au Vietnam et 4 h à Genève. Deux séances en japonais sur Zoom se tiennent les 24 décembre 2026 et 13 janvier 2027, de 15 h à 16 h au Japon (13 h–14 h au Vietnam ; 7 h–8 h à Genève). L’inscription préalable est obligatoire ; chaque séance est limitée aux 500 premiers inscrits. Depuis le Vietnam, identifier d’abord un établissement d’accueil et l’aide administrative au Japon."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique Verti : échéance FOREST au Japon, au Vietnam et à Genève."
+    ],
+    "referenceLabels": [
+      "Règlement officiel de la JST (PDF en japonais)",
+      "Inscription à la séance en japonais du 24 décembre 2026",
+      "Inscription à la séance en japonais du 13 janvier 2027",
+      "Portail de candidature e-Rad"
+    ]
   }
 }

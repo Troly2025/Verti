@@ -1,6 +1,107 @@
 {
   "articles": [
     {
+      "slug": "jst-forest-2027-nha-nghien-cuu-viet-nam",
+      "category": "frontier-tech",
+      "originalSourceDate": "2026-12-17",
+      "date": "2026-12-22",
+      "status": "published",
+      "title": {
+        "vi": "Đang ở Việt Nam có nộp được chương trình nghiên cứu 7 năm của Nhật?",
+        "en": "Can a researcher in Viet Nam apply to Japan’s seven-year FOREST programme?"
+      },
+      "summary": {
+        "vi": "JST mở đợt FOREST năm tài khóa 2027 từ 17/12/2026. Một nhà nghiên cứu Việt Nam đang làm việc tại Việt Nam có thể nộp từ nước ngoài nếu đáp ứng đủ điều kiện. Nhưng nếu trúng tuyển, đề tài chỉ được thực hiện khi người chủ trì thuộc một tổ chức nghiên cứu đủ điều kiện tại Nhật Bản. Đây không phải khoản tài trợ để tiếp tục chủ trì toàn bộ đề tài từ Việt Nam.",
+        "en": "Japan Science and Technology Agency opened its FY2027 FOREST call on 17 December 2026. Qualified Vietnamese researchers can apply while based overseas. If selected, they must carry out the project while affiliated with an eligible research institution in Japan; the award does not let a principal investigator run the entire project from Viet Nam."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Điều kiện phân biệt quyền nộp và nơi thực hiện",
+            "paragraphs": [
+              "JST không giới hạn quốc tịch hoặc nơi làm việc tại thời điểm nộp. Ứng viên phải có bằng tiến sĩ tính đến 01/04/2027; mốc thông thường là không quá 15 năm sau tiến sĩ, có ngoại lệ theo hoàn cảnh. JST còn yêu cầu năng lực nghiên cứu độc lập hoặc lộ trình độc lập theo quy định; thường cần kinh nghiệm nhận tài trợ cạnh tranh với tư cách chủ nhiệm, hoặc giải trình ngoại lệ được hướng dẫn cho phép. Cần hoàn thành chương trình đạo đức nghiên cứu theo yêu cầu. Người nước ngoài phải có khả năng xử lý thủ tục bằng tiếng Nhật trực tiếp hoặc qua hỗ trợ. Người đang thuộc cơ sở ở nước ngoài có thể được hoãn bắt đầu tối đa 2 năm sau khi được chọn, theo điều kiện của JST."
+            ]
+          },
+          {
+            "heading": "50 triệu yên là trần, không phải mức mặc định",
+            "paragraphs": [
+              "Mức chi nghiên cứu trực tiếp thông thường tối đa 50 triệu yên cho 7 năm, trong đó tối đa 20 triệu yên cho 3 năm đầu. Giai đoạn 2 kéo dài 4 năm chỉ tiếp tục nếu qua đánh giá giữa kỳ. JST dự kiến chọn khoảng 250 đề tài; con số có thể thay đổi. Chưa nên lập ngân sách theo mức tối đa nếu nhu cầu thực tế thấp hơn."
+            ]
+          },
+          {
+            "heading": "Mốc để chuẩn bị sớm",
+            "paragraphs": [
+              "Mỗi ứng viên chỉ nộp một hồ sơ qua e-Rad, trước 12:00 giờ Nhật ngày 28/01/2027, tức 10:00 giờ Việt Nam và 04:00 giờ Geneva cùng ngày. JST tổ chức hai buổi giải thích bằng tiếng Nhật qua Zoom ngày 24/12/2026 và 13/01/2027, từ 15:00 đến 16:00 giờ Nhật (13:00–14:00 Việt Nam, 07:00–08:00 Geneva). Phải đăng ký trước, 500 chỗ mỗi buổi theo thứ tự đăng ký. Nếu đang ở Việt Nam, việc quan trọng trước khi đầu tư thời gian viết đề cương là xác định cơ sở tiếp nhận phù hợp tại Nhật và người có thể hỗ trợ thủ tục tiếng Nhật."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Where you can apply is not where the project can be run",
+            "paragraphs": [
+              "JST does not restrict nationality or institutional location at submission. Applicants must hold a doctorate by 1 April 2027; the usual limit is 15 years since the degree, subject to defined exceptions. The rules also cover research independence or a path towards it, past or current competitive funding as principal investigator or grounds for an exception, and research-ethics training. Foreign researchers must be able to handle administrative procedures in Japanese, with help if needed. Researchers affiliated overseas may be allowed to defer the start for up to two years after selection under JST rules."
+            ]
+          },
+          {
+            "heading": "JPY 50 million is a cap, not a standard grant",
+            "paragraphs": [
+              "The standard direct-cost ceiling is JPY 50 million for seven years, including up to JPY 20 million for the first three. A review at the end of phase one determines whether the project moves to the four-year second phase. JST expects to select around 250 projects, subject to change."
+            ]
+          },
+          {
+            "heading": "Check the host and the deadlines early",
+            "paragraphs": [
+              "Submit one proposal per applicant through e-Rad before noon in Japan on 28 January 2027: 10:00 in Viet Nam, 04:00 in Geneva that day. Japanese-language Zoom information sessions take place on 24 December 2026 and 13 January 2027, 15:00–16:00 in Japan, or 13:00–14:00 in Viet Nam and 07:00–08:00 in Geneva. Each requires advance registration, with 500 places first come, first served. For applicants based in Viet Nam, start by identifying a suitable Japanese host and administrative support."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Japan Science and Technology Agency (JST)",
+        "url": "https://www.jst.go.jp/souhatsu/call/index.html"
+      },
+      "references": [
+        {
+          "url": "https://www.jst.go.jp/souhatsu/document/call2027.pdf",
+          "label": {
+            "vi": "Hướng dẫn chính thức JST (PDF tiếng Nhật)",
+            "en": "Official JST application guidelines (Japanese PDF)"
+          }
+        },
+        {
+          "url": "https://zoom.us/webinar/register/WN_kzB6LmGoQRGYICKKJshHPQ",
+          "label": {
+            "vi": "Đăng ký buổi tiếng Nhật 24/12/2026",
+            "en": "Register for the Japanese session on 24 December 2026"
+          }
+        },
+        {
+          "url": "https://zoom.us/webinar/register/WN_JZljxW9bQ7yaWUy-3-A8WQ",
+          "label": {
+            "vi": "Đăng ký buổi tiếng Nhật 13/01/2027",
+            "en": "Register for the Japanese session on 13 January 2027"
+          }
+        },
+        {
+          "url": "https://www.e-rad.go.jp/",
+          "label": {
+            "vi": "Cổng nộp hồ sơ e-Rad",
+            "en": "e-Rad application portal"
+          }
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/jst-forest-2027-nha-nghien-cuu-viet-nam.svg",
+          "alt": {
+            "vi": "Đồ họa Verti: hạn FOREST tính theo giờ Nhật Bản, Việt Nam và Geneva.",
+            "en": "Verti graphic: FOREST deadline in Japan, Viet Nam and Geneva."
+          },
+          "credit": "Đồ họa Verti / Verti graphic"
+        }
+      ]
+    },
+    {
       "slug": "riber-nguon-phat-tung-photon",
       "category": "frontier-tech",
       "originalSourceDate": "2026-12-21",

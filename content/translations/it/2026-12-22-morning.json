@@ -59,5 +59,38 @@
       "NIST: rassegna sulle sorgenti a singolo fotone con punti quantici",
       "Studio sperimentale su tre parametri delle sorgenti a singolo fotone"
     ]
+  },
+  "jst-forest-2027-nha-nghien-cuu-viet-nam": {
+    "title": "Chi fa ricerca in Vietnam può candidarsi al programma giapponese FOREST?",
+    "summary": "Il 17 dicembre 2026 la Japan Science and Technology Agency ha aperto il bando FOREST per il 2027. Chi soddisfa i requisiti può candidarsi anche dal Vietnam. Se selezionato, deve svolgere il progetto presso un ente di ricerca idoneo in Giappone.",
+    "body": [
+      {
+        "heading": "Separare il luogo della candidatura dalla sede della ricerca",
+        "paragraphs": [
+          "La nazionalità e il Paese dell’ente di appartenenza al momento della domanda non sono motivi di esclusione. Il dottorato deve essere conseguito entro il 1º aprile 2027 e in genere da non più di 15 anni, con eccezioni previste. Sono richiesti un profilo scientifico indipendente o un percorso verso l’autonomia, esperienza nel finanziamento competitivo come responsabile o un’eccezione motivata, e formazione sull’etica. Le pratiche amministrative in giapponese devono poter essere gestite anche con assistenza. Per chi è affiliato all’estero, l’avvio può essere rinviato fino a due anni dalla selezione, alle condizioni di JST."
+        ]
+      },
+      {
+        "heading": "50 milioni di yen sono un tetto, non una somma garantita",
+        "paragraphs": [
+          "Le spese dirette sono normalmente limitate a 50 milioni di yen in sette anni, di cui al massimo 20 milioni nei primi tre. Il passaggio alla seconda fase, di quattro anni, è subordinato alla valutazione intermedia. La JST prevede circa 250 selezioni, una cifra indicativa."
+        ]
+      },
+      {
+        "heading": "Verificare in anticipo sede ospitante e scadenze",
+        "paragraphs": [
+          "Una sola proposta per persona via e-Rad, entro le 12:00 in Giappone il 28 gennaio 2027: 10:00 in Vietnam e 04:00 a Ginevra. Le sessioni Zoom in giapponese si svolgono il 24 dicembre 2026 e il 13 gennaio 2027, dalle 15:00 alle 16:00 in Giappone (13:00–14:00 in Vietnam, 07:00–08:00 a Ginevra). È obbligatoria l’iscrizione preventiva, con 500 posti per sessione. Conviene identificare prima un ente ospitante e il supporto amministrativo."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafica Verti: scadenza FOREST in Giappone, Vietnam e a Ginevra."
+    ],
+    "referenceLabels": [
+      "Linee guida ufficiali JST (PDF in giapponese)",
+      "Iscrizione alla sessione in giapponese del 24 dicembre 2026",
+      "Iscrizione alla sessione in giapponese del 13 gennaio 2027",
+      "Portale di candidatura e-Rad"
+    ]
   }
 }
