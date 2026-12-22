@@ -120,5 +120,36 @@
       "Graphique Verti : fidélité mesurée à 5,6 s ; temps de décroissance de 27,6 s ; signal supérieur au bruit à 42 s."
     ],
     "referenceLabels": []
+  },
+  "batis-dich-vu-may-tinh-viet-nam-thuy-si": {
+    "title": "Combien le Vietnam exporte-t-il de services informatiques vers la Suisse ?",
+    "summary": "L’OMC et l’OCDE ont actualisé la base bilatérale BaTIS le 21 décembre 2026. Selon les estimations équilibrées pour 2025, le Vietnam a exporté environ 25,9 millions de dollars de services informatiques vers la Suisse et en a importé environ 31,2 millions.",
+    "body": [
+      {
+        "heading": "Distinguer les deux sens des échanges",
+        "paragraphs": [
+          "En 2019, le Vietnam exportait 11,7 millions de dollars de services informatiques vers la Suisse et en importait 15,6 millions. Les échanges dans les deux sens sont passés de 27,2 millions de dollars en 2019 à 57,2 millions en 2025, en dollars courants. Cette progression en valeur nominale ne mesure pas celle des volumes."
+        ]
+      },
+      {
+        "heading": "L’informatique n’est qu’une catégorie",
+        "paragraphs": [
+          "BaTIS identifie les services informatiques par le code SI2. Ce périmètre est plus étroit que celui des télécommunications, de l’informatique et de l’information réunies. Tous services confondus, les échanges bilatéraux atteignent environ 967,2 millions de dollars en 2025 : 415,9 millions d’exportations et 551,3 millions d’importations du point de vue vietnamien."
+        ]
+      },
+      {
+        "heading": "Ce que signifie « équilibré »",
+        "paragraphs": [
+          "Les exportations déclarées par un pays peuvent différer des importations déclarées par son partenaire. BaTIS ajuste et estime les données afin de produire une série bilatérale cohérente. Les valeurs citées portent le code I de l’OCDE : elles sont imputées par un organisme récepteur et ne sont pas deux mesures nationales indépendantes. Les exportations vietnamiennes et les importations suisses correspondantes décrivent le même flux."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Estimations BaTIS 2025 : 25,9 millions USD de services informatiques du Vietnam vers la Suisse et 31,2 millions dans le sens inverse."
+    ],
+    "referenceLabels": [
+      "Données et méthode OMC–OCDE",
+      "Extrait CSV bilatéral (API OCDE)"
+    ]
   }
 }

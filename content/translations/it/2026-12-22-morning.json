@@ -120,5 +120,36 @@
       "Grafica Verti: fedeltà a 5,6 s; tempo di decadimento di 27,6 s; segnale sopra il rumore a 42 s."
     ],
     "referenceLabels": []
+  },
+  "batis-dich-vu-may-tinh-viet-nam-thuy-si": {
+    "title": "Quanti servizi informatici esporta il Vietnam verso la Svizzera?",
+    "summary": "OMC e OCSE hanno aggiornato BaTIS, la banca dati bilaterale sul commercio di servizi, il 21 dicembre 2026. Secondo le stime conciliate per il 2025, il Vietnam ha esportato circa 25,9 milioni di dollari di servizi informatici verso la Svizzera e ne ha importati circa 31,2 milioni.",
+    "body": [
+      {
+        "heading": "Distinguere le due direzioni",
+        "paragraphs": [
+          "Nel 2019 il Vietnam esportava 11,7 milioni di dollari verso la Svizzera e ne importava 15,6 milioni. La somma dei due flussi è passata da 27,2 milioni nel 2019 a 57,2 milioni nel 2025, in dollari correnti. È un confronto in valore nominale, non una misura del volume."
+        ]
+      },
+      {
+        "heading": "L’informatica è una sola categoria",
+        "paragraphs": [
+          "In BaTIS il codice SI2 indica i servizi informatici, un perimetro più ristretto dell’insieme di telecomunicazioni, informatica e informazione. Nel 2025 il commercio bilaterale di tutti i servizi valeva circa 967,2 milioni di dollari: 415,9 milioni di esportazioni e 551,3 milioni di importazioni dal punto di vista vietnamita."
+        ]
+      },
+      {
+        "heading": "Che cosa vuol dire “conciliato”",
+        "paragraphs": [
+          "Le esportazioni dichiarate da un paese possono divergere dalle importazioni dichiarate dal partner. BaTIS integra correzioni e stime per produrre una serie bilaterale coerente. Le cifre citate hanno il codice I dell’OCSE, cioè sono imputate da un organismo ricevente, non due misurazioni nazionali indipendenti. Le esportazioni vietnamite e le corrispondenti importazioni svizzere sono lo stesso flusso."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Stime BaTIS 2025: servizi informatici, 25,9 milioni di USD dal Vietnam alla Svizzera e 31,2 milioni in senso inverso."
+    ],
+    "referenceLabels": [
+      "Dati e metodologia OMC–OCSE",
+      "Estratto CSV bilaterale (API OCSE)"
+    ]
   }
 }

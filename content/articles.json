@@ -1,6 +1,93 @@
 {
   "articles": [
     {
+      "slug": "batis-dich-vu-may-tinh-viet-nam-thuy-si",
+      "category": "wto-news",
+      "originalSourceDate": "2026-12-21",
+      "date": "2026-12-22",
+      "status": "published",
+      "title": {
+        "vi": "Việt Nam xuất sang Thụy Sĩ bao nhiêu dịch vụ máy tính?",
+        "en": "How much does Viet Nam export to Switzerland in computer services?"
+      },
+      "summary": {
+        "vi": "WTO và OECD cập nhật bộ dữ liệu thương mại dịch vụ song phương BaTIS ngày 21/12/2026. Theo chuỗi ước tính đã cân đối, năm 2025 Việt Nam xuất khoảng 25,9 triệu USD dịch vụ máy tính sang Thụy Sĩ và nhập khoảng 31,2 triệu USD theo chiều ngược lại.",
+        "en": "On 21 December 2026, the WTO and OECD updated BaTIS, their bilateral services trade dataset. In the balanced estimates for 2025, Viet Nam exported about USD 25.9 million in computer services to Switzerland and imported about USD 31.2 million in the other direction."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Tách hai chiều thương mại",
+            "paragraphs": [
+              "Năm 2019, kim ngạch dịch vụ máy tính của Việt Nam với Thụy Sĩ theo hai chiều lần lượt là 11,7 triệu USD xuất khẩu và 15,6 triệu USD nhập khẩu. Hai chiều cộng lại tăng từ 27,2 triệu USD năm 2019 lên 57,2 triệu USD năm 2025, theo USD hiện hành. Đây không phải mức tăng về khối lượng dịch vụ."
+            ]
+          },
+          {
+            "heading": "Dịch vụ máy tính chỉ là một phần",
+            "paragraphs": [
+              "BaTIS xếp dịch vụ máy tính vào mã SI2, không gồm toàn bộ dịch vụ viễn thông, máy tính và thông tin. Năm 2025, tổng thương mại dịch vụ mọi loại của hai nước là khoảng 967,2 triệu USD, cộng 415,9 triệu USD xuất và 551,3 triệu USD nhập từ góc nhìn Việt Nam."
+            ]
+          },
+          {
+            "heading": "Đọc đúng chữ “cân đối”",
+            "paragraphs": [
+              "Số xuất của một nước và số nhập do đối tác ghi có thể khác nhau. BaTIS điều chỉnh và ước tính để tạo chuỗi đối ứng nhất quán. Các giá trị nêu ở đây có cờ I trong dữ liệu OECD, nghĩa là do cơ quan tiếp nhận ước tính bù, không phải số do hai nước trực tiếp cùng báo cáo. Không cộng số xuất của Việt Nam với số nhập đối ứng của Thụy Sĩ vì đó là cùng một dòng."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Keep the two directions separate",
+            "paragraphs": [
+              "In 2019, Viet Nam exported USD 11.7 million in computer services to Switzerland and imported USD 15.6 million. The two directions together rose from USD 27.2 million in 2019 to USD 57.2 million in 2025 in current dollars. That is a nominal value comparison, not a measure of volume growth."
+            ]
+          },
+          {
+            "heading": "Computer services are only one category",
+            "paragraphs": [
+              "BaTIS classifies computer services as SI2. That is narrower than telecommunications, computer and information services. Total bilateral trade in all services in 2025 was around USD 967.2 million: USD 415.9 million in Vietnamese exports and USD 551.3 million in imports."
+            ]
+          },
+          {
+            "heading": "What “balanced” means",
+            "paragraphs": [
+              "One country’s reported exports may differ from the partner’s reported imports. BaTIS adjusts and estimates to build a consistent bilateral series. The observations used here carry the OECD status I, meaning imputed by a receiving agency, not directly and independently reported by both countries. Do not add Vietnamese exports to the corresponding Swiss imports: those describe the same flow."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "WTO and OECD (BaTIS)",
+        "url": "https://www.wto.org/english/news_e/news26_e/serv_21dec26_590_e.htm"
+      },
+      "references": [
+        {
+          "url": "https://www.wto.org/english/res_e/statis_e/gstdh_batis_e.htm",
+          "label": {
+            "vi": "Bộ dữ liệu và phương pháp WTO–OECD",
+            "en": "WTO–OECD dataset and methodology"
+          }
+        },
+        {
+          "url": "https://sdmx.oecd.org/public/rest/v1/data/OECD.SDD.TPS,DSD_BATIS@DF_BATIS,1.0/VNM+CHE.VNM+CHE.X+M.S.S+SI+SI2.A..B?startPeriod=2019&endPeriod=2025&dimensionAtObservation=AllDimensions&format=csvfile",
+          "label": {
+            "vi": "CSV trích theo hai chiều (API OECD)",
+            "en": "Two-way CSV extract (OECD API)"
+          }
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/batis-dich-vu-may-tinh-viet-nam-thuy-si.svg",
+          "alt": {
+            "vi": "Ước tính BaTIS năm 2025: dịch vụ máy tính Việt Nam xuất sang Thụy Sĩ 25,9 triệu USD, chiều ngược lại 31,2 triệu USD.",
+            "en": "BaTIS 2025 estimates: Viet Nam exported USD 25.9 million in computer services to Switzerland; Switzerland exported USD 31.2 million to Viet Nam."
+          },
+          "credit": "Đồ họa Verti / Verti graphic"
+        }
+      ]
+    },
+    {
       "slug": "bo-nho-quang-luong-tu-ustc",
       "category": "frontier-tech",
       "originalSourceDate": "2026-12-21",

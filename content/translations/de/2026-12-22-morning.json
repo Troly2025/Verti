@@ -120,5 +120,36 @@
       "Verti-Grafik: Zustandstreue nach 5,6 s; Abklingzeit von 27,6 s; Signal über dem Rauschen bei 42 s."
     ],
     "referenceLabels": []
+  },
+  "batis-dich-vu-may-tinh-viet-nam-thuy-si": {
+    "title": "Wie viele Computerdienstleistungen exportiert Vietnam in die Schweiz?",
+    "summary": "WTO und OECD haben BaTIS, ihre Datenbank zum bilateralen Dienstleistungshandel, am 21. Dezember 2026 aktualisiert. Die abgeglichenen Schätzwerte für 2025 weisen vietnamesische Ausfuhren von Computerdienstleistungen in die Schweiz von rund 25,9 Millionen US-Dollar aus. Die Einfuhren in der Gegenrichtung lagen bei rund 31,2 Millionen.",
+    "body": [
+      {
+        "heading": "Beide Handelsrichtungen getrennt betrachten",
+        "paragraphs": [
+          "2019 exportierte Vietnam Computerdienstleistungen im Wert von 11,7 Millionen US-Dollar in die Schweiz und importierte 15,6 Millionen. Zusammen stiegen die Werte von 27,2 Millionen US-Dollar 2019 auf 57,2 Millionen 2025, jeweils in laufenden Dollar. Das ist ein nominaler Vergleich, kein Mengenwachstum."
+        ]
+      },
+      {
+        "heading": "Computerdienstleistungen sind nur eine Kategorie",
+        "paragraphs": [
+          "In BaTIS haben Computerdienstleistungen den Code SI2. Der Begriff ist enger als die gemeinsame Kategorie für Telekommunikation, Computer- und Informationsdienstleistungen. Der bilaterale Handel mit allen Dienstleistungen betrug 2025 rund 967,2 Millionen US-Dollar: 415,9 Millionen Ausfuhren und 551,3 Millionen Einfuhren aus vietnamesischer Sicht."
+        ]
+      },
+      {
+        "heading": "Was ein Datenabgleich bedeutet",
+        "paragraphs": [
+          "Die gemeldeten Ausfuhren eines Landes können von den gemeldeten Einfuhren seines Partners abweichen. BaTIS gleicht die Angaben mithilfe von Anpassungen und Schätzungen ab. Die hier verwendeten Werte tragen den OECD-Code I: Sie wurden von einer empfangenden Stelle imputiert und sind keine zwei unabhängigen nationalen Meldungen. Vietnamesische Ausfuhren und die entsprechenden Schweizer Einfuhren beschreiben denselben Strom."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "BaTIS-Schätzung 2025: 25,9 Millionen USD an Computerdienstleistungen von Vietnam in die Schweiz und 31,2 Millionen umgekehrt."
+    ],
+    "referenceLabels": [
+      "WTO–OECD-Datensatz und Methode",
+      "Bilateraler CSV-Auszug (OECD-API)"
+    ]
   }
 }
