@@ -1,0 +1,32 @@
+{
+  "exeter-diem-nong-hat-vat-lieu-dien-cuc-pin": {
+    "title": "Warum ein winziger Hotspot in einer Batterieelektrode wichtig sein kann",
+    "summary": "Harry Mclean und Kollegen an der Universität Exeter veröffentlichten am 21.12.2026 eine begutachtete Studie in Communications Materials. Die Simulationen zeigen, dass sich Wärme an Körnern eines Modell-Elektrodenmaterials ungleichmäßig verteilen kann.",
+    "body": [
+      {
+        "heading": "Ein Blick zwischen die Körner",
+        "paragraphs": [
+          "Das Team verband Berechnungen auf atomarer Ebene mit einem thermischen Modell, das einzelne Körner unterscheidet. Bei der Aufnahme von Lithium können sich thermische Eigenschaften ändern und örtliche Temperaturunterschiede verstärken."
+        ]
+      },
+      {
+        "heading": "Ungleiche Ausdehnung",
+        "paragraphs": [
+          "Benachbarte Bereiche, die sich unterschiedlich erwärmen, können sich verschieden stark ausdehnen. Die dabei entstehenden Spannungen können zur Alterung beitragen. Der Mittelwert der Temperatur reicht deshalb nicht als einzige Beschreibung aus."
+        ]
+      },
+      {
+        "heading": "Kein Sicherheitsnachweis für Batteriesysteme",
+        "paragraphs": [
+          "Die Arbeit untersucht ein Modellmaterial und keinen vollständigen Batteriepack. Sie weist keine geringere Brandhäufigkeit und kein sicheres Schnellladeverfahren nach. Nötig ist der Abgleich mit Messungen an realen Materialien und Zellen."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Skizze lokaler Erwärmung zwischen Körnern"
+    ],
+    "referenceLabels": [
+      "Begutachtete Originalstudie"
+    ]
+  }
+}

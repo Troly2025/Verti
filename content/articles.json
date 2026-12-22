@@ -1,6 +1,86 @@
 {
   "articles": [
     {
+      "category": "future-research",
+      "originalSourceDate": "2026-12-21",
+      "date": "2026-12-22",
+      "status": "published",
+      "slug": "exeter-diem-nong-hat-vat-lieu-dien-cuc-pin",
+      "title": {
+        "vi": "Vì sao một điểm nóng nhỏ trong điện cực pin lại đáng chú ý?",
+        "en": "Why a tiny hot spot inside a battery electrode matters"
+      },
+      "summary": {
+        "vi": "Ngày 21/12/2026, Harry Mclean và cộng sự tại Đại học Exeter, Anh, công bố bài đã qua phản biện trên Communications Materials. Mô phỏng cho thấy nhiệt có thể phân bố rất không đều giữa các hạt của một vật liệu điện cực mẫu.",
+        "en": "On 21 December 2026, Harry Mclean and colleagues at the University of Exeter in the United Kingdom published peer-reviewed research in Communications Materials. Their simulations show that heat can be distributed unevenly around the grains of a model electrode."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Từ cả viên pin xuống từng hạt",
+            "paragraphs": [
+              "Một số mô hình nhìn điện cực như một khối đồng nhất. Nhóm Exeter nối tính toán ở cấp nguyên tử với mô hình nhiệt phân giải theo hạt để xem điều gì xảy ra ở chỗ hai hạt tiếp giáp. Khi vật liệu nhận lithium, các tính chất nhiệt có thể thay đổi và làm chênh lệch nhiệt độ cục bộ lớn hơn."
+            ]
+          },
+          {
+            "heading": "Tại sao chênh lệch nhiệt quan trọng?",
+            "paragraphs": [
+              "Hai vùng nóng lên khác nhau có thể giãn nở khác nhau, tạo ứng suất và góp phần làm vật liệu suy giảm. Kết quả gợi ý khi đánh giá an toàn cần quan tâm cấu trúc bên trong của điện cực, không chỉ nhiệt độ trung bình bên ngoài."
+            ]
+          },
+          {
+            "heading": "Chưa phải chứng nhận pin an toàn",
+            "paragraphs": [
+              "Nghiên cứu dùng vật liệu điện cực mẫu và mô phỏng, không thử cả bộ pin, không đo mức giảm cháy và không chứng minh một giao thức sạc nhanh đã an toàn. Bước tiếp theo là đối chiếu mô hình với phép đo trên vật liệu và cell pin thực tế."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Looking inside the electrode",
+            "paragraphs": [
+              "Instead of treating the electrode as uniform, the researchers linked atomic-scale calculations with grain-resolved thermal modelling. The calculations suggest that as lithium enters the example material, changes in thermal properties can accentuate local temperature differences."
+            ]
+          },
+          {
+            "heading": "Why temperature differences matter",
+            "paragraphs": [
+              "Adjacent regions that warm by different amounts can expand differently, adding strain and contributing to degradation. The findings suggest that safety research should consider the electrode's internal structure, not only average or exterior temperature."
+            ]
+          },
+          {
+            "heading": "Not a battery safety certification",
+            "paragraphs": [
+              "The work is a simulation of an example electrode material. It does not test a complete battery pack, quantify a reduction in fires or establish a safe fast-charging method. A next step would be to compare the model against measurements in real materials and cells."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Communications Materials / University of Exeter",
+        "url": "https://www.nature.com/articles/s43246-026-01449-7"
+      },
+      "references": [
+        {
+          "url": "https://www.nature.com/articles/s43246-026-01449-7",
+          "label": {
+            "vi": "Bài nghiên cứu gốc",
+            "en": "Original peer-reviewed paper"
+          }
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/exeter-diem-nong-hat-vat-lieu-dien-cuc-pin.svg",
+          "alt": {
+            "vi": "Sơ đồ minh họa vùng nóng giữa các hạt",
+            "en": "Illustration of local heating between grains"
+          },
+          "credit": "Sơ đồ Verti / Verti illustration"
+        }
+      ]
+    },
+    {
       "category": "wipo-news",
       "originalSourceDate": "2026-12-21",
       "date": "2026-12-22",

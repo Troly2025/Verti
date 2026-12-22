@@ -1,0 +1,32 @@
+{
+  "exeter-diem-nong-hat-vat-lieu-dien-cuc-pin": {
+    "title": "Perché un piccolo punto caldo nell’elettrodo di una batteria conta",
+    "summary": "Il 21/12/2026 Harry Mclean e colleghi dell’Università di Exeter, nel Regno Unito, hanno pubblicato su Communications Materials una ricerca sottoposta a revisione paritaria. Nelle simulazioni il calore si distribuisce in modo disomogeneo fra i granuli di un materiale modello.",
+    "body": [
+      {
+        "heading": "Dentro l’elettrodo",
+        "paragraphs": [
+          "Il gruppo ha collegato calcoli a scala atomica a un modello termico che distingue i singoli granuli. L’ingresso del litio può modificare le proprietà termiche del materiale e accentuare le differenze di temperatura locali."
+        ]
+      },
+      {
+        "heading": "Le zone non si dilatano allo stesso modo",
+        "paragraphs": [
+          "Quando zone vicine si riscaldano diversamente, si possono dilatare in modo diverso e generare sollecitazioni che contribuiscono al degrado. La sola temperatura media non descrive questi effetti."
+        ]
+      },
+      {
+        "heading": "Non è una certificazione di sicurezza",
+        "paragraphs": [
+          "L’analisi riguarda un materiale modello, non un pacco batterie completo. Non misura una riduzione degli incendi né convalida la ricarica rapida. Il passaggio successivo è il confronto con misure su materiali e celle reali."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schema del riscaldamento locale fra granuli"
+    ],
+    "referenceLabels": [
+      "Articolo originale con revisione paritaria"
+    ]
+  }
+}

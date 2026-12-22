@@ -1,0 +1,32 @@
+{
+  "exeter-diem-nong-hat-vat-lieu-dien-cuc-pin": {
+    "title": "Pourquoi un minuscule point chaud dans une électrode de batterie compte",
+    "summary": "Le 21/12/2026, Harry Mclean et ses collègues de l’Université d’Exeter, au Royaume-Uni, ont publié une étude évaluée par les pairs dans Communications Materials. Leurs simulations montrent une répartition inégale de la chaleur entre les grains d’un matériau d’électrode modèle.",
+    "body": [
+      {
+        "heading": "Observer la structure interne",
+        "paragraphs": [
+          "L’équipe a combiné calculs à l’échelle atomique et modélisation thermique à l’échelle des grains. L’insertion de lithium peut modifier les propriétés thermiques du matériau étudié et accentuer des différences locales de température."
+        ]
+      },
+      {
+        "heading": "Des écarts de dilatation",
+        "paragraphs": [
+          "Deux zones qui ne chauffent pas autant peuvent se dilater différemment, créant des contraintes susceptibles de contribuer à la dégradation. La température moyenne ne résume donc pas à elle seule le comportement du matériau."
+        ]
+      },
+      {
+        "heading": "Pas un label de sécurité",
+        "paragraphs": [
+          "Il s’agit d’un matériau modèle dans une simulation, pas d’essais sur un pack complet. L’étude ne mesure pas de baisse du risque d’incendie et ne valide pas une méthode de recharge rapide. Des mesures sur des matériaux et cellules réels sont nécessaires."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration d’un échauffement entre grains"
+    ],
+    "referenceLabels": [
+      "Article évalué par les pairs"
+    ]
+  }
+}
