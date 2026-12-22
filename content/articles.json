@@ -1,6 +1,107 @@
 {
   "articles": [
     {
+      "category": "wto-news",
+      "originalSourceDate": "2026-12-22",
+      "date": "2026-12-22",
+      "status": "published",
+      "slug": "han-quoc-wto-61500-chf-hai-chuong-trinh",
+      "title": {
+        "vi": "Hàn Quốc góp gần 61.500 CHF cho WTO: tiền đi vào hai chương trình nào?",
+        "en": "Korea contributes nearly CHF 61,500 to the WTO: where does it go?"
+      },
+      "summary": {
+        "vi": "Ngày 22/12/2026, WTO tại Genève thông báo Hàn Quốc đóng góp 61.499 CHF cho hai chương trình hỗ trợ năng lực thương mại của các nền kinh tế đang phát triển và các nước kém phát triển nhất.",
+        "en": "On 22 December 2026, the WTO in Geneva announced a CHF 61,499 contribution from the Republic of Korea to two trade-capacity programmes for developing economies and least-developed countries."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Hai khoản tiền, hai nhóm hưởng lợi",
+            "paragraphs": [
+              "32.902 CHF vào Quỹ Tín thác Toàn cầu của WTO để hỗ trợ hoạt động hợp tác kỹ thuật cho cán bộ chính phủ. 28.597 CHF vào Chương trình WTO Chairs, hỗ trợ các cơ sở học thuật phát triển nghiên cứu, chương trình giảng dạy và hoạt động phổ biến kiến thức thương mại quốc tế."
+            ]
+          },
+          {
+            "heading": "Liên quan thế nào đến Việt Nam?",
+            "paragraphs": [
+              "Trường Đại học Ngoại thương có hồ sơ trong mạng lưới WTO Chairs, với tài liệu nghiên cứu và giảng dạy đã công bố. Thông báo ngày 22/12 không nêu khoản phân bổ riêng cho Việt Nam, cũng không mở đợt nộp hồ sơ cho doanh nghiệp."
+            ]
+          },
+          {
+            "heading": "Tài liệu có thể dùng ngay",
+            "paragraphs": [
+              "Xem hồ sơ của Trường Đại học Ngoại thương trong mạng lưới WTO Chairs hoặc tự học về hàng rào kỹ thuật trong thương mại trên cổng WTO. Tự học công khai không mặc nhiên có chứng chỉ; lộ trình cấp chứng chỉ của WTO có điều kiện riêng."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Two contributions with different purposes",
+            "paragraphs": [
+              "CHF 32,902 goes to the WTO Global Trust Fund for technical cooperation activities for government officials. CHF 28,597 supports academic institutions through the WTO Chairs Programme, which builds trade expertise through research, curriculum development and outreach."
+            ]
+          },
+          {
+            "heading": "What the announcement means for Viet Nam",
+            "paragraphs": [
+              "Foreign Trade University has a profile in the WTO Chairs network with existing research and teaching resources. The 22 December announcement names no Viet Nam allocation and does not open a grant application for businesses."
+            ]
+          },
+          {
+            "heading": "Resources available now",
+            "paragraphs": [
+              "Readers can browse the Foreign Trade University profile or use the WTO's public self-study materials on technical barriers to trade. Public self-study does not automatically grant a certificate; the WTO has separate eligibility rules for its certificate pathway."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "World Trade Organization (WTO)",
+        "url": "https://www.wto.org/english/news_e/news26_e/tech_22dec26_591_e.htm"
+      },
+      "references": [
+        {
+          "url": "https://www.wto.org/english/news_e/news26_e/tech_22dec26_591_e.htm",
+          "label": {
+            "vi": "Thông báo chính thức của WTO",
+            "en": "Official WTO announcement"
+          }
+        },
+        {
+          "url": "https://wtochairs.wto.org/vietnam",
+          "label": {
+            "vi": "Hồ sơ Đại học Ngoại thương",
+            "en": "Foreign Trade University profile"
+          }
+        },
+        {
+          "url": "https://www.learning.wto.org/course/index.php?categoryid=63",
+          "label": {
+            "vi": "Tài liệu tự học TBT",
+            "en": "WTO TBT self-study"
+          }
+        },
+        {
+          "url": "https://www.learning.wto.org/local/faqs/index.php?id=32",
+          "label": {
+            "vi": "Điều kiện chứng chỉ WTO",
+            "en": "WTO certificate eligibility"
+          }
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/han-quoc-wto-61500-chf-hai-chuong-trinh.svg",
+          "alt": {
+            "vi": "Hai khoản đóng góp của Hàn Quốc cho WTO",
+            "en": "Korea’s contributions to the two WTO programmes"
+          },
+          "credit": "Sơ đồ Verti / Verti illustration"
+        }
+      ]
+    },
+    {
       "category": "frontier-tech",
       "originalSourceDate": "2026-12-18",
       "date": "2026-12-22",
