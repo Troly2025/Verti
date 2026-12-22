@@ -1,6 +1,93 @@
 {
   "articles": [
     {
+      "slug": "riber-nguon-phat-tung-photon",
+      "category": "frontier-tech",
+      "originalSourceDate": "2026-12-21",
+      "date": "2026-12-22",
+      "status": "published",
+      "title": {
+        "vi": "Máy tính lượng tử ánh sáng lấy từng hạt photon từ đâu?",
+        "en": "Where do photonic quantum computers get one photon at a time?"
+      },
+      "summary": {
+        "vi": "Ngày 21/12/2026, tại Bezons, Pháp, hãng thiết bị bán dẫn Riber công bố đã nhận đơn hàng hệ thống MBE 412 Cluster từ một doanh nghiệp châu Âu làm máy tính lượng tử quang tử. Hệ thống không phải là máy tính lượng tử: nó phục vụ một công đoạn ở thượng nguồn, tạo vật liệu cho nguồn phát từng photon. Riber chưa nêu tên khách hàng và dự kiến giao thiết bị năm 2027.",
+        "en": "In Bezons, France, on 21 December 2026, semiconductor equipment maker Riber announced an order for its MBE 412 Cluster from an unnamed European photonic quantum computing company. The system makes semiconductor structures for single-photon sources rather than performing computation itself. Delivery is planned for 2027."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Vì sao cần phát từng photon?",
+            "paragraphs": [
+              "Một nguồn sáng thông thường không cho ta một photon đúng mỗi lần được kích hoạt. Với một số kiến trúc máy tính lượng tử quang tử, các photon là vật mang thông tin. Nguồn phát cần tạo những photon đủ giống nhau về đặc tính quang học để chúng có thể giao thoa như thiết kế. Thiếu tính đồng đều không thể bù chỉ bằng cách tăng độ sáng."
+            ]
+          },
+          {
+            "heading": "Đơn hàng giải quyết khâu nào?",
+            "paragraphs": [
+              "Hệ thống dùng epitaxy chùm phân tử (MBE) để tạo các lớp bán dẫn trong chân không và hình thành các chấm lượng tử. Chấm lượng tử là cấu trúc rất nhỏ, nơi hạt tải điện bị giới hạn trong một vùng bán dẫn. Khi hoạt động như nguồn sáng, nó có thể phát từng photon. Theo Riber, hệ thống theo dõi các thông số trong khi lớp vật liệu đang hình thành nhằm phát hiện sai lệch và tăng độ lặp lại giữa các mẻ."
+            ]
+          },
+          {
+            "heading": "Cần theo dõi gì?",
+            "paragraphs": [
+              "Mốc giao thiết bị không phải mốc vận hành máy tính. Thông cáo không đưa công suất sản xuất, tỷ lệ nguồn đạt chuẩn hay hiệu năng máy tính cuối. Ba câu hỏi hữu ích khi khách hàng công bố kết quả: nguồn thực tế cho bao nhiêu sự kiện phát đúng một photon, bao nhiêu photon được thu hữu ích, và các photon đồng đều tới mức nào?"
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Why one photon at a time?",
+            "paragraphs": [
+              "In some photonic architectures, photons carry information and must interfere in a controlled way. A brighter source does not by itself improve the resemblance of photons emitted in separate events."
+            ]
+          },
+          {
+            "heading": "What does the system make?",
+            "paragraphs": [
+              "Molecular beam epitaxy grows semiconductor layers under vacuum. The resulting quantum dots confine charge carriers in a tiny region and can be used as single-photon emitters. Riber says the customer will monitor growth parameters in real time to spot drift and improve repeatability."
+            ]
+          },
+          {
+            "heading": "What has not been shown?",
+            "paragraphs": [
+              "The announcement does not state production throughput, the share of emitters meeting specifications or performance of the customer's computer. Watch for measurements of single-photon purity, useful collection efficiency and how closely different photons match."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Riber",
+        "url": "https://www.riber.com/fr/financial_documents/riber-recoit-une-commande-dun-leader-europeen-de-linformatique-quantique-photonique-pour-un-systeme-mbe-412-cluster/"
+      },
+      "references": [
+        {
+          "label": {
+            "vi": "NIST: Tổng quan về nguồn photon đơn dùng chấm lượng tử",
+            "en": "NIST: Overview of quantum-dot single-photon sources"
+          },
+          "url": "https://www.nist.gov/publications/high-performance-semiconductor-quantum-dot-single-photon-sources"
+        },
+        {
+          "label": {
+            "vi": "Nghiên cứu thực nghiệm về ba chỉ số của nguồn photon đơn",
+            "en": "Experimental research reporting three photon-source metrics"
+          },
+          "url": "https://www.nature.com/articles/s41566-019-0494-3"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/riber-nguon-phat-tung-photon.svg",
+          "alt": {
+            "vi": "Sơ đồ Verti: lớp bán dẫn, chấm lượng tử và photon phát ra.",
+            "en": "Verti illustration: semiconductor layers, quantum dot and emitted photon."
+          },
+          "credit": "Verti graphic / Đồ họa Verti"
+        }
+      ]
+    },
+    {
       "slug": "fpt-pasqal-may-tinh-luong-tu-140-qubit",
       "category": "frontier-tech",
       "originalSourceDate": "2026-12-21",

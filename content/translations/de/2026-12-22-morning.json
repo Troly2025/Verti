@@ -28,5 +28,36 @@
     "referenceLabels": [
       "Form 6-K von Pasqal vom 21. Dezember 2026"
     ]
+  },
+  "riber-nguon-phat-tung-photon": {
+    "title": "Woher kommen die einzelnen Photonen für photonische Quantencomputer?",
+    "summary": "Der französische Anlagenbauer Riber meldete am 21. Dezember 2026 in Bezons eine Bestellung für sein System MBE 412 Cluster. Der nicht genannte europäische Kunde entwickelt photonische Quantencomputer. Die Anlage stößt keine Quantenberechnungen an, sondern soll Halbleiterstrukturen für Einzelphotonenquellen herstellen. Die Lieferung ist für 2027 geplant.",
+    "body": [
+      {
+        "heading": "Warum einzelne Photonen?",
+        "paragraphs": [
+          "In manchen Architekturen tragen Photonen die Information und müssen auf kontrollierte Weise interferieren. Eine hellere Quelle erzeugt nicht automatisch ähnlichere Photonen."
+        ]
+      },
+      {
+        "heading": "Was stellt die Anlage her?",
+        "paragraphs": [
+          "Bei der Molekularstrahlepitaxie wachsen unter Vakuum Halbleiterschichten, in denen Quantenpunkte entstehen. Laut Riber soll eine Prozessüberwachung in Echtzeit Abweichungen erkennen und die Wiederholbarkeit verbessern."
+        ]
+      },
+      {
+        "heading": "Welche Zahlen fehlen noch?",
+        "paragraphs": [
+          "Die Meldung macht keine Angaben zur Produktionsleistung, zur Ausbeute geeigneter Quellen oder zur Leistung des Computers. Relevant wären Messwerte zur Einzelphotonenreinheit, zur Effizienz der nutzbaren Photonensammlung und zur Ununterscheidbarkeit der emittierten Photonen."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Verti-Grafik: Halbleiterschichten, Quantenpunkt und ausgesandtes Photon."
+    ],
+    "referenceLabels": [
+      "NIST: Überblick über Einzelphotonenquellen mit Quantenpunkten",
+      "Experimentelle Untersuchung dreier Kenngrößen von Einzelphotonenquellen"
+    ]
   }
 }

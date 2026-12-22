@@ -28,5 +28,36 @@
     "referenceLabels": [
       "Déclaration Form 6-K de Pasqal du 21 décembre 2026"
     ]
+  },
+  "riber-nguon-phat-tung-photon": {
+    "title": "D’où viennent les photons émis un par un dans un ordinateur quantique ?",
+    "summary": "Le 21 décembre 2026, à Bezons, le fabricant français Riber a annoncé une commande de son système MBE 412 Cluster par un acteur européen non nommé de l’informatique quantique photonique. Le système doit produire les structures semi-conductrices des sources à photon unique, et non effectuer lui-même de calculs. Sa livraison est prévue en 2027.",
+    "body": [
+      {
+        "heading": "Pourquoi un photon à la fois ?",
+        "paragraphs": [
+          "Dans certaines architectures, les photons transportent l’information et doivent interférer de manière contrôlée. Une source plus lumineuse ne suffit pas pour que les photons se ressemblent."
+        ]
+      },
+      {
+        "heading": "Ce que fabrique le système",
+        "paragraphs": [
+          "L’épitaxie par jets moléculaires permet de former les couches semi-conductrices où se développent des boîtes quantiques. Riber prévoit un suivi en temps réel des paramètres de croissance pour repérer les écarts et améliorer la reproductibilité."
+        ]
+      },
+      {
+        "heading": "Les données encore attendues",
+        "paragraphs": [
+          "La commande ne renseigne ni sur le débit de production, ni sur la part des sources conformes, ni sur les performances de l’ordinateur du client. Les mesures à suivre sont la pureté monophotonique, l’efficacité de collecte des photons utiles et leur degré d’indiscernabilité."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schéma Verti : couches semi-conductrices, boîte quantique et photon émis."
+    ],
+    "referenceLabels": [
+      "NIST : étude de synthèse sur les sources à photon unique",
+      "Étude expérimentale sur trois indicateurs des sources à photon unique"
+    ]
   }
 }

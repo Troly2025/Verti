@@ -28,5 +28,36 @@
     "referenceLabels": [
       "Form 6-K di Pasqal del 21 dicembre 2026"
     ]
+  },
+  "riber-nguon-phat-tung-photon": {
+    "title": "Da dove arrivano i singoli fotoni di un computer quantistico fotonico?",
+    "summary": "Il 21 dicembre 2026, a Bezons, il produttore francese Riber ha annunciato un ordine per il sistema MBE 412 Cluster da parte di un’azienda europea non nominata. L’impianto servirà a produrre strutture a semiconduttore per sorgenti a singolo fotone, non a eseguire calcoli quantistici. La consegna è prevista nel 2027.",
+    "body": [
+      {
+        "heading": "Perché un singolo fotone?",
+        "paragraphs": [
+          "In alcune architetture, i fotoni trasportano l’informazione e devono interferire in modo controllato. Aumentare la luminosità della sorgente non basta a renderli più simili."
+        ]
+      },
+      {
+        "heading": "Che cosa produce l’impianto?",
+        "paragraphs": [
+          "L’epitassia a fascio molecolare permette di far crescere sotto vuoto strati semiconduttori nei quali si formano punti quantici. Secondo Riber, il monitoraggio in tempo reale dovrebbe individuare gli scostamenti e migliorare la ripetibilità."
+        ]
+      },
+      {
+        "heading": "Quali misure mancano?",
+        "paragraphs": [
+          "L’annuncio non comunica la capacità produttiva, la resa delle sorgenti conformi o le prestazioni del computer. I dati da cercare sono la purezza a singolo fotone, l’efficienza di raccolta dei fotoni utili e il grado di indistinguibilità tra i fotoni emessi."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schema Verti: strati semiconduttori, punto quantico e fotone emesso."
+    ],
+    "referenceLabels": [
+      "NIST: rassegna sulle sorgenti a singolo fotone con punti quantici",
+      "Studio sperimentale su tre parametri delle sorgenti a singolo fotone"
+    ]
   }
 }
