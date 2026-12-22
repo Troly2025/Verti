@@ -1,0 +1,33 @@
+{
+  "wipo-st26-hai-moc-ho-so-sang-che-2027-2028": {
+    "title": "ST.26 : deux dates à distinguer dans le calendrier de l’OMPI",
+    "summary": "Le 21/12/2026, le Bureau international de l’OMPI a publié un rapport révisé sur les listages de séquences dans les demandes de brevet. Il distingue le 01/07/2027 pour la version 2.0 de ST.26 et le 30/06/2028 pour la transition des échanges électroniques de documents de priorité.",
+    "body": [
+      {
+        "heading": "01/07/2027 : format des demandes",
+        "paragraphs": [
+          "ST.26 définit la présentation XML des listages. La version 2.0 s’applique en principe aux demandes déposées à partir du 01/07/2027. La disposition relative à la longueur minimale fait exception et s’applique à la date d’entrée en vigueur, quelle que soit la date de dépôt. Le rapport concerne le format, pas les conditions de brevetabilité."
+        ]
+      },
+      {
+        "heading": "30/06/2028 : échange entre offices",
+        "paragraphs": [
+          "ST.92 concerne les paquets électroniques de données des documents de priorité. Le 30/06/2028 marque la fin de transition pour cet échange, non une échéance de dépôt pour les demandeurs."
+        ]
+      },
+      {
+        "heading": "Les éléments encore en préparation",
+        "paragraphs": [
+          "Une consultation est prévue sur le projet de modification de l’annexe C des instructions administratives du PCT. Le développement de WIPO Sequence 3.2.0 est terminé, mais le rapport n’annonce pas de date de publication. La réunion reprendra du 26 au 28/01/2027 à Genève. Les déposants doivent suivre les règles officielles applicables, pas le projet de décembre."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Dates de ST.26 et de ST.92"
+    ],
+    "referenceLabels": [
+      "Document PCT/WG/19/7 REV.",
+      "Page officielle de la réunion"
+    ]
+  }
+}

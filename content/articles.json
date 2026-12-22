@@ -1,6 +1,93 @@
 {
   "articles": [
     {
+      "category": "wipo-news",
+      "originalSourceDate": "2026-12-21",
+      "date": "2026-12-22",
+      "status": "published",
+      "slug": "wipo-st26-hai-moc-ho-so-sang-che-2027-2028",
+      "title": {
+        "vi": "WIPO chuẩn bị đổi chuẩn ST.26: phân biệt mốc nộp đơn với mốc chuyển hồ sơ ưu tiên",
+        "en": "WIPO’s ST.26 update: two dates with different consequences for applicants and offices"
+      },
+      "summary": {
+        "vi": "Ngày 21/12/2026, Văn phòng quốc tế của Tổ chức Sở hữu trí tuệ thế giới (WIPO) công bố báo cáo sửa đổi về danh mục trình tự trong hồ sơ sáng chế. Hai mốc cần phân biệt: 01/07/2027 cho ST.26 phiên bản 2.0 và 30/06/2028 cho chuyển đổi trao đổi điện tử hồ sơ ưu tiên.",
+        "en": "On 21 December 2026, the International Bureau of the World Intellectual Property Organization (WIPO) released a revised report on patent sequence listings. It distinguishes 1 July 2027 for version 2.0 of ST.26 from 30 June 2028 for the priority-document exchange transition."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "01/07/2027: mốc của chuẩn ST.26",
+            "paragraphs": [
+              "ST.26 là chuẩn trình bày danh mục trình tự dưới dạng XML trong hồ sơ sáng chế. Phiên bản 2.0 nói chung áp dụng với đơn có ngày nộp từ 01/07/2027. Báo cáo nhắc một ngoại lệ cho điều khoản độ dài tối thiểu: áp dụng từ ngày chuẩn có hiệu lực, không phụ thuộc ngày nộp đơn. Đây là vấn đề định dạng hồ sơ, không phải lịch thay đổi tiêu chí cấp bằng."
+            ]
+          },
+          {
+            "heading": "30/06/2028: mốc khác, cho cơ quan trao đổi hồ sơ",
+            "paragraphs": [
+              "ST.92 quy định cách đóng gói dữ liệu để các cơ quan trao đổi hồ sơ ưu tiên điện tử. WIPO nêu 30/06/2028 là mốc kết thúc chuyển đổi sang gói dữ liệu theo chuẩn này. Mốc đó không phải hạn nộp đơn sáng chế của từng người nộp."
+            ]
+          },
+          {
+            "heading": "Phần còn chờ và nên theo dõi",
+            "paragraphs": [
+              "Văn phòng quốc tế dự kiến lấy ý kiến về dự thảo sửa Phụ lục C của Hướng dẫn hành chính PCT. Phần phát triển phần mềm WIPO Sequence 3.2.0 đã xong theo báo cáo, nhưng ngày phát hành chưa được công bố trong văn kiện. Phiên họp nối lại diễn ra 26–28/01/2027 tại Genève. Người chuẩn bị hồ sơ nên đọc thông báo và hướng dẫn hiện hành của cơ quan tiếp nhận, không coi dự thảo tháng 12 là quy định đang có hiệu lực."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "1 July 2027: the ST.26 filing standard",
+            "paragraphs": [
+              "ST.26 sets the XML format for sequence listings in patent applications. Version 2.0 generally applies to applications filed from 1 July 2027. The report describes an exception for the minimum-length provision, which applies from the effective date regardless of when the application was filed. This is a filing-format change, not a change to substantive patentability."
+            ]
+          },
+          {
+            "heading": "30 June 2028: a different milestone for offices",
+            "paragraphs": [
+              "ST.92 covers the electronic exchange of priority-document data packages between offices. The report identifies 30 June 2028 as the sunset date for that transition, not an individual patent applicant’s filing deadline."
+            ]
+          },
+          {
+            "heading": "What is still pending",
+            "paragraphs": [
+              "The International Bureau plans a consultation on draft changes to Annex C of the PCT Administrative Instructions. Development of WIPO Sequence 3.2.0 was completed, according to the report, but it gives no release date. The resumed meeting is scheduled for 26–28 January 2027 in Geneva. Applicants should consult current official guidance rather than treating the draft as already in effect."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "WIPO / PCT Working Group",
+        "url": "https://www.wipo.int/edocs/mdocs/pct/en/pct_wg_19/pct_wg_19_7_rev.pdf"
+      },
+      "references": [
+        {
+          "url": "https://www.wipo.int/edocs/mdocs/pct/en/pct_wg_19/pct_wg_19_7_rev.pdf",
+          "label": {
+            "vi": "Văn kiện PCT/WG/19/7 REV.",
+            "en": "Document PCT/WG/19/7 REV."
+          }
+        },
+        {
+          "url": "https://www.wipo.int/meetings/en/details.jsp?meeting_id=95029",
+          "label": {
+            "vi": "Trang lịch họp chính thức",
+            "en": "Official meeting calendar"
+          }
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/wipo-st26-hai-moc-ho-so-sang-che-2027-2028.svg",
+          "alt": {
+            "vi": "Hai mốc ST.26 và ST.92",
+            "en": "The ST.26 and ST.92 dates"
+          },
+          "credit": "Sơ đồ Verti / Verti illustration"
+        }
+      ]
+    },
+    {
       "category": "wto-news",
       "originalSourceDate": "2026-12-22",
       "date": "2026-12-22",

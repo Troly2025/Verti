@@ -1,0 +1,33 @@
+{
+  "wipo-st26-hai-moc-ho-so-sang-che-2027-2028": {
+    "title": "WIPO-Standard ST.26: Zwei Termine mit unterschiedlichen Folgen",
+    "summary": "Das Internationale Büro der WIPO veröffentlichte am 21.12.2026 einen überarbeiteten Bericht über Sequenzprotokolle in Patentanmeldungen. Er unterscheidet den 01.07.2027 für ST.26 Version 2.0 vom 30.06.2028 für den elektronischen Austausch von Prioritätsunterlagen.",
+    "body": [
+      {
+        "heading": "01.07.2027: der Maßstab für Anmeldungen",
+        "paragraphs": [
+          "ST.26 regelt das XML-Format von Sequenzprotokollen. Version 2.0 gilt grundsätzlich für Anmeldungen ab 01.07.2027. Die Vorschrift zur Mindestlänge gilt als Ausnahme ab Inkrafttreten unabhängig vom Anmeldetag. Es geht um das Dateiformat, nicht um materielle Patentierbarkeit."
+        ]
+      },
+      {
+        "heading": "30.06.2028: Umstellung zwischen Ämtern",
+        "paragraphs": [
+          "ST.92 betrifft elektronische Datenpakete zu Prioritätsunterlagen. Der 30.06.2028 ist der Endtermin für die Umstellung dieses Austauschs und keine individuelle Anmeldefrist."
+        ]
+      },
+      {
+        "heading": "Was noch offen ist",
+        "paragraphs": [
+          "Das Internationale Büro will die geplanten Änderungen an Anhang C der PCT-Verwaltungsvorschriften konsultieren. WIPO Sequence 3.2.0 ist entwickelt, ein Veröffentlichungstermin wird im Bericht aber nicht genannt. Die Sitzung wird vom 26. bis 28.01.2027 in Genf fortgesetzt. Entscheidend bleiben die jeweils geltenden amtlichen Vorgaben."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Termine für ST.26 und ST.92"
+    ],
+    "referenceLabels": [
+      "Dokument PCT/WG/19/7 REV.",
+      "Offizielle Sitzungsseite"
+    ]
+  }
+}
