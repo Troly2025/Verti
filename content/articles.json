@@ -1,6 +1,77 @@
 {
   "articles": [
     {
+      "slug": "bo-nho-quang-luong-tu-ustc",
+      "category": "frontier-tech",
+      "originalSourceDate": "2026-12-21",
+      "date": "2026-12-22",
+      "status": "published",
+      "title": {
+        "vi": "5,6 giây, 27,6 giây, 42 giây: Bộ nhớ lượng tử đo ba điều khác nhau",
+        "en": "5.6 seconds, 27.6 seconds, 42 seconds: Three results from a quantum memory"
+      },
+      "summary": {
+        "vi": "Nhóm của You-Cai Lv, Yu-Jia Zhu và các đồng tác giả tại Đại học Khoa học và Công nghệ Trung Quốc (USTC), Hợp Phì, thử nghiệm bộ nhớ quang lượng tử dùng tinh thể pha europi. Mục tiêu là giữ thông tin mã hóa trong trạng thái ánh sáng rồi đọc lại, chứ không giữ một hạt ánh sáng đứng yên trong tinh thể. Nhóm công bố ba thước đo khác nhau, không thay thế cho nhau.",
+        "en": "At the University of Science and Technology of China in Hefei, You-Cai Lv, Yu-Jia Zhu and colleagues tested an optical quantum memory based on a europium-doped crystal. The device stores information encoded in light for later readout; it does not hold a photon motionless."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "5,6 giây: chất lượng trạng thái đọc lại",
+            "paragraphs": [
+              "Sau thời gian lưu 5,6 giây, nhóm báo cáo độ trung thực 88,0% ± 1,3% đối với qubit mã hóa theo khe thời gian. Theo bài báo, mức đó vượt mốc so sánh cổ điển trong phép thử của nhóm. Độ trung thực ở đây không phải xác suất thu hồi được một photon, cũng không phải độ chính xác của mạng lượng tử nói chung."
+            ]
+          },
+          {
+            "heading": "27,6 giây: thời hằng suy giảm",
+            "paragraphs": [
+              "27,6 ± 0,5 giây là thời gian đặc trưng 1/e của bộ nhớ, tức mốc tín hiệu còn khoảng 37% mức tham chiếu trong mô hình suy giảm, không phải thời hạn cứng mà đến đó mọi dữ liệu biến mất. Con số 42 giây chỉ mốc nhóm vẫn thấy tín hiệu mức đơn photon cao hơn nhiễu, không phải khẳng định còn độ trung thực 88% ở mốc ấy."
+            ]
+          },
+          {
+            "heading": "Chưa phải một mạng lượng tử",
+            "paragraphs": [
+              "Thử nghiệm là một bộ nhớ trong phòng thí nghiệm, không phải triển khai mạng diện rộng. Để đánh giá ứng dụng cần xem thêm hiệu suất thu hồi, thông lượng, độ lặp và khả năng kết nối với các nút khác. Bài đã qua phản biện nhưng chưa là bản trình bày cuối cùng, nên khi trích hình hoặc số liệu cần đọc ghi chú phiên bản."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "5.6 seconds: State fidelity",
+            "paragraphs": [
+              "The team reported 88.0% ± 1.3% fidelity for time-bin qubits read out after 5.6 seconds. In this experiment, that exceeded the classical benchmark. Fidelity compares the recovered state with the intended state; it is not the probability of successfully retrieving a photon."
+            ]
+          },
+          {
+            "heading": "27.6 seconds: Decay time",
+            "paragraphs": [
+              "The characteristic 1/e lifetime was 27.6 ± 0.5 seconds. In the fitted decay model, that is when the signal falls to about 37% of its reference level, not when it disappears. At 42 seconds the experiment still registered a single-photon-level signal above noise. That does not imply 88% fidelity at 42 seconds."
+            ]
+          },
+          {
+            "heading": "Not yet a quantum network",
+            "paragraphs": [
+              "This is a laboratory memory. Evaluating its use in a network requires separate information about retrieval efficiency, throughput, repeatability and the ability to connect with other nodes."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Nature Communications (Article in Press)",
+        "url": "https://www.nature.com/articles/s41467-026-80188-2"
+      },
+      "images": [
+        {
+          "src": "/images/bo-nho-quang-luong-tu-ustc.svg",
+          "alt": {
+            "vi": "Đồ họa Verti: 5,6 giây là mốc đo độ trung thực; 27,6 giây là thời hằng; 42 giây là mốc thấy tín hiệu trên nhiễu.",
+            "en": "Verti graphic: 5.6 seconds is the fidelity measurement point; 27.6 seconds is the decay time; at 42 seconds the signal is above noise."
+          },
+          "credit": "Đồ họa Verti / Verti graphic"
+        }
+      ]
+    },
+    {
       "slug": "jst-forest-2027-nha-nghien-cuu-viet-nam",
       "category": "frontier-tech",
       "originalSourceDate": "2026-12-17",

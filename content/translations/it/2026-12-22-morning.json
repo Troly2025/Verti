@@ -92,5 +92,33 @@
       "Iscrizione alla sessione in giapponese del 13 gennaio 2027",
       "Portale di candidatura e-Rad"
     ]
+  },
+  "bo-nho-quang-luong-tu-ustc": {
+    "title": "5,6 secondi, 27,6 secondi, 42 secondi: tre misure per una memoria quantistica",
+    "summary": "A Hefei, You-Cai Lv, Yu-Jia Zhu e i colleghi dell’Università di scienza e tecnologia della Cina hanno studiato una memoria quantistica ottica con un cristallo drogato con europio. La memoria conserva l’informazione codificata nella luce per leggerla in seguito: non immobilizza un fotone.",
+    "body": [
+      {
+        "heading": "5,6 secondi: fedeltà dello stato",
+        "paragraphs": [
+          "Per qubit codificati in intervalli temporali, dopo 5,6 secondi il gruppo ha misurato una fedeltà dell’88,0% ± 1,3%, superiore al riferimento classico nell’esperimento. La fedeltà dello stato non equivale alla probabilità di recuperare un fotone."
+        ]
+      },
+      {
+        "heading": "27,6 secondi: tempo di decadimento",
+        "paragraphs": [
+          "Il tempo caratteristico a 1/e è di 27,6 ± 0,5 secondi. Nel modello usato, il segnale scende allora a circa il 37% del livello iniziale, senza svanire. A 42 secondi rimane rilevabile un segnale a livello di singolo fotone al di sopra del rumore. Ciò non dimostra una fedeltà dell’88% a 42 secondi."
+        ]
+      },
+      {
+        "heading": "Non è ancora una rete quantistica",
+        "paragraphs": [
+          "È stata testata una memoria in laboratorio. Per valutarne l’uso in rete occorre considerare anche l’efficienza di lettura, la quantità di dati trasferita per unità di tempo, la ripetibilità e il collegamento con altri nodi."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafica Verti: fedeltà a 5,6 s; tempo di decadimento di 27,6 s; segnale sopra il rumore a 42 s."
+    ],
+    "referenceLabels": []
   }
 }

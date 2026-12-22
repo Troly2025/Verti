@@ -92,5 +92,33 @@
       "Anmeldung zum japanischsprachigen Termin am 13. Januar 2027",
       "Bewerbungsportal e-Rad"
     ]
+  },
+  "bo-nho-quang-luong-tu-ustc": {
+    "title": "5,6 Sekunden, 27,6 Sekunden, 42 Sekunden: Drei Messwerte eines Quantenspeichers",
+    "summary": "You-Cai Lv, Yu-Jia Zhu und ihr Team an der University of Science and Technology of China in Hefei untersuchten einen optischen Quantenspeicher mit einem europiumdotierten Kristall. Gespeichert wird die im Licht kodierte Information; ein Photon wird dabei nicht angehalten.",
+    "body": [
+      {
+        "heading": "5,6 Sekunden: Zustandstreue",
+        "paragraphs": [
+          "Für in Zeitfenstern kodierte Qubits berichtet die Forschungsgruppe nach 5,6 Sekunden eine Zustandstreue von 88,0 % ± 1,3 %. Damit lag sie in diesem Versuch über dem klassischen Vergleichswert. Die Zustandstreue gibt nicht an, mit welcher Wahrscheinlichkeit ein Photon zurückgewonnen wird."
+        ]
+      },
+      {
+        "heading": "27,6 Sekunden: Abklingzeit",
+        "paragraphs": [
+          "Die charakteristische 1/e-Lebensdauer beträgt 27,6 ± 0,5 Sekunden. Im angepassten Modell fällt das Signal dabei auf rund 37 % seines Bezugswerts; es verschwindet nicht. Nach 42 Sekunden blieb ein Signal auf Einzelphotonenniveau über dem Rauschen nachweisbar. Das belegt keine Zustandstreue von 88 % nach 42 Sekunden."
+        ]
+      },
+      {
+        "heading": "Noch kein Quantennetz",
+        "paragraphs": [
+          "Erprobt wurde ein einzelner Laborspeicher. Für einen Einsatz im Netz zählen auch Ausleseeffizienz, Durchsatz, Wiederholbarkeit und die Kopplung an andere Netzknoten."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Verti-Grafik: Zustandstreue nach 5,6 s; Abklingzeit von 27,6 s; Signal über dem Rauschen bei 42 s."
+    ],
+    "referenceLabels": []
   }
 }

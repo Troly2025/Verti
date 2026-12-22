@@ -92,5 +92,33 @@
       "Inscription à la séance en japonais du 13 janvier 2027",
       "Portail de candidature e-Rad"
     ]
+  },
+  "bo-nho-quang-luong-tu-ustc": {
+    "title": "5,6 secondes, 27,6 secondes, 42 secondes : trois mesures pour une mémoire quantique",
+    "summary": "À Hefei, You-Cai Lv, Yu-Jia Zhu et leurs collègues de l’Université des sciences et technologies de Chine ont étudié une mémoire quantique optique à cristal dopé à l’europium. Elle stocke l’information codée dans la lumière en vue d’une lecture ultérieure ; elle n’immobilise pas un photon.",
+    "body": [
+      {
+        "heading": "5,6 secondes : fidélité de l’état restitué",
+        "paragraphs": [
+          "Après 5,6 secondes de stockage, l’équipe mesure une fidélité de 88,0 % ± 1,3 % pour des qubits codés sur des créneaux temporels. Ce résultat dépasse le seuil de référence classique dans l’expérience. La fidélité ne mesure pas la probabilité de récupérer un photon."
+        ]
+      },
+      {
+        "heading": "27,6 secondes : temps caractéristique de décroissance",
+        "paragraphs": [
+          "Le temps caractéristique à 1/e est de 27,6 ± 0,5 secondes. D’après le modèle ajusté, le signal atteint alors environ 37 % du niveau de référence ; il ne disparaît pas. À 42 secondes, un signal au niveau du photon unique reste détectable au-dessus du bruit, sans démonstration d’une fidélité de 88 % à ce délai."
+        ]
+      },
+      {
+        "heading": "Pas encore un réseau quantique",
+        "paragraphs": [
+          "L’équipe a testé une mémoire en laboratoire. Son usage en réseau dépend aussi de l’efficacité de restitution, du débit, de la reproductibilité et de la connexion à d’autres nœuds."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique Verti : fidélité mesurée à 5,6 s ; temps de décroissance de 27,6 s ; signal supérieur au bruit à 42 s."
+    ],
+    "referenceLabels": []
   }
 }
