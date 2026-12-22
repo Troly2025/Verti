@@ -1,0 +1,32 @@
+{
+  "primepcb-bo-mach-ai-qua-kiem-tra-van-khong-chay": {
+    "title": "Warum eine KI-Platine den Regelcheck bestehen und trotzdem scheitern kann",
+    "summary": "PrimePCB prüfte 16 KI-Systeme mit 50 Platinenaufgaben. Nur 17,2 % der Versuche erfüllten alle Kriterien. Ein bestandener Fertigungscheck belegt weder die Funktion noch den Einbau.",
+    "body": [
+      {
+        "heading": "Was untersucht wurde",
+        "paragraphs": [
+          "Shangxu Ren und Kollegen von Evolvent AI sowie den Universitäten Cambridge, National University of Singapore, Hongkong und Fudan beschrieben am 18.12.2026 50 Aufgaben aus offenen Hardwareprojekten. Die Systeme mussten Bauteile platzieren und Leiterbahnen verlegen. Mechanisch festgelegte Teile blieben an ihrer Position."
+        ]
+      },
+      {
+        "heading": "Mehr als ein grüner Haken",
+        "paragraphs": [
+          "Bewertet wurden Fertigbarkeit, simulierte elektrische Funktion, Einbau in ein 3D-Gehäuse und Layoutqualität. Unter den Entwürfen, die den 2D-Fertigungscheck bestanden, scheiterten noch 44,1 % an den physischen Prüfungen. Ein korrekter Steckverbinder kann etwa vom Gehäuse verdeckt werden."
+        ]
+      },
+      {
+        "heading": "Was die Zahlen nicht aussagen",
+        "paragraphs": [
+          "Die Quote von 17,2 % gilt für die Versuche in diesem Benchmark. Sie ist keine Ausfallquote real gefertigter KI-Platinen. Der Preprint wurde nicht begutachtet; Prüfregeln und Simulationen ersetzen keine Fertigung und Erprobung montierter Platinen."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Skizze eines vom Gehäuse blockierten Steckverbinders"
+    ],
+    "referenceLabels": [
+      "PrimePCB-Preprint"
+    ]
+  }
+}

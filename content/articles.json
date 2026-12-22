@@ -1,6 +1,86 @@
 {
   "articles": [
     {
+      "category": "frontier-tech",
+      "originalSourceDate": "2026-12-18",
+      "date": "2026-12-22",
+      "status": "published",
+      "slug": "primepcb-bo-mach-ai-qua-kiem-tra-van-khong-chay",
+      "title": {
+        "vi": "Vì sao bo mạch AI thiết kế qua kiểm tra mà vẫn có thể không chạy?",
+        "en": "Why an AI-designed circuit board can pass checks and still fail"
+      },
+      "summary": {
+        "vi": "Nhóm PrimePCB thử 16 hệ thống AI trên 50 bài thiết kế bo mạch. Chỉ 17,2% lượt thử đạt đồng thời mọi tiêu chí của bộ đánh giá; qua được kiểm tra quy tắc chế tạo chưa có nghĩa mạch sẽ chạy hay lắp vừa.",
+        "en": "PrimePCB tested 16 AI systems on 50 circuit-board design tasks. Just 17.2% of trials met every benchmark criterion; passing manufacturing rules did not establish that a board would work or fit."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Họ đã kiểm tra gì?",
+            "paragraphs": [
+              "Bản thảo ngày 18/12/2026 do Shangxu Ren và cộng sự từ Evolvent AI, Đại học Cambridge, Đại học Quốc gia Singapore, Đại học Hồng Kông và Đại học Phúc Đán công bố trên arXiv. 50 bài lấy từ thiết kế phần cứng mở. Thay vì cho sẵn vị trí linh kiện, đề bài yêu cầu bố trí chúng và đi đường mạch, trừ những chi tiết đã cố định về cơ khí."
+            ]
+          },
+          {
+            "heading": "Một dấu xanh không trả lời bốn câu hỏi",
+            "paragraphs": [
+              "Nhóm chấm thiết kế có chế tạo được không, có đáp ứng yêu cầu điện trong mô phỏng không, có lắp vừa vỏ 3D và có đạt quy tắc bố trí không. Trong nhóm bản nộp đã qua kiểm tra quy tắc chế tạo 2D, 44,1% vẫn trượt ở kiểm tra vật lý. Ví dụ, đầu nối có thể nằm đúng trên bo nhưng bị vỏ chặn đường cắm."
+            ]
+          },
+          {
+            "heading": "Con số áp dụng đến đâu?",
+            "paragraphs": [
+              "17,2% là tỷ lệ lượt thử đạt tất cả tiêu chí trong bộ bài này, không phải tỷ lệ hỏng của bo mạch do AI thiết kế ngoài thực tế. Đây là bản thảo chưa qua phản biện; kết quả dựa trên kiểm tra và mô phỏng, không phải kết quả sản xuất hay thử hàng loạt bo đã lắp. Với nhóm làm mẫu, bài học là tách việc duyệt quy tắc, đo mạch và lắp thử, chứ không loại bỏ AI khỏi khâu thiết kế."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What the researchers tested",
+            "paragraphs": [
+              "In a preprint posted on 18 December 2026, Shangxu Ren and colleagues from Evolvent AI, the University of Cambridge, the National University of Singapore, the University of Hong Kong and Fudan University used 50 tasks drawn from open hardware. Systems had to place components and route tracks, with mechanically fixed features kept in place."
+            ]
+          },
+          {
+            "heading": "One green check cannot answer four questions",
+            "paragraphs": [
+              "The benchmark checked manufacturability, electrical behaviour in simulation, fit within a 3D enclosure and layout quality. Among submissions that passed the 2D manufacturing rule check, 44.1% still failed the physical checks. A connector can sit correctly on a board yet be blocked by the enclosure when someone tries to plug it in."
+            ]
+          },
+          {
+            "heading": "What the numbers do not show",
+            "paragraphs": [
+              "The 17.2% is the share of trials that met all criteria on this benchmark, not a real-world failure rate for AI-designed boards. The preprint had not been peer reviewed, and the tests and simulations are not production or mass-assembly results. For prototyping teams, the lesson is to keep design-rule review, electrical measurement and physical fit checks separate."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "PrimePCB / arXiv",
+        "url": "https://arxiv.org/html/2612.31262v1"
+      },
+      "references": [
+        {
+          "url": "https://arxiv.org/html/2612.31262v1",
+          "label": {
+            "vi": "Bản thảo gốc PrimePCB",
+            "en": "Original PrimePCB preprint"
+          }
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/primepcb-bo-mach-ai-qua-kiem-tra-van-khong-chay.svg",
+          "alt": {
+            "vi": "Sơ đồ minh họa đầu nối bị vỏ chặn",
+            "en": "Illustration of a connector blocked by an enclosure"
+          },
+          "credit": "Sơ đồ Verti / Verti illustration"
+        }
+      ]
+    },
+    {
       "slug": "batis-dich-vu-may-tinh-viet-nam-thuy-si",
       "category": "wto-news",
       "originalSourceDate": "2026-12-21",

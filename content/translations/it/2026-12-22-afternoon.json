@@ -1,0 +1,32 @@
+{
+  "primepcb-bo-mach-ai-qua-kiem-tra-van-khong-chay": {
+    "title": "Perché una scheda progettata dall’IA può superare il controllo e poi non funzionare",
+    "summary": "PrimePCB ha valutato 16 sistemi di IA su 50 attività di progettazione. Solo il 17,2% delle prove ha rispettato tutti i criteri. Il controllo delle regole di fabbricazione non dimostra il funzionamento o la compatibilità con il contenitore.",
+    "body": [
+      {
+        "heading": "Che cosa hanno esaminato",
+        "paragraphs": [
+          "Nella prepubblicazione del 18/12/2026, Shangxu Ren e colleghi di Evolvent AI e delle università di Cambridge, Singapore, Hong Kong e Fudan hanno utilizzato 50 attività derivate da progetti hardware aperti. I sistemi dovevano posizionare i componenti e tracciare le piste, mantenendo fissi gli elementi vincolati meccanicamente."
+        ]
+      },
+      {
+        "heading": "Un controllo non basta",
+        "paragraphs": [
+          "I test riguardavano fabbricabilità, risposta elettrica simulata, montaggio 3D e qualità del layout. Il 44,1% dei progetti che avevano superato il controllo di fabbricazione 2D ha comunque fallito le verifiche fisiche. Un connettore può trovarsi nella posizione corretta sulla scheda ma rimanere bloccato dal contenitore."
+        ]
+      },
+      {
+        "heading": "Il limite dei dati",
+        "paragraphs": [
+          "Il 17,2% misura le prove riuscite in questo benchmark, non il tasso di guasto delle schede progettate dall’IA nel mondo reale. Il lavoro non è ancora stato sottoposto a revisione paritaria; verifiche e simulazioni non equivalgono a prove su schede prodotte e assemblate."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Schema di un connettore bloccato dal contenitore"
+    ],
+    "referenceLabels": [
+      "Prepubblicazione PrimePCB"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "primepcb-bo-mach-ai-qua-kiem-tra-van-khong-chay": {
+    "title": "Pourquoi une carte conçue par IA peut passer les contrôles et ne pas fonctionner",
+    "summary": "PrimePCB a évalué 16 systèmes sur 50 tâches de conception de circuits imprimés. Seuls 17,2 % des essais ont satisfait tous les critères. Respecter les règles de fabrication ne garantit ni le fonctionnement ni le montage.",
+    "body": [
+      {
+        "heading": "Ce que l’équipe a testé",
+        "paragraphs": [
+          "Dans une prépublication du 18/12/2026, Shangxu Ren et ses collègues d’Evolvent AI et des universités de Cambridge, de Singapour, de Hong Kong et de Fudan ont utilisé 50 tâches tirées de projets de matériel ouvert. Il fallait placer les composants et tracer les pistes en conservant les contraintes mécaniques fixes."
+        ]
+      },
+      {
+        "heading": "Plusieurs contrôles, plusieurs questions",
+        "paragraphs": [
+          "Le test évaluait la fabricabilité, le comportement électrique simulé, le montage dans un boîtier 3D et la qualité de l’implantation. Parmi les propositions conformes aux règles de fabrication en 2D, 44,1 % ont encore échoué aux contrôles physiques. Un connecteur bien placé sur la carte peut rester inaccessible une fois le boîtier fermé."
+        ]
+      },
+      {
+        "heading": "Ce que le résultat ne démontre pas",
+        "paragraphs": [
+          "Les 17,2 % concernent les essais de ce banc d’évaluation et ne mesurent pas le taux de panne réel des cartes conçues par IA. La prépublication n’a pas été évaluée par les pairs. Les vérifications et simulations ne remplacent ni la fabrication ni les essais sur cartes assemblées."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration d’un connecteur bloqué par le boîtier"
+    ],
+    "referenceLabels": [
+      "Prépublication PrimePCB"
+    ]
+  }
+}
