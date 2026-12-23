@@ -1,6 +1,86 @@
 {
   "articles": [
     {
+      "slug": "philippines-wto-cap-phep-dich-vu",
+      "category": "wto-news",
+      "date": "2026-12-23",
+      "originalSourceDate": "2026-12-22",
+      "status": "published",
+      "title": {
+        "vi": "Philippines áp dụng quy tắc WTO về cấp phép dịch vụ: minh bạch hơn, không phải bỏ giấy phép",
+        "en": "The Philippines brings WTO services licensing rules into force: clearer procedures, not automatic approval"
+      },
+      "summary": {
+        "vi": "Từ 22/12/2026, các quy tắc của Tổ chức Thương mại Thế giới (WTO) về quản lý trong nước đối với dịch vụ có hiệu lực với Philippines. Tại WTO ở Genève, Philippines đã hoàn tất thủ tục chứng nhận biểu cam kết bổ sung theo Hiệp định chung về thương mại dịch vụ (GATS). Nước này đề nghị khởi động thủ tục ngày 05/11. Theo WTO, tại thời điểm thông báo, 59 thành viên đã áp dụng và 72 nền kinh tế đã cam kết thực hiện sáng kiến. Hai con số không cùng nghĩa.",
+        "en": "On 22 December 2026, WTO disciplines on domestic regulation of services took effect for the Philippines after certification of additional commitments under the General Agreement on Trade in Services (GATS). The Philippines initiated certification on 5 November. At the time of the announcement, the WTO counted 59 members for which the disciplines were in force and 72 economies committed to implementing them. These are different measures."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Bối cảnh",
+            "paragraphs": [
+              "Từ 22/12/2026, các quy tắc của Tổ chức Thương mại Thế giới (WTO) về quản lý trong nước đối với dịch vụ có hiệu lực với Philippines. Tại WTO ở Genève, Philippines đã hoàn tất thủ tục chứng nhận biểu cam kết bổ sung theo Hiệp định chung về thương mại dịch vụ (GATS). Nước này đề nghị khởi động thủ tục ngày 05/11. Theo WTO, tại thời điểm thông báo, 59 thành viên đã áp dụng và 72 nền kinh tế đã cam kết thực hiện sáng kiến. Hai con số không cùng nghĩa."
+            ]
+          },
+          {
+            "heading": "Quy trình và điều kiện",
+            "paragraphs": [
+              "Trọng tâm là tính minh bạch và khả năng dự liệu của điều kiện, thủ tục cấp phép, yêu cầu về trình độ chuyên môn và tiêu chuẩn kỹ thuật. Ví dụ, một hãng tư vấn cần phân biệt hai việc: ngành và phương thức cung cấp của mình có được tiếp cận thị trường không, và nếu được thì cơ quan nào nhận hồ sơ, cần thông tin gì, quy trình xử lý ra sao. Cam kết hướng vào câu hỏi thứ hai, không tự xóa hạn chế ở câu hỏi thứ nhất."
+            ]
+          },
+          {
+            "heading": "Ý nghĩa với nhà cung cấp",
+            "paragraphs": [
+              "WTO cho biết quy tắc được áp dụng theo nguyên tắc tối huệ quốc, dành lợi ích về thủ tục cho nhà cung cấp từ tất cả thành viên, kể cả thành viên không tham gia sáng kiến. Phạm vi vẫn phải đọc theo biểu cam kết và quy định áp dụng của Philippines. Đây không phải thông báo cấp phép tự động, mở toàn bộ ngành dịch vụ hay số tiền doanh nghiệp đã tiết kiệm."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Background",
+            "paragraphs": [
+              "On 22 December 2026, WTO disciplines on domestic regulation of services took effect for the Philippines after certification of additional commitments under the General Agreement on Trade in Services (GATS). The Philippines initiated certification on 5 November. At the time of the announcement, the WTO counted 59 members for which the disciplines were in force and 72 economies committed to implementing them. These are different measures."
+            ]
+          },
+          {
+            "heading": "Procedures and requirements",
+            "paragraphs": [
+              "The disciplines address transparency and predictability in licensing and qualification requirements and procedures, and technical standards. Take a consulting firm. First it has to establish whether the relevant activity and mode of supplying services are open to it. Then it needs to know who handles the application and what the process requires. These disciplines address the second question; they do not erase existing market-access limitations."
+            ]
+          },
+          {
+            "heading": "What it means for suppliers",
+            "paragraphs": [
+              "The WTO says the disciplines apply on a most-favoured-nation basis, so service suppliers from all WTO members can benefit, including suppliers from members that did not join the initiative. The actual coverage still follows the Philippines’ schedule and applicable rules. This is not automatic approval or evidence of savings already realised."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "WTO",
+        "url": "https://www.wto.org/english/news_e/news26_e/jssdr_22dec26_592_e.htm"
+      },
+      "references": [
+        {
+          "label": {
+            "vi": "WTO: Tài liệu giải thích về quản lý dịch vụ",
+            "en": "WTO: Services domestic regulation factsheet"
+          },
+          "url": "https://www.wto.org/english/tratop_e/serv_e/sdr_factsheet_feb24_e.pdf"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/philippines-wto-cap-phep-dich-vu.svg",
+          "alt": {
+            "vi": "Sơ đồ minh họa hai bước: tiếp cận thị trường và cấp phép dịch vụ",
+            "en": "Editorial diagram illustrating two steps: market access and services licensing"
+          },
+          "credit": "Verti editorial illustration"
+        }
+      ]
+    },
+    {
       "slug": "ibm-qubit-silicon-doc-dung-ty-le-loi",
       "category": "frontier-tech",
       "date": "2026-12-22",
