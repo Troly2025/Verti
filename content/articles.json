@@ -1,6 +1,264 @@
 {
   "articles": [
     {
+      "slug": "wipo-pct-quy-doi-phi-2027",
+      "category": "wipo-news",
+      "date": "2026-12-23",
+      "originalSourceDate": "2026-12-22",
+      "status": "published",
+      "title": {
+        "vi": "Phí PCT: thay đổi cách quy đổi từ 01/01/2027, không phải tăng mọi phí",
+        "en": "PCT fees: exchange-rate procedure changes from 1 January 2027"
+      },
+      "summary": {
+        "vi": "Từ 01/01/2027, Tổ chức Sở hữu trí tuệ thế giới (WIPO) áp dụng cách cập nhật mới đối với mức tương đương bằng ngoại tệ của một số phí theo Hiệp ước Hợp tác về sáng chế (PCT). Đại hội PCT thông qua sửa đổi vào tháng 7/2026. Đây là thay đổi thủ tục quy đổi, không phải tăng mọi khoản phí.",
+        "en": "From 1 January 2027, the World Intellectual Property Organization (WIPO) will simplify the process for updating equivalent amounts of certain Patent Cooperation Treaty (PCT) fees. The PCT Assembly approved the change in July 2026. It concerns conversion procedures, not a general fee increase."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Bối cảnh",
+            "paragraphs": [
+              "Từ 01/01/2027, Tổ chức Sở hữu trí tuệ thế giới (WIPO) áp dụng cách cập nhật mới đối với mức tương đương bằng ngoại tệ của một số phí theo Hiệp ước Hợp tác về sáng chế (PCT). Đại hội PCT thông qua sửa đổi vào tháng 7/2026. Đây là thay đổi thủ tục quy đổi, không phải tăng mọi khoản phí."
+            ]
+          },
+          {
+            "heading": "Nội dung chính",
+            "paragraphs": [
+              "Phí nộp đơn quốc tế có mức gốc bằng franc Thụy Sĩ, nhưng khoản phải trả có thể được ấn định bằng đồng tiền mà cơ quan nhận đơn quy định. Vì vậy phải phân biệt mức phí gốc với khoản quy đổi phải nộp."
+            ]
+          },
+          {
+            "heading": "Ý nghĩa và giới hạn",
+            "paragraphs": [
+              "Khi tỷ giá biến động đáng kể, quy trình mới bỏ bước tham vấn và cho phép mức tương đương mới có hiệu lực sau 8 tuần kể từ khi thông báo cho các cơ quan liên quan; đồng thời bỏ đợt điều chỉnh riêng hằng năm. WIPO cho biết người nộp đơn không phải thực hiện thêm thủ tục. Điều này không có nghĩa tất cả khoản phí thay đổi ngay ngày 01/01 hay đều tăng."
+            ]
+          },
+          {
+            "heading": "Điều khoản chuyển tiếp",
+            "paragraphs": [
+              "Nếu việc tham vấn để điều chỉnh mức quy đổi do thay đổi tỷ giá đã bắt đầu trước 01/01/2027, thủ tục cũ tiếp tục áp dụng cho đợt điều chỉnh đó đến khi mức mới có hiệu lực."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Background",
+            "paragraphs": [
+              "From 1 January 2027, the World Intellectual Property Organization (WIPO) will simplify the process for updating equivalent amounts of certain Patent Cooperation Treaty (PCT) fees. The PCT Assembly approved the change in July 2026. It concerns conversion procedures, not a general fee increase."
+            ]
+          },
+          {
+            "heading": "Key details",
+            "paragraphs": [
+              "The international filing fee may be fixed in Swiss francs, while applicants may pay an equivalent amount in the currency specified by the receiving office. The original fee and the amount payable therefore need to be distinguished."
+            ]
+          },
+          {
+            "heading": "Implications and limits",
+            "paragraphs": [
+              "Following significant exchange-rate movements, the new equivalent can take effect eight weeks after the relevant offices are notified, without the previous consultation step. The separate annual adjustment procedure also ends. WIPO says applicants need take no additional action. This does not mean every amount changes on 1 January or increases."
+            ]
+          },
+          {
+            "heading": "Transition",
+            "paragraphs": [
+              "Where consultations on an exchange-rate adjustment began before 1 January 2027, the former procedure continues for that adjustment until the new equivalent takes effect."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/wipo-pct-quy-doi-phi-2027.svg",
+          "alt": {
+            "vi": "Sơ đồ biên tập; không phải ảnh sự kiện",
+            "en": "Editorial diagram; not event photography"
+          },
+          "credit": "Verti editorial illustration"
+        }
+      ],
+      "source": {
+        "name": "WIPO",
+        "url": "https://www.wipo.int/documents/d/pct-system/newsletters-en-2026-pct-news-2026-12.pdf#page=2"
+      },
+      "references": [
+        {
+          "label": {
+            "vi": "PCT/A/58/1, đoạn 7(a)(ii)",
+            "en": "PCT/A/58/1, paragraph 7(a)(ii)"
+          },
+          "url": "https://www.wipo.int/edocs/mdocs/govbody/en/pct_a_58/pct_a_58_1.pdf#page=3"
+        },
+        {
+          "label": {
+            "vi": "Quyết định thông qua A/68/9",
+            "en": "Adoption decision A/68/9"
+          },
+          "url": "https://www.wipo.int/edocs/mdocs/govbody/en/a_68/a_68_9.pdf#page=6"
+        }
+      ]
+    },
+    {
+      "slug": "wipo-hoi-thao-tranh-chap-ten-mien-my-2027",
+      "category": "wipo-news",
+      "date": "2026-12-23",
+      "originalSourceDate": "2026-12-22",
+      "status": "published",
+      "title": {
+        "vi": "WIPO tổ chức hai hội thảo giải quyết tranh chấp tên miền ở Hoa Kỳ",
+        "en": "WIPO plans two domain-name dispute workshops in the United States"
+      },
+      "summary": {
+        "vi": "Trung tâm Trọng tài và Hòa giải của WIPO tổ chức hai hội thảo miễn phí, trực tiếp, dành cho chủ nhãn hiệu, luật sư và chuyên gia bảo vệ thương hiệu. Nội dung gồm lựa chọn thủ tục thống nhất giải quyết tranh chấp tên miền (UDRP), đánh giá chứng cứ và các biện pháp khác. Đây là sự kiện sắp diễn ra, không phải hai vụ tranh chấp mới.",
+        "en": "WIPO’s Arbitration and Mediation Center will hold two free in-person workshops for trademark owners, lawyers and brand protection specialists. Topics include the Uniform Domain Name Dispute Resolution Policy (UDRP), evidence and other available remedies. These are forthcoming workshops, not newly filed dispute cases."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Bối cảnh",
+            "paragraphs": [
+              "Trung tâm Trọng tài và Hòa giải của WIPO tổ chức hai hội thảo miễn phí, trực tiếp, dành cho chủ nhãn hiệu, luật sư và chuyên gia bảo vệ thương hiệu. Nội dung gồm lựa chọn thủ tục thống nhất giải quyết tranh chấp tên miền (UDRP), đánh giá chứng cứ và các biện pháp khác. Đây là sự kiện sắp diễn ra, không phải hai vụ tranh chấp mới."
+            ]
+          },
+          {
+            "heading": "Nội dung chính",
+            "paragraphs": [
+              "Chicago: 12/01/2027, 15:00–17:00 giờ địa phương, tại Greenberg Traurig, 360 N Green St, tầng 13. New York: 14/01/2027, 15:00–17:00 giờ địa phương, tại Greenberg Traurig, One Vanderbilt Ave, tầng 29. Hai đường đăng ký chính thức được dẫn bên dưới."
+            ]
+          },
+          {
+            "heading": "Ý nghĩa và giới hạn",
+            "paragraphs": [
+              "Người tham dự cần giấy tờ tùy thân có ảnh khi vào tòa nhà. Phân biệt UDRP đối với tên miền đã đăng ký với cơ chế phản đối các chuỗi xin làm tên miền cấp cao mới; không suy rằng quyền nhãn hiệu tự động bảo đảm thành công."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Background",
+            "paragraphs": [
+              "WIPO’s Arbitration and Mediation Center will hold two free in-person workshops for trademark owners, lawyers and brand protection specialists. Topics include the Uniform Domain Name Dispute Resolution Policy (UDRP), evidence and other available remedies. These are forthcoming workshops, not newly filed dispute cases."
+            ]
+          },
+          {
+            "heading": "Key details",
+            "paragraphs": [
+              "Chicago: 12 January 2027, 15:00–17:00 local time, Greenberg Traurig, 360 N Green St, 13th floor. New York: 14 January 2027, 15:00–17:00 local time, Greenberg Traurig, One Vanderbilt Ave, 29th floor. Both official registration links are below."
+            ]
+          },
+          {
+            "heading": "Implications and limits",
+            "paragraphs": [
+              "Participants need photo identification to enter the buildings. UDRP concerns registered domain names, distinct from objections to proposed new top-level strings. Ownership of a trademark alone does not guarantee a successful case."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/wipo-hoi-thao-tranh-chap-ten-mien-my-2027.svg",
+          "alt": {
+            "vi": "Sơ đồ biên tập; không phải ảnh sự kiện",
+            "en": "Editorial diagram; not event photography"
+          },
+          "credit": "Verti editorial illustration"
+        }
+      ],
+      "source": {
+        "name": "WIPO",
+        "url": "https://www.wipo.int/en/web/amc/w/news-domain-name-disputes/2026/wipo-workshops-on-domain-name-dispute-resolution-in-the-united-states-of-america"
+      },
+      "references": [
+        {
+          "label": {
+            "vi": "Đăng ký Chicago 12/01",
+            "en": "Chicago registration, 12 January"
+          },
+          "url": "https://meet.wipo.int/event/100/registrations/140/"
+        },
+        {
+          "label": {
+            "vi": "Đăng ký New York 14/01",
+            "en": "New York registration, 14 January"
+          },
+          "url": "https://meet.wipo.int/event/108/registrations/151/"
+        }
+      ]
+    },
+    {
+      "slug": "esa-epfl-he-sinh-thai-nghien-cuu-luong-tu",
+      "category": "cooperation",
+      "date": "2026-12-23",
+      "originalSourceDate": "2026-12-22",
+      "status": "published",
+      "title": {
+        "vi": "Từ phòng thí nghiệm đến sản phẩm lượng tử: Thụy Sĩ tổ chức hệ sinh thái ra sao?",
+        "en": "How Switzerland connects quantum research with commercialization"
+      },
+      "summary": {
+        "vi": "Ngày 22/12/2026, Trung tâm Không gian thuộc EPFL công bố bài viết về chuyến khảo sát 5 ngày tại Thụy Sĩ của phái đoàn Cơ quan Vũ trụ châu Âu (ESA). Chương trình do Trung tâm Đổi mới Sáng tạo Công nghệ sâu Không gian châu Âu (ESDI) tổ chức, dành một ngày ở Lausanne để tìm hiểu đào tạo, phòng thí nghiệm dùng chung và chuyển giao kết quả nghiên cứu.",
+        "en": "On 22 December 2026, EPFL’s Space Center reported on a five-day Swiss study visit by representatives of the European Space Agency (ESA). Organized through the European Space Deep-Tech Innovation Centre (ESDI), the programme devoted a day in Lausanne to education, shared research facilities and the path from academic findings to commercial use."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Bối cảnh",
+            "paragraphs": [
+              "Ngày 22/12/2026, Trung tâm Không gian thuộc EPFL công bố bài viết về chuyến khảo sát 5 ngày tại Thụy Sĩ của phái đoàn Cơ quan Vũ trụ châu Âu (ESA). Chương trình do Trung tâm Đổi mới Sáng tạo Công nghệ sâu Không gian châu Âu (ESDI) tổ chức, dành một ngày ở Lausanne để tìm hiểu đào tạo, phòng thí nghiệm dùng chung và chuyển giao kết quả nghiên cứu."
+            ]
+          },
+          {
+            "heading": "Nội dung chính",
+            "paragraphs": [
+              "Một điểm đáng chú ý là phòng sạch CMi của EPFL: cơ sở nghiên cứu và chế tạo dùng chung giúp các nhóm học thuật và doanh nghiệp non trẻ tiếp cận hạ tầng vốn đòi hỏi đầu tư lớn. EPFL cũng giới thiệu cách phối hợp đào tạo kỹ sư, hỗ trợ doanh nghiệp và kết nối với các tổ chức thuộc hệ sinh thái lượng tử Thụy Sĩ. Ở cấp hệ sinh thái, đây là ví dụ về vai trò của hạ tầng dùng chung và hỗ trợ thương mại hóa, chứ không phải bằng chứng rằng một sản phẩm đã được đưa vào khai thác."
+            ]
+          },
+          {
+            "heading": "Ý nghĩa và giới hạn",
+            "paragraphs": [
+              "Với các cơ sở đào tạo và doanh nghiệp Việt Nam, bài học tham khảo là tách biệt năng lực nghiên cứu, năng lực tiếp cận thiết bị và năng lực thương mại hóa; có thể tìm hiểu mô hình tổ chức của các trung tâm lượng tử và phòng sạch dùng chung. Bài viết không thông báo dự án hợp tác với Việt Nam hoặc đợt tuyển tài trợ mới."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Background",
+            "paragraphs": [
+              "On 22 December 2026, EPFL’s Space Center reported on a five-day Swiss study visit by representatives of the European Space Agency (ESA). Organized through the European Space Deep-Tech Innovation Centre (ESDI), the programme devoted a day in Lausanne to education, shared research facilities and the path from academic findings to commercial use."
+            ]
+          },
+          {
+            "heading": "Key details",
+            "paragraphs": [
+              "EPFL’s CMi cleanroom illustrates how access to shared facilities can help academic groups and young companies work with infrastructure that would otherwise require substantial investment. The visit also explored how engineering education, entrepreneurship support and Switzerland’s research network fit together. These are ecosystem-level observations, not evidence that a particular product has entered service."
+            ]
+          },
+          {
+            "heading": "Implications and limits",
+            "paragraphs": [
+              "For Vietnamese universities and businesses, the transferable lesson is to distinguish research expertise, access to facilities and commercialization capacity when examining cooperation models. The source announces neither a partnership with Viet Nam nor a funding call."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/esa-epfl-he-sinh-thai-nghien-cuu-luong-tu.svg",
+          "alt": {
+            "vi": "Sơ đồ biên tập; không phải ảnh sự kiện",
+            "en": "Editorial diagram; not event photography"
+          },
+          "credit": "Verti editorial illustration"
+        }
+      ],
+      "source": {
+        "name": "EPFL Space Center",
+        "url": "https://space.epfl.ch/2026/12/22/esa-quantum-study-tour-comes-to-epfl/"
+      },
+      "references": []
+    },
+    {
       "slug": "philippines-wto-cap-phep-dich-vu",
       "category": "wto-news",
       "date": "2026-12-23",
