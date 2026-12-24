@@ -1,0 +1,183 @@
+{
+  "wipo-pct-canada-phi-giai-doan-quoc-gia-2027": {
+    "title": "Kanada passt die Gebühren der nationalen PCT-Phase ab 1. Januar 2027 an",
+    "summary": "Das kanadische Patentamt CIPO passt bestimmte Patentgebühren zum 1. Januar 2027 um 1,7 % an. Die WIPO meldet die Beträge im PCT-Newsletter vom Dezember.",
+    "body": [
+      {
+        "heading": "Grundgebühr",
+        "paragraphs": [
+          "Der Eintritt kostet 605,18 CAD oder 245,34 CAD für berechtigte kleine Einheiten. Ein Start-up ist nicht automatisch berechtigt."
+        ]
+      },
+      {
+        "heading": "Aufrechterhaltung und verspäteter Eintritt",
+        "paragraphs": [
+          "Die Aufrechterhaltung kostet 136,30 CAD, für kleine Einheiten 61,28 CAD je relevantem Zeitraum ab dem zweiten oder gegebenenfalls dritten Jahrestag der internationalen Anmeldung. Der Wiederherstellungsantrag kostet 302,05 CAD; die Gebühr von 150 CAD für verspätete Zahlung ist gesondert und stellt Rechte nicht automatisch wieder her."
+        ]
+      },
+      {
+        "heading": "Budget",
+        "paragraphs": [
+          "Dies sind nicht die gesamten Kosten des Patentschutzes. Gebührenverzeichnis, relevante Daten, Voraussetzungen und weitere Kosten bei CIPO prüfen; keine Fristverlängerung allein aufgrund der Anpassung."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionelle Illustration, keine Ereignisaufnahme"
+    ],
+    "referenceLabels": [
+      "CIPO-Gebührentarif"
+    ]
+  },
+  "luxembourg-manumix-mang-chung-cat-loc-nuoc": {
+    "title": "Warum könnten spiralförmige Abstandshalter die Membrandestillation verbessern?",
+    "summary": "Am 17. Dezember 2026 kündigte der Luxemburger FNR 153.000 € für MANUMIX an der Universität Luxemburg an. Stephan Leyers Team möchte Misch-Abstandshalter für die skalierbare Fertigung entwickeln. Nachtrag aus der Vorwoche.",
+    "body": [
+      {
+        "heading": "Mechanismus",
+        "paragraphs": [
+          "Ein Temperaturgefälle treibt Wasserdampf durch eine hydrophobe Membran, die Salz zurückhält. Verdunstung kühlt die benachbarte Schicht ab und konzentriert Salz; Durchmischung kann diesen Effekt vermindern."
+        ]
+      },
+      {
+        "heading": "Laborversuch",
+        "paragraphs": [
+          "Ein Luftspaltmodul wurde 2026 bei 45–75 °C, 11–33 kg/h und einem Salzgehalt bis 70 ppt getestet. Die Spiralgeometrie erhöhte gegenüber einem Kanal ohne Abstandshalter den Permeatfluss um bis zu 95 %. Daraus folgen keine nachgewiesenen Einsparungen im Anlagenmaßstab."
+        ]
+      },
+      {
+        "heading": "Vom Prototyp zur Fertigung",
+        "paragraphs": [
+          "Die Förderung unterstützt skalierbare Fertigung, Spritzgussdesign, Simulationen, Haltbarkeits- und Ablagerungstests sowie Kostenmodelle. Industrielle Leistung, Kosten und kommerzieller Betrieb sind noch nicht belegt."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionelle Illustration, keine Ereignisaufnahme"
+    ],
+    "referenceLabels": [
+      "Studie von 2026",
+      "Geometriestudie 2024"
+    ]
+  },
+  "google-ai-pho-nmr-cau-truc-phan-tu": {
+    "title": "Kann KI Molekülstrukturen aus NMR-Spektren ableiten?",
+    "summary": "Am 23. Dezember 2026 stellte Google Research die Arbeit von Hadi Tavassol und Kollegen vor: KI-Agenten und chemische Prüfungen sollen Strukturen aus Kernspinresonanzspektren (NMR) ableiten.",
+    "body": [
+      {
+        "heading": "Signale und Strukturen",
+        "paragraphs": [
+          "Kernsignale im Magnetfeld spiegeln chemische Umgebungen wider. Gleiche Summenformeln können unterschiedliche Bindungen und Formen besitzen."
+        ]
+      },
+      {
+        "heading": "Kandidaten überprüfen",
+        "paragraphs": [
+          "Gemini-4-Argon-Agenten prüfen chemische Regeln und simulierte Spektren gegen gemessene Protonen- und Kohlenstoff-NMR-Daten. Zweidimensionale Simulationen können zusätzliche Messungen vorbereiten."
+        ]
+      },
+      {
+        "heading": "19 von 20 ist keine allgemeine Genauigkeit",
+        "paragraphs": [
+          "Der am 17. Dezember eingereichte und am 18. Dezember überarbeitete Preprint meldet 19/20 richtige erste Vorschläge und 20/20 unter den ersten drei. Die Hälfte der Aufgaben war für Einzelagenten schwierig. Keine Web- oder Datenbankabfrage bei der Inferenz; noch nicht begutachtet. Experimentelle und medizinische Validierung bleibt nötig."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionelle Illustration, keine Ereignisaufnahme"
+    ],
+    "referenceLabels": [
+      "Preprint"
+    ]
+  },
+  "wipo-pct-lich-nghi-cuoi-nam-2026-2027": {
+    "title": "PCT zum Jahresende 2026: Öffnungszeiten und Veröffentlichungstermine",
+    "summary": "Hinweis vom 24. Dezember: Die WIPO-Mitteilung vom 25. November 2026 erläutert den Feiertagsbetrieb des Internationalen Büros in Genf, keine neue Entscheidung von heute.",
+    "body": [
+      {
+        "heading": "Schließtage",
+        "paragraphs": [
+          "Das Internationale Büro bleibt am 25. und 31. Dezember 2026 und 1. Januar 2027 sowie an Wochenenden geschlossen. Die PCT eServices und Operations Services sind dann geschlossen; vom 28. bis 30. Dezember gelten 9–18 Uhr Genfer Zeit."
+        ]
+      },
+      {
+        "heading": "Informationsdienst",
+        "paragraphs": [
+          "Der PCT-Informationsdienst schließt vom 23. Dezember bis einschließlich 3. Januar und öffnet am 4. Januar 2027. Die Mitteilung enthält Hinweise für dringende Anfragen."
+        ]
+      },
+      {
+        "heading": "Veröffentlichung",
+        "paragraphs": [
+          "Anmeldungen werden laut Plan am 24. Dezember regulär, in der Folgewoche einen Tag früher am Mittwoch, 30. Dezember, veröffentlicht. Das sind keine Anmeldefristen. Daraus folgt weder eine Unmöglichkeit der elektronischen Anmeldung noch eine generelle Fristverlängerung; das zuständige Amt und der Einzelfall sind zu prüfen."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionelle Illustration, keine Ereignisaufnahme"
+    ],
+    "referenceLabels": [
+      "November-Newsletter"
+    ]
+  },
+  "viet-nam-truy-xuat-nguon-goc-hang-rui-ro-vnm469": {
+    "title": "Rückverfolgbarkeit in Vietnam: Warum Kabel und Haushaltsgeräte unterschiedliche Fristen haben sollen",
+    "summary": "Am 22. Dezember 2026 verbreitete die WTO die Notifikation G/TBT/N/VNM/469 zu einem Entwurf des vietnamesischen Wissenschafts- und Technologieministeriums für bestimmte Hochrisikoprodukte. Der Anhang schlägt unterschiedliche Identifikationsstufen und Termine für 2027 und 2028 vor.",
+    "body": [
+      {
+        "heading": "Zwei getrennte Konsultationen",
+        "paragraphs": [
+          "Die nationale Konsultation läuft laut Ministeriumsportal vom 18. bis 30. Dezember 2026; das Schreiben bittet um Stellungnahmen vor dem 30. Dezember. Die WTO-Plattform ePing nennt für Kommentare zur Notifikation den 20. Februar 2027. Keiner dieser Termine ist eine Compliance-Frist."
+        ]
+      },
+      {
+        "heading": "Charge oder Seriennummer",
+        "paragraphs": [
+          "Für betroffene Niederspannungskabel und -leitungen sieht der Entwurf ab 1. September 2027 eine Chargenidentifikation vor. Erfasste elektrische und elektronische Haushaltsgeräte sollen ab 1. März 2028 individuelle Seriennummern nutzen. Für Kurzstreckenfunkgeräte ist ebenfalls die Einzelidentifikation vorgesehen, bereits ab 1. September 2027."
+        ]
+      },
+      {
+        "heading": "Was Unternehmen prüfen sollten",
+        "paragraphs": [
+          "Je nach Produktgruppe sollen Daten etwa Produktion oder Zollabfertigung, Konformitätserklärungen und Vertrieb verbinden. Die genaue Abgrenzung, HS-Codes und technische Vorschriften ergeben sich aus Anhang I des Rundschreibens 36/2026/TT-BKHCN. Artikel 14 sieht eine gesonderte Frist für die nationale Plattform vor. Das allgemeine Inkrafttretensdatum ist im Entwurf noch offen; eine Notifikation setzt ihn nicht in Kraft."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionelle Illustration, keine Ereignisaufnahme"
+    ],
+    "referenceLabels": [
+      "WTO ePing: G/TBT/N/VNM/469 suchen",
+      "Entwurf des Rundschreibens und Anhang",
+      "Offizielles Konsultationsschreiben"
+    ]
+  },
+  "phap-21-trieu-eur-ho-tro-nang-luc-thuong-mai-wto": {
+    "title": "Frankreich stellt rund 2,1 Millionen Euro für WTO-Handelskapazitäten bereit",
+    "summary": "Am 18. Dezember 2026 meldete die WTO in Genf Frankreichs Beitrag für 2026 von rund 2,1 Millionen Euro (1,9 Millionen CHF) im Rahmen eines im Juli 2024 unterzeichneten Dreijahresabkommens. Er stärkt die Möglichkeiten von Entwicklungs- und am wenigsten entwickelten Ländern.",
+    "body": [
+      {
+        "heading": "Aufteilung",
+        "paragraphs": [
+          "900.000 € gehen an das französisch-irische Missionsprogramm, 550.000 € an das WTO-Lehrstuhlprogramm, 500.000 € an die STDF und 125.000 € an den Fischerei-Finanzierungsmechanismus. Die Einzelbeträge summieren sich auf 2,075 Millionen Euro, gerundet etwa 2,1 Millionen."
+        ]
+      },
+      {
+        "heading": "Ziele der Programme",
+        "paragraphs": [
+          "Sie unterstützen die Arbeit an Genfer Missionen, Hochschulforschung und Lehre, die Umsetzung von Lebensmittel-, Tier- und Pflanzengesundheitsstandards und des Abkommens über Fischereisubventionen."
+        ]
+      },
+      {
+        "heading": "Keine gesonderte Zuweisung für Vietnam",
+        "paragraphs": [
+          "Das Dreijahresabkommen umfasst insgesamt 6,2 Millionen Euro. Die Meldung nennt weder eine Vietnam-Zuweisung noch einen neuen Bewerbungsaufruf; Beiträge zu gemeinsamen WTO-Programmen sind keine Zusage für einzelne Unternehmen."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionelle Illustration, keine Ereignisaufnahme"
+    ],
+    "referenceLabels": []
+  }
+}

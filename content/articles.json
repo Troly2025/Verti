@@ -1,6 +1,499 @@
 {
   "articles": [
     {
+      "slug": "wipo-pct-canada-phi-giai-doan-quoc-gia-2027",
+      "category": "wipo-news",
+      "date": "2026-12-24",
+      "originalSourceDate": "2026-12-22",
+      "status": "published",
+      "title": {
+        "vi": "Canada điều chỉnh phí vào giai đoạn quốc gia PCT từ 01/01/2027",
+        "en": "Canada adjusts PCT national-phase fees from 1 January 2027"
+      },
+      "summary": {
+        "vi": "Cơ quan Sở hữu trí tuệ Canada (CIPO) điều chỉnh một số phí sáng chế hằng năm 1,7% từ 01/01/2027. WIPO thông báo mức mới trong Bản tin PCT tháng 12.",
+        "en": "The Canadian Intellectual Property Office (CIPO) updates selected patent fees by 1.7% from 1 January 2027. WIPO reported the new amounts in its December PCT Newsletter."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Phí cơ bản",
+            "paragraphs": [
+              "Phí vào giai đoạn quốc gia 605,18 CAD, hoặc 245,34 CAD nếu đủ điều kiện thực thể nhỏ. Không phải mọi startup đều đủ điều kiện."
+            ]
+          },
+          {
+            "heading": "Duy trì và vào muộn",
+            "paragraphs": [
+              "Phí duy trì 136,30 CAD hoặc 61,28 CAD cho thực thể nhỏ mỗi kỳ liên quan, khi đến mốc kỷ niệm thứ hai hoặc có thể thứ ba của ngày nộp quốc tế. Phí yêu cầu khôi phục quyền vì vào muộn 302,05 CAD; phí trả muộn 150 CAD là mục riêng, không tự động khôi phục quyền."
+            ]
+          },
+          {
+            "heading": "Lập ngân sách",
+            "paragraphs": [
+              "Đây không phải tổng chi phí bảo hộ tại Canada. Kiểm tra biểu phí CIPO và thời điểm cụ thể, các điều kiện thực thể nhỏ và thủ tục khác; thay đổi phí không kéo dài hạn."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Basic fee",
+            "paragraphs": [
+              "The national-phase fee is CAD 605.18, or CAD 245.34 for eligible small entities. Startup status alone does not establish eligibility."
+            ]
+          },
+          {
+            "heading": "Maintenance and late entry",
+            "paragraphs": [
+              "Maintenance is CAD 136.30, or CAD 61.28 for eligible small entities, per relevant period at the second or possibly third anniversary of international filing. A reinstatement request after late entry costs CAD 302.05; the CAD 150 late-payment fee is separate, with no automatic reinstatement."
+            ]
+          },
+          {
+            "heading": "Budgeting",
+            "paragraphs": [
+              "These are not the entire costs of patent protection in Canada. Check CIPO's schedule, relevant date, small-entity status and other procedural fees; the change does not extend deadlines."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/wipo-pct-canada-phi-giai-doan-quoc-gia-2027.svg",
+          "alt": {
+            "vi": "Đồ họa biên tập minh họa, không phải ảnh sự kiện",
+            "en": "Editorial illustration, not event photography"
+          },
+          "credit": "Verti editorial illustration"
+        }
+      ],
+      "source": {
+        "name": "WIPO",
+        "url": "https://www.wipo.int/en/web/pct-system/pct-newsletter-2026-12"
+      },
+      "references": [
+        {
+          "label": {
+            "vi": "Biểu phí CIPO",
+            "en": "CIPO fee schedule"
+          },
+          "url": "https://www.ised-isde.canada.ca/site/canadian-intellectual-property-office/en/patents/patent-fees"
+        }
+      ]
+    },
+    {
+      "slug": "luxembourg-manumix-mang-chung-cat-loc-nuoc",
+      "category": "future-research",
+      "date": "2026-12-24",
+      "originalSourceDate": "2026-12-17",
+      "status": "published",
+      "title": {
+        "vi": "Vì sao tấm đệm xoắn có thể giúp chưng cất màng hiệu quả hơn?",
+        "en": "Why might spiral spacers improve membrane distillation?"
+      },
+      "summary": {
+        "vi": "Ngày 17/12/2026, Quỹ nghiên cứu quốc gia Luxembourg (FNR) công bố 153.000 EUR cho MANUMIX tại Đại học Luxembourg. Nhóm Stephan Leyer nghiên cứu khả năng sản xuất tấm đệm trộn dòng quy mô lớn. Đây là tin bổ sung từ tuần trước.",
+        "en": "On 17 December 2026, Luxembourg’s FNR announced €153,000 for MANUMIX at the University of Luxembourg. Stephan Leyer’s team seeks to make flow-mixing spacers manufacturable at scale. This is a catch-up from last week."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Cơ chế",
+            "paragraphs": [
+              "Chênh lệch nhiệt thúc đẩy hơi nước vượt màng kỵ nước, giữ lại muối. Lớp nước sát màng lạnh và mặn hơn khi bay hơi; tấm đệm giúp trộn dòng, hạn chế phân cực."
+            ]
+          },
+          {
+            "heading": "Thử nghiệm trong phòng",
+            "paragraphs": [
+              "Nghiên cứu năm 2026 dùng module có khe không khí, cấp nước 45–75°C, 11–33 kg/h, độ mặn đến 70 ppt. So với kênh không có đệm, thiết kế xoắn tăng thông lượng nước tối đa 95%. Đây là cấu hình thử nghiệm, không chứng minh tiết kiệm tương ứng tại nhà máy."
+            ]
+          },
+          {
+            "heading": "Từ mẫu đến sản phẩm",
+            "paragraphs": [
+              "Tài trợ dùng cho thiết kế phù hợp ép phun hoặc chế tạo quy mô lớn, mô phỏng, thử độ bền và đóng cặn, mô hình chi phí. Chưa xác nhận hiệu quả công nghiệp, giá thành hay nhà máy thương mại."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Mechanism",
+            "paragraphs": [
+              "A temperature difference drives water vapour through a hydrophobic membrane while salt remains behind. Evaporation makes the adjacent liquid colder and saltier; flow mixing can reduce these effects."
+            ]
+          },
+          {
+            "heading": "Laboratory test",
+            "paragraphs": [
+              "A 2026 air-gap module study used feed at 45–75°C, 11–33 kg/h, and salinity up to 70 ppt. Compared with a channel without spacers, the spiral design increased permeate flux by up to 95%. It does not demonstrate equivalent plant-scale savings."
+            ]
+          },
+          {
+            "heading": "From prototype to manufacturing",
+            "paragraphs": [
+              "The grant supports scalable forming or injection-moulding design, simulation, durability and fouling tests and cost modelling. Industrial performance, costs and commercial operation remain unproven."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/luxembourg-manumix-mang-chung-cat-loc-nuoc.svg",
+          "alt": {
+            "vi": "Đồ họa biên tập minh họa, không phải ảnh sự kiện",
+            "en": "Editorial illustration, not event photography"
+          },
+          "credit": "Verti editorial illustration"
+        }
+      ],
+      "source": {
+        "name": "Luxembourg National Research Fund (FNR)",
+        "url": "https://www.fnr.lu/results-2026-2-trek-jump-call/"
+      },
+      "references": [
+        {
+          "label": {
+            "vi": "Nghiên cứu năm 2026",
+            "en": "2026 experiment"
+          },
+          "url": "https://orbilu.uni.lu/handle/10993/67757"
+        },
+        {
+          "label": {
+            "vi": "Nghiên cứu hình học 2024",
+            "en": "2024 geometry study"
+          },
+          "url": "https://orbilu.uni.lu/handle/10993/61491"
+        }
+      ]
+    },
+    {
+      "slug": "google-ai-pho-nmr-cau-truc-phan-tu",
+      "category": "future-research",
+      "date": "2026-12-24",
+      "originalSourceDate": "2026-12-23",
+      "status": "published",
+      "title": {
+        "vi": "AI đọc phổ cộng hưởng từ để nhận diện cấu trúc phân tử",
+        "en": "Can AI infer molecular structures from NMR spectra?"
+      },
+      "summary": {
+        "vi": "Ngày 23/12/2026 Google Research giới thiệu công trình của Hadi Tavassol và cộng sự, kết hợp nhiều tác nhân AI với kiểm chứng hóa học để suy luận cấu trúc phân tử từ phổ cộng hưởng từ hạt nhân (NMR).",
+        "en": "On 23 December 2026, Google Research described work by Hadi Tavassol and colleagues combining AI agents and chemistry checks for nuclear magnetic resonance (NMR) structure elucidation."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Tín hiệu và cấu trúc",
+            "paragraphs": [
+              "Tín hiệu từ hạt nhân trong từ trường phản ánh môi trường hóa học. Các phân tử cùng công thức có thể khác liên kết hoặc hình dạng, khiến nhận dạng khó."
+            ]
+          },
+          {
+            "heading": "Kiểm chứng ứng viên",
+            "paragraphs": [
+              "Nhóm Gemini 4 Argon dùng quy tắc hóa học và mô phỏng phổ ứng viên để so với dữ liệu thí nghiệm proton và carbon; mô phỏng hai chiều có thể gợi ý phép đo tiếp theo."
+            ]
+          },
+          {
+            "heading": "19 trong 20 không phải độ chính xác chung",
+            "paragraphs": [
+              "Bản tiền công bố 17/12, sửa 18/12, ghi 19/20 đúng ở hạng đầu và 20/20 trong ba hạng đầu. Nửa bộ thử được chọn vì khó cho tác nhân đơn lẻ. Không tra web hoặc cơ sở dữ liệu khi suy luận; chưa bình duyệt. Chưa thay được xác nhận thực nghiệm hoặc thẩm định y khoa."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Signals and structures",
+            "paragraphs": [
+              "Nuclear signals in a magnetic field reveal chemical environments. Compounds sharing a molecular formula may differ in bond connections and shape."
+            ]
+          },
+          {
+            "heading": "Candidate verification",
+            "paragraphs": [
+              "A Gemini 4 Argon agent team uses chemical rules and predicted spectra to evaluate structures against experimental proton and carbon NMR; simulated two-dimensional spectra may guide further measurements."
+            ]
+          },
+          {
+            "heading": "19 out of 20 is not universal accuracy",
+            "paragraphs": [
+              "The 17 December preprint, revised 18 December, reports 19/20 correct top-ranked structures and 20/20 among the top three. Half of the selected problems were hard for a single agent. Inference did not use web or database access; the work is not peer reviewed. It cannot replace experimental or medical validation."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/google-ai-pho-nmr-cau-truc-phan-tu.svg",
+          "alt": {
+            "vi": "Đồ họa biên tập minh họa, không phải ảnh sự kiện",
+            "en": "Editorial illustration, not event photography"
+          },
+          "credit": "Verti editorial illustration"
+        }
+      ],
+      "source": {
+        "name": "Google Research",
+        "url": "https://www.research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/"
+      },
+      "references": [
+        {
+          "label": {
+            "vi": "Bản tiền công bố",
+            "en": "Research preprint"
+          },
+          "url": "https://arxiv.org/abs/2612.28288"
+        }
+      ]
+    },
+    {
+      "slug": "wipo-pct-lich-nghi-cuoi-nam-2026-2027",
+      "category": "wipo-news",
+      "date": "2026-12-24",
+      "originalSourceDate": "2026-11-25",
+      "status": "published",
+      "title": {
+        "vi": "Lịch nghỉ PCT cuối năm 2026 và ngày công bố đơn quốc tế",
+        "en": "PCT year-end 2026: office hours and publication dates"
+      },
+      "summary": {
+        "vi": "Lưu ý ngày 24/12: thông báo của WIPO từ 25/11/2026 nêu lịch hoạt động của Văn phòng quốc tế tại Geneva vào dịp cuối năm; đây không phải thông báo mới hôm nay.",
+        "en": "A 24 December reminder of WIPO’s 25 November 2026 notice about International Bureau services in Geneva over the holidays, not a new decision today."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Ngày nghỉ và giờ hỗ trợ",
+            "paragraphs": [
+              "Văn phòng quốc tế nghỉ 25/12 và 31/12/2026, 01/01/2027 ngoài cuối tuần. WIPO thông báo bộ phận PCT eServices và Operations đóng các ngày đó; mở 09:00–18:00 giờ Geneva ngày 28–30/12."
+            ]
+          },
+          {
+            "heading": "Bộ phận thông tin",
+            "paragraphs": [
+              "Bộ phận PCT Information Service nghỉ từ 23/12 tới hết 03/01, trở lại 04/01/2027; nguồn chính thức có hướng dẫn hỗ trợ khẩn cấp."
+            ]
+          },
+          {
+            "heading": "Lịch công bố riêng",
+            "paragraphs": [
+              "Theo lịch, đơn được công bố ngày 24/12 như thường lệ, tuần tiếp theo công bố vào thứ Tư 30/12, sớm hơn một ngày. Đây không phải hạn nộp đơn. Không suy ra rằng không thể nộp trực tuyến hay mọi hạn được gia hạn; đối chiếu cơ quan có thẩm quyền và hồ sơ."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Office closures",
+            "paragraphs": [
+              "The International Bureau is closed on 25 and 31 December 2026 and 1 January 2027 as well as weekends. The PCT eServices and Operations teams are closed on those dates, with usual 09:00–18:00 Geneva hours on 28–30 December."
+            ]
+          },
+          {
+            "heading": "Information assistance",
+            "paragraphs": [
+              "The PCT Information Service is closed from 23 December through 3 January inclusive, reopening on 4 January 2027. WIPO provides urgent assistance instructions in the notice."
+            ]
+          },
+          {
+            "heading": "Separate publication schedule",
+            "paragraphs": [
+              "Publication was scheduled as usual on 24 December and one day early on Wednesday 30 December. These dates are not filing deadlines. Do not infer that electronic filing is unavailable or every deadline extended; verify the competent office and individual case."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/wipo-pct-lich-nghi-cuoi-nam-2026-2027.svg",
+          "alt": {
+            "vi": "Đồ họa biên tập minh họa, không phải ảnh sự kiện",
+            "en": "Editorial illustration, not event photography"
+          },
+          "credit": "Verti editorial illustration"
+        }
+      ],
+      "source": {
+        "name": "WIPO",
+        "url": "https://www.wipo.int/en/web/pct-system/pct-newsletter-2026-11"
+      },
+      "references": [
+        {
+          "label": {
+            "vi": "Bản tin tháng 11",
+            "en": "November newsletter"
+          },
+          "url": "https://www.wipo.int/documents/d/pct-system/newsletters-en-2026-pct-news-2026-11.pdf#page=3"
+        }
+      ]
+    },
+    {
+      "slug": "viet-nam-truy-xuat-nguon-goc-hang-rui-ro-vnm469",
+      "category": "wto-news",
+      "date": "2026-12-24",
+      "originalSourceDate": "2026-12-22",
+      "status": "published",
+      "title": {
+        "vi": "Truy xuất nguồn gốc: vì sao cuộn cáp và thiết bị điện gia dụng có lộ trình khác nhau?",
+        "en": "Traceability in Viet Nam: why cables and household appliances have different proposed timelines"
+      },
+      "summary": {
+        "vi": "Ngày 22/12/2026, WTO lưu hành thông báo G/TBT/N/VNM/469 về dự thảo thông tư của Bộ KH&CN Việt Nam. Dự thảo quy định định danh và truy xuất đối với hàng hóa rủi ro cao thuộc phạm vi quản lý của Bộ, với hai mốc đề xuất trong năm 2027 và 2028.",
+        "en": "On 22 December 2026 the WTO circulated G/TBT/N/VNM/469, notifying a Vietnamese Ministry of Science and Technology draft covering specified high-risk products. Its annex proposes different traceability granularity and implementation dates in 2027 and 2028."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Hai thời hạn góp ý",
+            "paragraphs": [
+              "Hồ sơ trong nước được đăng từ 18/12 đến 30/12/2026; công văn đề nghị gửi ý kiến trước ngày 30/12. WTO ePing ghi thời hạn góp ý đối với thông báo là 20/02/2027. Đây là hai quy trình khác nhau, không phải hạn tuân thủ."
+            ]
+          },
+          {
+            "heading": "Hai cấp độ truy xuất",
+            "paragraphs": [
+              "Theo phụ lục dự thảo, dây và cáp điện hạ áp được định danh theo lô, từ 01/09/2027. Thiết bị điện và điện tử gia dụng thuộc phạm vi liệt kê sẽ được định danh đến từng số sê-ri từ 01/03/2028. Thiết bị vô tuyến điện cự ly ngắn cũng theo số sê-ri nhưng từ 01/09/2027. Không thể suy rằng tất cả nhóm áp dụng sớm chỉ cần mã lô."
+            ]
+          },
+          {
+            "heading": "Doanh nghiệp cần đối chiếu gì?",
+            "paragraphs": [
+              "Dự thảo yêu cầu liên kết dữ liệu với các sự kiện như sản xuất hoặc thông quan, công bố hợp quy và phân phối tùy nhóm hàng. Danh mục chính xác, mã HS và quy chuẩn phải đối chiếu Phụ lục I Thông tư 36/2026/TT-BKHCN. Mốc kết nối nền tảng quốc gia được tính riêng theo Điều 14; ngày hiệu lực của thông tư còn để trống. Chưa có quy định mới được ban hành chỉ bởi thông báo WTO."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Two consultation clocks",
+            "paragraphs": [
+              "The ministry’s domestic consultation page runs from 18 to 30 December 2026; its letter requests comments before 30 December. WTO ePing lists 20 February 2027 for comments on the notification. Neither is a product compliance deadline."
+            ]
+          },
+          {
+            "heading": "Batch versus individual identification",
+            "paragraphs": [
+              "The annex proposes batch tracking for covered low-voltage wires and cables from 1 September 2027. Covered household electrical and electronic appliances would use individual serial numbers from 1 March 2028. Short-range radio devices also require individual serial numbers in the draft, but from 1 September 2027."
+            ]
+          },
+          {
+            "heading": "What companies should check",
+            "paragraphs": [
+              "The draft links records to events such as production or customs clearance, conformity declarations and distribution, depending on the category. Exact product descriptions, HS codes and technical regulations follow Annex I of Circular 36/2026/TT-BKHCN. The national-platform integration deadline is separate under Article 14; the circular's general effective date remains blank. A WTO notification does not enact the draft."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/viet-nam-truy-xuat-nguon-goc-hang-rui-ro-vnm469.svg",
+          "alt": {
+            "vi": "Đồ họa biên tập minh họa, không phải ảnh sự kiện",
+            "en": "Editorial illustration, not event photography"
+          },
+          "credit": "Verti editorial illustration"
+        }
+      ],
+      "source": {
+        "name": "Bộ Khoa học và Công nghệ / WTO ePing",
+        "url": "https://mst.gov.vn/van-ban-phap-luat/du-thao/2639.htm"
+      },
+      "references": [
+        {
+          "label": {
+            "vi": "WTO ePing: tra mã G/TBT/N/VNM/469",
+            "en": "WTO ePing: search G/TBT/N/VNM/469"
+          },
+          "url": "https://eping.wto.org/"
+        },
+        {
+          "label": {
+            "vi": "Dự thảo thông tư và phụ lục",
+            "en": "Draft circular and annex"
+          },
+          "url": "https://mic.mediacdn.vn/document/2026/12/18/1du-thao-thong-tu-17975804601661130017840.docx"
+        },
+        {
+          "label": {
+            "vi": "Công văn lấy ý kiến",
+            "en": "Official consultation letter"
+          },
+          "url": "https://mic.mediacdn.vn/document/2026/12/18/10084-cong-van-gui-lay-y-kien-rong-rai-ban-ky-17975804601851736852653.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "phap-21-trieu-eur-ho-tro-nang-luc-thuong-mai-wto",
+      "category": "wto-news",
+      "date": "2026-12-24",
+      "originalSourceDate": "2026-12-18",
+      "status": "published",
+      "title": {
+        "vi": "Pháp phân bổ khoảng 2,1 triệu EUR cho các chương trình hỗ trợ năng lực thương mại WTO",
+        "en": "France channels about €2.1 million into WTO trade-capacity programmes"
+      },
+      "summary": {
+        "vi": "Ngày 18/12/2026, WTO công bố tại Genève khoản đóng góp năm 2026 của Pháp khoảng 2,1 triệu EUR (1,9 triệu CHF), thuộc thỏa thuận 3 năm ký tháng 7/2024. Khoản này hướng tới nâng năng lực thực hiện các quy tắc thương mại của nền kinh tế đang phát triển và kém phát triển nhất.",
+        "en": "On 18 December 2026 the WTO reported France's 2026 instalment of around €2.1 million (CHF 1.9 million), under a three-year agreement signed in July 2024. It supports trade-rule implementation capacity in developing and least-developed economies."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Phân bổ cụ thể",
+            "paragraphs": [
+              "Chương trình Pháp–Ireland hỗ trợ cán bộ làm việc tại phái đoàn ở Genève nhận 900.000 EUR; Chương trình WTO Chairs nhận 550.000 EUR; Quỹ STDF nhận 500.000 EUR; cơ chế tài trợ nghề cá nhận 125.000 EUR. Tổng các khoản được công bố là 2.075.000 EUR, làm tròn khoảng 2,1 triệu."
+            ]
+          },
+          {
+            "heading": "Mục đích",
+            "paragraphs": [
+              "WTO Chairs hỗ trợ nghiên cứu, đào tạo và phổ biến kiến thức chính sách thương mại. STDF hỗ trợ năng lực đáp ứng tiêu chuẩn an toàn thực phẩm, sức khỏe động vật và thực vật; cơ chế nghề cá hỗ trợ thực hiện Hiệp định Trợ cấp nghề cá."
+            ]
+          },
+          {
+            "heading": "Không phải khoản cấp riêng cho Việt Nam",
+            "paragraphs": [
+              "Thỏa thuận tổng thể khoảng 6,2 triệu EUR trong ba năm. Thông báo không nêu phân bổ riêng cho Việt Nam, không phải đợt tuyển hồ sơ mới hay cam kết tài trợ cho từng doanh nghiệp. Đây là khoản đóng góp vào các chương trình WTO."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "How the contribution is allocated",
+            "paragraphs": [
+              "The French-Irish Mission Programme receives €900,000; the WTO Chairs Programme €550,000; the Standards and Trade Development Facility (STDF) €500,000; and the Fisheries Funding Mechanism €125,000. The listed amounts total €2.075 million, rounded to approximately €2.1 million."
+            ]
+          },
+          {
+            "heading": "What the programmes do",
+            "paragraphs": [
+              "They support Geneva mission placements, academic research and education, capacity to meet food and animal and plant health standards, and implementation of the Fisheries Subsidies Agreement."
+            ]
+          },
+          {
+            "heading": "Not a Vietnamese grant award",
+            "paragraphs": [
+              "The overall three-year agreement amounts to €6.2 million. The announcement does not identify a Viet Nam allocation or an open application call; it is a contribution to shared programmes, not a promised payment to an individual enterprise."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/phap-21-trieu-eur-ho-tro-nang-luc-thuong-mai-wto.svg",
+          "alt": {
+            "vi": "Đồ họa biên tập minh họa, không phải ảnh sự kiện",
+            "en": "Editorial illustration, not event photography"
+          },
+          "credit": "Verti editorial illustration"
+        }
+      ],
+      "source": {
+        "name": "WTO",
+        "url": "https://www.wto.org/english/news_e/news26_e/stdf_18dec26_589_e.htm"
+      },
+      "references": []
+    },
+    {
       "slug": "wipo-madrid-han-quoc-phi-chi-dinh-2027",
       "category": "wipo-news",
       "date": "2026-12-24",
