@@ -221,13 +221,21 @@
         "paragraphs": [
           "Non costituisce un nuovo bando, contributo alle imprese o contratto annunciato. Le implicazioni cliniche vanno valutate dagli studi originali."
         ]
+      },
+      {
+        "heading": "Approfondimento: un progetto formativo distinto",
+        "paragraphs": [
+          "HELVIETMED, l’Università di medicina e farmacia della Vietnam National University di Hanoi e la sua casa editrice universitaria rendono disponibile online il manuale Bates in vietnamita, con pubblicazione settimanale dei capitoli secondo il calendario."
+        ]
       }
     ],
     "imageAlts": [
       "Illustrazione editoriale; non una foto dell’evento"
     ],
     "referenceLabels": [
-      "Annuncio risultati (28 giugno)"
+      "Annuncio risultati (28 giugno)",
+      "Resoconto del simposio",
+      "Manuale Bates online"
     ]
   },
   "ai-trich-dan-bia-phan-bien-nature-2026": {
@@ -304,7 +312,7 @@
       {
         "heading": "Calendario",
         "paragraphs": [
-          "28 gennaio 2027, dalle 9 alle 10 ora di Ginevra (15–16 in Viet Nam). Iscrizione tramite OMPI, successive sessioni previste a inizio 2027. Primo episodio russo disponibile su richiesta, altri sei nel 2027."
+          "28 gennaio 2027, dalle 9 alle 10 ora di Ginevra (15–16 in Viet Nam). Iscrizione tramite OMPI, successive sessioni previste a inizio 2027. Il primo episodio in russo è disponibile in differita. Il calendario OMPI indica il secondo episodio online il 29 dicembre 2026, dalle 9 alle 10 a Ginevra (15–16 in Viet Nam). L’annuncio generale prevede la pubblicazione degli altri episodi nel 2027; la data di pubblicazione della registrazione del secondo episodio non è stata confermata separatamente."
         ]
       },
       {
@@ -319,7 +327,38 @@
     ],
     "referenceLabels": [
       "Corso in tedesco",
-      "Iscrizione primo webinar"
+      "Iscrizione primo webinar",
+      "Calendario OMPI: secondo episodio in russo"
+    ]
+  },
+  "wipo-madrid-han-quoc-phi-chi-dinh-2027": {
+    "title": "La Repubblica di Corea aumenta le tasse di designazione dei marchi internazionali dal 10 gennaio 2027",
+    "summary": "L’avviso OMPI n. 49/2026, del 10 dicembre 2026, annuncia nuove tasse individuali nel sistema di Madrid. Si applicano per classe di prodotti o servizi e non corrispondono al costo totale della domanda.",
+    "body": [
+      {
+        "heading": "Nuovi importi",
+        "paragraphs": [
+          "Domanda internazionale o designazione successiva: da 150 a 175 CHF per classe; rinnovo: da 172 a 200 CHF per classe."
+        ]
+      },
+      {
+        "heading": "Quando si applicano",
+        "paragraphs": [
+          "I nuovi importi riguardano le domande che designano la Corea ricevute dall’ufficio d’origine dal 10 gennaio; le designazioni successive ricevute dall’ufficio della parte contraente del titolare o presentate direttamente all’Ufficio internazionale dell’OMPI da quella data; o le registrazioni internazionali che designano la Corea rinnovate da quella data."
+        ]
+      },
+      {
+        "heading": "Tasse distinte per i disegni e modelli",
+        "paragraphs": [
+          "Le tasse del sistema dell’Aia riguardano i disegni e modelli industriali e cambiano il 1º febbraio 2027. L’unità di calcolo e la data sono diverse."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione editoriale; non una foto dell’evento"
+    ],
+    "referenceLabels": [
+      "Tasse distinte per i disegni e modelli del sistema dell’Aia"
     ]
   }
 }

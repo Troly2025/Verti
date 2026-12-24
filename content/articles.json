@@ -1,6 +1,86 @@
 {
   "articles": [
     {
+      "slug": "wipo-madrid-han-quoc-phi-chi-dinh-2027",
+      "category": "wipo-news",
+      "date": "2026-12-24",
+      "originalSourceDate": "2026-12-10",
+      "status": "published",
+      "title": {
+        "vi": "Hàn Quốc tăng phí chỉ định nhãn hiệu quốc tế từ 10/01/2027",
+        "en": "Korea’s international trademark designation fees rise on 10 January 2027"
+      },
+      "summary": {
+        "vi": "Theo Thông báo số 49/2026 của WIPO ngày 10/12/2026, phí chỉ định riêng của Hàn Quốc trong Hệ thống Madrid sẽ tăng từ 10/01/2027. Phí tính theo từng nhóm hàng hóa hoặc dịch vụ, không phải toàn bộ chi phí hồ sơ.",
+        "en": "WIPO Information Notice 49/2026 of 10 December 2026 announces new individual fees for the Republic of Korea under the Madrid System. They apply per class of goods or services, not to the full application cost."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Mức phí mới",
+            "paragraphs": [
+              "Phí khi nộp đơn quốc tế hoặc chỉ định sau tăng từ 150 lên 175 CHF mỗi nhóm; phí gia hạn tăng từ 172 lên 200 CHF mỗi nhóm."
+            ]
+          },
+          {
+            "heading": "Thời điểm áp dụng",
+            "paragraphs": [
+              "Mức mới áp dụng đối với đơn quốc tế có chỉ định Hàn Quốc được cơ quan xuất xứ nhận từ 10/01/2027 trở đi; chỉ định sau được cơ quan của bên ký kết của chủ sở hữu nhận hoặc nộp trực tiếp tại Văn phòng quốc tế WIPO từ ngày đó; hoặc đăng ký quốc tế chỉ định Hàn Quốc được gia hạn từ ngày đó."
+            ]
+          },
+          {
+            "heading": "Không nhầm với phí kiểu dáng",
+            "paragraphs": [
+              "Phí theo Hệ thống La Hay áp dụng đối với kiểu dáng công nghiệp và thay đổi từ 01/02/2027. Mỗi hệ thống có đơn vị tính và thời điểm áp dụng riêng."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "New amounts",
+            "paragraphs": [
+              "An international application or subsequent designation rises from CHF 150 to CHF 175 per class; renewal from CHF 172 to CHF 200 per class."
+            ]
+          },
+          {
+            "heading": "When they apply",
+            "paragraphs": [
+              "The new amounts apply if an international application designating Korea is received by the office of origin on or after 10 January; if a subsequent designation is received by the holder’s contracting-party office or filed directly with WIPO’s International Bureau on or after that date; or if an international registration designating Korea is renewed on or after that date."
+            ]
+          },
+          {
+            "heading": "Separate design fees",
+            "paragraphs": [
+              "Hague System fees concern industrial designs and change on 1 February 2027. The systems use different fee units and dates."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/wipo-madrid-han-quoc-phi-chi-dinh-2027.svg",
+          "alt": {
+            "vi": "Sơ đồ minh họa biên tập; không phải ảnh sự kiện",
+            "en": "Editorial illustration; not event photography"
+          },
+          "credit": "Verti editorial illustration"
+        }
+      ],
+      "source": {
+        "name": "WIPO",
+        "url": "https://www.wipo.int/documents/d/madrid-system/information-notices-en-2026-madrid_2026_49_e.pdf#page=1"
+      },
+      "references": [
+        {
+          "label": {
+            "vi": "Phí kiểu dáng theo Hệ thống La Hay (riêng biệt)",
+            "en": "Separate Hague design fee changes"
+          },
+          "url": "https://verti.vn/articles/wipo-hague-han-quoc-phi-chi-dinh-2027/"
+        }
+      ]
+    },
+    {
       "slug": "wipo-portugal-21-startup-chien-luoc-ip",
       "category": "wipo-news",
       "date": "2026-12-24",
@@ -560,6 +640,12 @@
             "paragraphs": [
               "Đây là hợp tác khoa học Việt–Thụy Sĩ, không phải hợp đồng nghiên cứu, đợt tuyển mới hay tài trợ doanh nghiệp. Tác dụng điều trị cần đọc trong bài báo gốc, không suy từ giải thưởng."
             ]
+          },
+          {
+            "heading": "Đọc thêm: chương trình đào tạo riêng",
+            "paragraphs": [
+              "HELVIETMED, Trường Đại học Y Dược, ĐHQGHN và Nhà xuất bản ĐHQGHN giới thiệu bản tiếng Việt của giáo trình Bates để đọc trực tuyến; từng chương được đăng hằng tuần theo lịch công bố."
+            ]
           }
         ],
         "en": [
@@ -579,6 +665,12 @@
             "heading": "Knowledge exchange",
             "paragraphs": [
               "This was scientific cooperation, not an announced new research contract, call or business grant. Clinical implications require reading the original research."
+            ]
+          },
+          {
+            "heading": "Further reading: a separate education project",
+            "paragraphs": [
+              "HELVIETMED, VNU’s University of Medicine and Pharmacy in Hanoi and VNU Press are making the Vietnamese Bates handbook available to read online, with chapters released weekly according to the published schedule."
             ]
           }
         ]
@@ -604,6 +696,20 @@
             "en": "Results announcement (28 June)"
           },
           "url": "https://helvietmed.org/wp-content/uploads/2026/06/Press-release-winning-opublications-2026.pdf#page=1"
+        },
+        {
+          "label": {
+            "vi": "Báo cáo hội thảo chính thức",
+            "en": "University symposium report"
+          },
+          "url": "https://ump.edu.vn/tin-tuc-su-kien/thong-bao/dai-hoc-y-duoc-tphcm-to-chuc-thanh-cong-hoi-thao-khoa-hoc-va-le-trao-giai-thuong-alexandre-yersin-2026/11323"
+        },
+        {
+          "label": {
+            "vi": "Giáo trình Bates trực tuyến",
+            "en": "Bates handbook online"
+          },
+          "url": "https://helvietmed.org/bates-kham-lam-sang-2025/"
         }
       ]
     },
@@ -799,7 +905,7 @@
           {
             "heading": "Lịch bản tiếng Đức",
             "paragraphs": [
-              "Buổi đầu 09:00–10:00 ngày 28/01/2027 giờ Geneva (15:00–16:00 Việt Nam). Đăng ký qua đường dẫn WIPO; các buổi tiếp theo dự kiến đầu 2027. Bài 1 tiếng Nga xem lại được, 6 bài còn lại dự kiến 2027."
+              "Buổi đầu 09:00–10:00 ngày 28/01/2027 giờ Geneva (15:00–16:00 Việt Nam). Đăng ký qua đường dẫn WIPO; các buổi tiếp theo dự kiến đầu 2027. Bài 1 tiếng Nga đã có bản xem lại. Lịch WIPO ghi bài 2 trực tuyến ngày 29/12/2026, 09:00–10:00 giờ Geneva (15:00–16:00 Việt Nam). Thông báo tổng quan dự kiến phát hành các bài còn lại trong 2027; chưa xác nhận riêng ngày phát hành bản ghi bài 2."
             ]
           },
           {
@@ -819,7 +925,7 @@
           {
             "heading": "German-language timetable",
             "paragraphs": [
-              "First online session 9–10 a.m. Geneva time on 28 January 2027 (3–4 p.m. in Viet Nam). Register via WIPO. Later sessions planned for early 2027. First Russian episode available on demand, six more planned in 2027."
+              "First online session 9–10 a.m. Geneva time on 28 January 2027 (3–4 p.m. in Viet Nam). Register via WIPO. Later sessions planned for early 2027. The first Russian episode is available on demand. WIPO lists episode 2 online on 29 December 2026, 9–10 a.m. Geneva time (3–4 p.m. Viet Nam). The general announcement foresees releasing the remaining episodes in 2027; the release date of the episode 2 recording is not separately confirmed."
             ]
           },
           {
@@ -858,6 +964,13 @@
             "en": "Register for first German webinar"
           },
           "url": "https://wipo-int.zoom.us/webinar/register/6817975930118/WN_k8jV6JYeRuCiYXRB75TlsQ"
+        },
+        {
+          "label": {
+            "vi": "Lịch WIPO: bài 2 tiếng Nga",
+            "en": "WIPO calendar: Russian episode 2"
+          },
+          "url": "https://www.wipo.int/meetings/en/details.jsp?meeting_id=95429"
         }
       ]
     },

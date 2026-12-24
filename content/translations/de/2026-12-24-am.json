@@ -221,13 +221,21 @@
         "paragraphs": [
           "Keine neue Ausschreibung, Wirtschaftsförderung oder Vertragsankündigung. Klinische Aussagen erfordern die Lektüre der Originalstudien."
         ]
+      },
+      {
+        "heading": "Weiterlesen: ein eigenständiges Ausbildungsprojekt",
+        "paragraphs": [
+          "HELVIETMED, die Universität für Medizin und Pharmazie der Vietnam National University in Hanoi und deren Universitätsverlag stellen das vietnamesische Bates-Handbuch online bereit; die Kapitel erscheinen wöchentlich laut veröffentlichtem Zeitplan."
+        ]
       }
     ],
     "imageAlts": [
       "Redaktionelle Illustration; keine Ereignisaufnahme"
     ],
     "referenceLabels": [
-      "Ergebnisbekanntgabe (28. Juni)"
+      "Ergebnisbekanntgabe (28. Juni)",
+      "Bericht zum Symposium",
+      "Bates-Handbuch online"
     ]
   },
   "ai-trich-dan-bia-phan-bien-nature-2026": {
@@ -304,7 +312,7 @@
       {
         "heading": "Termin",
         "paragraphs": [
-          "28. Januar 2027, 9–10 Uhr Genfer Zeit (15–16 Uhr in Viet Nam). Anmeldung über die WIPO; weitere Folgen Anfang 2027 geplant. Erste russische Folge abrufbar, sechs weitere 2027 geplant."
+          "28. Januar 2027, 9–10 Uhr Genfer Zeit (15–16 Uhr in Viet Nam). Anmeldung über die WIPO; weitere Folgen Anfang 2027 geplant. Die erste russische Folge ist abrufbar. Der WIPO-Veranstaltungskalender nennt für die zweite Online-Folge den 29. Dezember 2026, 9–10 Uhr Genfer Zeit (15–16 Uhr in Viet Nam). Laut allgemeiner Ankündigung sollen die restlichen Folgen 2027 veröffentlicht werden; der Veröffentlichungstermin der Aufzeichnung der zweiten Folge ist nicht gesondert bestätigt."
         ]
       },
       {
@@ -319,7 +327,38 @@
     ],
     "referenceLabels": [
       "Deutsche Kursseite",
-      "Anmeldung erstes Webinar"
+      "Anmeldung erstes Webinar",
+      "WIPO-Kalender: zweite russische Folge"
+    ]
+  },
+  "wipo-madrid-han-quoc-phi-chi-dinh-2027": {
+    "title": "Südkorea erhöht die Gebühren für internationale Markenbenennungen ab 10. Januar 2027",
+    "summary": "Die WIPO-Mitteilung Nr. 49/2026 vom 10. Dezember 2026 kündigt neue individuelle Gebühren im Madrider System an. Sie gelten pro Waren- oder Dienstleistungsklasse und sind nicht die gesamten Anmeldekosten.",
+    "body": [
+      {
+        "heading": "Neue Beträge",
+        "paragraphs": [
+          "Internationale Anmeldung oder nachträgliche Benennung: von 150 auf 175 CHF pro Klasse; Verlängerung: von 172 auf 200 CHF pro Klasse."
+        ]
+      },
+      {
+        "heading": "Anwendungszeitpunkt",
+        "paragraphs": [
+          "Die neuen Beträge gelten, wenn die internationale Anmeldung mit Benennung Südkoreas ab dem 10. Januar beim Ursprungsamt eingeht, die nachträgliche Benennung ab diesem Datum beim Amt der Vertragspartei des Inhabers eingeht oder direkt beim Internationalen Büro der WIPO eingereicht wird oder eine internationale Registrierung mit Benennung Südkoreas ab diesem Datum verlängert wird."
+        ]
+      },
+      {
+        "heading": "Separate Designgebühren",
+        "paragraphs": [
+          "Die Gebühren des Haager Systems betreffen gewerbliche Designs und ändern sich am 1. Februar 2027. Berechnungseinheit und Datum unterscheiden sich."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionelle Illustration; keine Ereignisaufnahme"
+    ],
+    "referenceLabels": [
+      "Separate Haager Gebühren für Designs"
     ]
   }
 }
