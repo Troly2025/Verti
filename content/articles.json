@@ -1,6 +1,867 @@
 {
   "articles": [
     {
+      "slug": "wipo-portugal-21-startup-chien-luoc-ip",
+      "category": "wipo-news",
+      "date": "2026-12-24",
+      "originalSourceDate": "2026-12-23",
+      "status": "published",
+      "title": {
+        "vi": "21 startup Bồ Đào Nha biến tài sản trí tuệ thành chiến lược kinh doanh như thế nào?",
+        "en": "How can 21 Portuguese startups turn intellectual assets into business strategy?"
+      },
+      "summary": {
+        "vi": "WIPO, Viện Sở hữu công nghiệp Bồ Đào Nha (INPI) và Startup Portugal kết thúc chương trình tư vấn cho 21 doanh nghiệp tại Lisbon ngày 16/12/2026. Chương trình giúp doanh nghiệp xây dựng lộ trình quản trị tài sản trí tuệ gắn với mục tiêu kinh doanh.",
+        "en": "WIPO, the Portuguese Industrial Property Institute (INPI) and Startup Portugal concluded their advisory programme for 21 enterprises in Lisbon on 16 December 2026. It helped participants create intellectual property roadmaps aligned with their business objectives."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Bối cảnh",
+            "paragraphs": [
+              "Các doanh nghiệp tham gia hoạt động trong công nghệ y tế, công nghệ xanh, công nghệ sinh học, phần mềm dịch vụ và dịch vụ lưu trú. Thay vì chỉ đăng ký quyền, mỗi doanh nghiệp được tư vấn riêng để xác định tài sản quan trọng."
+            ]
+          },
+          {
+            "heading": "Từ tư vấn đến hành động",
+            "paragraphs": [
+              "Tại sự kiện tổng kết, 8 startup trình bày chiến lược kinh doanh; Trash4Goods được ghi nhận về mức độ tham gia và Bac3Gel về chiến lược tăng trưởng dựa trên IP."
+            ]
+          },
+          {
+            "heading": "Bài học",
+            "paragraphs": [
+              "Doanh nghiệp Việt Nam có thể lập bảng kiểm kê sáng chế, phần mềm, dữ liệu và bí quyết, rồi xác định quyền sở hữu, cách bảo hộ và kế hoạch khai thác trước khi gọi vốn. Đây là kết quả hoạt động tư vấn, không phải chứng nhận đã huy động vốn."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "The context",
+            "paragraphs": [
+              "Participants came from medtech, green technology, biotechnology, software services and hospitality. Individual mentoring helped them identify strategic assets rather than merely register rights."
+            ]
+          },
+          {
+            "heading": "From advice to action",
+            "paragraphs": [
+              "Eight startups pitched at the closing event; Trash4Goods was recognized for engagement and Bac3Gel for its IP-driven growth strategy."
+            ]
+          },
+          {
+            "heading": "Practical lesson",
+            "paragraphs": [
+              "Vietnamese businesses can inventory inventions, software, data and know-how, then clarify ownership, protection and commercialization before seeking investment. The programme reports advisory outcomes, not proof of funding raised."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/wipo-portugal-21-startup-chien-luoc-ip.svg",
+          "alt": {
+            "vi": "Sơ đồ minh họa biên tập; không phải ảnh sự kiện",
+            "en": "Editorial illustration; not event photography"
+          },
+          "credit": "Verti editorial illustration"
+        }
+      ],
+      "source": {
+        "name": "WIPO",
+        "url": "https://www.wipo.int/en/web/business/w/news/2026/wipo-ip-management-clinic-portugal-helps-21-startups-strengthen-their-ip-strategies"
+      },
+      "references": []
+    },
+    {
+      "slug": "wipo-thai-lan-tai-san-vo-hinh-niem-yet",
+      "category": "wipo-news",
+      "date": "2026-12-24",
+      "originalSourceDate": "2026-12-23",
+      "status": "published",
+      "title": {
+        "vi": "Tài sản vô hình có thể giúp doanh nghiệp niêm yết thuyết phục nhà đầu tư ra sao?",
+        "en": "How can intangible assets help listed companies build investor confidence?"
+      },
+      "summary": {
+        "vi": "Ngày 26/11/2026 tại Bangkok, WIPO và Sở Giao dịch Chứng khoán Thái Lan (SET) tổ chức hội thảo về sở hữu trí tuệ và tài sản vô hình. Bản tin ngày 23/12 ghi nhận 61 người từ 41 tổ chức, trong đó có 26 lãnh đạo cấp cao.",
+        "en": "WIPO and the Stock Exchange of Thailand (SET) held a workshop on IP and intangible assets in Bangkok on 26 November 2026. The 23 December report records 61 participants from 41 organizations, including 26 senior executives."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Không chỉ có sáng chế",
+            "paragraphs": [
+              "Nhãn hiệu, bí quyết, quan hệ khách hàng và mạng lưới phân phối có thể là tài sản chiến lược nếu được nhận diện, quản trị và gắn với kết quả kinh doanh."
+            ]
+          },
+          {
+            "heading": "Công bố thông tin",
+            "paragraphs": [
+              "Chương trình FIND do WIPO và Cơ quan Sở hữu trí tuệ Singapore triển khai đã hỗ trợ xây dựng báo cáo mẫu theo khung IDF cho Nanofilm Technologies International và Srinanaporn Marketing. Hội thảo thảo luận các chỉ số, quản trị và khai thác tài sản vô hình."
+            ]
+          },
+          {
+            "heading": "Ý nghĩa",
+            "paragraphs": [
+              "Doanh nghiệp Việt Nam có thể tổ chức kiểm kê, phân công quản lý và chuẩn bị bằng chứng về đóng góp của tài sản vào hoạt động. Công bố thông tin không tự động biến mọi tài sản thành tài sản được ghi nhận kế toán hay bảo đảm nhận vốn."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Beyond patents",
+            "paragraphs": [
+              "Brands, know-how, customer relationships and distribution networks can become strategic assets when companies identify, govern and connect them to business performance."
+            ]
+          },
+          {
+            "heading": "Meaningful disclosure",
+            "paragraphs": [
+              "The FIND programme run by WIPO and the Intellectual Property Office of Singapore supported benchmark reports using the Intangibles Disclosure Framework (IDF) for Nanofilm Technologies International and Srinanaporn Marketing. Participants discussed metrics, governance and commercialization."
+            ]
+          },
+          {
+            "heading": "Implications",
+            "paragraphs": [
+              "Vietnamese companies can prepare an inventory, assign management responsibilities and collect evidence of the assets’ contribution to operations. Disclosure alone does not guarantee accounting recognition or access to finance."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/wipo-thai-lan-tai-san-vo-hinh-niem-yet.svg",
+          "alt": {
+            "vi": "Sơ đồ minh họa biên tập; không phải ảnh sự kiện",
+            "en": "Editorial illustration; not event photography"
+          },
+          "credit": "Verti editorial illustration"
+        }
+      ],
+      "source": {
+        "name": "WIPO",
+        "url": "https://www.wipo.int/en/web/office-singapore/w/news/2026/stock-exchange-thailand-help-listed-enterprises-unlock-value-from-ip-intangible-assets"
+      },
+      "references": []
+    },
+    {
+      "slug": "wipo-bolivia-nhan-hieu-tap-the-nguoi-san-xuat",
+      "category": "wipo-news",
+      "date": "2026-12-24",
+      "originalSourceDate": "2026-12-23",
+      "status": "published",
+      "title": {
+        "vi": "Nhãn hiệu tập thể giúp các hộ sản xuất cùng xây dựng uy tín như thế nào?",
+        "en": "How can a collective mark help local producers build a shared reputation?"
+      },
+      "summary": {
+        "vi": "Từ 8–11/12/2026 tại La Paz, WIPO và Cơ quan Sở hữu trí tuệ quốc gia Bolivia (SENAPI) tổ chức khóa đào tạo giảng viên về nhãn hiệu tập thể. Khoảng 50 người tham gia, gồm đại diện 10 hiệp hội sản xuất.",
+        "en": "From 8 to 11 December 2026 in La Paz, WIPO and Bolivia’s National Intellectual Property Service (SENAPI) held a training-of-trainers programme on collective marks. About 50 people took part, including representatives from 10 producer associations."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Từ địa phương đến thị trường",
+            "paragraphs": [
+              "Các hiệp hội đến từ La Paz, Santa Cruz, Chuquisaca và Tarija, hoạt động trong cà phê, mật ong, thủ công, dệt may, rượu vang, thanh long và dịch vụ. Khóa học thuộc dự án Chương trình nghị sự phát triển của WIPO, với chuyên gia từ INPI Brazil."
+            ]
+          },
+          {
+            "heading": "Cơ chế quản trị",
+            "paragraphs": [
+              "Nội dung đào tạo bao quát xây dựng và đăng ký nhãn hiệu, quy chế sử dụng, quản lý, thực thi quyền và quảng bá. Các thành viên cần có tiêu chí chung và cơ chế xử lý khi không tuân thủ."
+            ]
+          },
+          {
+            "heading": "Liên hệ Việt Nam",
+            "paragraphs": [
+              "Hợp tác xã có thể xem xét nhãn hiệu tập thể cho nhóm sản phẩm địa phương, nhưng phải phân biệt với chỉ dẫn địa lý và xác định cơ chế kiểm tra thực chất. Khóa đào tạo không chứng minh các hiệp hội đã tăng doanh thu hoặc đạt chứng nhận mới."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "From local communities to markets",
+            "paragraphs": [
+              "The associations represented La Paz, Santa Cruz, Chuquisaca and Tarija, with activities ranging from coffee and honey to crafts, textiles, wine, dragon fruit and services. The programme formed part of a WIPO Development Agenda project, with expertise from Brazil’s INPI."
+            ]
+          },
+          {
+            "heading": "Governance",
+            "paragraphs": [
+              "Training addressed creation and registration, rules governing use, management, enforcement and promotion. A shared mark calls for agreed eligibility criteria and a response when members fail to comply."
+            ]
+          },
+          {
+            "heading": "Relevance to Viet Nam",
+            "paragraphs": [
+              "Cooperatives can explore collective marks for local product groups, while distinguishing them from geographical indications and designing credible checks. Participation in the training is not evidence of new certifications or increased revenue."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/wipo-bolivia-nhan-hieu-tap-the-nguoi-san-xuat.svg",
+          "alt": {
+            "vi": "Sơ đồ minh họa biên tập; không phải ảnh sự kiện",
+            "en": "Editorial illustration; not event photography"
+          },
+          "credit": "Verti editorial illustration"
+        }
+      ],
+      "source": {
+        "name": "WIPO",
+        "url": "https://www.wipo.int/en/web/development-agenda/w/news/2026/la-paz-hosts-training-of-trainers-to-strengthen-collective-marks-in-the-plurinational-state-of-bolivia"
+      },
+      "references": []
+    },
+    {
+      "slug": "wipo-bali-unbalivable-tieu-chuan-nhan-hieu-tap-the",
+      "category": "wipo-news",
+      "date": "2026-12-24",
+      "originalSourceDate": "2026-12-22",
+      "status": "published",
+      "title": {
+        "vi": "Một nhãn hiệu tập thể cần những tiêu chuẩn nào? Bài học từ Bali",
+        "en": "What standards should a collective mark require? Lessons from Bali"
+      },
+      "summary": {
+        "vi": "WIPO và Bộ Kinh tế sáng tạo Indonesia tổ chức hội thảo tại Bali từ 13–15/10/2026 để xây dựng quy chế sử dụng nhãn hiệu tập thể UnBALIvable. Bản tin công bố 22/12 nêu khoảng 30 đại biểu, gồm doanh nghiệp spa, thủ công và cơ quan nhà nước.",
+        "en": "WIPO and Indonesia’s Ministry of Creative Economy held a workshop in Bali from 13 to 15 October 2026 to develop rules for using the UnBALIvable collective mark. A 22 December report records around 30 participants from spa and handicraft businesses and public institutions."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Từ tên gọi đến cam kết",
+            "paragraphs": [
+              "Hội thảo xây dựng hai dự thảo quy chế cho hai ngành, quy định rõ doanh nghiệp được dùng nhãn hiệu khi đáp ứng những yêu cầu nào."
+            ]
+          },
+          {
+            "heading": "Tiêu chuẩn đề xuất",
+            "paragraphs": [
+              "Dự thảo chú trọng tính xác thực, chất lượng, bảo tồn văn hóa và bền vững, phản ánh triết lý Tri Hita Karana của Bali về sự hài hòa giữa con người, thiên nhiên và đời sống tinh thần."
+            ]
+          },
+          {
+            "heading": "Liên hệ Việt Nam",
+            "paragraphs": [
+              "Làng nghề hoặc dịch vụ địa phương có thể xác định tiêu chí sử dụng, phương pháp kiểm tra và xử lý vi phạm. WIPO xác nhận dự thảo được xây dựng, chưa xác nhận quy chế có hiệu lực hay doanh nghiệp đạt chuẩn."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Turning a name into a commitment",
+            "paragraphs": [
+              "Participants developed two draft sets of rules for the two sectors, defining requirements for businesses seeking to use the mark."
+            ]
+          },
+          {
+            "heading": "Proposed standards",
+            "paragraphs": [
+              "The drafts emphasize authenticity, quality, cultural heritage and sustainability, reflecting Bali’s Tri Hita Karana philosophy of harmony among people, nature and the spiritual world."
+            ]
+          },
+          {
+            "heading": "Relevance to Viet Nam",
+            "paragraphs": [
+              "Collective marks for craft villages or local services can specify conditions of use, monitoring and responses to infringements. WIPO confirms drafting work, not that the rules have entered into force or individual businesses have qualified."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/wipo-bali-unbalivable-tieu-chuan-nhan-hieu-tap-the.svg",
+          "alt": {
+            "vi": "Sơ đồ minh họa biên tập; không phải ảnh sự kiện",
+            "en": "Editorial illustration; not event photography"
+          },
+          "credit": "Verti editorial illustration"
+        }
+      ],
+      "source": {
+        "name": "WIPO",
+        "url": "https://www.wipo.int/en/web/development-agenda/w/news/2026/bali-workshop-develops-regulations-of-use-for-the-unbalivable-collective-mark"
+      },
+      "references": []
+    },
+    {
+      "slug": "nao-hoc-nhanh-tin-hieu-dien-keo-dai",
+      "category": "future-research",
+      "date": "2026-12-24",
+      "originalSourceDate": "2026-12-23",
+      "status": "published",
+      "title": {
+        "vi": "Não có thể học nhanh từ một trải nghiệm bằng cách nào?",
+        "en": "How can the brain learn from a single experience?"
+      },
+      "summary": {
+        "vi": "Ngày 23/12/2026, nhóm MIT McGovern công bố trên Nature cơ chế thay đổi kết nối thần kinh nhanh ở vỏ thị giác chuột trưởng thành. Kết quả giúp giải thích một phần cách não thu nhận thông tin mới mà không phải lặp lại nhiều lần.",
+        "en": "On 23 December 2026, MIT McGovern researchers reported rapid neural plasticity in adult mice in Nature. It offers a possible explanation for learning without repeated experience."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Một tín hiệu điện kéo dài",
+            "paragraphs": [
+              "Courtney Yaeger, Raúl Mojica Soto-Albors và đồng nghiệp dưới sự dẫn dắt của Mark Harnett ghi nhận điện thế dạng cao nguyên ở tế bào thần kinh lớp 5, kéo dài hơn xung thần kinh thông thường."
+            ]
+          },
+          {
+            "heading": "Từ hình ảnh đến phần thưởng",
+            "paragraphs": [
+              "Nhóm cho chuột xem phim rồi thay đổi phim gắn với phần thưởng. Tín hiệu thường xuyên hơn khi học liên kết mới. Chặn tín hiệu bằng quang di truyền khiến chuột không học được liên kết mới trong phép thử."
+            ]
+          },
+          {
+            "heading": "Giới hạn",
+            "paragraphs": [
+              "Nghiên cứu trên chuột và một vùng vỏ não cụ thể, chưa chứng minh cơ chế ở người hoặc toàn bộ não. Mô phỏng trong AI mới là hướng nghiên cứu."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "An extended electrical signal",
+            "paragraphs": [
+              "Courtney Yaeger, Raúl Mojica Soto-Albors and colleagues led by Mark Harnett observed plateau potentials in layer-5 neurons of the visual cortex, lasting longer than ordinary spikes."
+            ]
+          },
+          {
+            "heading": "Linking images to rewards",
+            "paragraphs": [
+              "The team changed which movie predicted a reward. Plateaus occurred more frequently during new learning. Optogenetic suppression prevented the animals from learning the new association in the experiment."
+            ]
+          },
+          {
+            "heading": "What remains unknown",
+            "paragraphs": [
+              "These experiments concern mice and a particular cortical region, not direct proof in humans or throughout the brain. Applying it in AI remains a research direction."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/nao-hoc-nhanh-tin-hieu-dien-keo-dai.svg",
+          "alt": {
+            "vi": "Sơ đồ minh họa biên tập; không phải ảnh sự kiện",
+            "en": "Editorial illustration; not event photography"
+          },
+          "credit": "Verti editorial illustration"
+        }
+      ],
+      "source": {
+        "name": "MIT News",
+        "url": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223"
+      },
+      "references": [
+        {
+          "label": {
+            "vi": "Bài nghiên cứu Nature",
+            "en": "Nature paper"
+          },
+          "url": "https://www.nature.com/articles/s41586-026-11327-4"
+        }
+      ]
+    },
+    {
+      "slug": "doc-qubit-bang-polariton-rydberg",
+      "category": "future-research",
+      "date": "2026-12-24",
+      "originalSourceDate": "2026-12-23",
+      "status": "published",
+      "title": {
+        "vi": "Đọc trạng thái qubit mà không chiếu sáng trực tiếp nguyên tử?",
+        "en": "Can a qubit be read without shining light directly on its atom?"
+      },
+      "summary": {
+        "vi": "Ngày 23/12/2026, MIT giới thiệu nghiên cứu trên Physical Review X về đo gián tiếp trạng thái nguyên tử Rydberg. Nhóm gồm MIT, ETH Zürich, Purdue, Đại học Vienna và Harvard thử dùng tương tác ánh sáng-vật chất để rút ngắn phép đọc.",
+        "en": "On 23 December 2026, MIT described Physical Review X research on indirect readout of a Rydberg atom. MIT, ETH Zürich, Purdue, Vienna and Harvard researchers explored light–matter interactions to accelerate measurement."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Ánh sáng nhận thông tin từ xa",
+            "paragraphs": [
+              "Photon truyền qua đám nguyên tử tương tác mạnh có thể tạo polariton, một kích thích kết hợp ánh sáng và vật chất. Trong phép thử, polariton tương tác với nguyên tử Rydberg ở mức năng lượng cao nằm ngoài chùm sáng."
+            ]
+          },
+          {
+            "heading": "Phép đọc khác thông thường",
+            "paragraphs": [
+              "Nhóm đo photon thoát khỏi đám nguyên tử thay vì chiếu sáng trực tiếp nguyên tử riêng. MIT mô tả thời gian đọc vài chục micro giây, giữ đặc tính lượng tử của nguyên tử trong phép thử. Sửa lỗi lượng tử cần đo lặp lại nên tốc độ rất quan trọng."
+            ]
+          },
+          {
+            "heading": "Giới hạn",
+            "paragraphs": [
+              "Đây là minh họa nguyên lý; độ chính xác, tích hợp nhiều qubit và độ tin cậy còn phải đánh giá. Bản thảo xuất hiện đầu năm 2026; ngày 23/12 là cập nhật công bố, không phải phát minh đầu tiên."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Light receives information indirectly",
+            "paragraphs": [
+              "Photons passing through a cloud of interacting atoms can form polaritons, excitations combining light and matter. These interact with a separate highly excited Rydberg atom outside the beam."
+            ]
+          },
+          {
+            "heading": "A different readout",
+            "paragraphs": [
+              "The team measures photons emerging from the cloud instead of directly illuminating the atom. MIT reports readout on the scale of tens of microseconds, preserving quantum character in the experiment. Fast readout matters for repeated quantum error-correction measurements."
+            ]
+          },
+          {
+            "heading": "Not a finished quantum computer",
+            "paragraphs": [
+              "Accuracy, integration of many qubits and reliability remain to be assessed. A preprint appeared early in 2026; December news is a publication update."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/doc-qubit-bang-polariton-rydberg.svg",
+          "alt": {
+            "vi": "Sơ đồ minh họa biên tập; không phải ảnh sự kiện",
+            "en": "Editorial illustration; not event photography"
+          },
+          "credit": "Verti editorial illustration"
+        }
+      ],
+      "source": {
+        "name": "MIT News",
+        "url": "https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223"
+      },
+      "references": [
+        {
+          "label": {
+            "vi": "Physical Review X",
+            "en": "Physical Review X"
+          },
+          "url": "https://journals.aps.org/prx/abstract/10.1103/bm5h-5jpx"
+        },
+        {
+          "label": {
+            "vi": "Bản thảo đầu năm 2026",
+            "en": "Early 2026 preprint"
+          },
+          "url": "https://arxiv.org/abs/2601.06345"
+        }
+      ]
+    },
+    {
+      "slug": "esa-ve-tinh-nhiet-do-dat-workshop-2027",
+      "category": "cooperation",
+      "date": "2026-12-24",
+      "originalSourceDate": "2026-12-23",
+      "status": "published",
+      "title": {
+        "vi": "Vì sao vệ tinh đo nhiệt độ mặt đất cần phối hợp quốc tế?",
+        "en": "Why do land-temperature satellites need international cooperation?"
+      },
+      "summary": {
+        "vi": "Ngày 23/12/2026, ESA mở đăng ký hội thảo quốc tế về quan sát nhiệt Trái Đất độ phân giải cao, dự kiến 09–11/02/2027 tại ESA-ESRIN, Italy. Mục tiêu là phối hợp nhiều hệ thống vệ tinh cho nông nghiệp, đô thị và tài nguyên nước.",
+        "en": "On 23 December 2026, ESA opened registration for the international high-resolution thermal Earth observation workshop, planned for 9–11 February 2027 at ESA-ESRIN in Italy. It addresses coordination of future satellite systems for agriculture, cities and water."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Một lần chụp chưa đủ",
+            "paragraphs": [
+              "Theo dõi tưới tiêu hay đảo nhiệt đô thị cần dữ liệu đủ chi tiết và cập nhật thường xuyên. ESA đề cập TRISHNA (CNES/ISRO), LSTM (ESA/EC), EAGLE-TIR (NASA) và dữ liệu ECOSTRESS."
+            ]
+          },
+          {
+            "heading": "Hợp tác từ thiết bị đến dữ liệu",
+            "paragraphs": [
+              "Thảo luận về hiệu chuẩn và kiểm chứng chéo, định dạng, lịch thu ảnh, chiến dịch đo mặt đất và phương pháp phân tích. Đây là diễn đàn nghiên cứu, không phải dự án đã cấp cho Việt Nam."
+            ]
+          },
+          {
+            "heading": "Đăng ký tham dự",
+            "paragraphs": [
+              "Hạn đăng ký 29/01/2027, tiếng Anh; hạn gửi tóm tắt đã kết thúc 10/11/2026. Không thu phí tham dự nhưng phải mua phiếu ăn trưa, tự chi trả đi lại và lưu trú."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "One image is not enough",
+            "paragraphs": [
+              "Irrigation and urban heat monitoring require fine detail and frequent observations. ESA identifies planned missions TRISHNA (CNES/ISRO), LSTM (ESA/EC) and EAGLE-TIR (NASA), with ECOSTRESS precursor data."
+            ]
+          },
+          {
+            "heading": "From instruments to data",
+            "paragraphs": [
+              "Topics include cross-calibration, validation, common data formats, acquisition scheduling and field campaigns. This is scientific coordination, not an implementation grant for Viet Nam."
+            ]
+          },
+          {
+            "heading": "Registration and costs",
+            "paragraphs": [
+              "The workshop is in English. Registration closes 29 January 2027; abstract submission closed on 10 November 2026. Participation is free, but lunch vouchers are compulsory and participants finance travel and accommodation."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/esa-ve-tinh-nhiet-do-dat-workshop-2027.svg",
+          "alt": {
+            "vi": "Sơ đồ minh họa biên tập; không phải ảnh sự kiện",
+            "en": "Editorial illustration; not event photography"
+          },
+          "credit": "Verti editorial illustration"
+        }
+      ],
+      "source": {
+        "name": "ESA Thermal EO 2027",
+        "url": "https://thermal2027.esa.int/"
+      },
+      "references": []
+    },
+    {
+      "slug": "yersin-2026-viet-nam-thuy-si-cong-bo-y-khoa",
+      "category": "cooperation",
+      "date": "2026-12-24",
+      "originalSourceDate": "2026-12-23",
+      "status": "published",
+      "title": {
+        "vi": "Giải y khoa Việt–Thụy Sĩ Alexandre Yersin đánh giá công trình thế nào?",
+        "en": "How does the Swiss–Vietnamese Alexandre Yersin medical prize assess research?"
+      },
+      "summary": {
+        "vi": "Đại học Y Dược TP.HCM ngày 23/12/2026 thông tin về hội thảo và lễ trao Giải Alexandre Yersin lần thứ 5 diễn ra ngày 20/12. Hội Y khoa Thụy Sĩ–Việt Nam HELVIETMED và Tổng Lãnh sự quán Thụy Sĩ phối hợp tổ chức.",
+        "en": "On 23 December 2026, the University of Medicine and Pharmacy at Ho Chi Minh City reported the fifth Alexandre Yersin Prize symposium and award ceremony held on 20 December, co-organised with HELVIETMED and the Swiss Consulate General."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Sáu công trình y khoa Việt Nam",
+            "paragraphs": [
+              "Các công bố thuộc hỗ trợ sinh sản, phẫu thuật ung thư dạ dày, can thiệp đột quỵ, di truyền Charcot–Marie–Tooth, phẫu thuật van động mạch chủ và bệnh vảy cá bẩm sinh. Kết quả giải đã công bố 28/06/2026; 20/12 là lễ trao giải."
+            ]
+          },
+          {
+            "heading": "Năm tiêu chí đánh giá",
+            "paragraphs": [
+              "Chất lượng khoa học, ý nghĩa thực tiễn, đổi mới, tác động khoa học và uy tín tạp chí. Hội thảo tạo cơ hội cho tác giả, chuyên gia và nhà nghiên cứu trẻ trao đổi."
+            ]
+          },
+          {
+            "heading": "Mô hình kết nối tri thức",
+            "paragraphs": [
+              "Đây là hợp tác khoa học Việt–Thụy Sĩ, không phải hợp đồng nghiên cứu, đợt tuyển mới hay tài trợ doanh nghiệp. Tác dụng điều trị cần đọc trong bài báo gốc, không suy từ giải thưởng."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Six Vietnamese medical publications",
+            "paragraphs": [
+              "Reproductive medicine, gastric cancer surgery, stroke intervention, Charcot–Marie–Tooth genetics, aortic valve surgery and congenital ichthyosis. Results were announced 28 June; the December ceremony was not the studies’ publication date."
+            ]
+          },
+          {
+            "heading": "Five assessment criteria",
+            "paragraphs": [
+              "Scientific quality, practical relevance, innovation, scientific impact and journal prestige. The symposium connects authors, experts and younger researchers."
+            ]
+          },
+          {
+            "heading": "Knowledge exchange",
+            "paragraphs": [
+              "This was scientific cooperation, not an announced new research contract, call or business grant. Clinical implications require reading the original research."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/yersin-2026-viet-nam-thuy-si-cong-bo-y-khoa.svg",
+          "alt": {
+            "vi": "Sơ đồ minh họa biên tập; không phải ảnh sự kiện",
+            "en": "Editorial illustration; not event photography"
+          },
+          "credit": "Verti editorial illustration"
+        }
+      ],
+      "source": {
+        "name": "HELVIETMED",
+        "url": "https://helvietmed.org/"
+      },
+      "references": [
+        {
+          "label": {
+            "vi": "Thông cáo kết quả 28/06",
+            "en": "Results announcement (28 June)"
+          },
+          "url": "https://helvietmed.org/wp-content/uploads/2026/06/Press-release-winning-opublications-2026.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "slug": "ai-trich-dan-bia-phan-bien-nature-2026",
+      "category": "future-research",
+      "date": "2026-12-24",
+      "originalSourceDate": "2026-12-23",
+      "status": "published",
+      "title": {
+        "vi": "Vì sao trích dẫn không tồn tại vẫn lọt qua phản biện khoa học?",
+        "en": "How can nonexistent references slip through scientific peer review?"
+      },
+      "summary": {
+        "vi": "Ngày 23/12/2026, nhóm Cornell và UC Berkeley công bố trên Nature phân tích trích dẫn tại bốn kho tài liệu khoa học. Họ ước tính 128.193 trích dẫn bịa trong năm 2025, không phải số bài báo.",
+        "en": "On 23 December 2026, Cornell and UC Berkeley researchers published a Nature study of citations in four scientific repositories. They estimated 128,193 fabricated references in 2025, a count of citations, not papers."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Đo sai lệch",
+            "paragraphs": [
+              "Nhóm Yian Yin, Zhenyue Zhao, Yihe Wang và đồng nghiệp đối chiếu arXiv, bioRxiv, SSRN và PubMed Central với cơ sở dữ liệu trích dẫn. Tỷ lệ không khớp ổn định trước cuối 2022 là đường nền để ước tính phần gia tăng, không chứng minh mọi lỗi do AI."
+            ]
+          },
+          {
+            "heading": "Phản biện chưa bắt hết lỗi",
+            "paragraphs": [
+              "Trong mẫu 134 trích dẫn bịa đã xác nhận thủ công ở bản thảo bioRxiv, khoảng 46% còn xuất hiện trong bản công bố. Không áp dụng con số này cho mọi tạp chí hoặc lĩnh vực."
+            ]
+          },
+          {
+            "heading": "Kiểm cả nguồn và nội dung",
+            "paragraphs": [
+              "Mở bài gốc, đối chiếu tác giả, tiêu đề, năm và DOI, đọc phần liên quan để biết có thực sự hỗ trợ nhận định. Nghiên cứu không định lượng mọi trường hợp dẫn nguồn có thật nhưng sai nội dung."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "How the increase was estimated",
+            "paragraphs": [
+              "Yian Yin, Zhenyue Zhao, Yihe Wang and colleagues matched references in arXiv, bioRxiv, SSRN and PubMed Central against citation databases. They estimated excess over a stable unmatched-reference baseline before late 2022, not the cause of every error."
+            ]
+          },
+          {
+            "heading": "Peer review does not catch everything",
+            "paragraphs": [
+              "About 46% of 134 confirmed fabricated citations manually checked in bioRxiv preprints persisted in published versions. This specific sample is not a rate for all journals or fields."
+            ]
+          },
+          {
+            "heading": "Check source and content",
+            "paragraphs": [
+              "Open the source, verify authors, title, year and DOI; read it to see whether it supports the claim. The study does not quantify every misleading use of a real reference."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/ai-trich-dan-bia-phan-bien-nature-2026.svg",
+          "alt": {
+            "vi": "Sơ đồ minh họa biên tập; không phải ảnh sự kiện",
+            "en": "Editorial illustration; not event photography"
+          },
+          "credit": "Verti editorial illustration"
+        }
+      ],
+      "source": {
+        "name": "Cornell Chronicle",
+        "url": "https://news.cornell.edu/stories/2026/12/ai-sometimes-gives-credit-where-its-not-due-research-citations"
+      },
+      "references": [
+        {
+          "label": {
+            "vi": "Nghiên cứu Nature",
+            "en": "Nature paper"
+          },
+          "url": "https://www.nature.com/articles/s41586-026-11457-9"
+        },
+        {
+          "label": {
+            "vi": "UC Berkeley Haas",
+            "en": "UC Berkeley Haas"
+          },
+          "url": "https://newsroom.haas.berkeley.edu/fake-citations-are-spreading-through-academic-research-and-peer-review-misses-nearly-half-of-them/"
+        }
+      ]
+    },
+    {
+      "slug": "wipo-hague-han-quoc-phi-chi-dinh-2027",
+      "category": "wipo-news",
+      "date": "2026-12-24",
+      "originalSourceDate": "2026-12-21",
+      "status": "published",
+      "title": {
+        "vi": "Phí đăng ký kiểu dáng quốc tế chỉ định Hàn Quốc thay đổi từ 01/02/2027",
+        "en": "Hague System: Republic of Korea designation fees change from 1 February 2027"
+      },
+      "summary": {
+        "vi": "WIPO thông báo ngày 21/12/2026 mức phí chỉ định riêng Hàn Quốc trong Hệ thống La Hay tăng từ 01/02/2027. Mức áp dụng tính theo từng kiểu dáng, không phải mọi khoản phí của hồ sơ quốc tế.",
+        "en": "On 21 December 2026 WIPO announced increases to the Republic of Korea’s individual designation fees under the Hague System from 1 February 2027. These are per design, not the full cost of an international application."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Cơ sở thay đổi",
+            "paragraphs": [
+              "Thông báo 12/2026 ngày 09/12 xác lập mức mới bằng CHF theo yêu cầu của Bộ Sở hữu trí tuệ Hàn Quốc và Quy tắc 28(2)(c) của Văn kiện Geneva 1999."
+            ]
+          },
+          {
+            "heading": "Mức phí mỗi kiểu dáng",
+            "paragraphs": [
+              "Khi nộp đơn từ 125 lên 149 CHF; gia hạn lần thứ nhất từ 201 lên 241 CHF; lần thứ hai từ 475 lên 569 CHF; lần thứ ba từ 548 lên 656 CHF."
+            ]
+          },
+          {
+            "heading": "Điều kiện cần kiểm tra",
+            "paragraphs": [
+              "Áp dụng phí chỉ định riêng thay vì mức 3 của phí chỉ định tiêu chuẩn phụ thuộc nhóm phân loại Locarno và ngày đăng ký. Doanh nghiệp cần kiểm cách tính phí chính thức; 149 CHF không phải tổng chi phí nộp đơn."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Basis",
+            "paragraphs": [
+              "WIPO Information Notice 12/2026 of 9 December establishes new Swiss franc amounts on the Korean Ministry of Intellectual Property's request under Rule 28(2)(c) of the Regulations under the 1999 Geneva Act."
+            ]
+          },
+          {
+            "heading": "Amounts per design",
+            "paragraphs": [
+              "Filing rises from CHF 125 to 149; first renewal 201 to 241; second renewal 475 to 569; third renewal 548 to 656."
+            ]
+          },
+          {
+            "heading": "Check applicability",
+            "paragraphs": [
+              "Whether the individual fee applies instead of level three of the standard designation fee depends on Locarno class and registration date. Check the official fee calculator; CHF 149 is not the total application cost."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/wipo-hague-han-quoc-phi-chi-dinh-2027.svg",
+          "alt": {
+            "vi": "Sơ đồ minh họa biên tập; không phải ảnh sự kiện",
+            "en": "Editorial illustration; not event photography"
+          },
+          "credit": "Verti editorial illustration"
+        }
+      ],
+      "source": {
+        "name": "WIPO",
+        "url": "https://www.wipo.int/en/web/hague-system/w/news/2026/republic-korea-modifies-individual-designation-fees"
+      },
+      "references": [
+        {
+          "label": {
+            "vi": "Thông báo 12/2026",
+            "en": "Information Notice 12/2026"
+          },
+          "url": "https://www.wipo.int/documents/d/hague-system/information-notices-en-2026-rep-of-korea-fee-change_e.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "wipo-pct-basics-nga-duc-2027",
+      "category": "wipo-news",
+      "date": "2026-12-24",
+      "originalSourceDate": "2026-12-21",
+      "status": "published",
+      "title": {
+        "vi": "WIPO mở rộng khóa học cơ bản PCT sang tiếng Đức và tiếng Nga",
+        "en": "WIPO expands its PCT Basics series to German and Russian"
+      },
+      "summary": {
+        "vi": "WIPO công bố ngày 21/12/2026 chương trình trực tuyến miễn phí gồm 7 chuyên đề về Hiệp ước Hợp tác về sáng chế (PCT) được mở rộng từ 4 lên 6 ngôn ngữ. Bản tiếng Đức bắt đầu trực tuyến 28/01/2027.",
+        "en": "On 21 December 2026, WIPO announced that its free seven-part Patent Cooperation Treaty (PCT) webinar series would expand from four to six languages. First German webinar: 28 January 2027."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Người học được cung cấp gì?",
+            "paragraphs": [
+              "Chuyên gia WIPO hướng dẫn kiến thức sáng chế cơ bản, chuẩn bị, nộp, quản lý đơn PCT và vào giai đoạn quốc gia. Tiếng Nga và Đức bổ sung cho Anh, Trung, Nhật, Hàn."
+            ]
+          },
+          {
+            "heading": "Lịch bản tiếng Đức",
+            "paragraphs": [
+              "Buổi đầu 09:00–10:00 ngày 28/01/2027 giờ Geneva (15:00–16:00 Việt Nam). Đăng ký qua đường dẫn WIPO; các buổi tiếp theo dự kiến đầu 2027. Bài 1 tiếng Nga xem lại được, 6 bài còn lại dự kiến 2027."
+            ]
+          },
+          {
+            "heading": "Ai có thể sử dụng?",
+            "paragraphs": [
+              "Nhà sáng chế, doanh nghiệp, viện nghiên cứu và người học chọn ngôn ngữ phù hợp. Khóa hướng dẫn không thay thế tư vấn hồ sơ cụ thể hay tự động tạo quyền sáng chế quốc tế."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What learners can study",
+            "paragraphs": [
+              "WIPO experts cover patent fundamentals, preparation, filing and management of applications and national phase entry. German and Russian join English, Chinese, Japanese and Korean."
+            ]
+          },
+          {
+            "heading": "German-language timetable",
+            "paragraphs": [
+              "First online session 9–10 a.m. Geneva time on 28 January 2027 (3–4 p.m. in Viet Nam). Register via WIPO. Later sessions planned for early 2027. First Russian episode available on demand, six more planned in 2027."
+            ]
+          },
+          {
+            "heading": "Who may benefit?",
+            "paragraphs": [
+              "Inventors, businesses and research institutions can choose a language. Training is not individualized advice and does not create automatic international patent protection."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/wipo-pct-basics-nga-duc-2027.svg",
+          "alt": {
+            "vi": "Sơ đồ minh họa biên tập; không phải ảnh sự kiện",
+            "en": "Editorial illustration; not event photography"
+          },
+          "credit": "Verti editorial illustration"
+        }
+      ],
+      "source": {
+        "name": "WIPO",
+        "url": "https://www.wipo.int/en/web/pct-system/w/news/2026/wipo-expands-pct-basics-webinar-series-to-russian-and-german"
+      },
+      "references": [
+        {
+          "label": {
+            "vi": "Trang khóa học tiếng Đức",
+            "en": "German course"
+          },
+          "url": "https://www.wipo.int/de/web/pct-system/training/pct-basics-webinar-series"
+        },
+        {
+          "label": {
+            "vi": "Đăng ký buổi đầu",
+            "en": "Register for first German webinar"
+          },
+          "url": "https://wipo-int.zoom.us/webinar/register/6817975930118/WN_k8jV6JYeRuCiYXRB75TlsQ"
+        }
+      ]
+    },
+    {
       "slug": "wipo-pct-quy-doi-phi-2027",
       "category": "wipo-news",
       "date": "2026-12-23",
