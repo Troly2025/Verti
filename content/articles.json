@@ -1,6 +1,878 @@
 {
   "articles": [
     {
+      "slug": "wipo-patentscope-50-nam-trinh-tu-sinh-hoc",
+      "category": "wipo-news",
+      "date": "2026-12-25",
+      "originalSourceDate": "2026-12-08",
+      "status": "published",
+      "title": {
+        "vi": "Gần 50 năm dữ liệu trình tự sinh học trong sáng chế: tìm gì trên PATENTSCOPE?",
+        "en": "Nearly 50 years of biological sequence data in patents: how to search PATENTSCOPE"
+      },
+      "summary": {
+        "vi": "WIPO công bố ngày 08/12/2026 rằng PATENTSCOPE đã bổ sung dữ liệu lịch sử trình tự protein và nucleotide; bản tin PCT ngày 22/12 nhắc lại tính năng hữu ích cho nghiên cứu công nghệ sinh học.",
+        "en": "WIPO announced expanded access to historical protein and nucleotide sequence data on 8 December 2026. The 22 December PCT Newsletter highlighted the development for biotechnology research."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Dữ liệu nào được bổ sung?",
+            "paragraphs": [
+              "Kho gần 50 năm gồm hồ sơ Canada, Trung Quốc, Nhật Bản, Hàn Quốc, Mỹ, EPO và PCT của WIPO. Patsnap cung cấp dữ liệu lịch sử; trình tự được hiển thị cùng tài liệu sáng chế."
+            ]
+          },
+          {
+            "heading": "Cách tìm tài liệu",
+            "paragraphs": [
+              "Trong giao diện tìm kiếm kết hợp trường, chọn hồ sơ có danh mục trình tự và kết hợp từ khóa, mã Phân loại sáng chế quốc tế hoặc ngày công bố; chẳng hạn để khảo sát tài liệu dược sinh học."
+            ]
+          },
+          {
+            "heading": "Giới hạn",
+            "paragraphs": [
+              "Tìm theo độ tương đồng trình tự dự kiến năm 2027, chưa phải tính năng đã hoạt động. Kết quả tìm kiếm không xác định hiệu lực quyền hoặc xâm phạm; cần kiểm tra yêu cầu bảo hộ, tình trạng pháp lý và lãnh thổ."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What has been added?",
+            "paragraphs": [
+              "The nearly five-decade dataset includes patent records from Canada, China, Japan, South Korea, the United States, EPO and WIPO PCT. Patsnap supplied historical data, displayed with the associated patent documents."
+            ]
+          },
+          {
+            "heading": "Finding relevant documents",
+            "paragraphs": [
+              "In field-combination search, filter for sequence listings and combine with keywords, International Patent Classification codes or publication dates, for example in biopharmaceutical research."
+            ]
+          },
+          {
+            "heading": "Limits",
+            "paragraphs": [
+              "Sequence similarity search is planned for 2027, not yet announced as operational. A patent search result does not determine enforceability or infringement: check claims, legal status and jurisdictions."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/wipo-patentscope-50-nam-trinh-tu-sinh-hoc.svg",
+          "alt": {
+            "vi": "Đồ họa biên tập minh họa, không phải ảnh sự kiện",
+            "en": "Editorial diagram, not event photography"
+          },
+          "credit": "Verti editorial illustration"
+        }
+      ],
+      "source": {
+        "name": "WIPO PATENTSCOPE",
+        "url": "https://www.wipo.int/en/web/patentscope/w/news/2026/patentscope-expands-access-to-historical-biological-sequence-data"
+      },
+      "references": [
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/pct-newsletter-2026-12",
+          "label": {
+            "vi": "Bản tin PCT tháng 12/2026",
+            "en": "December PCT Newsletter"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "wipo-nairobi-dao-tao-quan-ly-du-an-phat-trien-chau-phi",
+      "category": "wipo-news",
+      "date": "2026-12-25",
+      "originalSourceDate": "2026-12-24",
+      "status": "published",
+      "title": {
+        "vi": "WIPO tập huấn quản lý dự án sở hữu trí tuệ tại Nairobi: từ triển khai đến tác động lâu dài",
+        "en": "WIPO trains IP development project managers in Nairobi: from implementation to lasting impact"
+      },
+      "summary": {
+        "vi": "WIPO ngày 24/12/2026 công bố kết quả khóa tập huấn 08–10/12 tại Nairobi, Kenya, cùng Kenya Copyright Board và hỗ trợ Quỹ tín thác Nhật Bản về sở hữu công nghiệp toàn cầu. Nguồn ghi 45 người từ 11 nước châu Phi và 28 người địa phương tại Kenya.",
+        "en": "WIPO reported on 24 December 2026 on training held 8–10 December in Nairobi, Kenya, with the Kenya Copyright Board and Japan Industrial Property Global funds-in-trust. It recorded 45 participants from 11 African countries and 28 local participants from Kenya."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Ai tham gia?",
+            "paragraphs": [
+              "Đây là khóa thứ ba trong chuỗi tập huấn trực tiếp cấp khu vực năm 2026 cho các đầu mối dự án Chương trình nghị sự phát triển. Đại diện bộ ngành, cơ quan SHTT, bản quyền và trường đại học tham dự."
+            ]
+          },
+          {
+            "heading": "Ba nội dung thực hành",
+            "paragraphs": [
+              "Các nhóm phân tích nguyên nhân thành công và thất bại, phương pháp truyền đạt kết quả tới bên liên quan và cách duy trì hiệu quả qua quyền làm chủ, đối tác và sắp xếp thể chế. Tình huống gồm nhãn hiệu tập thể và chuyển giao công nghệ."
+            ]
+          },
+          {
+            "heading": "Đo tác động",
+            "paragraphs": [
+              "Người tham dự đề nghị tăng năng lực theo dõi, đánh giá tiến độ và tác động theo hoàn cảnh quốc gia. Đây là báo cáo tập huấn, không phải tác động dài hạn đã chứng minh hay khoản tài trợ mới cho từng nước."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Who took part?",
+            "paragraphs": [
+              "It was the third regional in-person training in 2026 for Development Agenda project focal points. Ministries, IP and copyright offices and academia took part."
+            ]
+          },
+          {
+            "heading": "Three practical clinics",
+            "paragraphs": [
+              "Participants analysed project success and failure, communication of results, and sustainability through ownership, partnerships and institutional arrangements. The cases concerned collective marks and technology transfer."
+            ]
+          },
+          {
+            "heading": "Measuring impact",
+            "paragraphs": [
+              "Participants called for monitoring and evaluation skills adapted to national contexts. The report describes training and feedback, not proven long-term impact or new funding for individual countries."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/wipo-nairobi-dao-tao-quan-ly-du-an-phat-trien-chau-phi.svg",
+          "alt": {
+            "vi": "Đồ họa biên tập minh họa, không phải ảnh sự kiện",
+            "en": "Editorial diagram, not event photography"
+          },
+          "credit": "Verti editorial illustration"
+        }
+      ],
+      "source": {
+        "name": "WIPO FIT Japan",
+        "url": "https://www.wipo.int/en/web/fit-japan/w/news/2026/regional-training-strengthens-da-project-implementation-africa"
+      },
+      "references": [
+        {
+          "url": "https://www.wipo.int/en/web/development-agenda",
+          "label": {
+            "vi": "Chương trình nghị sự phát triển của WIPO",
+            "en": "WIPO Development Agenda"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "wipo-pct-iran-cap-nhat-phu-luc-24-12-2026",
+      "category": "wipo-news",
+      "date": "2026-12-25",
+      "originalSourceDate": "2026-12-24",
+      "status": "published",
+      "title": {
+        "vi": "WIPO cập nhật phụ lục PCT của Iran ngày 24/12/2026",
+        "en": "WIPO updates Iran’s PCT Applicant’s Guide on 24 December 2026"
+      },
+      "summary": {
+        "vi": "Hướng dẫn người nộp đơn PCT của WIPO ghi nhận phiên bản Iran có hiệu lực 24/12/2026, cập nhật hành chính về thông tin tài khoản của cơ quan sở hữu trí tuệ.",
+        "en": "The PCT Applicant’s Guide records a revised Iran (IR) edition applicable from 24 December 2026, concerning administrative account information for the intellectual property office."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Nội dung",
+            "paragraphs": [
+              "Trang IR ghi cùng ngày cập nhật và áp dụng. Phần tóm tắt được WIPO ghi rõ có AI hỗ trợ, nêu cập nhật thông tin tài khoản trong Phụ lục B và phụ lục liên quan."
+            ]
+          },
+          {
+            "heading": "Phạm vi",
+            "paragraphs": [
+              "Đây không phải thông báo thay đổi chung về điều kiện bảo hộ, phí của mọi thành viên PCT hay thời hạn nộp."
+            ]
+          },
+          {
+            "heading": "Giới hạn",
+            "paragraphs": [
+              "Tóm tắt không thay thế phụ lục chính thức. Bài chỉ ghi ngày và phạm vi, không công bố thông tin tài khoản hay hướng dẫn giao dịch."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "The notice",
+            "paragraphs": [
+              "The IR guide gives 24 December as the update and effective date. WIPO labels the summary AI-assisted; it reports updated account information in Annex B and related annexes."
+            ]
+          },
+          {
+            "heading": "Scope",
+            "paragraphs": [
+              "The notice does not establish a general change in patent protection requirements, fees for all PCT members or filing deadlines."
+            ]
+          },
+          {
+            "heading": "Limits",
+            "paragraphs": [
+              "The summary is not a substitute for the official annex. This report records only date and scope, without account details or transaction instructions."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/wipo-pct-iran-cap-nhat-phu-luc-24-12-2026.svg",
+          "alt": {
+            "vi": "Đồ họa biên tập minh họa, không phải ảnh sự kiện",
+            "en": "Editorial diagram, not event photography"
+          },
+          "credit": "Verti editorial illustration"
+        }
+      ],
+      "source": {
+        "name": "WIPO PCT Applicant’s Guide – Iran (IR)",
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IR&doc-lang=en&doc-type=annex"
+      },
+      "references": []
+    },
+    {
+      "slug": "wipo-asean-ip-register-cebu-viet-nam-du-lieu-2026",
+      "category": "wipo-news",
+      "date": "2026-12-25",
+      "originalSourceDate": "2026-12-17",
+      "status": "published",
+      "title": {
+        "vi": "ASEAN IP Register: làm sao tra cứu tình trạng quyền sở hữu trí tuệ trong khu vực?",
+        "en": "ASEAN IP Register: towards more reliable regional intellectual property searches"
+      },
+      "summary": {
+        "vi": "WIPO ngày 17/12/2026 công bố kết quả cuộc họp điều phối lần 10 tại Cebu, Philippines, 16–20/11. Đại diện Việt Nam và chín nước ASEAN khác tham dự cùng Ban Thư ký ASEAN, Nhật Bản và nhà cung cấp dịch vụ dữ liệu.",
+        "en": "On 17 December 2026 WIPO reported the tenth coordinator meeting held 16–20 November in Cebu, Philippines. Viet Nam and nine other ASEAN countries were represented alongside the ASEAN Secretariat, Japan and data providers."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Ai thực hiện?",
+            "paragraphs": [
+              "WIPO, Ban Thư ký ASEAN và Cơ quan SHTT Philippines tổ chức với hỗ trợ quỹ Nhật Bản. Cổng cho phép tìm dữ liệu sáng chế, kiểu dáng, nhãn hiệu và chỉ dẫn địa lý do cơ quan quốc gia công bố."
+            ]
+          },
+          {
+            "heading": "Điểm mới từ Cebu",
+            "paragraphs": [
+              "Người hành nghề đề nghị cải thiện chất lượng, phạm vi và tính kịp thời, nhất là tình trạng pháp lý và thời hạn phản đối. Nhóm kỹ thuật bàn về phân quyền dữ liệu, API, danh mục tài liệu sáng chế và trao đổi toàn văn. Singapore thông báo quyết định tham gia chia sẻ dữ liệu."
+            ]
+          },
+          {
+            "heading": "Ý nghĩa với Việt Nam",
+            "paragraphs": [
+              "Tra cứu tập trung hỗ trợ rà soát thị trường, đối tác và tài liệu kỹ thuật. Ưu tiên cải tiến không đồng nghĩa mọi trường đã đầy đủ; cần xác minh quyền cụ thể tại cơ quan quốc gia."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Who is developing the register?",
+            "paragraphs": [
+              "WIPO, the ASEAN Secretariat and the Philippine IP Office organized the meeting with Japanese trust-fund support. The register searches nationally published patent, design, trademark and geographical-indication data."
+            ]
+          },
+          {
+            "heading": "What Cebu identified",
+            "paragraphs": [
+              "Practitioners called for better coverage, quality and timeliness, including legal status and opposition dates. Technical discussions addressed access authorization, APIs, patent authority files and full-text exchange. Singapore announced its decision to participate in data sharing."
+            ]
+          },
+          {
+            "heading": "Implications",
+            "paragraphs": [
+              "Centralized searches help explore markets and technical documents. Priorities discussed do not guarantee complete data; check national records for specific rights."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/wipo-asean-ip-register-cebu-viet-nam-du-lieu-2026.svg",
+          "alt": {
+            "vi": "Đồ họa biên tập minh họa, không phải ảnh sự kiện",
+            "en": "Editorial diagram, not event photography"
+          },
+          "credit": "Verti editorial illustration"
+        }
+      ],
+      "source": {
+        "name": "WIPO FIT Japan",
+        "url": "https://www.wipo.int/en/web/fit-japan/w/news/2026/10th-asean-ip-register-regional-coordinators-meeting-advancing-the-platform"
+      },
+      "references": [
+        {
+          "url": "https://asean.wipopublish-webapp-prd.ipobs.prd.web1.wipo.int/en/s/home",
+          "label": {
+            "vi": "Cổng ASEAN IP Register",
+            "en": "ASEAN IP Register portal"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "mit-ban-do-khop-than-kinh-pv",
+      "category": "future-research",
+      "date": "2026-12-25",
+      "originalSourceDate": "2026-12-24",
+      "status": "published",
+      "title": {
+        "vi": "MIT lập bản đồ phân tử tại khớp thần kinh điều tiết hoạt động não",
+        "en": "MIT maps the molecular architecture of synapses regulating brain activity"
+      },
+      "summary": {
+        "vi": "Ngày 24/12/2026, MIT giới thiệu nghiên cứu của nhóm Guoping Feng và Ed Boyden về khớp kích thích trên tế bào trung gian parvalbumin (PV). Bài trên Neuron ngày 9/12 xác định 174 protein.",
+        "en": "MIT highlighted work by Guoping Feng and Ed Boyden’s teams on 24 December 2026. Published in Neuron on 9 December, the study identified 174 proteins in excitatory synapses onto parvalbumin (PV) interneurons."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Điều phối tín hiệu",
+            "paragraphs": [
+              "Tế bào PV ức chế các tế bào khác và giúp đồng bộ mạng thần kinh. Nhóm đánh dấu protein bằng biotin, kết hợp phân tích định lượng, kính hiển vi mở rộng và điện sinh lý."
+            ]
+          },
+          {
+            "heading": "Kiến trúc nano",
+            "paragraphs": [
+              "Kỹ thuật Expansion Revealing mở rộng mô 16–20 lần, cho thấy cụm thụ thể AMPA dày đặc. 45 trong 174 protein được mã hóa bởi gene có liên hệ với rối loạn phổ tự kỷ. Một số khớp kích thích còn có thụ thể GABA hoạt động."
+            ]
+          },
+          {
+            "heading": "Ý nghĩa và giới hạn",
+            "paragraphs": [
+              "Làm suy yếu tổ chức AMPA trong thí nghiệm giảm ức chế và gây hành vi giống co giật ở động vật gặm nhấm. Liên hệ gene không chứng minh gene gây tự kỷ; đây chưa phải chẩn đoán hay liệu pháp trên người."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Coordinating signals",
+            "paragraphs": [
+              "PV interneurons inhibit other neurons and help synchronize activity. The team combined biotin protein labelling, quantitative proteomics, expansion microscopy and electrophysiology."
+            ]
+          },
+          {
+            "heading": "Nanoscale architecture",
+            "paragraphs": [
+              "Expansion Revealing enlarged tissue 16–20 times, revealing densely clustered AMPA receptors. Of 174 proteins, 45 are encoded by genes associated with autism spectrum disorder. Some excitatory synapses also contained functional GABA receptors."
+            ]
+          },
+          {
+            "heading": "Significance and limits",
+            "paragraphs": [
+              "Disrupting AMPA clustering reduced inhibition and caused seizure-like behaviour in rodents. Gene associations do not prove causation. This is mechanistic research, not human diagnosis or treatment."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/mit-ban-do-khop-than-kinh-pv.svg",
+          "alt": {
+            "vi": "Đồ họa biên tập minh họa, không phải ảnh sự kiện",
+            "en": "Editorial diagram, not event photography"
+          },
+          "credit": "Verti editorial illustration"
+        }
+      ],
+      "source": {
+        "name": "MIT News",
+        "url": "https://news.mit.edu/2026/surfacing-hidden-architecture-synapses-1224"
+      },
+      "references": [
+        {
+          "url": "https://doi.org/10.1016/j.neuron.2026.11.005",
+          "label": {
+            "vi": "Bài nghiên cứu Neuron ngày 9/12",
+            "en": "Neuron paper, 9 December"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "mit-nhua-thai-chuyen-hoa-vitamin-protein",
+      "category": "future-research",
+      "date": "2026-12-25",
+      "originalSourceDate": "2026-12-24",
+      "status": "published",
+      "title": {
+        "vi": "Từ nhựa thải đến vitamin và protein: MIT thử nghiệm quy trình hóa học–sinh học",
+        "en": "From waste plastic to vitamins and proteins: MIT tests a chemical–biological process"
+      },
+      "summary": {
+        "vi": "Ngày 24/12/2026, MIT giới thiệu công trình của Daniel Yoo và Christopher Voigt chuyển hợp chất từ nhựa thành vitamin B2, beta-carotene và protein. Đây là nghiên cứu, chưa phải thực phẩm được phê duyệt.",
+        "en": "On 24 December 2026, MIT reported research by Daniel Yoo and Christopher Voigt converting plastic-derived compounds into vitamin B2, beta-carotene and proteins. This is a demonstration, not approved food."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Chuyển hóa carbon",
+            "paragraphs": [
+              "Nhựa không thể ăn trực tiếp. Nhóm xử lý hóa học để tạo axit dicarboxylic và sử dụng vi khuẩn Acinetobacter baylyi đã cải biến chuyển hóa carbon thành sản phẩm."
+            ]
+          },
+          {
+            "heading": "Từ carbon đến chất dinh dưỡng",
+            "paragraphs": [
+              "Nhóm sản xuất riboflavin, beta-carotene, casein và myoglobin, minh họa thành phần thanh protein. Thử nghiệm không chứng minh thực phẩm an toàn cho người."
+            ]
+          },
+          {
+            "heading": "Giới hạn",
+            "paragraphs": [
+              "A. baylyi chưa được phê duyệt làm thành phần thực phẩm. Cần xử lý thuốc nhuộm, kim loại nặng và tạp chất, thử an toàn, đánh giá chi phí và quy mô. Hóa chất hoặc dược phẩm giá trị cao cũng là hướng có thể nghiên cứu."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Making carbon accessible",
+            "paragraphs": [
+              "Plastic is not edible directly. The team combined chemical conversion into dicarboxylic acids with metabolism by engineered Acinetobacter baylyi bacteria."
+            ]
+          },
+          {
+            "heading": "From carbon to nutrients",
+            "paragraphs": [
+              "They produced riboflavin, beta-carotene, casein and myoglobin, illustrating possible ingredients for protein bars. The demonstration does not establish consumer safety."
+            ]
+          },
+          {
+            "heading": "Limits",
+            "paragraphs": [
+              "A. baylyi is not approved as a food ingredient. Dyes, heavy metals and contaminants must be removed and safety, costs and scaling evaluated. Higher-value chemicals or pharmaceutical materials are other possible research directions."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/mit-nhua-thai-chuyen-hoa-vitamin-protein.svg",
+          "alt": {
+            "vi": "Đồ họa biên tập minh họa, không phải ảnh sự kiện",
+            "en": "Editorial diagram, not event photography"
+          },
+          "credit": "Verti editorial illustration"
+        }
+      ],
+      "source": {
+        "name": "MIT News",
+        "url": "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224"
+      },
+      "references": [
+        {
+          "url": "https://www.nature.com/articles/s44286-026-00475-z",
+          "label": {
+            "vi": "Bài Nature Chemical Engineering",
+            "en": "Nature Chemical Engineering paper"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "tokyo-man-hinh-dien-sac-da-thu-hai",
+      "category": "future-research",
+      "date": "2026-12-25",
+      "originalSourceDate": "2026-12-24",
+      "status": "published",
+      "title": {
+        "vi": "Màn hình mỏng dưới 6 micromet có thể ôm sát da và đổi màu",
+        "en": "An ultrathin second skin that changes colour"
+      },
+      "summary": {
+        "vi": "Ngày 24/12/2026, Đại học Tokyo giới thiệu màn hình điện sắc mềm dưới 6 µm do nhóm Naoji Matsuhisa phát triển; bài npj Flexible Electronics ngày 23/12 thử đổi màu ở 2 V.",
+        "en": "On 24 December 2026, the University of Tokyo introduced Naoji Matsuhisa’s team's soft electrochromic display less than 6 µm thick. The npj Flexible Electronics study of 23 December demonstrated 2 V colour switching."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Hiển thị không tự phát sáng",
+            "paragraphs": [
+              "Thiết bị điện sắc chuyển màu khi đặt điện áp. Lớp điện phân khoảng 1,5 µm nằm giữa polymer dẫn điện mềm, giảm ảnh hưởng giữa điểm ảnh và ôm sát da."
+            ]
+          },
+          {
+            "heading": "Thử nghiệm",
+            "paragraphs": [
+              "Mẫu hoạt động khi kéo giãn đến 50% và sau 1.000 chu kỳ kéo 20%. Nhóm tạo chi tiết 50 µm, mạng 4×4 trên cẳng tay hiển thị từng chữ TOKYO, thử khả năng thoát ẩm qua màng."
+            ]
+          },
+          {
+            "heading": "Giới hạn",
+            "paragraphs": [
+              "Có thể ứng dụng cảm biến đeo, thời trang và thông tin trên da. Dải màu hạn chế, cần kiểm tra tiếp xúc da, độ bền và sản xuất dài hạn."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "A non-emissive display",
+            "paragraphs": [
+              "Electrochromic devices change colour with applied voltage. A roughly 1.5 µm electrolyte between conducting polymers helps conform to skin and reduce pixel interference."
+            ]
+          },
+          {
+            "heading": "The prototype",
+            "paragraphs": [
+              "The device operated at up to 50% stretch and after 1,000 cycles at 20%. The team demonstrated 50 µm features, a 4×4 forearm array displaying individual TOKYO letters, and moisture transmission."
+            ]
+          },
+          {
+            "heading": "Limits",
+            "paragraphs": [
+              "Wearable displays and fashion are conceivable applications. Colour range remains limited; longer skin-contact, durability and manufacturing tests are needed."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/tokyo-man-hinh-dien-sac-da-thu-hai.svg",
+          "alt": {
+            "vi": "Đồ họa biên tập minh họa, không phải ảnh sự kiện",
+            "en": "Editorial diagram, not event photography"
+          },
+          "credit": "Verti editorial illustration"
+        }
+      ],
+      "source": {
+        "name": "University of Tokyo Institute of Industrial Science",
+        "url": "https://www.iis.u-tokyo.ac.jp/en/news/5228/"
+      },
+      "references": [
+        {
+          "url": "https://www.nature.com/articles/s41528-026-00675-w",
+          "label": {
+            "vi": "Bài nghiên cứu ngày 23/12",
+            "en": "Paper published 23 December"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "perovskite-u-nhiet-xung-15-giay",
+      "category": "future-research",
+      "date": "2026-12-25",
+      "originalSourceDate": "2026-12-24",
+      "status": "published",
+      "title": {
+        "vi": "Xử lý nhiệt 15 giây: giảm tổn thất khi tăng diện tích pin perovskite",
+        "en": "Can 15-second annealing reduce losses in larger perovskite modules?"
+      },
+      "summary": {
+        "vi": "Viện Hàn lâm Khoa học Trung Quốc ngày 24/12/2026 giới thiệu nghiên cứu của Ge Ziyi và Yang Mengjin tại NIMTE, cùng Đại học Khoa học và Công nghệ Trung Quốc. Nhóm thử ủ mô-đun bằng xung ánh sáng.",
+        "en": "On 24 December 2026, CAS highlighted Ge Ziyi and Yang Mengjin’s research at NIMTE with USTC on grouped light pulses for experimental perovskite modules."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Vì sao tăng diện tích khó?",
+            "paragraphs": [
+              "Màng cần kết tinh đồng đều. Nhiệt không được kiểm soát có thể gây pha không mong muốn, ứng suất và khuyết tật, làm giảm chuyển đổi quang điện ở diện tích lớn."
+            ]
+          },
+          {
+            "heading": "Điều khiển nhiệt",
+            "paragraphs": [
+              "Xung ánh sáng ngắn xen khoảng nghỉ giúp vật liệu thư giãn nhiệt. Thời gian thử 15 giây; pin 0,06 cm² đạt 22,96%, mô-đun diện tích khẩu độ 10,2 cm² đạt 21,51%."
+            ]
+          },
+          {
+            "heading": "Giới hạn",
+            "paragraphs": [
+              "Chênh lệch 1,45 điểm phần trăm, tương đương 6,3% giảm tương đối. Đây là thiết bị phòng thí nghiệm; cần đánh giá độ bền, đồng nhất và khả năng sản xuất ở diện tích lớn hơn."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Why scaling is difficult",
+            "paragraphs": [
+              "Films require uniform crystallization. Poorly controlled heating can create unwanted phases, stress and defects, lowering conversion over larger areas."
+            ]
+          },
+          {
+            "heading": "Controlling temperature",
+            "paragraphs": [
+              "Short light pulses with thermal relaxation intervals were used. Annealing took 15 seconds; a 0.06 cm² cell achieved 22.96% and a 10.2 cm² aperture module 21.51%."
+            ]
+          },
+          {
+            "heading": "Limits",
+            "paragraphs": [
+              "The difference of 1.45 percentage points is a 6.3% relative loss. These are laboratory devices; larger-area uniformity, durability and integration into manufacturing need verification."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/perovskite-u-nhiet-xung-15-giay.svg",
+          "alt": {
+            "vi": "Đồ họa biên tập minh họa, không phải ảnh sự kiện",
+            "en": "Editorial diagram, not event photography"
+          },
+          "credit": "Verti editorial illustration"
+        }
+      ],
+      "source": {
+        "name": "Chinese Academy of Sciences",
+        "url": "https://english.cas.cn/newsroom/research-news/202612/t20261223_1252577.shtml"
+      },
+      "references": [
+        {
+          "url": "https://doi.org/10.1016/j.matlit.2026.100202",
+          "label": {
+            "vi": "Bài Matter & Light",
+            "en": "Matter & Light paper"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "kagome-tu-hoa-bac-5-9",
+      "category": "future-research",
+      "date": "2026-12-25",
+      "originalSourceDate": "2026-12-24",
+      "status": "published",
+      "title": {
+        "vi": "Khi độ từ hóa của vật liệu dừng ở mức 5/9",
+        "en": "When magnetization pauses at five ninths"
+      },
+      "summary": {
+        "vi": "Ngày 24/12/2026, các viện vật lý Hợp Phì thuộc CAS cùng đối tác Nhật Bản, Hàn Quốc thông báo quan sát bậc từ hóa 5/9 trong một vật liệu kagome cụ thể, dùng từ trường tới 120 tesla tại Đại học Tokyo.",
+        "en": "On 24 December 2026, Hefei Institutes of Physical Science and Japanese and South Korean partners reported a 5/9 magnetization plateau in a specific kagome magnet, measuring fields up to 120 tesla at the University of Tokyo."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Mạng tam giác",
+            "paragraphs": [
+              "Mạng kagome gồm các tam giác chung đỉnh. Tương tác cạnh tranh có thể tạo trạng thái lượng tử tập thể. Bậc từ hóa xuất hiện khi từ hóa giữ một tỷ lệ so với giá trị bão hòa trong một khoảng từ trường."
+            ]
+          },
+          {
+            "heading": "Phép đo",
+            "paragraphs": [
+              "Nhóm khảo sát chất phản sắt từ YCu₃(OD)₇₋ₓBr₂₊ₓ, quan sát bậc 5/9. Khoảng từ trường thay đổi theo thành phần mẫu."
+            ]
+          },
+          {
+            "heading": "Giải thích và giới hạn",
+            "paragraphs": [
+              "Tính toán nhiều hạt phù hợp với trật tự tinh thể magnon; trạng thái siêu rắn spin giữa 1/3 và 5/9 mới chỉ được dự đoán. Bài Physical Review Letters ngày 15/12 là vật lý cơ bản, chưa phải linh kiện thương mại."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "A network of triangles",
+            "paragraphs": [
+              "The kagome lattice contains corner-sharing triangles. Competing magnetic interactions can produce collective quantum states. A plateau occurs when magnetization stays at a fraction of saturation over a field interval."
+            ]
+          },
+          {
+            "heading": "Measurement",
+            "paragraphs": [
+              "The team studied the antiferromagnet YCu₃(OD)₇₋ₓBr₂₊ₓ and observed the 5/9 plateau. Its field interval varied with sample composition."
+            ]
+          },
+          {
+            "heading": "Interpretation and limits",
+            "paragraphs": [
+              "Many-body calculations suggest magnon-crystal ordering. A possible spin supersolid between 1/3 and 5/9 is predicted, not directly observed. The Physical Review Letters paper of 15 December is fundamental physics, not a commercial component."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/kagome-tu-hoa-bac-5-9.svg",
+          "alt": {
+            "vi": "Đồ họa biên tập minh họa, không phải ảnh sự kiện",
+            "en": "Editorial diagram, not event photography"
+          },
+          "credit": "Verti editorial illustration"
+        }
+      ],
+      "source": {
+        "name": "Hefei Institutes of Physical Science, CAS",
+        "url": "https://english.hf.cas.cn/nr/rn/202612/t20261224_1252592.html"
+      },
+      "references": [
+        {
+          "url": "https://doi.org/10.1103/ht2w-t8sz",
+          "label": {
+            "vi": "Physical Review Letters ngày 15/12",
+            "en": "Physical Review Letters paper"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "gallium-oxide-do-nang-luong-hat-alpha",
+      "category": "future-research",
+      "date": "2026-12-25",
+      "originalSourceDate": "2026-12-24",
+      "status": "published",
+      "title": {
+        "vi": "Máy dò gallium oxide phân biệt năng lượng hạt alpha tốt hơn",
+        "en": "Gallium oxide detector sharpens alpha-particle energy measurements"
+      },
+      "summary": {
+        "vi": "Ngày 24/12/2026, nhóm Han Yuncheng tại các viện vật lý Hợp Phì (CAS) công bố độ phân giải năng lượng máy dò alpha cải thiện từ 4,3% xuống 3,05%. Số thấp hơn nghĩa là phân biệt năng lượng tốt hơn.",
+        "en": "On 24 December 2026, Han Yuncheng’s team at the Hefei Institutes of Physical Science reported improved energy resolution of a gallium oxide alpha detector, from 4.3% to 3.05%. Lower means better discrimination."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Độ phân giải là gì?",
+            "paragraphs": [
+              "Máy dò chuyển tương tác hạt với vật chất thành tín hiệu. Hai mức năng lượng gần nhau có thể chồng lấn; độ phân giải đo khả năng phân biệt, không phải hiệu suất phát hiện."
+            ]
+          },
+          {
+            "heading": "Vật liệu vùng cấm rộng",
+            "paragraphs": [
+              "Gallium oxide pha beta có vùng cấm rất rộng, được nghiên cứu cho môi trường khắc nghiệt. Nhóm khảo sát cấu trúc và tín hiệu trong mô phỏng, thí nghiệm; độ phân giải báo cáo là 3,05%."
+            ]
+          },
+          {
+            "heading": "Giới hạn",
+            "paragraphs": [
+              "Bài IEEE Transactions on Nuclear Science ngày 17/12 định hướng nghiên cứu chất lượng vật liệu. Nhiệt độ tới 350°C là kết quả trước đó, không phải điều kiện đo mới 3,05%. Chưa có bằng chứng vận hành thương mại dài hạn."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What resolution measures",
+            "paragraphs": [
+              "A detector converts particle interactions into signals. Nearby energies may overlap. Resolution measures their distinction, not detection efficiency."
+            ]
+          },
+          {
+            "heading": "Wide-bandgap material",
+            "paragraphs": [
+              "Beta gallium oxide has a wide bandgap and is studied for demanding environments. The team examined material structures and signals through simulation and experiment and reported 3.05% energy resolution."
+            ]
+          },
+          {
+            "heading": "Limits",
+            "paragraphs": [
+              "The IEEE Transactions on Nuclear Science paper of 17 December informs material quality research. Detection at 350°C refers to earlier work, not the new 3.05% measurement. Commercial reliability is unproven."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/gallium-oxide-do-nang-luong-hat-alpha.svg",
+          "alt": {
+            "vi": "Đồ họa biên tập minh họa, không phải ảnh sự kiện",
+            "en": "Editorial diagram, not event photography"
+          },
+          "credit": "Verti editorial illustration"
+        }
+      ],
+      "source": {
+        "name": "Hefei Institutes of Physical Science, CAS",
+        "url": "https://english.hf.cas.cn/nr/rn/202612/t20261224_1252709.html"
+      },
+      "references": [
+        {
+          "url": "https://doi.org/10.1109/TNS.2026.3765007",
+          "label": {
+            "vi": "Bài IEEE Transactions on Nuclear Science",
+            "en": "IEEE Transactions on Nuclear Science paper"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "heps-synchrotron-mo-ha-tang-nghien-cuu-quoc-te",
+      "category": "cooperation",
+      "date": "2026-12-25",
+      "originalSourceDate": "2026-12-23",
+      "status": "published",
+      "title": {
+        "vi": "Nguồn tia X HEPS chính thức mở hạ tầng cho giới nghiên cứu quốc tế",
+        "en": "HEPS opens advanced X-ray infrastructure to global researchers"
+      },
+      "summary": {
+        "vi": "Ngày 23/12/2026, nguồn photon năng lượng cao HEPS tại Hoài Nhu, Bắc Kinh, do Viện Vật lý Năng lượng cao thuộc CAS xây dựng, hoàn thành nghiệm thu và vận hành chính thức.",
+        "en": "On 23 December 2026, the High Energy Photon Source in Huairou, Beijing, constructed by IHEP/CAS, passed national acceptance and entered official operation."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Tia X synchrotron",
+            "paragraphs": [
+              "Electron gần tốc độ ánh sáng phát bức xạ khi bị bẻ hướng. Các tuyến chùm tia đưa tia X đến thí nghiệm quan sát cấu trúc và biến đổi vật liệu, hỗ trợ pin, vi điện tử, sinh học và chế tạo tiên tiến."
+            ]
+          },
+          {
+            "heading": "Chia sẻ thiết bị",
+            "paragraphs": [
+              "Theo đơn vị vận hành, đến 12/12 đã thực hiện hơn 900 đề xuất tại 15 tuyến, phục vụ hơn 3.500 nhà nghiên cứu từ 225 tổ chức, hơn 25.000 giờ sử dụng. Vận hành thử từ 12/2025, nay mở cho người dùng khoa học và công nghiệp quốc tế."
+            ]
+          },
+          {
+            "heading": "Tiếp cận và giới hạn",
+            "paragraphs": [
+              "Đợt nộp đề xuất thứ hai năm 2026 đóng 30/11; thí nghiệm dự kiến từ 02/2027. Vận hành chính thức không có nghĩa đang mở đợt mới hoặc chấp nhận mọi hồ sơ. Không có tổ chức Việt Nam được nêu."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What synchrotron light reveals",
+            "paragraphs": [
+              "Electrons near light speed radiate when their paths bend. Beamlines deliver X-rays to observe material structures and transformations, supporting batteries, microelectronics, biology and advanced manufacturing research."
+            ]
+          },
+          {
+            "heading": "Sharing research equipment",
+            "paragraphs": [
+              "By 12 December the operator reported over 900 proposals carried out at 15 beamlines, 3,500+ researchers from 225 institutions and 25,000+ hours of user beamtime. Pilot operation began December 2025; international scientific and industrial users can access the facility."
+            ]
+          },
+          {
+            "heading": "Access and limits",
+            "paragraphs": [
+              "The second 2026 proposal call closed 30 November; experiments are expected from February 2027. Official operation is not a new open call or guaranteed acceptance. No Vietnamese institution was named."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/heps-synchrotron-mo-ha-tang-nghien-cuu-quoc-te.svg",
+          "alt": {
+            "vi": "Đồ họa biên tập minh họa, không phải ảnh sự kiện",
+            "en": "Editorial diagram, not event photography"
+          },
+          "credit": "Verti editorial illustration"
+        }
+      ],
+      "source": {
+        "name": "High Energy Photon Source, IHEP/CAS",
+        "url": "https://english.ihep.cas.cn/heps/nae/nh/202612/t20261223_1252458.html"
+      },
+      "references": [
+        {
+          "url": "https://english.ihep.cas.cn/heps/user/202610/t20261012_1202300.html",
+          "label": {
+            "vi": "Đợt nhận đề xuất đã hết hạn 30/11",
+            "en": "Previous call closed 30 November"
+          }
+        }
+      ]
+    },
+    {
       "slug": "wipo-pct-canada-phi-giai-doan-quoc-gia-2027",
       "category": "wipo-news",
       "date": "2026-12-24",
