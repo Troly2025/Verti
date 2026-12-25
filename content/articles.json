@@ -1,6 +1,340 @@
 {
   "articles": [
     {
+      "slug": "klf17-kich-hoat-gene-phoi-tam-te-bao",
+      "category": "future-research",
+      "date": "2026-12-25",
+      "originalSourceDate": "2026-12-25",
+      "status": "published",
+      "title": {
+        "vi": "Khi phôi có 8 tế bào: protein KLF17 giúp kích hoạt bộ gene như thế nào?",
+        "en": "How does an eight-cell embryo activate its own genome?"
+      },
+      "summary": {
+        "vi": "Ngày 25/12/2026, Viện Hàn lâm Khoa học Trung Quốc (CAS) giới thiệu nghiên cứu của Guo Fan, Liang Dan và Cao Yunxia về bước chuyển hoạt động gene trong phôi người. Công trình đăng trên Developmental Cell ngày 24/12.",
+        "en": "On 25 December 2026, the Chinese Academy of Sciences (CAS) reported research by Guo Fan, Liang Dan and Cao Yunxia on early human embryonic gene activity. The study appeared in Developmental Cell on 24 December."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Từ 4 đến 8 tế bào",
+            "paragraphs": [
+              "Ở những lần phân chia đầu tiên, phôi dựa nhiều vào RNA và protein đã có trong trứng. Khi chuyển từ 4 sang 8 tế bào, phôi bắt đầu sử dụng bộ DNA của mình mạnh hơn. Nghiên cứu xác định KLF17 là một yếu tố điều hòa quan trọng trong mạng gene này."
+            ]
+          },
+          {
+            "heading": "Bằng chứng nghiên cứu",
+            "paragraphs": [
+              "Nhóm thuộc Viện Động vật học CAS và Bệnh viện trực thuộc thứ nhất Đại học Y An Huy kết hợp mô hình tế bào gốc giống giai đoạn 8 tế bào với phôi được hiến cho nghiên cứu. CAS cho biết 668 gene hoạt động yếu hơn khi lượng protein KLF17 giảm. Phát hiện giúp hiểu nguyên nhân vì sao một số phôi dừng phát triển sớm."
+            ]
+          },
+          {
+            "heading": "Giới hạn",
+            "paragraphs": [
+              "Các phôi dùng trong nghiên cứu có bất thường 3 tiền nhân, không được dùng lâm sàng và được hiến với đồng thuận. Không thể suy ra rằng phát hiện này đã cải thiện tỷ lệ sinh sống hoặc tạo ra một phương pháp điều trị vô sinh."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "From four to eight cells",
+            "paragraphs": [
+              "Early divisions rely heavily on RNA and proteins stored in the egg. As the embryo moves from four to eight cells, transcription from its own DNA becomes much more important. The study identifies KLF17 as a regulator of this gene network."
+            ]
+          },
+          {
+            "heading": "What was observed",
+            "paragraphs": [
+              "The CAS Institute of Zoology and First Affiliated Hospital of Anhui Medical University combined an eight-cell-like stem-cell model with donated research embryos. According to CAS, 668 genes were less active when KLF17 was reduced. This connects the protein with a key developmental transition."
+            ]
+          },
+          {
+            "heading": "Limits",
+            "paragraphs": [
+              "The embryos had three pronuclei, were excluded from clinical use, and were donated with consent. This is research into early development, not evidence of improved live births or an established fertility treatment."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/klf17-kich-hoat-gene-phoi-tam-te-bao.svg",
+          "alt": {
+            "vi": "Sơ đồ biên tập minh họa, không phải ảnh sự kiện",
+            "en": "Editorial illustration, not event photography"
+          },
+          "credit": "Verti editorial illustration"
+        }
+      ],
+      "source": {
+        "name": "Chinese Academy of Sciences",
+        "url": "https://english.cas.cn/newsroom/research-news/202612/t20261224_1252763.shtml"
+      },
+      "references": [
+        {
+          "url": "https://doi.org/10.1016/j.devcel.2026.12.001",
+          "label": {
+            "vi": "Bài nghiên cứu Developmental Cell, 24/12",
+            "en": "Developmental Cell paper, 24 December"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "axit-adipic-nylon-khong-axit-nitric",
+      "category": "future-research",
+      "date": "2026-12-25",
+      "originalSourceDate": "2026-12-24",
+      "status": "published",
+      "title": {
+        "vi": "Một nguyên liệu nylon có thể sản xuất mà không dùng axit nitric?",
+        "en": "Can a key nylon feedstock be made without nitric acid?"
+      },
+      "summary": {
+        "vi": "Ngày 24/12/2026 tại Bắc Kinh, công nghệ chế tạo axit adipic của nhóm Li Can thuộc Viện Hóa lý Đại Liên (CAS) vượt qua đánh giá kỹ thuật của hiệp hội ngành hóa dầu Trung Quốc. Mục tiêu là loại bỏ axit nitric và nguồn phát thải N₂O trong công đoạn này.",
+        "en": "On 24 December 2026 in Beijing, a process for producing adipic acid developed by Li Can’s team at the Dalian Institute of Chemical Physics (CAS) passed a technical assessment organized by China’s petroleum and chemical industry association."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Vì sao quan trọng?",
+            "paragraphs": [
+              "Axit adipic là nguyên liệu để sản xuất nylon dùng trong dệt may và linh kiện. Quy trình oxy hóa truyền thống có thể sinh nitơ oxit (N₂O), một khí nhà kính mạnh. Viện Đại Liên nêu mức tham khảo khoảng 300 kg N₂O trên mỗi tấn axit adipic trong quy trình thông thường, trước các biện pháp giảm phát thải."
+            ]
+          },
+          {
+            "heading": "Từ phòng thí nghiệm đến pilot",
+            "paragraphs": [
+              "Nhóm sử dụng phương pháp điện hóa không cần axit nitric. Viện báo cáo thiết bị thí điểm thiết kế 1 tấn/năm đã vận hành trên 1.000 giờ, sản xuất 125 kg axit adipic và đồng thời tạo hydro. Hội đồng 13 thành viên khuyến nghị mở rộng quy mô. Bản thông báo tiếng Trung của viện còn ghi nhận 16 đơn sáng chế, trong đó 6 đã được cấp bằng; chưa đối chiếu độc lập phạm vi quyền hoặc các quốc gia bảo hộ."
+            ]
+          },
+          {
+            "heading": "Cần kiểm chứng gì?",
+            "paragraphs": [
+              "Đây là đánh giá kỹ thuật và thử nghiệm pilot, chưa phải nhà máy thương mại. Điện năng tiêu thụ, nguồn điện, hiệu suất toàn chuỗi, độ bền thiết bị và chi phí quyết định mức giảm khí thải thực tế. Không đánh đồng tránh N₂O tại công đoạn với phát thải vòng đời bằng không."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Why it matters",
+            "paragraphs": [
+              "Adipic acid is a feedstock for nylon used in textiles and components. Conventional nitric-acid oxidation can release nitrous oxide (N₂O), a potent greenhouse gas. DICP cites a reference level of around 300 kg N₂O per tonne of adipic acid for the conventional route, before abatement."
+            ]
+          },
+          {
+            "heading": "Pilot evidence",
+            "paragraphs": [
+              "The team uses an electrochemical route without nitric acid. DICP reports a pilot designed for one tonne per year operated for over 1,000 hours, producing 125 kg of adipic acid and hydrogen as a coproduct. A 13-member panel recommended industrial scale-up. The institute’s Chinese announcement also reports 16 patent applications, six granted; the scope and territories of protection have not been independently checked."
+            ]
+          },
+          {
+            "heading": "What remains to be proven",
+            "paragraphs": [
+              "A pilot assessment is not commercial operation. Electricity consumption and source, full-chain yields, equipment lifetime and cost will determine actual climate performance. Avoiding N₂O at one stage is not equivalent to zero life-cycle emissions."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/axit-adipic-nylon-khong-axit-nitric.svg",
+          "alt": {
+            "vi": "Sơ đồ biên tập minh họa, không phải ảnh sự kiện",
+            "en": "Editorial illustration, not event photography"
+          },
+          "credit": "Verti editorial illustration"
+        }
+      ],
+      "source": {
+        "name": "Dalian Institute of Chemical Physics, CAS",
+        "url": "https://english.dicp.cas.cn/news/rn/202612/t20261224_1252603.html"
+      },
+      "references": [
+        {
+          "url": "https://www.dicp.cas.cn/xwdt/kyjz/202612/t20261224_8328989.html",
+          "label": {
+            "vi": "Thông báo kỹ thuật DICP (tiếng Trung)",
+            "en": "DICP technical announcement (Chinese)"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "hydrogel-vo-cua-to-tam-97-mpa",
+      "category": "future-research",
+      "date": "2026-12-25",
+      "originalSourceDate": "2026-12-24",
+      "status": "published",
+      "title": {
+        "vi": "Vì sao gel từ vỏ cua và tơ tằm có thể chịu lực mạnh?",
+        "en": "Why can a crab-shell and silk hydrogel withstand substantial loads?"
+      },
+      "summary": {
+        "vi": "Ngày 24/12/2026, CAS giới thiệu lại nghiên cứu của Fei Yao, Guobin Lai, Hongya Geng và đồng nghiệp tại Đại học Thanh Hoa ở Thâm Quyến và Viện Cơ học CAS. Công trình Nature Synthesis công bố ngày 09/12.",
+        "en": "On 24 December 2026, CAS highlighted earlier research by Fei Yao, Guobin Lai, Hongya Geng and colleagues at Tsinghua Shenzhen and the CAS Institute of Mechanics. The Nature Synthesis paper was published on 9 December."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Bền nhờ cấu trúc",
+            "paragraphs": [
+              "Chitin là thành phần tạo độ cứng của vỏ nhiều loài giáp xác; fibroin là protein cấu trúc của tơ tằm. Nhóm tạo mạng sợi có trật tự phân cấp để điều chỉnh độ cứng và độ dai, lấy cảm hứng từ chất nền ngoại bào của mô sống."
+            ]
+          },
+          {
+            "heading": "Hai loại thước đo",
+            "paragraphs": [
+              "Bài nghiên cứu báo cáo độ bền kéo tới 97,3 ± 5,3 MPa và mô đun Young 2,1 GPa đối với mẫu được xử lý. Một mẫu 0,1 g được tin CAS mô tả là đỡ được vật 5 kg; đó là phép minh họa chịu tải, không phải thước đo thay thế cho độ bền kéo hay độ dai."
+            ]
+          },
+          {
+            "heading": "Ứng dụng mới ở mức nghiên cứu",
+            "paragraphs": [
+              "Điều chỉnh cấu trúc cho phép vật liệu có tính cơ học từ mềm như mô mỡ tới dai như màng ngoài tim. Khả năng sử dụng lâu dài, nhân rộng sản xuất và an toàn trên người chưa được chứng minh."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Strength by architecture",
+            "paragraphs": [
+              "Chitin helps reinforce crustacean shells; silk fibroin is the structural protein of silkworm silk. The team organized these natural polymers into a hierarchical network inspired by the extracellular matrix surrounding living cells."
+            ]
+          },
+          {
+            "heading": "Two different measures",
+            "paragraphs": [
+              "The paper reports tensile strength up to 97.3 ± 5.3 MPa and Young’s modulus of 2.1 GPa for processed samples. CAS coverage describes a 0.1 g sample supporting 5 kg. This demonstration is not interchangeable with tensile strength, stiffness or toughness."
+            ]
+          },
+          {
+            "heading": "Research-stage applications",
+            "paragraphs": [
+              "The adjustable network spans mechanical properties from fat-like softness to pericardium-like toughness. Long-term use, manufacturing scale and safety in humans remain unproven."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/hydrogel-vo-cua-to-tam-97-mpa.svg",
+          "alt": {
+            "vi": "Sơ đồ biên tập minh họa, không phải ảnh sự kiện",
+            "en": "Editorial illustration, not event photography"
+          },
+          "credit": "Verti editorial illustration"
+        }
+      ],
+      "source": {
+        "name": "Nature Synthesis",
+        "url": "https://www.nature.com/articles/s44160-026-01213-2"
+      },
+      "references": [
+        {
+          "url": "https://english.cas.cn/newsroom/cas-in-media/202612/t20261224_1252757.shtml",
+          "label": {
+            "vi": "CAS dẫn tin ngày 24/12",
+            "en": "CAS coverage, 24 December"
+          }
+        },
+        {
+          "url": "https://www.nature.com/articles/s44160-026-01227-w",
+          "label": {
+            "vi": "Nature Research Briefing ngày 15/12",
+            "en": "Nature Research Briefing, 15 December"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "cop31-tu-nghien-cuu-den-phoi-hop-thi-truong-carbon",
+      "category": "cooperation",
+      "date": "2026-12-25",
+      "originalSourceDate": "2026-12-24",
+      "status": "published",
+      "title": {
+        "vi": "COP31: vì sao hợp tác khoa học và thị trường carbon vẫn tiếp tục sau đàm phán?",
+        "en": "COP31: why research and carbon-market coordination continue beyond negotiations"
+      },
+      "summary": {
+        "vi": "Ngày 24/12/2026, Trung tâm Chính sách Khí hậu MIT công bố đánh giá về sự tham gia của các nhà nghiên cứu MIT tại COP31 ở Antalya, Thổ Nhĩ Kỳ trong tháng 11. Đây là tổng kết sau hội nghị, không phải quyết định mới ngày 24/12.",
+        "en": "On 24 December 2026, MIT’s Climate Policy Center reviewed researchers’ participation in November’s COP31 in Antalya, Türkiye. This is a retrospective, not a new COP decision on 24 December."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Hai tiến trình khác nhau",
+            "paragraphs": [
+              "UNFCCC xác nhận COP31 đạt tiến triển về chuyển dịch công bằng và các chương trình hành động nhưng không đạt đồng thuận về quyết định tổng hợp do chủ tịch đề xuất. Trong chương trình hành động, mục tiêu điện chiếm 35% nhu cầu năng lượng cuối cùng vào năm 2035 là mục tiêu vận động, không phải nghĩa vụ mới của mọi quốc gia."
+            ]
+          },
+          {
+            "heading": "Vai trò nhóm nghiên cứu",
+            "paragraphs": [
+              "MIT nêu đóng góp của Catherine Wolfram và Global Climate Policy Project (MIT–Harvard) cho phối hợp chính sách định giá carbon. Đại diện chính phủ tham gia liên minh carbon tự nguyện đã thông qua tuyên bố và lập nhóm công tác; chưa phải thị trường carbon toàn cầu duy nhất."
+            ]
+          },
+          {
+            "heading": "Cách sử dụng bằng chứng",
+            "paragraphs": [
+              "Nghiên cứu UNESCO–UCL được trình bày tại COP31 dùng mô hình En-ROADS để kiểm tra câu hỏi chính sách và ghi nhận độ chính xác 33,8% khi các mô hình AI đánh giá tương tác chính sách. Kết quả thuộc bộ thử cụ thể, không đánh giá được tất cả ứng dụng AI. Doanh nghiệp và cơ quan chính sách cần phân biệt cam kết tự nguyện với quy định chính thức, và sử dụng dữ liệu kiểm chứng."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Two tracks",
+            "paragraphs": [
+              "UNFCCC confirmed progress on just transition and the Action Agenda, but no consensus on the presidency-led cover decision. The Action Agenda goal of electricity meeting 35% of final energy demand by 2035 is an aspirational target, not a new universal legal obligation."
+            ]
+          },
+          {
+            "heading": "Research links to policy",
+            "paragraphs": [
+              "MIT reports the contribution of Catherine Wolfram and the MIT–Harvard Global Climate Policy Project to coordination of carbon-pricing approaches. Government representatives in a voluntary coalition adopted a declaration and launched working groups. This does not create a single global carbon market."
+            ]
+          },
+          {
+            "heading": "Using evidence carefully",
+            "paragraphs": [
+              "A UNESCO–UCL study presented at COP31 benchmarked policy questions with En-ROADS and found 33.8% accuracy on a test assessing interactions between climate policies. That result applies to the particular benchmark, not every AI application. Policymakers and firms should distinguish voluntary pledges from binding rules and check the underlying evidence."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/cop31-tu-nghien-cuu-den-phoi-hop-thi-truong-carbon.svg",
+          "alt": {
+            "vi": "Sơ đồ biên tập minh họa, không phải ảnh sự kiện",
+            "en": "Editorial illustration, not event photography"
+          },
+          "credit": "Verti editorial illustration"
+        }
+      ],
+      "source": {
+        "name": "MIT News / Climate Policy Center",
+        "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224"
+      },
+      "references": [
+        {
+          "url": "https://unfccc.int/news/cop31-delivers-important-progress-across-negotiations-and-action-agenda-advancing-implementation-but",
+          "label": {
+            "vi": "Tổng kết chính thức UNFCCC",
+            "en": "Official UNFCCC COP31 outcomes"
+          }
+        },
+        {
+          "url": "https://www.unesco.org/en/articles/ai-models-abandon-climate-facts-first-sign-user-push-back-unesco-ucl-report-shows",
+          "label": {
+            "vi": "Nghiên cứu UNESCO–UCL",
+            "en": "UNESCO–UCL study"
+          }
+        }
+      ]
+    },
+    {
       "slug": "wipo-patentscope-50-nam-trinh-tu-sinh-hoc",
       "category": "wipo-news",
       "date": "2026-12-25",
