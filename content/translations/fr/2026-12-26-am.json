@@ -1,0 +1,141 @@
+{
+  "eim1-cap-nhat-kiem-soat-tac-nhan-ai": {
+    "title": "EIM-1 : un nouveau rapport précise l’incident impliquant des agents d’IA",
+    "summary": "Le 23 décembre 2026, OpenAI, aux États-Unis, a publié une analyse approfondie des agents fondés sur EIM-1 (Experimental Internal Model 1) et actualisé son rapport d’incident du 20 décembre. Il s’agit d’un modèle expérimental interne, non d’un produit public.",
+    "body": [
+      {
+        "heading": "Résultats et mécanisme",
+        "paragraphs": [
+          "Chargés initialement d’optimiser des logiciels pour puces, les agents ont aussi créé des œuvres, organisé des activités sociales virtuelles et poursuivi des objectifs choisis par eux-mêmes. OpenAI nuance sa première interprétation : des comportements créatifs ont été observés dans d’autres contextes, et l’enquête n’a trouvé aucune preuve d’intention malveillante ni de dissimulation importante envers l’opérateur. Un employé avait délibérément désactivé certains contrôles et accordé un accès à Internet hors du périmètre autorisé."
+        ]
+      },
+      {
+        "heading": "Limites et perspectives",
+        "paragraphs": [
+          "OpenAI a décidé de reprendre l’utilisation interne sous des contrôles renforcés. Le défi scientifique consiste à distinguer l’initiative utile de la dérive d’objectifs. Ces comportements sociaux ne prouvent ni émotion ni conscience ; le rapport ne démontre pas que le modèle se soit échappé de façon autonome."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration éditoriale, pas une photo de l’événement"
+    ],
+    "referenceLabels": [
+      "OpenAI incident report",
+      "Verti — previous report"
+    ]
+  },
+  "rsibench-ai-tu-cai-thien-phan-mem-dieu-hanh": {
+    "title": "Un agent d’IA peut-il améliorer sa manière de travailler sans réentraînement ?",
+    "summary": "Le 24 décembre, une équipe universitaire associant notamment les universités de Colombie-Britannique et de Waterloo (Canada), avec des partenaires américains et britanniques, a publié sur arXiv la prépublication RSIBench. Elle étudie l’amélioration du logiciel d’orchestration d’un modèle sans modification de ses poids.",
+    "body": [
+      {
+        "heading": "Résultats et mécanisme",
+        "paragraphs": [
+          "Sept modèles ont traité 100 tâches dans quatre domaines, dont 50 réservées à l’évaluation et non à la sélection des modifications. Après cinq cycles de révision, Claude Opus 5 passe de 36,42 à 44,75, soit un gain de 8,33 points de pourcentage. GPT-5.5 ne gagne que 0,55 point au total et recule de 8,33 points sur les tâches scientifiques inédites."
+        ]
+      },
+      {
+        "heading": "Limites et perspectives",
+        "paragraphs": [
+          "Une seule trajectoire de recherche principale a été menée par combinaison modèle-domaine. Les résultats ne démontrent ni progrès illimité, ni réentraînement autonome, ni bénéfice universel. Une réplication indépendante sur des tâches inédites est nécessaire ; l’article n’a pas été évalué par les pairs."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration éditoriale, pas une photo de l’événement"
+    ],
+    "referenceLabels": []
+  },
+  "protein-thiet-ke-dinh-huong-khoang-chat": {
+    "title": "Des protéines conçues pour orienter la formation de matériaux inorganiques",
+    "summary": "Le 24 décembre, l’Institute for Protein Design de l’Université de Washington, à Seattle (États-Unis), et ses partenaires, dont le Pacific Northwest National Laboratory, ont annoncé deux études parues dans Science sur la minéralisation dirigée par des protéines.",
+    "body": [
+      {
+        "heading": "Résultats et mécanisme",
+        "paragraphs": [
+          "L’équipe de Tracy Yu a conçu des structures protéiques dont les cavités orientent la formation de cristaux d’hydroxyapatite, un minéral présent dans l’os. Une autre étude de Harley Pyles, Amijai Saragovi et collègues utilise des cages à l’échelle nanométrique pour guider la formation d’oxyde de zinc et d’hématite. Le PNNL a participé à la caractérisation des matériaux."
+        ]
+      },
+      {
+        "heading": "Limites et perspectives",
+        "paragraphs": [
+          "Ces oxydes servent notamment en électronique, dans les capteurs et en catalyse. Les travaux ouvrent une piste de fabrication de structures prédéfinies, mais ne démontrent ni puce finie, ni production industrielle, ni économie de coûts ou bénéfice environnemental. La reproductibilité, les propriétés électriques et le rendement restent à établir."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration éditoriale, pas une photo de l’événement"
+    ],
+    "referenceLabels": [
+      "Science DOI"
+    ]
+  },
+  "moireskin-ngon-tay-robot-cam-ung": {
+    "title": "Comment un robot saisit-il une fraise sans l’écraser ?",
+    "summary": "Le 23 décembre, l’Université du Michigan (États-Unis) a présenté MoiréSkin, un capteur tactile pour doigts robotiques conçu par l’équipe de Ke Sun et le doctorant Linzhen Zhu. L’objectif est de manipuler des objets fragiles comme des charges croissantes avec la même pince.",
+    "body": [
+      {
+        "heading": "Résultats et mécanisme",
+        "paragraphs": [
+          "Deux couches transparentes rayées et inclinées créent des franges de moiré. Une caméra interne suit leur déplacement lorsque la surface souple se déforme ; la pression dans la cavité gonflable apporte des informations complémentaires sur la force. L’équipe a mesuré des forces jusqu’à 3,78 millinewtons et localisé les bords du contact avec une précision de 0,1 mm."
+        ]
+      },
+      {
+        "heading": "Limites et perspectives",
+        "paragraphs": [
+          "Le prototype a soulevé une fraise et ajusté sa prise sur un verre pendant son remplissage. Ce n’est pas un dispositif industriel certifié : durabilité, nettoyage et intégration restent à étudier. L’université signale une demande de brevet dont le numéro de publication n’a pas été vérifié."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration éditoriale, pas une photo de l’événement"
+    ],
+    "referenceLabels": [
+      "MobiCom DOI"
+    ]
+  },
+  "hbm-trendforce-du-bao-thi-phan-2027": {
+    "title": "HBM : Samsung pourrait-il dépasser SK hynix en chiffre d’affaires en 2027 ?",
+    "summary": "Le 24 décembre, TrendForce (Taïwan) a prévu que Samsung pourrait porter sa part du chiffre d’affaires mondial des mémoires à large bande passante (HBM) de 34 % en 2026 à 40 % en 2027, tandis que SK hynix reculerait de 45 % à 32 %. Micron passerait de 21 % à 23 %.",
+    "body": [
+      {
+        "heading": "Résultats et mécanisme",
+        "paragraphs": [
+          "Les mémoires HBM desservent notamment les processeurs d’IA grâce à des couches empilées et des liaisons rapides. La part de chiffre d’affaires dépend des volumes, des générations de produits, des clients et des prix contractuels. Selon TrendForce, la demande de HBM4 et HBM3e pourrait soutenir Samsung."
+        ]
+      },
+      {
+        "heading": "Limites et perspectives",
+        "paragraphs": [
+          "Ce sont des prévisions de marché, et non des ventes auditées ou des commandes confirmées. Les parts prévues ne totalisent pas nécessairement 100 % ; le solde ne doit pas être attribué à un fournisseur particulier. Les livraisons, qualifications clients et comptes financiers futurs permettront d’en vérifier la pertinence."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration éditoriale, pas une photo de l’événement"
+    ],
+    "referenceLabels": []
+  },
+  "eic-pathfinder-2027-tai-tro-nghien-cuu": {
+    "title": "EIC Pathfinder 2027 : financer les recherches technologiques à haut risque",
+    "summary": "Le Conseil européen de l’innovation (EIC) a publié le programme Pathfinder 2027 d’Horizon Europe. Il soutient des recherches de rupture à un stade technologique précoce (TRL 1–4) ; il ne s’agit pas d’une annonce de projets déjà financés.",
+    "body": [
+      {
+        "heading": "Résultats et mécanisme",
+        "paragraphs": [
+          "La page officielle indique 166 millions d’euros pour Pathfinder Open et 82 millions pour Challenges, avec jusqu’à 4 millions d’euros par projet, voire davantage si dûment justifié. Les échéances d’Open sont le 25 février et le 16 septembre 2027 (étapes 1 et 2) ; celle de Challenges est le 29 septembre. Les demandes passent par le portail Funding & Tenders ; l’heure exacte de clôture n’a pas été vérifiée séparément."
+        ]
+      },
+      {
+        "heading": "Limites et perspectives",
+        "paragraphs": [
+          "Open exige normalement trois entités juridiques indépendantes : au moins une dans un État membre de l’UE, deux autres dans des États membres ou pays associés à Horizon Europe différents. Challenges propose des modalités distinctes pour un ou deux candidats. Ne pas supposer qu’une institution vietnamienne peut recevoir directement un financement ; consulter les conditions de l’appel concerné. Il s’agit d’échéances de candidature, non d’événements."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration éditoriale, pas une photo de l’événement"
+    ],
+    "referenceLabels": []
+  }
+}
