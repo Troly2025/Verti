@@ -1,0 +1,46 @@
+{
+  "esa-adapt-eo-theo-doi-boi-lang-cang-bien": {
+    "title": "Satelliten könnten Häfen bei der Überwachung von Sedimenten und der Baggerplanung helfen",
+    "summary": "Am 21. Dezember 2026 aktualisierte ESA Space Solutions ADAPT–EO, ein laufendes Demonstrationsprojekt unter der Leitung des britischen Unternehmens BMT Ltd. Satellitengestützte Tiefen- und Schwebstoffdaten werden in ein Hafenmanagementsystem integriert, um Vermessungen gezielter durchzuführen und Baggerarbeiten zu planen.",
+    "body": [
+      {
+        "heading": "Technik und Projektstand",
+        "paragraphs": [
+          "Das Projekt kombiniert Copernicus-Sentinel-2-Aufnahmen mit hydrographischen Feldmessungen und maschinellem Lernen, um Wassertiefen unter geeigneten Bedingungen abzuschätzen. Sentinel-3-Daten ergänzen die Sedimentüberwachung; die Laseraltimetrie von ICESat-2 unterstützt an ausgewählten Standorten die Validierung. Auftakttreffen mit Partnerhäfen fanden statt, die Datenerhebung läuft. Die ESA nennt die beteiligten Häfen auf der Projektseite nicht."
+        ]
+      },
+      {
+        "heading": "Nutzen und Grenzen",
+        "paragraphs": [
+          "Satellitenbeobachtungen können Veränderungen zwischen Feldmessungen sichtbar machen. Trübung, lokale Bedingungen und Unsicherheiten müssen weiterhin untersucht werden; hydrographische Messungen bleiben notwendig. Das laufende Demonstrationsprojekt belegt bislang weder messbare Kosteneinsparungen noch kommerzielle Ergebnisse oder eine vietnamesische Partnerschaft. Der Ansatz könnte für vietnamesische Hafenbehörden und Forschende interessant sein."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionelle Illustration, kein Ereignisfoto"
+    ],
+    "referenceLabels": []
+  },
+  "eth-zurich-quan-tri-du-lieu-nghien-cuu": {
+    "title": "ETH Zürich diskutiert Forschungsdatenmanagement im KI-Zeitalter",
+    "summary": "Am 23. Dezember 2026 berichtete die ETH Zürich über ihr Symposium zur Data Stewardship vom 9. Dezember, an dem 43 Forschende, Datenspezialisten, Forschungssoftware-Ingenieure und institutionelle Partner teilnahmen.",
+    "body": [
+      {
+        "heading": "Themen",
+        "paragraphs": [
+          "Die Diskussion betraf Datenqualität und FAIR-Prinzipien (Auffindbarkeit, Zugänglichkeit, Interoperabilität und Wiederverwendbarkeit), die Unterstützung von Forschenden, KI und sensible Gesundheitsdaten, automatisierte Datenablage sowie Forschungsdateninfrastruktur."
+        ]
+      },
+      {
+        "heading": "Einordnung",
+        "paragraphs": [
+          "Die ETH-Bibliothek und ITS Scientific IT Services unterstützen weiterhin das Data-Stewardship-Netzwerk. Das Symposium gehörte zu einem Projekt, das durch das Open-Science-II-Programm von swissuniversities finanziert wird. Die Erfahrungen können für vietnamesische Forschungseinrichtungen interessant sein; die Meldung ist weder ein neuer Förderaufruf noch eine bilaterale Partnerschaft."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionelle Illustration, kein Ereignisfoto"
+    ],
+    "referenceLabels": []
+  }
+}

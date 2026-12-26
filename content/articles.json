@@ -1,6 +1,126 @@
 {
   "articles": [
     {
+      "slug": "esa-adapt-eo-theo-doi-boi-lang-cang-bien",
+      "category": "future-research",
+      "date": "2026-12-26",
+      "originalSourceDate": "2026-12-21",
+      "status": "published",
+      "title": {
+        "vi": "Vệ tinh giúp cảng biển theo dõi bồi lắng và lập kế hoạch nạo vét",
+        "en": "Satellites could help ports plan dredging and identify sediment build-up"
+      },
+      "summary": {
+        "vi": "Ngày 21/12/2026, Cơ quan Vũ trụ châu Âu (ESA) cập nhật dự án trình diễn ADAPT–EO đang triển khai do BMT Ltd (Anh) thực hiện. Dự án tích hợp dữ liệu độ sâu và phù sa từ vệ tinh vào hệ thống quản lý luồng hàng hải, nhằm giúp cảng biển xác định nơi cần khảo sát và ưu tiên nạo vét.",
+        "en": "On 21 December 2026, ESA Space Solutions updated ADAPT–EO, an ongoing demonstration project led by UK-based BMT Ltd. It adds satellite-derived depth and suspended sediment information to a port-management toolkit to help operators target surveys and plan dredging."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Công nghệ và công việc hiện tại",
+            "paragraphs": [
+              "Nhóm dự án sử dụng ảnh quang học Copernicus Sentinel-2, kết hợp số liệu thủy đạc đo tại hiện trường và học máy để ước tính độ sâu ở vùng nước phù hợp. Dữ liệu màu đại dương Sentinel-3 hỗ trợ theo dõi chất lơ lửng; tại một số địa điểm, dữ liệu đo cao laser ICESat-2 hỗ trợ kiểm định. Theo ESA, các cảng đối tác đã tổ chức họp khởi động, thu thập dữ liệu đang tiến hành. Tên các cảng chưa được công bố trên trang dự án."
+            ]
+          },
+          {
+            "heading": "Ý nghĩa và giới hạn",
+            "paragraphs": [
+              "Ảnh vệ tinh giúp theo dõi biến động giữa các đợt khảo sát thực địa và có thể hỗ trợ lựa chọn khu vực cần đo kiểm kỹ. Tuy nhiên, độ đục, điều kiện địa phương và sai số mô hình cần được đánh giá. Đây mới là dự án trình diễn đang triển khai; ESA chưa công bố mức tiết kiệm chi phí đã đo được, kết quả thương mại hay đối tác Việt Nam. Các cơ quan cảng biển và nhà nghiên cứu thủy đạc Việt Nam có thể theo dõi phương pháp này, không nên coi nó là công nghệ thay thế khảo sát truyền thống."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Technology and progress",
+            "paragraphs": [
+              "The project combines Copernicus Sentinel-2 imagery with field hydrographic measurements and machine learning to estimate water depth where conditions permit. Sentinel-3 ocean-colour data supplements sediment monitoring, and ICESat-2 laser altimetry supports validation in selected locations. Kick-off meetings with partner ports have taken place and data collection is underway. ESA does not name those ports on the project page."
+            ]
+          },
+          {
+            "heading": "Potential and limitations",
+            "paragraphs": [
+              "Satellite data can help identify changes between field surveys and prioritize sites requiring investigation. Turbidity, local conditions and uncertainty still need assessment, and conventional surveys remain essential. The ongoing demonstration has not yet established measured cost savings, commercial performance or a Vietnamese partner. Vietnam's port authorities and hydrographic researchers may find the approach relevant; it is not a proven replacement for field surveying."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/esa-adapt-eo-theo-doi-boi-lang-cang-bien.svg",
+          "alt": {
+            "vi": "Minh họa biên tập, không phải ảnh sự kiện",
+            "en": "Editorial illustration, not event photography"
+          },
+          "credit": "Verti editorial illustration"
+        }
+      ],
+      "source": {
+        "name": "ESA Space Solutions",
+        "url": "https://business.esa.int/projects/adapt-eo"
+      },
+      "references": []
+    },
+    {
+      "slug": "eth-zurich-quan-tri-du-lieu-nghien-cuu",
+      "category": "cooperation",
+      "date": "2026-12-26",
+      "originalSourceDate": "2026-12-23",
+      "status": "published",
+      "title": {
+        "vi": "ETH Zurich thảo luận cách quản trị dữ liệu nghiên cứu trong thời đại AI",
+        "en": "ETH Zurich discusses research-data stewardship in the age of AI"
+      },
+      "summary": {
+        "vi": "Ngày 23/12/2026, ETH Zurich (Thụy Sĩ) công bố tổng kết hội thảo về quản trị dữ liệu nghiên cứu tổ chức ngày 9/12, với 43 người tham gia gồm nhà khoa học, chuyên gia quản trị dữ liệu và kỹ sư phần mềm nghiên cứu.",
+        "en": "On 23 December 2026, ETH Zurich in Switzerland published a report on its 9 December data stewardship symposium, which brought together 43 researchers, data stewards, research software engineers and institutional partners."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Nội dung chính",
+            "paragraphs": [
+              "Hội thảo tập trung vào chất lượng, khả năng tìm thấy, truy cập, liên thông và tái sử dụng dữ liệu khoa học (FAIR); vai trò của chuyên gia quản trị dữ liệu; cũng như dữ liệu y tế nhạy cảm trong AI, tự động nộp lưu trữ và hạ tầng dữ liệu. Đại diện thư viện, đơn vị công nghệ thông tin và trường đại học thảo luận về hỗ trợ nghiên cứu lâu dài."
+            ]
+          },
+          {
+            "heading": "Ý nghĩa",
+            "paragraphs": [
+              "ETH Library và bộ phận ITS Scientific IT Services tiếp tục hỗ trợ mạng lưới người làm quản trị dữ liệu. Hội thảo thuộc dự án Data Stewardship do chương trình Open Science II của swissuniversities tài trợ. Đây là kinh nghiệm tổ chức ở Thụy Sĩ có thể tham khảo cho các trường và viện nghiên cứu Việt Nam, không phải thông báo tuyển dụng, khoản tài trợ mới hay thỏa thuận hợp tác Việt Nam."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Key discussions",
+            "paragraphs": [
+              "Participants discussed data quality and FAIR data principles (findability, accessibility, interoperability and reusability), professional support for researchers, AI and sensitive health data, automated data deposition and research-data infrastructure. The agenda linked institutional support with sustainable research practice."
+            ]
+          },
+          {
+            "heading": "Relevance",
+            "paragraphs": [
+              "ETH Library and ITS Scientific IT Services continue to support its Data Stewardship Network. The symposium was part of a project funded by swissuniversities' Open Science II programme. The experience may be useful to Vietnam's research institutions; the announcement is not a new funding call, job vacancy or bilateral partnership."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/eth-zurich-quan-tri-du-lieu-nghien-cuu.svg",
+          "alt": {
+            "vi": "Minh họa biên tập, không phải ảnh sự kiện",
+            "en": "Editorial illustration, not event photography"
+          },
+          "credit": "Verti editorial illustration"
+        }
+      ],
+      "source": {
+        "name": "ETH Zurich",
+        "url": "https://blogs.ethz.ch/its/2026/12/23/shaping-the-future-of-data-stewardship-at-eth-zurich/"
+      },
+      "references": []
+    },
+    {
       "slug": "eim1-cap-nhat-kiem-soat-tac-nhan-ai",
       "category": "frontier-tech",
       "date": "2026-12-26",

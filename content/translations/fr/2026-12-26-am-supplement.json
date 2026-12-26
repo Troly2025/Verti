@@ -1,0 +1,46 @@
+{
+  "esa-adapt-eo-theo-doi-boi-lang-cang-bien": {
+    "title": "Les satellites pourraient aider les ports à suivre l’envasement et à planifier le dragage",
+    "summary": "Le 21 décembre 2026, ESA Space Solutions a actualisé le projet de démonstration ADAPT–EO, en cours sous la direction de BMT Ltd au Royaume-Uni. Il intègre des estimations satellitaires de profondeur et des données sur les sédiments en suspension à un outil de gestion portuaire afin de cibler les levés et de planifier le dragage.",
+    "body": [
+      {
+        "heading": "Technologie et avancement",
+        "paragraphs": [
+          "Le projet combine les images de Copernicus Sentinel-2, les mesures hydrographiques de terrain et l’apprentissage automatique pour estimer les profondeurs lorsque les conditions le permettent. Sentinel-3 complète le suivi des sédiments et l’altimétrie laser ICESat-2 contribue à la validation sur certains sites. Des réunions de lancement avec les ports partenaires ont eu lieu et la collecte des données se poursuit. L’ESA ne précise pas le nom de ces ports."
+        ]
+      },
+      {
+        "heading": "Perspectives et limites",
+        "paragraphs": [
+          "Les observations satellitaires peuvent aider à repérer les changements entre deux campagnes de levés. La turbidité, les conditions locales et les incertitudes doivent encore être évaluées. Les mesures hydrographiques restent indispensables. Ce projet de démonstration n’a pas encore établi d’économies mesurées, de résultats commerciaux ni de partenariat vietnamien. Cette approche pourrait intéresser les autorités portuaires et les chercheurs vietnamiens."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration éditoriale, pas une photo de l’événement"
+    ],
+    "referenceLabels": []
+  },
+  "eth-zurich-quan-tri-du-lieu-nghien-cuu": {
+    "title": "L’ETH Zurich examine la gestion des données de recherche à l’ère de l’IA",
+    "summary": "Le 23 décembre 2026, l’ETH Zurich, en Suisse, a publié un compte rendu de son symposium du 9 décembre sur la gestion des données, qui a réuni 43 chercheurs, spécialistes des données, ingénieurs logiciels de recherche et partenaires institutionnels.",
+    "body": [
+      {
+        "heading": "Thèmes abordés",
+        "paragraphs": [
+          "Les discussions ont porté sur la qualité et les principes FAIR (données faciles à trouver, accessibles, interopérables et réutilisables), l’accompagnement des chercheurs, l’IA appliquée aux données de santé sensibles, le dépôt automatisé et les infrastructures de recherche."
+        ]
+      },
+      {
+        "heading": "Intérêt",
+        "paragraphs": [
+          "La bibliothèque de l’ETH et ITS Scientific IT Services soutiennent le réseau de gestionnaires de données. Le symposium s’inscrivait dans un projet financé par le programme Open Science II de swissuniversities. Cette expérience peut intéresser les établissements vietnamiens; il ne s’agit ni d’un nouvel appel à financement ni d’un partenariat bilatéral."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustration éditoriale, pas une photo de l’événement"
+    ],
+    "referenceLabels": []
+  }
+}

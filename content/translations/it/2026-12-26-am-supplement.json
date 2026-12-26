@@ -1,0 +1,46 @@
+{
+  "esa-adapt-eo-theo-doi-boi-lang-cang-bien": {
+    "title": "I satelliti potrebbero aiutare i porti a monitorare i sedimenti e programmare il dragaggio",
+    "summary": "Il 21 dicembre 2026 ESA Space Solutions ha aggiornato ADAPT–EO, un progetto dimostrativo in corso guidato da BMT Ltd, nel Regno Unito. Integra dati satellitari sulla profondità e sui sedimenti in sospensione in una piattaforma di gestione portuale per mirare meglio i rilievi e pianificare il dragaggio.",
+    "body": [
+      {
+        "heading": "Tecnologia e avanzamento",
+        "paragraphs": [
+          "Il progetto combina immagini Copernicus Sentinel-2, rilievi idrografici sul campo e apprendimento automatico per stimare le profondità quando le condizioni lo consentono. Sentinel-3 integra il monitoraggio dei sedimenti e l’altimetria laser ICESat-2 contribuisce alla validazione in alcuni siti. Si sono svolte riunioni iniziali con i porti partner e la raccolta dei dati è in corso. L’ESA non specifica i nomi dei porti."
+        ]
+      },
+      {
+        "heading": "Potenzialità e limiti",
+        "paragraphs": [
+          "Le osservazioni satellitari possono aiutare a rilevare cambiamenti tra le campagne di rilievo. Restano da valutare torbidità, condizioni locali e incertezze; i rilievi idrografici rimangono indispensabili. Il progetto dimostrativo non ha ancora dimostrato risparmi misurati, risultati commerciali o un partenariato vietnamita. L’approccio potrebbe interessare autorità portuali e ricercatori vietnamiti."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione editoriale, non una foto dell’evento"
+    ],
+    "referenceLabels": []
+  },
+  "eth-zurich-quan-tri-du-lieu-nghien-cuu": {
+    "title": "L’ETH di Zurigo discute la gestione dei dati di ricerca nell’era dell’IA",
+    "summary": "Il 23 dicembre 2026 l’ETH di Zurigo, in Svizzera, ha pubblicato un resoconto del simposio sulla gestione dei dati del 9 dicembre, che ha riunito 43 ricercatori, specialisti dei dati, ingegneri software per la ricerca e partner istituzionali.",
+    "body": [
+      {
+        "heading": "Temi principali",
+        "paragraphs": [
+          "Si è discusso di qualità dei dati e principi FAIR (reperibilità, accessibilità, interoperabilità e riutilizzabilità), sostegno ai ricercatori, IA e dati sanitari sensibili, deposito automatizzato e infrastrutture di ricerca."
+        ]
+      },
+      {
+        "heading": "Rilevanza",
+        "paragraphs": [
+          "La biblioteca dell’ETH e ITS Scientific IT Services continuano a sostenere la rete Data Stewardship. Il simposio faceva parte di un progetto finanziato dal programma Open Science II di swissuniversities. L’esperienza può interessare gli istituti di ricerca vietnamiti; non si tratta di un nuovo bando di finanziamento né di un partenariato bilaterale."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrazione editoriale, non una foto dell’evento"
+    ],
+    "referenceLabels": []
+  }
+}
