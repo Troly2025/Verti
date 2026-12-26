@@ -350,13 +350,13 @@
           {
             "heading": "Ngân sách và mốc",
             "paragraphs": [
-              "Trang chính thức nêu ngân sách Pathfinder Open 166 triệu euro và Challenges 82 triệu euro; mỗi dự án có thể nhận đến 4 triệu euro hoặc hơn nếu được giải trình phù hợp. Open gồm mốc giai đoạn 1 ngày 25/02/2027, giai đoạn 2 ngày 16/09/2027; Challenges hạn 29/09/2027. Hồ sơ qua cổng Funding & Tenders của EU; giờ đóng chưa kiểm riêng."
+              "Trang chính thức nêu ngân sách Open 166 triệu euro và Challenges 82 triệu euro; mỗi dự án có thể nhận đến 4 triệu euro hoặc hơn nếu có giải trình phù hợp. Theo chương trình công tác EIC 2027, Open giai đoạn 1 hạn 25/02/2027 lúc 17:00 Brussels/Geneva (23:00 Việt Nam). Giai đoạn 2 chỉ dành cho hồ sơ được mời, hạn 16/09 lúc 17:00 (22:00 Việt Nam). Challenges là đợt riêng, hạn 29/09 lúc 17:00 (22:00 Việt Nam). Nộp qua Funding & Tenders; kiểm tra thông báo mới nhất vì hạn có thể thay đổi."
             ]
           },
           {
             "heading": "Điều kiện không được bỏ qua",
             "paragraphs": [
-              "Open yêu cầu liên danh ít nhất ba pháp nhân độc lập: ít nhất một tại nước thành viên EU và hai pháp nhân khác ở các nước thành viên hoặc nước liên kết Horizon Europe khác nhau. Challenges có phương án riêng cho một hoặc hai đơn vị. Không mặc định tổ chức Việt Nam đủ điều kiện nhận tiền trực tiếp; cần đọc điều kiện từng đề tài trước khi tham gia. Đây là thông tin chương trình, không phải sự kiện trực tuyến hoặc tư vấn nộp hồ sơ cá nhân."
+              "Open thường cần ba pháp nhân độc lập ở ba quốc gia thành viên hoặc liên kết Horizon Europe khác nhau, trong đó ít nhất một nước thành viên EU. Thụy Sĩ là nước liên kết: ví dụ ba đơn vị ở Thụy Sĩ, Pháp và Đức có thể đáp ứng tiêu chí địa lý, còn Thụy Sĩ, Pháp và Việt Nam thì không. Việt Nam thuộc nhóm nước ngoài EU không liên kết thường đủ điều kiện tài trợ, nhưng phải xem điều kiện cụ thể và không được tính vào ba nước tối thiểu. Giai đoạn 1 yêu cầu thư cam kết riêng của từng tổ chức dự kiến trong liên danh; thiếu thư là không đủ điều kiện. Challenges có lựa chọn khác. Đây là thông tin chương trình, không phải kết quả tài trợ."
             ]
           }
         ],
@@ -364,13 +364,13 @@
           {
             "heading": "Funding and dates",
             "paragraphs": [
-              "The official page lists €166 million for Pathfinder Open and €82 million for Challenges, with individual grants of up to €4 million or more if justified. Open has stage-one and stage-two deadlines of 25 February and 16 September 2027; Challenges closes on 29 September 2027. Applications go through the EU Funding & Tenders Portal; exact closing hours have not been independently checked."
+              "The official programme allocates €166 million to Open and €82 million to Challenges, with individual grants of up to €4 million or more if justified. The EIC 2027 work programme sets Open stage 1 on 25 February 2027 at 17:00 Brussels/Geneva (23:00 Vietnam). Stage 2 is invitation-only, with a 16 September deadline at 17:00 (22:00 Vietnam). Challenges is a separate call on 29 September at 17:00 (22:00 Vietnam). Submit through Funding & Tenders and check the latest call notice for changes."
             ]
           },
           {
             "heading": "Eligibility matters",
             "paragraphs": [
-              "Open generally requires at least three independent legal entities: at least one in an EU Member State, and two others established in different Member States or Horizon Europe Associated Countries. Challenges has distinct options for one or two applicants. Do not assume Vietnamese institutions qualify for direct funding; consult the specific call conditions. This is programme information, not an online event or individual application advice."
+              "Open normally requires three independent legal entities in three different EU Member States or Horizon Europe Associated Countries, including at least one EU Member State. Swiss entities can count; independent institutions in Switzerland, France and Germany could meet the geographical minimum, but Switzerland, France and Vietnam alone cannot. Vietnam is a non-associated country generally eligible for funding subject to call-specific conditions; it does not count toward the minimum three. Stage 1 requires a separate commitment letter from every proposed consortium organisation; missing letters make a proposal ineligible. Challenges offers distinct options. This is programme information, not an award."
             ]
           }
         ]
@@ -389,7 +389,36 @@
         "name": "European Innovation Council",
         "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-pathfinder_en?prefLang=sl"
       },
-      "references": []
+      "references": [
+        {
+          "url": "https://eic.ec.europa.eu/document/download/ed9ab103-1ffb-4d5f-a6ad-168ac3b36900_en?filename=EIC-2027-Work-Programme.pdf#page=30",
+          "label": {
+            "vi": "Chương trình công tác EIC 2027, trang 30–31",
+            "en": "EIC 2027 work programme, pp. 30–31"
+          }
+        },
+        {
+          "url": "https://eic.ec.europa.eu/document/download/ed9ab103-1ffb-4d5f-a6ad-168ac3b36900_en?filename=EIC-2027-Work-Programme.pdf#page=37",
+          "label": {
+            "vi": "EIC Challenges, trang 37",
+            "en": "EIC Challenges, p. 37"
+          }
+        },
+        {
+          "url": "https://www.euresearch.ch/en/horizon-europe/innovative-europe/eic-pathfinder-75.html",
+          "label": {
+            "vi": "Euresearch – điều kiện Thụy Sĩ",
+            "en": "Euresearch – Swiss eligibility"
+          }
+        },
+        {
+          "url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/list-3rd-country-participation_horizon-euratom_en.pdf#page=3",
+          "label": {
+            "vi": "Danh sách quốc gia Horizon Europe",
+            "en": "Horizon Europe country list"
+          }
+        }
+      ]
     },
     {
       "slug": "klf17-kich-hoat-gene-phoi-tam-te-bao",
