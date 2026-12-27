@@ -1,0 +1,120 @@
+{
+  "mit-kich-thich-majorana-chuoi-spin-luong-tu": {
+    "title": "Des excitations quantiques dans un aimant pourraient-elles sonder les corrélations à longue distance ?",
+    "summary": "Dans une prépublication arXiv déposée le 24 décembre 2026, deux physiciens du MIT et trois collègues en Russie proposent de créer des excitations de Majorana se propageant dans une chaîne de spins au point critique quantique. Le résultat est théorique, et non une expérimentation sur un dispositif.",
+    "body": [
+      {
+        "heading": "La proposition des chercheurs",
+        "paragraphs": [
+          "Evgeny Pyshkin, Nikolai Pechuritsa, Yaromir Pizanov, Vladislav Poliakov et Leonid Levitov étudient une chaîne de spins d’Ising au point critique. Leurs calculs indiquent qu’une variation locale du champ magnétique peut produire une excitation dont les composantes de Majorana se propagent dans des directions opposées."
+        ]
+      },
+      {
+        "heading": "Intérêt et limites",
+        "paragraphs": [
+          "Dans un modèle continu idéal à température nulle, une commande magnétique adaptée produit une excitation sans nuage supplémentaire d’excitations particule-trou. Les deux composantes restent cohérentes, ce qui pourrait permettre d’étudier les corrélations et l’intrication quantiques à distance. Les auteurs proposent de les transférer dans deux qubits pour les mesurer, sans démonstration expérimentale de cette capture. Le preprint n’établit pas la robustesse dans un matériau réel, à température finie ou dans un dispositif fini, et ne démontre pas un nouvel ordinateur quantique."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Figure 1 théorique des auteurs, pas une expérience réelle"
+    ],
+    "referenceLabels": [
+      "Prépublication intégrale et schémas théoriques",
+      "Licence CC BY 4.0"
+    ]
+  },
+  "mit-sutherland-kiem-chung-lean-bsd-yeu": {
+    "title": "Que montrent 48 vérifications informatiques répétées des preuves formelles d’OpenAI ?",
+    "summary": "Dans un dossier mis à jour le 24 décembre 2026, le mathématicien du MIT Andrew V. Sutherland rapporte que les 48 vérifications formelles de six énoncés ont toutes réussi lors d’une seconde exécution. L’un concerne la forme faible de la conjecture de Birch et Swinnerton-Dyer. Il ne s’agit ni de 48 avis d’experts indépendants ni d’une décision de prix.",
+    "body": [
+      {
+        "heading": "Deux exécutions des mêmes preuves",
+        "paragraphs": [
+          "Le dossier porte sur cinq énoncés du dépôt OpenAI et un sixième extrait par le vérificateur, relatif à l’hypothèse de Riemann pour les courbes elliptiques. Huit contrôles par énoncé, soit 48 au total, ont réussi le 20 décembre. Le 24 décembre, ils ont été répétés sur des machines isolées, créées après suppression des machines de compilation, dans des zones distinctes de l’infrastructure cloud. Tous ont de nouveau réussi sur des exports de preuves et d’énoncés identiques octet par octet."
+        ]
+      },
+      {
+        "heading": "Vérification formelle et reconnaissance académique",
+        "paragraphs": [
+          "Les vérificateurs établissent que les preuves formelles satisfont les énoncés définis dans Lean avec les axiomes listés. Cela ne garantit pas à lui seul que la formalisation couvre tous les aspects d’un énoncé mathématique extérieur. Le dossier concerne la forme faible de la conjecture de Birch et Swinnerton-Dyer sur les rationnels, et non toute la formule forte sur ce corps. Les deux exécutions relèvent du même vérificateur, et non de 96 experts indépendants. La source ne confirme ni l’achèvement d’une évaluation académique par les pairs ni l’attribution d’un prix du millénaire."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial Verti sur les vérifications, pas une photo de laboratoire"
+    ],
+    "referenceLabels": [
+      "Nouvelle vérification distincte des hypothèses de Riemann étendues",
+      "Version du dépôt identifiée dans le rapport"
+    ]
+  },
+  "esa-iride-nimbus-sar-2026-12-28": {
+    "title": "L’Italie prévoit d’ajouter six satellites radar au système d’observation de la Terre IRIDE le 28 décembre",
+    "summary": "L’Agence spatiale européenne (ESA) annonce la retransmission du lancement du 28 décembre 2026. Les six satellites italiens Nimbus à radar à synthèse d’ouverture (SAR) doivent décoller à 10 h 44, heure d’Europe centrale (CET), soit 16 h 44 au Viet Nam, depuis le port spatial de l’Europe en Guyane française.",
+    "body": [
+      {
+        "heading": "Lancement prévu",
+        "paragraphs": [
+          "Il s’agirait du septième lancement d’IRIDE depuis janvier 2025. En cas de réussite, le système compterait 45 satellites en orbite. Nimbus SAR étendrait les capacités d’imagerie radar pour suivre notamment les mouvements du sol, les ressources en eau et les littoraux, au service des autorités publiques et de la recherche."
+        ]
+      },
+      {
+        "heading": "Programme IRIDE",
+        "paragraphs": [
+          "IRIDE est un programme national lancé par le gouvernement italien et détenu par l’Agence spatiale italienne (ASI). L’ESA en assure le développement et la coordination avec le soutien de l’ASI et de plus de 70 entreprises italiennes. La responsabilité opérationnelle est progressivement transférée à l’ASI après le développement et la validation. Le budget du programme atteint 1,07 milliard d’euros et 18 des 50 services envisagés au maximum sont déjà accessibles."
+        ]
+      },
+      {
+        "heading": "Horaires et limites",
+        "paragraphs": [
+          "La programmation ESA publiée le 23 décembre et vérifiée sur Web TV le 27 indique : direct à 10 h 25 CET (16 h 25 au Viet Nam), décollage à 10 h 44 (16 h 44), séparation entre 11 h 54 et 12 h 32 (17 h 54–18 h 32), fin à 12 h 43 (18 h 43). L’horaire peut évoluer. Le succès du lancement et les performances après mise en orbite ne sont pas encore confirmés."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Archive NASA du lancement de Landsat 9 en 2021, pas IRIDE"
+    ],
+    "referenceLabels": [
+      "ESA Web TV",
+      "Programme ESA IRIDE",
+      "Source de l’image d’archives NASA"
+    ]
+  },
+  "trung-quoc-ba-du-thao-tieu-chuan-pin-lithium-wto-2397-2399": {
+    "title": "La Chine propose trois normes nationales obligatoires sur la sécurité et le codage des batteries au lithium",
+    "summary": "Le 22 décembre 2026, la Chine a notifié à l’OMC trois projets de normes nationales obligatoires concernant les batteries au lithium. Les observations sont attendues jusqu’au 20 février 2027. Aucune n’est encore en vigueur.",
+    "body": [
+      {
+        "heading": "Classement et évaluation de sécurité",
+        "paragraphs": [
+          "G/TBT/N/CHN/2397 concerne la classification de sécurité des cellules lithium-ion individuelles, et non des blocs-batteries. La notification 2398 propose des méthodes d’évaluation, des exigences et des essais pour les blocs et systèmes de batteries rechargeables au lithium destinés au stockage d’électricité."
+        ]
+      },
+      {
+        "heading": "Codes d’identification et exclusions",
+        "paragraphs": [
+          "La notification 2399 propose des règles de classification, de structure et de marquage des codes, des cellules aux systèmes. Le projet de codage prévoit des exclusions pour certaines batteries de puissance: motos et cyclomoteurs électriques, ainsi que batteries de traction automobile, dans les catégories concernées. Les champs d’application diffèrent."
+        ]
+      },
+      {
+        "heading": "Statut des projets",
+        "paragraphs": [
+          "La SAMR indique que les trois projets sont en consultation, avec mise en œuvre prévue 12 mois après publication. Pour 2398 et 2399, la date d’adoption demeure indéterminée; 2399 remplacerait GB/T 45565-2025. Ce sont des projets à suivre, pas des obligations déjà applicables."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Montage de batterie illustratif, pas un laboratoire chinois"
+    ],
+    "referenceLabels": [
+      "WTO ePing index CHN/2397–2399",
+      "WTO G/TBT/N/CHN/2398",
+      "WTO G/TBT/N/CHN/2399",
+      "SAMR 2397 project scope",
+      "SAMR mandatory national standard project 20254989-Q-339 (2398)",
+      "SAMR mandatory national standard project 20261952-Q-339 (2399)",
+      "Source de l’image illustrative"
+    ]
+  }
+}

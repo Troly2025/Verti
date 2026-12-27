@@ -1,0 +1,120 @@
+{
+  "mit-kich-thich-majorana-chuoi-spin-luong-tu": {
+    "title": "Können Quantenanregungen in einem Magneten weitreichende Korrelationen untersuchen?",
+    "summary": "In einem am 24. Dezember 2026 eingereichten arXiv-Preprint schlagen zwei MIT-Physiker und drei Kollegen in Russland vor, sich ausbreitende Majorana-Anregungen in einer quantenkritischen Spinkette zu erzeugen. Das Ergebnis ist theoretisch, kein Geräteexperiment.",
+    "body": [
+      {
+        "heading": "Der Forschungsvorschlag",
+        "paragraphs": [
+          "Evgeny Pyshkin, Nikolai Pechuritsa, Yaromir Pizanov, Vladislav Poliakov und Leonid Levitov untersuchen eine kritische Ising-Spinkette. Nach ihren Berechnungen kann eine lokale Änderung des Magnetfeldes eine Anregung erzeugen, deren Majorana-Komponenten sich in entgegengesetzte Richtungen ausbreiten."
+        ]
+      },
+      {
+        "heading": "Potenzial und Grenzen",
+        "paragraphs": [
+          "Im idealen Kontinuumsmodell bei Temperatur null erzeugt eine passend geformte magnetische Ansteuerung eine Anregung ohne eine zusätzliche Wolke von Teilchen-Loch-Anregungen. Die beiden Komponenten bleiben kohärent und könnten als Sonde für weitreichende Quantenkorrelationen und Verschränkung dienen. Die Autoren schlagen vor, sie zur Messung in zwei Qubits einzufangen, haben diesen Schritt aber nicht experimentell nachgewiesen. Der Preprint zeigt weder die Robustheit in realen Materialien, bei endlicher Temperatur oder in endlichen Geräten noch einen neuen Quantencomputer."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Theoretische Abbildung 1 der Autoren, kein reales Experiment"
+    ],
+    "referenceLabels": [
+      "Vollständiger Preprint und theoretische Abbildungen",
+      "CC-BY-4.0-Lizenz"
+    ]
+  },
+  "mit-sutherland-kiem-chung-lean-bsd-yeu": {
+    "title": "Was zeigen 48 wiederholte maschinelle Prüfungen formaler OpenAI-Beweise?",
+    "summary": "In einem am 24. Dezember 2026 aktualisierten Prüfbericht meldet der MIT-Mathematiker Andrew V. Sutherland, dass sämtliche 48 formalen Prüfungen von sechs Aufgaben beim zweiten Durchlauf bestanden wurden. Eine betrifft die schwache Form der Birch-und-Swinnerton-Dyer-Vermutung. Das sind weder 48 unabhängige Gutachten noch eine Preisentscheidung.",
+    "body": [
+      {
+        "heading": "Zwei Durchläufe derselben Beweise",
+        "paragraphs": [
+          "Der Bericht umfasst fünf Aufgaben aus dem OpenAI-Repository und eine sechste, die der Prüfer zur Riemann-Hypothese für elliptische Kurven extrahiert hat. Acht Prüfungen pro Aufgabe, insgesamt 48, waren am 20. Dezember erfolgreich. Am 24. Dezember wurden sie auf isolierten Prüfmaschinen wiederholt, die erst nach der Löschung der Build-Maschinen in anderen Cloud-Verfügbarkeitszonen eingerichtet worden waren. Alle Prüfungen bestanden erneut mit byteidentischen Beweis- und Aufgabenexporten."
+        ]
+      },
+      {
+        "heading": "Formale Prüfung ist keine endgültige akademische Anerkennung",
+        "paragraphs": [
+          "Die Prüfprogramme stellen fest, dass die formalen Beweise den in Lean definierten Aufgabenstellungen mit den aufgeführten Axiomen entsprechen. Das allein belegt nicht, dass die Formalisierung alle Aspekte einer externen mathematischen Aussage erfasst. Der Bericht betrifft die schwache Form der Birch-und-Swinnerton-Dyer-Vermutung über den rationalen Zahlen, nicht die vollständige starke Formel über diesem Körper. Beide Durchläufe stammen vom selben Prüfer, nicht von 96 unabhängigen Gutachtern. Die Quelle bestätigt weder abgeschlossene Begutachtung noch einen Millennium-Preis."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Verti-Redaktionsgrafik zu maschinellen Prüfungen, kein Laborfoto"
+    ],
+    "referenceLabels": [
+      "Separate Wiederholungsprüfung zur erweiterten Riemann-Hypothese",
+      "Im Prüfbericht genannter Repository-Stand"
+    ]
+  },
+  "esa-iride-nimbus-sar-2026-12-28": {
+    "title": "Italien plant für den 28. Dezember sechs weitere Radarsatelliten für das Erdbeobachtungssystem IRIDE",
+    "summary": "Die Europäische Weltraumorganisation (ESA) kündigte die Liveübertragung des Starts am 28. Dezember 2026 an. Sechs italienische Nimbus-Satelliten mit Radar mit synthetischer Apertur (SAR) sollen um 10:44 Uhr MEZ (16:44 Uhr in Vietnam) vom europäischen Weltraumbahnhof in Französisch-Guayana abheben.",
+    "body": [
+      {
+        "heading": "Geplanter Start",
+        "paragraphs": [
+          "Es wäre der siebte IRIDE-Start seit Januar 2025. Bei Erfolg würden sich insgesamt 45 Satelliten des Systems im Orbit befinden. Die Nimbus-Satelliten sollen die Radarbildgebung für die Beobachtung von Bodenbewegungen, Wasserressourcen und Küstengebieten verbessern, unter anderem für öffentliche Dienste und Forschung."
+        ]
+      },
+      {
+        "heading": "IRIDE-Programm",
+        "paragraphs": [
+          "IRIDE ist ein staatliches Programm Italiens im Eigentum der italienischen Weltraumagentur ASI. ESA entwickelt und koordiniert es mit Unterstützung von ASI und über 70 italienischen Unternehmen. Nach Entwicklung und Validierung übernimmt ASI schrittweise den Betrieb. Das Budget des Gesamtprogramms beträgt 1,07 Milliarden Euro; 18 von bis zu 50 geplanten Diensten sind bereits zugänglich."
+        ]
+      },
+      {
+        "heading": "Sendezeiten und Grenzen",
+        "paragraphs": [
+          "ESA-Ankündigung vom 23. Dezember, Web-TV-Plan am 27. Dezember geprüft: Sendebeginn 10:25 MEZ (16:25 Vietnam), Start 10:44 (16:44), Abtrennung 11:54–12:32 (17:54–18:32), Sendeschluss 12:43 (18:43). Zeitplan vorbehaltlich Änderungen. Start und Leistung der Satelliten nach dem Start wurden zum Redaktionszeitpunkt noch nicht bestätigt."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "NASA-Archivbild des Landsat-9-Starts 2021, nicht IRIDE"
+    ],
+    "referenceLabels": [
+      "ESA Web TV",
+      "ESA-IRIDE-Programm",
+      "NASA-Archivbildquelle"
+    ]
+  },
+  "trung-quoc-ba-du-thao-tieu-chuan-pin-lithium-wto-2397-2399": {
+    "title": "China schlägt drei verbindliche nationale Normen für Sicherheit und Kennzeichnung von Lithiumbatterien vor",
+    "summary": "Am 22. Dezember 2026 meldete China der WTO drei geplante verbindliche nationale Normen für Lithiumbatterien. Stellungnahmen sind bis zum 20. Februar 2027 möglich. Keine der Normen ist bereits in Kraft.",
+    "body": [
+      {
+        "heading": "Sicherheitseinstufung und Bewertung",
+        "paragraphs": [
+          "G/TBT/N/CHN/2397 betrifft die Sicherheitsklassifizierung einzelner Lithium-Ionen-Zellen, nicht Batteriepakete. 2398 sieht Bewertungsmethoden, Anforderungen und Prüfungen für wiederaufladbare Lithiumbatteriepakete und Paketsysteme zur Stromspeicherung vor."
+        ]
+      },
+      {
+        "heading": "Kennzeichnungscodes und Ausnahmen",
+        "paragraphs": [
+          "2399 legt vorgeschlagene Regeln für Klassifizierung, Aufbau und Kennzeichnung von Identifikationscodes fest, von einzelnen Zellen bis zu Batteriesystemen. Der Kennzeichnungsentwurf nimmt bestimmte Antriebsbatterien aus: elektrische Motorräder und Mopeds sowie Traktionsbatterien von Automobilen in den betreffenden Kategorien. Die Geltungsbereiche der Entwürfe sind nicht identisch."
+        ]
+      },
+      {
+        "heading": "Stand der Entwürfe",
+        "paragraphs": [
+          "Laut SAMR befinden sich alle drei in der Konsultationsphase; die Umsetzung ist 12 Monate nach Veröffentlichung geplant. Bei 2398 und 2399 ist das Annahmedatum noch offen; 2399 würde GB/T 45565-2025 vollständig ersetzen. Es handelt sich um geplante Vorschriften, nicht schon geltende Pflichten."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Illustrative Batteriemontage, kein chinesisches Prüflabor"
+    ],
+    "referenceLabels": [
+      "WTO ePing index CHN/2397–2399",
+      "WTO G/TBT/N/CHN/2398",
+      "WTO G/TBT/N/CHN/2399",
+      "SAMR 2397 project scope",
+      "SAMR mandatory national standard project 20254989-Q-339 (2398)",
+      "SAMR mandatory national standard project 20261952-Q-339 (2399)",
+      "Quelle des illustrativen Bildes"
+    ]
+  }
+}

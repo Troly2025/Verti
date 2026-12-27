@@ -1,6 +1,372 @@
 {
   "articles": [
     {
+      "slug": "mit-kich-thich-majorana-chuoi-spin-luong-tu",
+      "category": "future-research",
+      "date": "2026-12-27",
+      "originalSourceDate": "2026-12-24",
+      "status": "published",
+      "title": {
+        "vi": "Có thể dùng kích thích lượng tử trong vật liệu từ để đo tương quan ở khoảng cách xa?",
+        "en": "Could quantum excitations in a magnet probe correlations over long distances?"
+      },
+      "summary": {
+        "vi": "Trong bản thảo arXiv nộp ngày 24/12/2026, nhóm nghiên cứu gồm hai nhà vật lý tại MIT và ba đồng nghiệp ở Nga đề xuất cách tạo kích thích Majorana lan truyền dọc chuỗi spin lượng tử ở điểm tới hạn. Kết quả hiện là lý thuyết, không phải thử nghiệm thiết bị.",
+        "en": "In an arXiv preprint submitted on 24 December 2026, two MIT physicists and three colleagues in Russia propose a way to generate propagating Majorana excitations in a quantum-critical spin chain. The result is theoretical, not a device experiment."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Nhóm nghiên cứu đề xuất điều gì?",
+            "paragraphs": [
+              "Evgeny Pyshkin, Nikolai Pechuritsa, Yaromir Pizanov, Vladislav Poliakov và Leonid Levitov xem xét chuỗi spin mô hình Ising ở điểm tới hạn. Họ tính toán rằng thay đổi từ trường tại một vị trí có thể tạo kích thích lan truyền với các thành phần Majorana chuyển động theo hai hướng."
+            ]
+          },
+          {
+            "heading": "Ý nghĩa và giới hạn",
+            "paragraphs": [
+              "Trong mô hình liên tục lý tưởng ở nhiệt độ bằng 0, sự thay đổi từ trường phù hợp tạo một trạng thái kích thích không kèm đám kích thích hạt–lỗ bổ sung. Hai thành phần có quan hệ pha lượng tử, có thể hỗ trợ khảo sát tương quan và rối lượng tử từ xa. Nhóm còn đề xuất truyền các thành phần này tới hai qubit để đo, nhưng khâu thu nhận chưa được chứng thực thực nghiệm. Bản thảo chưa xác nhận độ bền của phương pháp trong vật liệu thực, nhiệt độ hữu hạn hay thiết bị hữu hạn; chưa chứng minh một máy tính lượng tử mới."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What the researchers propose",
+            "paragraphs": [
+              "Evgeny Pyshkin, Nikolai Pechuritsa, Yaromir Pizanov, Vladislav Poliakov and Leonid Levitov study a critical Ising spin chain. Their calculations indicate that changing the magnetic field at one position can generate a propagating excitation with Majorana components moving in opposite directions."
+            ]
+          },
+          {
+            "heading": "What it might enable, and the limits",
+            "paragraphs": [
+              "In an ideal zero-temperature continuum model, an appropriately shaped magnetic drive produces an excitation without an extra particle–hole excitation cloud. Its two components remain coherent, offering a possible probe of distant quantum correlations and entanglement. The authors propose capturing them in two qubits for measurement, but this capture step is not experimentally demonstrated. The preprint does not establish robustness in actual materials, at finite temperature or in finite devices, and does not demonstrate a new quantum computer."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/mit-majorana-schematic-2026-12-24.png",
+          "alt": {
+            "vi": "Sơ đồ lý thuyết Hình 1 của các tác giả; không phải thí nghiệm thực tế",
+            "en": "Authors’ theoretical Figure 1, not an actual experiment"
+          },
+          "credit": "Evgeny Pyshkin, Nikolai Pechuritsa, Yaromir Pizanov, Vladislav Poliakov and Leonid Levitov, arXiv:2612.41438v1, Fig. 1; CC BY 4.0; SVG rasterized. https://arxiv.org/html/2612.41438v1"
+        }
+      ],
+      "source": {
+        "name": "arXiv preprint 2612.41438v1",
+        "url": "https://arxiv.org/abs/2612.41438"
+      },
+      "references": [
+        {
+          "url": "https://arxiv.org/html/2612.41438v1",
+          "label": {
+            "vi": "Toàn văn nghiên cứu và hình lý thuyết",
+            "en": "Full preprint and theoretical figures"
+          }
+        },
+        {
+          "url": "https://creativecommons.org/licenses/by/4.0/",
+          "label": {
+            "vi": "Giấy phép CC BY 4.0",
+            "en": "CC BY 4.0 licence"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "mit-sutherland-kiem-chung-lean-bsd-yeu",
+      "category": "future-research",
+      "date": "2026-12-27",
+      "originalSourceDate": "2026-12-24",
+      "status": "published",
+      "title": {
+        "vi": "48 phép kiểm tra lặp xác nhận điều gì về chứng minh hình thức của OpenAI?",
+        "en": "What did 48 repeated machine checks establish about OpenAI’s formal proofs?"
+      },
+      "summary": {
+        "vi": "Trong hồ sơ cập nhật ngày 24/12/2026, nhà toán học Andrew V. Sutherland tại MIT báo cáo rằng toàn bộ 48 phép kiểm tra hình thức đối với sáu bài toán đã đạt lần thứ hai. Một bài liên quan dạng yếu của giả thuyết Birch và Swinnerton-Dyer. Đây không phải 48 ý kiến phản biện độc lập, cũng không phải quyết định trao giải.",
+        "en": "In a verification record updated on 24 December 2026, MIT mathematician Andrew V. Sutherland reports that all 48 formal checks of six challenges passed on a second run. One concerns weak Birch and Swinnerton-Dyer. These are not 48 independent peer reviews or a prize decision."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Hai lượt kiểm tra cùng chứng minh",
+            "paragraphs": [
+              "Hồ sơ ghi lại năm nhóm bài toán từ kho mã OpenAI và một bài toán thứ sáu do người kiểm tra tách ra về giả thuyết Riemann cho đường cong elliptic. Mỗi bài toán có 8 phép kiểm tra; toàn bộ 48 phép đạt ngày 20/12. Ngày 24/12, các phép kiểm tra được chạy lại trên máy kiểm tra tách biệt, được tạo sau khi máy xây dựng đã được xóa, thuộc các vùng hạ tầng đám mây khác. Kết quả vẫn đạt với cùng dữ liệu xuất chứng minh và dữ liệu bài toán, giống nhau từng byte."
+            ]
+          },
+          {
+            "heading": "Chứng minh hình thức không đồng nghĩa với công nhận cuối cùng",
+            "paragraphs": [
+              "Các chương trình kiểm tra xác nhận chứng minh hình thức đáp ứng biểu thức bài toán đã được định nghĩa trong Lean và các tiên đề được liệt kê. Điều đó không tự động chứng minh rằng cách hình thức hóa bao trùm đầy đủ mọi phát biểu toán học bên ngoài. Bản ghi nói về dạng yếu của giả thuyết Birch và Swinnerton-Dyer trên số hữu tỉ, không phải toàn bộ công thức mạnh cho trường này. Hai lượt kiểm tra do cùng nhóm kiểm chứng thực hiện, không phải 96 phản biện độc lập. Nguồn không xác nhận đã hoàn thành phản biện học thuật hoặc được trao giải Millennium."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Two runs of the same proofs",
+            "paragraphs": [
+              "The record covers five challenges from OpenAI’s repository and a sixth challenge extracted by the verifier concerning the elliptic-curve Riemann hypothesis. There were eight checks per challenge, and all 48 passed on 20 December. On 24 December the same checks were repeated on isolated machines created after the build machines had been deleted, in different cloud availability zones. All passed again on byte-identical proof and challenge exports."
+            ]
+          },
+          {
+            "heading": "Formal verification is not final academic recognition",
+            "paragraphs": [
+              "The checkers establish that the formal proofs satisfy the challenge statements defined in Lean using the listed axioms. That alone does not establish that the formalization captures every aspect of an external mathematical claim. The record concerns weak Birch and Swinnerton-Dyer over the rational numbers, not the full strong formula over that field. Both runs were carried out by the same verifier, not by 96 independent reviewers. The source does not establish completion of peer review or a Millennium Prize award."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/mit-bsd-machine-checks-2026-12-24.png",
+          "alt": {
+            "vi": "Đồ họa biên tập Verti về kiểm tra máy, không phải ảnh phòng thí nghiệm",
+            "en": "Verti editorial graphic of machine checks, not a laboratory photograph"
+          },
+          "credit": "Original Verti editorial data graphic. Data: Andrew V. Sutherland, MIT. Same exported proof files; not peer review."
+        }
+      ],
+      "source": {
+        "name": "Andrew V. Sutherland, MIT Mathematics",
+        "url": "https://math.mit.edu/~drew/openai-bsd/"
+      },
+      "references": [
+        {
+          "url": "https://math.mit.edu/~drew/erh/",
+          "label": {
+            "vi": "Đối chiếu kiểm tra lặp nhóm giả thuyết Riemann mở rộng",
+            "en": "Separate extended-Riemann verification rerun"
+          }
+        },
+        {
+          "url": "https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2",
+          "label": {
+            "vi": "Bản mã đã xác định trong hồ sơ kiểm tra",
+            "en": "Repository commit identified by the verification report"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "esa-iride-nimbus-sar-2026-12-28",
+      "category": "future-research",
+      "date": "2026-12-27",
+      "originalSourceDate": "2026-12-23",
+      "status": "published",
+      "title": {
+        "vi": "Ý dự kiến bổ sung 6 vệ tinh radar cho hệ thống quan sát Trái Đất IRIDE vào ngày 28/12",
+        "en": "Italy plans to add six radar satellites to its IRIDE Earth observation system on 28 December"
+      },
+      "summary": {
+        "vi": "Cơ quan Vũ trụ châu Âu (ESA) thông báo sẽ phát trực tiếp chuyến phóng ngày 28/12/2026. Sáu vệ tinh Nimbus SAR của Ý dự kiến cất cánh lúc 10:44 giờ Trung Âu, tức 16:44 giờ Việt Nam, từ sân bay vũ trụ châu Âu tại Guyana thuộc Pháp.",
+        "en": "The European Space Agency (ESA) announced live coverage of the 28 December 2026 launch. Six Italian Nimbus synthetic aperture radar (SAR) satellites are scheduled to lift off at 10:44 Central European Time (CET), or 16:44 in Viet Nam, from Europe’s Spaceport in French Guiana."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Chuyến phóng dự kiến",
+            "paragraphs": [
+              "Đây sẽ là lần phóng thứ bảy của chương trình IRIDE kể từ tháng 1/2025. Nếu thành công, số vệ tinh thuộc chương trình trên quỹ đạo sẽ đạt 45. Nimbus SAR bổ sung khả năng quan sát bề mặt bằng radar khẩu độ tổng hợp, hỗ trợ theo dõi biến động mặt đất, tài nguyên nước và vùng ven biển. Các ứng dụng dự kiến phục vụ cơ quan công quyền, nghiên cứu và phát triển kinh tế."
+            ]
+          },
+          {
+            "heading": "Chương trình IRIDE",
+            "paragraphs": [
+              "IRIDE là chương trình quốc gia do Chính phủ Ý khởi xướng, thuộc sở hữu của Cơ quan Vũ trụ Ý (ASI), được ESA phát triển và điều phối với sự hỗ trợ của ASI và hơn 70 doanh nghiệp Ý. Sau giai đoạn phát triển và xác nhận, ASI từng bước tiếp nhận trách nhiệm vận hành. Ngân sách toàn chương trình là 1,07 tỷ EUR; 18 trong số tối đa 50 dịch vụ dự kiến đã có thể tiếp cận."
+            ]
+          },
+          {
+            "heading": "Lịch phát sóng và giới hạn",
+            "paragraphs": [
+              "Lịch ESA ngày 23/12 và Web TV kiểm tra ngày 27/12: phát sóng 10:25 CET (16:25 Việt Nam), dự kiến cất cánh 10:44 CET (16:44), tách vệ tinh 11:54–12:32 CET (17:54–18:32), kết thúc phát sóng 12:43 CET (18:43). Lịch có thể thay đổi. Chưa có xác nhận chuyến phóng thành công tại thời điểm biên tập; không suy diễn hiệu năng của vệ tinh sau phóng."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Planned launch",
+            "paragraphs": [
+              "This is scheduled to be the seventh IRIDE launch since January 2025. A successful mission would bring the system’s orbital tally to 45 satellites. Nimbus SAR extends its radar-imaging capabilities, helping monitor ground movement, water resources and coastlines for public services, research and economic development."
+            ]
+          },
+          {
+            "heading": "IRIDE programme",
+            "paragraphs": [
+              "IRIDE is a national programme initiated by the Italian government and owned by the Italian Space Agency (ASI). ESA develops and coordinates it with ASI and more than 70 Italian companies. Operational responsibility transfers progressively to ASI after development and validation. The programme has a €1.07 billion budget; 18 of its planned maximum 50 services are already accessible."
+            ]
+          },
+          {
+            "heading": "Broadcast schedule and limits",
+            "paragraphs": [
+              "The ESA announcement of 23 December and its Web TV schedule checked on 27 December list coverage at 10:25 CET (16:25 Viet Nam), liftoff at 10:44 CET (16:44), satellite separation at 11:54–12:32 CET (17:54–18:32) and coverage ending at 12:43 CET (18:43). All timings remain subject to change. The launch outcome and post-launch performance have not been confirmed at the time of editing."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/esa-iride-nasa-landsat9-archive-2021.jpg",
+          "alt": {
+            "vi": "Ảnh tư liệu NASA phóng Landsat 9 năm 2021, không phải IRIDE",
+            "en": "NASA archive of the Landsat 9 launch in 2021, not IRIDE"
+          },
+          "credit": "NASA/Kim Shiflett, Landsat 9 launch, 27 September 2021; public domain, resized. Not IRIDE."
+        }
+      ],
+      "source": {
+        "name": "ESA",
+        "url": "https://www.esa.int/it/articoli/about-us/directorates/earth-observation-programmes/iride/watch-live-italy-expands-iride-constellation"
+      },
+      "references": [
+        {
+          "url": "https://watch.esa.int/",
+          "label": {
+            "vi": "ESA Web TV",
+            "en": "ESA Web TV"
+          }
+        },
+        {
+          "url": "https://www.esa.int/missions/about-us/directorates/earth-observation-programmes/iride",
+          "label": {
+            "vi": "Chương trình ESA IRIDE",
+            "en": "ESA IRIDE programme"
+          }
+        },
+        {
+          "url": "https://science.nasa.gov/svs/landsat-9-launch-footage/",
+          "label": {
+            "vi": "Nguồn ảnh tư liệu NASA",
+            "en": "NASA archive image source"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "trung-quoc-ba-du-thao-tieu-chuan-pin-lithium-wto-2397-2399",
+      "category": "wto-news",
+      "date": "2026-12-27",
+      "originalSourceDate": "2026-12-22",
+      "status": "published",
+      "title": {
+        "vi": "Trung Quốc đề xuất 3 tiêu chuẩn bắt buộc về an toàn và mã nhận dạng pin lithium",
+        "en": "China proposes three mandatory national standards for lithium battery safety and coding"
+      },
+      "summary": {
+        "vi": "Ngày 22/12/2026, Trung Quốc thông báo WTO ba dự thảo tiêu chuẩn quốc gia bắt buộc về pin lithium, hạn góp ý 20/02/2027. Các tiêu chuẩn chưa được ban hành.",
+        "en": "On 22 December 2026 China notified the WTO of three proposed mandatory national battery standards. Comments are due on 20 February 2027. None is yet in force."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Phân cấp và đánh giá an toàn",
+            "paragraphs": [
+              "G/TBT/N/CHN/2397 đề xuất đánh giá cấp độ an toàn đối với từng cell pin lithium-ion, không áp dụng cho bộ pin; 2398 đề xuất đánh giá an toàn, yêu cầu và phép thử cho bộ pin và hệ thống bộ pin lithium sạc lại dùng trong lưu trữ điện."
+            ]
+          },
+          {
+            "heading": "Mã nhận dạng và ngoại lệ",
+            "paragraphs": [
+              "2399 đề xuất quy tắc phân loại, cấu trúc và cách thể hiện mã nhận dạng ở nhiều cấp, từ cell đến hệ thống, đối với pin tiêu dùng, một số pin động lực và pin lưu trữ. Dự thảo mã hóa không bao gồm pin kéo ô tô hoặc pin xe máy điện, xe gắn máy điện thuộc nhóm được nêu; phạm vi của các dự thảo khác không đồng nhất."
+            ]
+          },
+          {
+            "heading": "Tình trạng dự thảo",
+            "paragraphs": [
+              "SAMR xác nhận 3 dự án đang lấy ý kiến, dự kiến áp dụng sau công bố 12 tháng. Với 2398–2399 thông báo WTO ghi ngày thông qua chưa xác định; 2399 dự kiến thay thế toàn bộ GB/T 45565-2025. Đây là tín hiệu doanh nghiệp cần theo dõi, không phải quy định đã có hiệu lực."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Safety grading and evaluation",
+            "paragraphs": [
+              "G/TBT/N/CHN/2397 concerns safety grading of individual lithium-ion cells, not packs. 2398 proposes safety evaluation methods, requirements and tests for rechargeable lithium battery packs and pack systems used in electrical energy storage."
+            ]
+          },
+          {
+            "heading": "Identification codes and exclusions",
+            "paragraphs": [
+              "2399 proposes classification, code structure and identification marking from cells to systems for consumer, certain power and storage batteries. The coding proposal excludes batteries for electric motorcycles and mopeds in the specified small-power category and automotive traction batteries in the large-power category; scopes vary by draft."
+            ]
+          },
+          {
+            "heading": "Draft status",
+            "paragraphs": [
+              "SAMR lists all three as under consultation, with planned implementation 12 months after publication. The WTO notices for 2398–2399 leave adoption dates undetermined; 2399 would fully replace GB/T 45565-2025. This is a regulatory development to monitor, not an existing legal obligation."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/china-battery-assembly-illustrative-2025.jpg",
+          "alt": {
+            "vi": "Hình minh họa lắp ráp pin, không phải phòng thí nghiệm Trung Quốc",
+            "en": "Illustrative battery assembly, not a Chinese testing laboratory"
+          },
+          "credit": "Slava Kol / Pexels, 16 October 2025; frame from battery assembly demonstration; Pexels License. Chemistry and location unspecified."
+        }
+      ],
+      "source": {
+        "name": "SAMR",
+        "url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=40B230694FD139D6E06397BE0A0AC15E"
+      },
+      "references": [
+        {
+          "url": "https://eping.wto.org/en/Search/Index?domainIds=1&viewData=+G%2FTBT%2FN%2FCHN%2F2397",
+          "label": {
+            "vi": "WTO ePing index CHN/2397–2399",
+            "en": "WTO ePing index CHN/2397–2399"
+          }
+        },
+        {
+          "url": "https://epingalert.org/viewer/web/viewer.html?file=%2Fen%2FDOL%2FGetDocument%3FdolLink%3DG%2FTBTN26%2FCHN2398%26notificationId%3D122397",
+          "label": {
+            "vi": "WTO G/TBT/N/CHN/2398",
+            "en": "WTO G/TBT/N/CHN/2398"
+          }
+        },
+        {
+          "url": "https://eping.wto.org/viewer/web/viewer.html?file=%2Fen%2FDOL%2FGetDocument%3FdolLink%3DG%2FTBTN26%2FCHN2399%26notificationId%3D122398",
+          "label": {
+            "vi": "WTO G/TBT/N/CHN/2399",
+            "en": "WTO G/TBT/N/CHN/2399"
+          }
+        },
+        {
+          "url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=3D68A98DDE0AAE75E06397BE0A0A9F1A",
+          "label": {
+            "vi": "SAMR 2397 project scope",
+            "en": "SAMR 2397 project scope"
+          }
+        },
+        {
+          "url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=40B230694FD039D6E06397BE0A0A15E",
+          "label": {
+            "vi": "SAMR mandatory national standard project 20254989-Q-339 (2398)",
+            "en": "SAMR mandatory national standard project 20254989-Q-339 (2398)"
+          }
+        },
+        {
+          "url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=4E647EC9002379F3E06397BE0A0A0C66",
+          "label": {
+            "vi": "SAMR mandatory national standard project 20261952-Q-339 (2399)",
+            "en": "SAMR mandatory national standard project 20261952-Q-339 (2399)"
+          }
+        },
+        {
+          "url": "https://www.pexels.com/video/close-up-of-battery-assembly-demonstration-34324860/",
+          "label": {
+            "vi": "Nguồn ảnh minh họa",
+            "en": "Illustrative image source"
+          }
+        }
+      ]
+    },
+    {
       "slug": "esa-bepicolombo-hai-tau-tam-chan-nhiet",
       "category": "future-research",
       "date": "2026-12-27",

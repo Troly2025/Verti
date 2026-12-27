@@ -1,0 +1,120 @@
+{
+  "mit-kich-thich-majorana-chuoi-spin-luong-tu": {
+    "title": "Le eccitazioni quantistiche in un magnete possono sondare correlazioni a lunga distanza?",
+    "summary": "In un preprint arXiv depositato il 24 dicembre 2026, due fisici del MIT e tre colleghi in Russia propongono un metodo per produrre eccitazioni di Majorana in propagazione in una catena di spin al punto critico quantistico. Il risultato è teorico, non una prova su un dispositivo.",
+    "body": [
+      {
+        "heading": "La proposta dei ricercatori",
+        "paragraphs": [
+          "Evgeny Pyshkin, Nikolai Pechuritsa, Yaromir Pizanov, Vladislav Poliakov e Leonid Levitov studiano una catena di spin di Ising al punto critico. I calcoli indicano che una variazione locale del campo magnetico può generare un’eccitazione con componenti di Majorana che si propagano in direzioni opposte."
+        ]
+      },
+      {
+        "heading": "Potenzialità e limiti",
+        "paragraphs": [
+          "In un modello continuo ideale a temperatura zero, un opportuno controllo magnetico genera un’eccitazione senza una nube aggiuntiva di eccitazioni particella-lacuna. Le due componenti restano coerenti e potrebbero sondare correlazioni quantistiche ed entanglement a distanza. Gli autori propongono di trasferirle in due qubit per la misura, ma non dimostrano sperimentalmente questa cattura. Il preprint non dimostra la robustezza in materiali reali, a temperatura finita o in dispositivi finiti, né un nuovo computer quantistico."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Figura teorica 1 degli autori, non un esperimento reale"
+    ],
+    "referenceLabels": [
+      "Preprint integrale e figure teoriche",
+      "Licenza CC BY 4.0"
+    ]
+  },
+  "mit-sutherland-kiem-chung-lean-bsd-yeu": {
+    "title": "Che cosa mostrano 48 verifiche automatiche ripetute delle dimostrazioni formali di OpenAI?",
+    "summary": "In un rapporto aggiornato il 24 dicembre 2026, il matematico del MIT Andrew V. Sutherland riferisce che tutti i 48 controlli formali di sei enunciati hanno avuto esito positivo per la seconda volta. Uno riguarda la forma debole della congettura di Birch e Swinnerton-Dyer. Non si tratta di 48 revisioni indipendenti né di una decisione di assegnazione di un premio.",
+    "body": [
+      {
+        "heading": "Due esecuzioni delle stesse dimostrazioni",
+        "paragraphs": [
+          "Il rapporto riguarda cinque enunciati del repository OpenAI e un sesto estratto dal verificatore sull’ipotesi di Riemann per curve ellittiche. Otto controlli per enunciato, 48 complessivi, hanno avuto esito positivo il 20 dicembre. Il 24 dicembre sono stati ripetuti su macchine isolate create dopo l’eliminazione di quelle di compilazione, in zone distinte dell’infrastruttura cloud. Tutti hanno avuto nuovamente esito positivo con esportazioni di dimostrazioni ed enunciati identiche byte per byte."
+        ]
+      },
+      {
+        "heading": "La verifica formale non equivale al riconoscimento accademico definitivo",
+        "paragraphs": [
+          "I verificatori stabiliscono che le dimostrazioni formali soddisfano gli enunciati definiti in Lean con gli assiomi elencati. Ciò non garantisce da solo che la formalizzazione comprenda ogni aspetto di una tesi matematica esterna. Il rapporto riguarda la forma debole della congettura di Birch e Swinnerton-Dyer sui numeri razionali, non l’intera formula forte sullo stesso campo. Le due esecuzioni fanno capo allo stesso verificatore, non a 96 revisori indipendenti. La fonte non conferma il completamento della revisione accademica tra pari né l’assegnazione di un premio del millennio."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafico editoriale Verti sulle verifiche, non una foto di laboratorio"
+    ],
+    "referenceLabels": [
+      "Ripetizione distinta dei controlli sull’ipotesi di Riemann estesa",
+      "Versione del repository identificata nel rapporto"
+    ]
+  },
+  "esa-iride-nimbus-sar-2026-12-28": {
+    "title": "L’Italia prevede di aggiungere sei satelliti radar al sistema di osservazione della Terra IRIDE il 28 dicembre",
+    "summary": "L’Agenzia spaziale europea (ESA) ha annunciato la diretta del lancio del 28 dicembre 2026. Sei satelliti italiani Nimbus con radar ad apertura sintetica (SAR) dovrebbero decollare alle 10:44 CET, le 16:44 in Vietnam, dallo spazioporto europeo nella Guyana francese.",
+    "body": [
+      {
+        "heading": "Lancio previsto",
+        "paragraphs": [
+          "Sarebbe il settimo lancio del programma IRIDE dal gennaio 2025. In caso di successo, i satelliti del sistema in orbita diventerebbero 45. I Nimbus SAR estenderebbero la capacità di osservare con il radar i movimenti del suolo, le risorse idriche e le coste, a sostegno dei servizi pubblici e della ricerca."
+        ]
+      },
+      {
+        "heading": "Programma IRIDE",
+        "paragraphs": [
+          "IRIDE è un programma nazionale promosso dal governo italiano, di proprietà dell’Agenzia spaziale italiana (ASI). L’ESA lo sviluppa e coordina con il sostegno dell’ASI e di oltre 70 aziende italiane. Dopo sviluppo e validazione la responsabilità operativa passa progressivamente all’ASI. Il bilancio del programma è di 1,07 miliardi di euro; sono già accessibili 18 dei fino a 50 servizi previsti."
+        ]
+      },
+      {
+        "heading": "Orari e limiti",
+        "paragraphs": [
+          "L’annuncio ESA del 23 dicembre e il calendario Web TV verificato il 27 dicembre indicano: diretta alle 10:25 CET (16:25 in Vietnam), decollo alle 10:44 (16:44), separazione tra le 11:54 e le 12:32 (17:54–18:32), fine alle 12:43 (18:43). Gli orari possono cambiare. Il successo del lancio e le prestazioni dei satelliti non sono ancora confermati."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Archivio NASA del lancio Landsat 9 nel 2021, non IRIDE"
+    ],
+    "referenceLabels": [
+      "ESA Web TV",
+      "Programma ESA IRIDE",
+      "Fonte immagine d’archivio NASA"
+    ]
+  },
+  "trung-quoc-ba-du-thao-tieu-chuan-pin-lithium-wto-2397-2399": {
+    "title": "La Cina propone tre norme nazionali obbligatorie per sicurezza e codifica delle batterie al litio",
+    "summary": "Il 22 dicembre 2026 la Cina ha notificato all’OMC tre progetti di norme nazionali obbligatorie sulle batterie al litio. Le osservazioni possono essere presentate entro il 20 febbraio 2027. Nessuna norma è ancora in vigore.",
+    "body": [
+      {
+        "heading": "Classificazione e valutazione di sicurezza",
+        "paragraphs": [
+          "G/TBT/N/CHN/2397 riguarda la classificazione di sicurezza delle singole celle agli ioni di litio, non dei pacchi batteria. La notifica 2398 propone metodi di valutazione, requisiti e prove di sicurezza per pacchi e sistemi di batterie ricaricabili al litio usati per l’accumulo elettrico."
+        ]
+      },
+      {
+        "heading": "Codici di identificazione ed esclusioni",
+        "paragraphs": [
+          "La 2399 propone regole di classificazione, struttura e marcatura dei codici identificativi, dalle celle ai sistemi. Il progetto di codifica esclude determinate batterie di potenza: quelle per motocicli e ciclomotori elettrici e le batterie di trazione automobilistica nelle rispettive categorie. I campi di applicazione non coincidono."
+        ]
+      },
+      {
+        "heading": "Stato delle bozze",
+        "paragraphs": [
+          "La SAMR indica che i tre progetti sono in consultazione, con applicazione prevista 12 mesi dopo la pubblicazione. Per 2398 e 2399 la data di adozione è ancora indeterminata; il 2399 sostituirebbe integralmente GB/T 45565-2025. Sono proposte da monitorare, non obblighi già vigenti."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Assemblaggio illustrativo di batteria, non un laboratorio cinese"
+    ],
+    "referenceLabels": [
+      "WTO ePing index CHN/2397–2399",
+      "WTO G/TBT/N/CHN/2398",
+      "WTO G/TBT/N/CHN/2399",
+      "SAMR 2397 project scope",
+      "SAMR mandatory national standard project 20254989-Q-339 (2398)",
+      "SAMR mandatory national standard project 20261952-Q-339 (2399)",
+      "Fonte immagine illustrativa"
+    ]
+  }
+}
