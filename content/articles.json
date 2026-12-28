@@ -1,6 +1,540 @@
 {
   "articles": [
     {
+      "slug": "wipo-marrakesh-hieu-luc-tho-nhi-ky-2026",
+      "category": "wipo-news",
+      "date": "2026-12-28",
+      "originalSourceDate": "2026-09-28",
+      "status": "published",
+      "title": {
+        "vi": "Từ 28/12, Hiệp ước Marrakesh có hiệu lực với Thổ Nhĩ Kỳ",
+        "en": "The Marrakesh Treaty enters into force for Türkiye on 28 December"
+      },
+      "summary": {
+        "vi": "Thổ Nhĩ Kỳ trở thành bên chịu sự ràng buộc của Hiệp ước Marrakesh từ 28/12/2026. Đây là mốc hiệu lực quốc tế, không phải ngày nộp văn kiện phê chuẩn.",
+        "en": "Türkiye becomes bound by the Marrakesh Treaty on 28 December 2026. This is the effective date, not the date of ratification deposit."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Tạo điều kiện tiếp cận sách",
+            "paragraphs": [
+              "Theo Thông báo Marrakesh số 108 của WIPO, Thổ Nhĩ Kỳ nộp văn kiện phê chuẩn ngày 28/9/2026. Hiệp ước được thông qua ngày 27/6/2013 nhằm tạo điều kiện sản xuất và chuyển giao qua biên giới bản sao tác phẩm ở định dạng dễ tiếp cận cho người mù, người khiếm thị hoặc người gặp khó khăn khi đọc chữ in."
+            ]
+          },
+          {
+            "heading": "Ý nghĩa đối với độc giả",
+            "paragraphs": [
+              "Hiệp ước thiết lập các ngoại lệ và giới hạn quyền tác giả nhằm tháo gỡ trở ngại tiếp cận. Việc có hiệu lực không đồng nghĩa mọi sách lập tức có bản chữ nổi hay âm thanh; khả năng khai thác cụ thể còn phụ thuộc quy định thực thi và nguồn sách sẵn có."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Access to published works",
+            "paragraphs": [
+              "WIPO Notification No. 108 records Türkiye's deposit of its instrument of ratification on 28 September 2026. Adopted in 2013, the treaty facilitates the creation and cross-border exchange of accessible-format copies for people who are blind, visually impaired or otherwise print disabled."
+            ]
+          },
+          {
+            "heading": "What changes for readers?",
+            "paragraphs": [
+              "Copyright limitations and exceptions help remove access barriers. Entry into force does not mean every book immediately has a braille or audio edition; practical access depends on implementation and the works available."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "WIPO Marrakesh Notification No. 108",
+        "url": "https://www.wipo.int/wipolex/en/treaties/notifications/details/treaty_marrakesh_108"
+      },
+      "references": [
+        {
+          "url": "https://www.wipo.int/en/web/marrakesh-treaty",
+          "label": {
+            "vi": "Giới thiệu Hiệp ước Marrakesh",
+            "en": "Marrakesh Treaty overview"
+          }
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/28dec-braille.jpg",
+          "alt": {
+            "vi": "Đọc chữ nổi Braille, ảnh minh họa không phải sự kiện tại Thổ Nhĩ Kỳ",
+            "en": "Reading braille; illustrative archive, not an event in Türkiye"
+          },
+          "credit": "Eddau, Wikimedia Commons, 6 June 2010, CC0 1.0, resized. https://commons.wikimedia.org/wiki/File:IMG_0086_Braille_finger.JPG"
+        }
+      ]
+    },
+    {
+      "slug": "muc-sinh-hoc-giu-hinh-dang-te-bao-phat-trien",
+      "category": "future-research",
+      "date": "2026-12-28",
+      "originalSourceDate": "2026-12-25",
+      "status": "published",
+      "title": {
+        "vi": "Mực sinh học giữ hình dạng khi in mà vẫn cho tế bào phát triển",
+        "en": "A bioink keeps its printed shape while allowing cells to grow"
+      },
+      "summary": {
+        "vi": "Viện Công nghệ Tiên tiến Thâm Quyến giới thiệu nghiên cứu ngày 25/12 về mực sinh học nền polyurethane, công bố trên Advanced Materials ngày 3/12/2026.",
+        "en": "On 25 December, the Shenzhen Institute of Advanced Technology highlighted a polyurethane-based bioink study published in Advanced Materials on 3 December 2026."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Giữ hình dạng và linh hoạt",
+            "paragraphs": [
+              "Mạng phân tử thuận nghịch có thể tái tổ chức sau khi vật liệu được đùn qua đầu in. Viện cho biết mẫu tối ưu giữ 89% hình dạng sau 5 phút, so với 51,6% ở mẫu đối chứng, trước bước gia cường bằng ánh sáng."
+            ]
+          },
+          {
+            "heading": "Từ mô hình tới ứng dụng",
+            "paragraphs": [
+              "Trong khung chứa tế bào gốc trung mô tủy xương người, vật liệu hỗ trợ tế bào sống và phát triển trong bảy ngày; tỷ lệ sống ở mẫu đối chứng giảm còn 28%. Đây là kết quả phòng thí nghiệm, không phải cơ quan cấy ghép hoặc điều trị đã được chứng minh."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Stability and flexibility",
+            "paragraphs": [
+              "A reversible molecular network reorganizes after extrusion. The institute reported 89% shape retention five minutes after printing, compared with 51.6% for the control, before light-induced reinforcement."
+            ]
+          },
+          {
+            "heading": "From laboratory to applications",
+            "paragraphs": [
+              "In scaffolds containing human bone marrow mesenchymal stem cells, the ink supported cell survival and growth over seven days; viability in the control fell to 28%. This is a laboratory study, not an implantable organ or proven therapy."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Chinese Academy of Sciences",
+        "url": "https://english.cas.cn/newsroom/research-news/202612/t20261225_1252876.shtml"
+      },
+      "references": [],
+      "images": [
+        {
+          "src": "/images/28dec-bioprinting.jpg",
+          "alt": {
+            "vi": "Ảnh minh họa đầu in sinh học, không phải thí nghiệm Thâm Quyến",
+            "en": "Illustrative bioprinting head; not the Shenzhen experiment"
+          },
+          "credit": "Philip Ezze / Wikimedia Commons, CC BY-SA 4.0, resized, adaptation CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Bioprinting.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "smm-nam-nhom-gia-vat-lieu-silicon-carbon",
+      "category": "future-research",
+      "date": "2026-12-28",
+      "originalSourceDate": "2026-12-22",
+      "status": "published",
+      "title": {
+        "vi": "Vật liệu điện cực âm silicon–carbon có 5 nhóm báo giá mới",
+        "en": "Five new price categories for silicon–carbon anode materials"
+      },
+      "summary": {
+        "vi": "Shanghai Metals Market (SMM) thông báo áp dụng năm nhóm báo giá vật liệu silicon–carbon nền nhựa từ 25/12/2026.",
+        "en": "Shanghai Metals Market (SMM) announced five categories of resin-based silicon–carbon anode pricing effective 25 December 2026."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Vì sao phân loại giá?",
+            "paragraphs": [
+              "Các nhóm tách theo hình dạng hạt và thị trường: thiết bị tiêu dùng, pin động lực nhỏ, pin động lực và loại hạt gần hình cầu. Chuẩn giá cũ dự kiến được duy trì song song đến 21/3/2027 và ngừng từ 22/3."
+            ]
+          },
+          {
+            "heading": "Tín hiệu thị trường, không phải doanh số",
+            "paragraphs": [
+              "Việc tách giá cho thấy nhu cầu thông tin chi tiết hơn về từng nhóm vật liệu. Thông báo không chứng minh khối lượng bán hàng, hợp đồng mua hay việc triển khai hàng loạt trên xe điện."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Why split the benchmark?",
+            "paragraphs": [
+              "The categories distinguish particle shapes and applications, including consumer devices, small traction batteries and traction batteries. The existing aggregate benchmark is scheduled to run in parallel until 21 March 2027 and end on 22 March."
+            ]
+          },
+          {
+            "heading": "Market signal, not sales",
+            "paragraphs": [
+              "More detailed pricing suggests demand for differentiated market information. The notice does not establish sales volumes, purchase contracts or mass electric-vehicle deployment."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Shanghai Metals Market",
+        "url": "https://news.smm.cn/gonggao/ASOIABNALAZFVDZIS2QEKHKC57CCEAEWKJ57P2I"
+      },
+      "references": [],
+      "images": [
+        {
+          "src": "/images/china-battery-assembly-illustrative-2025.jpg",
+          "alt": {
+            "vi": "Tư liệu minh họa lắp ráp pin, không xác định hóa học",
+            "en": "Illustrative battery assembly, chemistry unspecified"
+          },
+          "credit": "Slava Kol / Pexels, 16 Oct 2025; frame from battery assembly demonstration; Pexels License; chemistry and location unspecified."
+        }
+      ]
+    },
+    {
+      "slug": "darpa-gemstone-tai-tro-nghien-cuu-de-vat-lieu",
+      "category": "future-research",
+      "date": "2026-12-28",
+      "originalSourceDate": "2026-12-02",
+      "status": "published",
+      "title": {
+        "vi": "Hoa Kỳ sắp mở đợt gọi nghiên cứu vật liệu đế bán dẫn",
+        "en": "US funding call for semiconductor substrate materials is scheduled to open"
+      },
+      "summary": {
+        "vi": "Chương trình GEMSTONE của DARPA được thông báo trước ngày 2/12/2026, dự kiến mở 6/1/2027 và đóng 3/2/2027 lúc 12:00 giờ miền Đông Hoa Kỳ (18:00 Genève).",
+        "en": "DARPA pre-released its GEMSTONE topic on 2 December 2026; it is scheduled to open on 6 January 2027 and close on 3 February at noon Eastern Time (18:00 Geneva)."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Tín hiệu về chuỗi cung ứng",
+            "paragraphs": [
+              "Chương trình hướng tới nghiên cứu vật liệu đế silicon carbide và kim cương đơn tinh thể cho các hệ vi điện tử và thiết bị lượng tử. Thông báo xác định sản xuất vật liệu đế trong nước là một nhu cầu nghiên cứu."
+            ]
+          },
+          {
+            "heading": "Không phải khoản tài trợ đã cấp",
+            "paragraphs": [
+              "Đây mới là thông báo chương trình nghiên cứu của một cơ quan quốc phòng Hoa Kỳ, chưa có kết quả trúng tài trợ hay sản phẩm thương mại. Điều kiện tham gia trực tiếp của doanh nghiệp Việt Nam chưa được xác minh."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "A supply-chain research signal",
+            "paragraphs": [
+              "The programme identifies research needs for silicon carbide and single-crystal diamond substrate materials for microelectronics and quantum devices, including domestic material manufacturing."
+            ]
+          },
+          {
+            "heading": "Not an awarded grant",
+            "paragraphs": [
+              "This is a solicitation from a US defence research agency, not an award or a commercial product. Eligibility for firms in Viet Nam has not been verified."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "DARPA SBIR/STTR topics",
+        "url": "https://www.darpa.mil/work-with-us/communities/small-business/sbir-sttr-topics"
+      },
+      "references": [
+        {
+          "url": "https://www.darpa.mil/research/programs/gemstone",
+          "label": {
+            "vi": "Thông tin chương trình",
+            "en": "Program announcement"
+          }
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/28dec-silicon-carbide.jpg",
+          "alt": {
+            "vi": "Tinh thể silicon carbide minh họa, không phải vật liệu chương trình GEMSTONE",
+            "en": "Illustrative silicon carbide crystal, not a GEMSTONE sample"
+          },
+          "credit": "dokola / Wikimedia Commons, 1 Feb 2013, CC0 1.0, resized. https://commons.wikimedia.org/wiki/File:Silicon_carbide.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "openai-bsd-manh-ban-thao-25-thang-12",
+      "category": "future-research",
+      "date": "2026-12-28",
+      "originalSourceDate": "2026-12-25",
+      "status": "published",
+      "title": {
+        "vi": "AI tiến thêm một bước với giả thuyết Birch và Swinnerton-Dyer?",
+        "en": "AI takes another step towards the Birch and Swinnerton-Dyer conjecture?"
+      },
+      "summary": {
+        "vi": "OpenAI tại Hoa Kỳ công bố tám bản thảo đề ngày 25/12/2026, mở rộng đề xuất chứng minh trước đó. Đây là tuyên bố nghiên cứu mới, chưa được giới toán học xác nhận là lời giải.",
+        "en": "US-based OpenAI released eight manuscripts dated 25 December 2026, extending its earlier proposed proof. These are new research claims, not an accepted solution."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Tám bản thảo hướng tới điều gì?",
+            "paragraphs": [
+              "Các bản thảo đề xuất xác định cả hạng và hệ số đầu của các hàm L liên quan, đồng thời mở rộng phạm vi tới đa tạp Abel trên trường số. Giả thuyết Birch và Swinnerton-Dyer (BSD) liên hệ tính chất số học của đường cong elliptic với hành vi của hàm L. Dạng mạnh còn đặt ra công thức về hệ số đầu, vượt ra ngoài việc xác định hạng."
+            ]
+          },
+          {
+            "heading": "Không nhầm với lần kiểm chứng dạng yếu",
+            "paragraphs": [
+              "Ngày 23/12, Viện Toán học Clay hoan nghênh đề xuất ngày 19/12 nhưng chưa tuyên bố giải xong bài toán. Các phép kiểm tra hình thức của Andrew Sutherland tại MIT được Verti đưa ngày 27/12 liên quan dạng yếu, không xác nhận tám bản thảo dạng mạnh ngày 25/12. Cần kiểm tra độc lập lập luận và phạm vi định lý; chưa có ngày công nhận chính thức."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What do the eight manuscripts claim?",
+            "paragraphs": [
+              "They propose determining both the rank and the leading coefficient of relevant L-functions and extend the scope to abelian varieties over number fields. Birch and Swinnerton-Dyer links arithmetic properties of elliptic curves to the behaviour of their L-function. Its strong form also specifies a formula for the leading coefficient."
+            ]
+          },
+          {
+            "heading": "Not the earlier weak-form verification",
+            "paragraphs": [
+              "On 23 December the Clay Mathematics Institute welcomed the 19 December proposal but did not declare the problem solved. The formal checks by MIT mathematician Andrew Sutherland covered by Verti on 27 December concerned the weak form, not these new strong-form manuscripts. Independent mathematical scrutiny remains necessary; there is no confirmed acceptance date."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/28dec-bsd-evidence.jpg",
+          "alt": {
+            "vi": "Đồ họa biên tập về 8 bản thảo, không phải ảnh sự kiện",
+            "en": "Editorial graphic about eight manuscripts, not event photography"
+          },
+          "credit": "Original Verti editorial graphic. Sources: OpenAI mathematics release history and Clay Mathematics Institute."
+        }
+      ],
+      "source": {
+        "name": "OpenAI mathematics — release history",
+        "url": "https://github.com/openai/math/blob/main/history.md?ref=anyfeeds"
+      },
+      "references": [
+        {
+          "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+          "label": {
+            "vi": "Bản thảo dạng mạnh trên đường cong elliptic hữu tỉ",
+            "en": "Strong conjecture preprint for elliptic curves over Q"
+          }
+        },
+        {
+          "url": "https://www.claymath.org/news/millennium-prize-problems-update-2/",
+          "label": {
+            "vi": "Thông báo của Viện Toán học Clay ngày 23/12",
+            "en": "Clay Mathematics Institute update, 23 December"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "ai-bo-nho-token-hai-kilobyte",
+      "category": "future-research",
+      "date": "2026-12-28",
+      "originalSourceDate": "2026-12-24",
+      "status": "published",
+      "title": {
+        "vi": "Hai kilobyte cho mỗi token có thể gỡ nút thắt bộ nhớ AI?",
+        "en": "Could two kilobytes per token relieve AI’s memory bottleneck?"
+      },
+      "summary": {
+        "vi": "Bản thảo ngày 24/12/2026 của nhà nghiên cứu Lucian Bicsi báo cáo một cách nén bộ nhớ đệm khóa–giá trị của hai mô hình ngôn ngữ xuống 2 KB cho mỗi token.",
+        "en": "A 24 December 2026 preprint by researcher Lucian Bicsi reports compressing the key-value cache of two language models to a shared representation of 2 KB per token."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Vì sao bộ nhớ đệm quan trọng?",
+            "paragraphs": [
+              "Khi mô hình trả lời một đoạn hội thoại dài, bộ nhớ đệm khóa–giá trị lưu dữ liệu từ các token trước, tránh tính lại nhiều phép toán. Tác giả dùng biểu diễn dùng chung 2 KB/token cho Qwen3-4B và Llama-3.1-8B-Instruct. Trên bộ tăng tốc 24 GB, tác giả báo cáo xử lý tới 64 chuỗi đồng thời, mỗi chuỗi 32.000 token."
+            ]
+          },
+          {
+            "heading": "Điểm số không phải bảo đảm phổ quát",
+            "paragraphs": [
+              "Trên tám nhiệm vụ LongBench, phương pháp giữ được 98,8–99,3% điểm của đối chứng không nén. Đây là kết quả do tác giả báo cáo trong bản thảo, không đồng nghĩa với mức chính xác tuyệt đối hoặc tăng tốc tương ứng trên mọi phần cứng. Cần tái lập độc lập trên mô hình lớn hơn, dữ liệu thực tế và đo tốc độ, độ chính xác."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Why does the cache matter?",
+            "paragraphs": [
+              "When a model handles a long conversation, the key-value cache stores data from earlier tokens to avoid repeating calculations. Bicsi reports a shared 2 KB/token representation for Qwen3-4B and Llama-3.1-8B-Instruct. On a 24 GB accelerator, the experiment reached up to 64 simultaneous sequences of 32,000 tokens each."
+            ]
+          },
+          {
+            "heading": "Benchmark scores are not universal guarantees",
+            "paragraphs": [
+              "Across eight LongBench tasks, the compressed method retained 98.8–99.3% of the uncompressed baseline score. These are author-reported preprint results, not absolute accuracy or evidence of the same acceleration on every device. Independent replication on larger models and real workloads, with separate speed and accuracy measurements, is needed."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/28dec-token-cache.jpg",
+          "alt": {
+            "vi": "Đồ họa biên tập về bộ nhớ, không phải ảnh phần cứng thử nghiệm",
+            "en": "Editorial cache graphic, not a photograph of test hardware"
+          },
+          "credit": "Original Verti editorial graphic. Source: arXiv:2612.40502."
+        }
+      ],
+      "source": {
+        "name": "Lucian Bicsi — The 2KB Token, arXiv:2612.40502",
+        "url": "https://arxiv.org/abs/2612.40502"
+      },
+      "references": [
+        {
+          "url": "https://huggingface.co/papers/2612.40502",
+          "label": {
+            "vi": "Giải thích và liên kết triển khai",
+            "en": "Author explanation and implementation links"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "robot-wam-vla-wedex-do-tin-cay",
+      "category": "future-research",
+      "date": "2026-12-28",
+      "originalSourceDate": "2026-12-24",
+      "status": "published",
+      "title": {
+        "vi": "Robot nên dự đoán thế giới trước khi hành động?",
+        "en": "Should robots predict the world before they act?"
+      },
+      "summary": {
+        "vi": "Ngày 24/12/2026, nhóm Đại học Bắc Kinh, Đại học Khoa học và Công nghệ Phương Nam (Trung Quốc) và Đại học Quốc gia Singapore công bố so sánh mô hình robot. Một đánh giá WEDex riêng trên robot thật cho thấy bài toán độ tin cậy còn khó.",
+        "en": "On 24 December 2026, teams from Peking University and Southern University of Science and Technology in China and the National University of Singapore reported a robotics model comparison. A separate real-robot WEDex evaluation highlights the reliability challenge."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Hai phép thử khác nhau",
+            "paragraphs": [
+              "Mô hình World Action Model (WAM) dựa trên việc dự đoán thế giới vật lý và hành động, trong khi Vision-Language-Action (VLA) gắn đầu vào hình ảnh và ngôn ngữ với hành động. Nhóm báo cáo WAM vượt VLA ở 62/114 nhiệm vụ và hòa 20, trong phép so sánh chỉ dùng hai họ mô hình nền. WEDex của WorldEngine AI (quốc gia chưa xác minh) kiểm tra bảy mô hình trên robot hai tay thật."
+            ]
+          },
+          {
+            "heading": "Độ tin cậy chưa đủ cho mọi nhiệm vụ",
+            "paragraphs": [
+              "Trong WEDex, mô hình tốt nhất đạt tỷ lệ thành công 45,2% với đầy đủ phần mềm điều hành; chỉ năm nhiệm vụ hoàn thành ở tất cả mười lần thử. Không thể so sánh trực tiếp điểm WEDex với 62/114 vì chúng là hai thiết kế đánh giá riêng. Cần kiểm tra khả năng lặp lại, vật thể lạ và môi trường công nghiệp độc lập."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Two distinct evaluations",
+            "paragraphs": [
+              "A World Action Model (WAM) uses predictions of the physical world alongside actions, while a Vision-Language-Action model (VLA) connects visual and language inputs to actions. The team reported WAM outperforming VLA on 62 of 114 tasks, tying on 20, in a comparison involving only two backbone families. WorldEngine AI’s WEDex evaluation (country unverified) tested seven frontier models on a real bimanual robot."
+            ]
+          },
+          {
+            "heading": "Reliability remains a challenge",
+            "paragraphs": [
+              "In WEDex, the best model succeeded in 45.2% of trials under the full software harness; only five tasks succeeded on every one of ten attempts. This score cannot be compared directly with 62/114 because the evaluations use different protocols. Repeatability, unfamiliar objects and independent factory tests are needed."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/28dec-robot-tests.jpg",
+          "alt": {
+            "vi": "Đồ họa đối chiếu hai phép thử riêng biệt",
+            "en": "Editorial graphic separating two experiments"
+          },
+          "credit": "Original Verti editorial graphic, arXiv:2612.41454 and 2612.40532; distinct experiments."
+        }
+      ],
+      "source": {
+        "name": "WAM Beats VLA — arXiv:2612.41454",
+        "url": "https://arxiv.org/html/2612.41454v1"
+      },
+      "references": [
+        {
+          "url": "https://arxiv.org/abs/2612.40532",
+          "label": {
+            "vi": "Bản thảo thử nghiệm riêng WEDex",
+            "en": "Separate WEDex preprint"
+          }
+        },
+        {
+          "url": "https://worldengine.ai/wedex/",
+          "label": {
+            "vi": "Dữ liệu và video khảo sát WEDex",
+            "en": "WEDex trial data and videos"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "fujitsu-google-cloud-cach-ly-chu-quyen-so",
+      "category": "future-research",
+      "date": "2026-12-28",
+      "originalSourceDate": "2026-12-24",
+      "status": "published",
+      "title": {
+        "vi": "Nhật Bản muốn xây dựng đám mây AI cách ly bằng phần cứng nội địa",
+        "en": "Japan plans an isolated AI cloud using domestic hardware"
+      },
+      "summary": {
+        "vi": "Ngày 24/12/2026, Fujitsu (Nhật Bản) công bố thỏa thuận phân phối với Google Cloud (Hoa Kỳ) đối với Google Distributed Cloud air-gapped, hướng tới đánh giá phần cứng của Fujitsu và cung cấp nền tảng năm 2027.",
+        "en": "On 24 December 2026, Japan’s Fujitsu announced a reseller agreement with US-based Google Cloud for Google Distributed Cloud air-gapped, including plans to evaluate Fujitsu hardware and prepare platform delivery in 2027."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Không chỉ đặt dữ liệu trong nước",
+            "paragraphs": [
+              "Đám mây air-gapped là môi trường vận hành cách ly với Internet công cộng. Hai bên dự kiến đánh giá bộ xử lý MONAKA cùng máy chủ MONAKA và PRIMERGY của Fujitsu. Thỏa thuận hướng tới chứng nhận đơn vị vận hành vào mùa thu 2027 và sẵn sàng cung cấp nền tảng vào cuối năm 2027."
+            ]
+          },
+          {
+            "heading": "Từ định hướng tới triển khai thực tế",
+            "paragraphs": [
+              "Chủ quyền số còn liên quan đến quản lý thành phần, xuất xứ phần cứng và quyền vận hành. Thỏa thuận mới thể hiện định hướng và mục tiêu, không xác nhận phần cứng đã đạt hiệu năng, chứng nhận đã hoàn thành hay khách hàng đã triển khai. Cần theo dõi các phép đo suy luận AI độc lập và việc triển khai thực tế."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Beyond data location",
+            "paragraphs": [
+              "An air-gapped cloud operates in an environment isolated from the public Internet. The partners plan to assess Fujitsu’s MONAKA processor and MONAKA and PRIMERGY servers. They aim for operator certification by autumn 2027 and readiness to deliver the platform by the end of that year."
+            ]
+          },
+          {
+            "heading": "From strategic intent to deployment",
+            "paragraphs": [
+              "Digital sovereignty may extend to hardware provenance, component management and local operation. The agreement states targets; it does not establish measured hardware performance, completed certification or customer deployment. Independent AI inference tests and operational deployments remain to be watched."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/28dec-fujitsu-roadmap.jpg",
+          "alt": {
+            "vi": "Đồ họa biên tập về mốc dự kiến, không phải ảnh máy chủ Fujitsu",
+            "en": "Editorial roadmap, not a photo of Fujitsu servers"
+          },
+          "credit": "Original Verti editorial graphic from Fujitsu 24 Dec announcement."
+        }
+      ],
+      "source": {
+        "name": "Fujitsu — sovereign cloud partnership announcement",
+        "url": "https://global.fujitsu/en-global/pr/news/2026/12/24-01"
+      },
+      "references": []
+    },
+    {
       "slug": "mit-kich-thich-majorana-chuoi-spin-luong-tu",
       "category": "future-research",
       "date": "2026-12-27",
