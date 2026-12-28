@@ -1,6 +1,157 @@
 {
   "articles": [
     {
+      "slug": "trung-quoc-du-thao-an-toan-bo-sac-xe-may-dien-chn2401",
+      "category": "wto-news",
+      "date": "2026-12-28",
+      "originalSourceDate": "2026-12-22",
+      "status": "published",
+      "title": {
+        "vi": "Trung Quốc đề xuất tiêu chuẩn an toàn cho bộ sạc xe máy điện",
+        "en": "China proposes safety requirements for electric motorcycle and moped chargers"
+      },
+      "summary": {
+        "vi": "Thông báo WTO G/TBT/N/CHN/2401 ngày 22/12/2026; hạn góp ý 21/01/2027, chưa thông qua.",
+        "en": "WTO notification G/TBT/N/CHN/2401 dated 22 December 2026; comments due 21 January 2027; not adopted."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Phạm vi dự thảo",
+            "paragraphs": [
+              "Ngày 22/12/2026, Trung Quốc thông báo WTO về dự thảo tiêu chuẩn quốc gia đối với bộ sạc xe mô tô, xe gắn máy điện, kể cả dòng xe lai điện. Dự thảo nêu yêu cầu an toàn, phương pháp thử, ghi nhãn, hướng dẫn sử dụng và mã hóa."
+            ]
+          },
+          {
+            "heading": "Thiết bị nào thuộc phạm vi",
+            "paragraphs": [
+              "Gồm bộ sạc tích hợp trên xe và bộ sạc bên ngoài; không bao gồm tủ sạc hoặc đổi pin, trụ sạc và trạm sạc nhanh. Thông báo nêu mã HS 871410 và mục tiêu bảo vệ người tiêu dùng, sức khỏe và an toàn."
+            ]
+          },
+          {
+            "heading": "Hạn góp ý và hiệu lực dự kiến",
+            "paragraphs": [
+              "Hạn góp ý là 21/01/2027; thời điểm dự kiến áp dụng 01/07/2028, ngày thông qua chưa xác định. Chưa phải quy định có hiệu lực. Toàn văn kỹ thuật tiếng Trung chưa được đọc độc lập, nên không suy diễn thông số bắt buộc."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Scope of the proposal",
+            "paragraphs": [
+              "On 22 December 2026, China notified the WTO of a proposed national standard for chargers used with electric motorcycles and mopeds, including hybrid-electric models. The notification covers safety requirements, tests, marking, operating instructions and coding."
+            ]
+          },
+          {
+            "heading": "Devices covered",
+            "paragraphs": [
+              "Both on-board and off-board chargers are included; charging or swapping cabinets, charging piles and fast-charging stations are excluded. The notification identifies HS 871410 and consumer protection, human health and safety objectives."
+            ]
+          },
+          {
+            "heading": "Comment and implementation dates",
+            "paragraphs": [
+              "Comments are due on 21 January 2027. Entry into force is proposed for 1 July 2028; the adoption date remains undecided. This is not an effective rule. The full Chinese technical text has not been independently read, so no mandatory thresholds are inferred."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "WTO ePing — G/TBT/N/CHN/2401",
+        "url": "https://eping.wto.org/viewer/web/viewer.html?file=%2Fen%2FDOL%2FGetDocument%3FdolLink%3DG%2FTBTN26%2FCHN2401%26notificationId%3D122402"
+      },
+      "images": [
+        {
+          "src": "/images/vinfast-klara-charger-2018-archive.jpg",
+          "alt": {
+            "vi": "Bộ sạc xe máy điện VinFast Klara, ảnh minh họa tại Việt Nam năm 2018, không phải sản phẩm được Trung Quốc đánh giá",
+            "en": "VinFast Klara electric motorcycle charger, illustrative 2018 Vietnamese model, not a product evaluated by China"
+          },
+          "credit": "Newone, VinFast Klara battery charger, 24/11/2018, CC BY-SA 4.0, resized and orientation corrected; photo derivative remains CC BY-SA 4.0. Illustrative Vietnamese model, not product assessed under the Chinese draft. https://creativecommons.org/licenses/by-sa/4.0/ ; https://commons.wikimedia.org/wiki/File:Newone_-_VinFast_Klara_battery_charger.jpg"
+        }
+      ],
+      "references": [
+        {
+          "url": "https://members.wto.org/crnattachments/2026/TBT/CHN/26_06763_00_x.pdf",
+          "label": {
+            "vi": "Dự thảo kèm thông báo (tiếng Trung; chưa đọc toàn văn)",
+            "en": "Notified Chinese draft (full technical text not independently read)"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "tranh-chap-ds632-bang-sang-che-thiet-yeu-bao-cao-2027",
+      "category": "wto-news",
+      "date": "2026-12-28",
+      "originalSourceDate": "2026-12-21",
+      "status": "published",
+      "title": {
+        "vi": "DS632: Báo cáo tranh chấp bằng sáng chế thiết yếu EU–Trung Quốc không sớm hơn quý III/2027",
+        "en": "DS632: EU–China standard-essential patent dispute report not expected before Q3 2027"
+      },
+      "summary": {
+        "vi": "Cập nhật tiến độ công khai của WTO ngày 21/12/2026, không phải phán quyết về nội dung.",
+        "en": "A public WTO timetable update dated 21 December 2026, not a ruling on the merits."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Tiến độ Ban hội thẩm",
+            "paragraphs": [
+              "Ngày 21/12/2026, Chủ tịch Ban hội thẩm WTO thông báo lịch làm việc vụ DS632 giữa Liên minh châu Âu và Trung Quốc, liên quan điều khoản cấp phép toàn cầu đối với các danh mục bằng sáng chế thiết yếu để thực hiện tiêu chuẩn. Báo cáo cuối cùng gửi các bên dự kiến không sớm hơn quý III/2027."
+            ]
+          },
+          {
+            "heading": "Công bố và quyền bên thứ ba",
+            "paragraphs": [
+              "Việc lưu hành công khai phụ thuộc vào hoàn tất dịch sang ba ngôn ngữ chính thức của WTO. Vụ việc bắt đầu từ yêu cầu tham vấn của EU ngày 20/01/2025; Ban hội thẩm được thành lập ngày 19/03/2026. Việt Nam và Thụy Sĩ nằm trong số các thành viên bảo lưu quyền bên thứ ba."
+            ]
+          },
+          {
+            "heading": "Điều chưa được kết luận",
+            "paragraphs": [
+              "Thông báo chỉ cập nhật tiến độ tố tụng, chưa có kết luận về nội dung tranh chấp hay ngày công bố chính xác. Không suy diễn kết quả tương lai."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Panel timetable",
+            "paragraphs": [
+              "On 21 December 2026, the WTO panel chair informed the Dispute Settlement Body of the timetable for DS632 between the European Union and China concerning worldwide licensing terms for portfolios of standard-essential patents. The final report to the parties is not expected before the third quarter of 2027."
+            ]
+          },
+          {
+            "heading": "Public circulation and third parties",
+            "paragraphs": [
+              "Public circulation depends on translation into the WTO’s three official languages. The EU requested consultations on 20 January 2025, and the panel was established on 19 March 2026. Viet Nam and Switzerland are among the members that reserved third-party rights."
+            ]
+          },
+          {
+            "heading": "What remains unresolved",
+            "paragraphs": [
+              "The notice concerns procedure only. It establishes neither a finding on the merits nor an exact public circulation date. No future outcome can be inferred."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "WTO — DS632",
+        "url": "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds632_e.htm"
+      },
+      "images": [
+        {
+          "src": "/images/wto-hq-2020-archive.jpg",
+          "alt": {
+            "vi": "Trụ sở WTO tại Geneva, ảnh tư liệu năm 2020, không phải phiên DS632",
+            "en": "WTO headquarters in Geneva, 2020 archival photograph, not the DS632 proceeding"
+          },
+          "credit": "Guilhem Vellut, 18/10/2020, CC BY 2.0 (resized, illustrative archive, not the DS632 proceeding). https://creativecommons.org/licenses/by/2.0/ ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:WTO_@_Parc_William_Rappard_@_Genève_(50632005518).jpg"
+        }
+      ]
+    },
+    {
       "slug": "wipo-marrakesh-hieu-luc-tho-nhi-ky-2026",
       "category": "wipo-news",
       "date": "2026-12-28",
@@ -27158,6 +27309,12 @@
             "paragraphs": [
               "Lệ phí vẫn thanh toán cho cơ quan Canada theo phương thức được chấp nhận, và các yêu cầu nộp đơn không đổi. WIPO và phía Canada công bố các buổi hướng dẫn bằng tiếng Anh và tiếng Pháp trước ngày chuyển đổi."
             ]
+          },
+          {
+            "heading": "Cập nhật 28/12/2026: chuyển đổi và hướng dẫn",
+            "paragraphs": [
+              "Lưu ý chuyển đổi: người dự định nộp đơn qua cổng nộp PCT cũ của CIPO cần hoàn tất việc nộp qua cổng này chậm nhất ngày 17/01/2027. Từ ngày 18/01, nộp trực tiếp qua ePCT hoặc bằng bản giấy. Đây là mốc chuyển đổi kênh nộp, không phải hạn nộp đơn sáng chế. Phí vẫn nộp cho CIPO qua biểu mẫu liên hệ chung về sáng chế; tài liệu sau khi nộp chuyển qua ePCT. WIPO tổ chức hướng dẫn miễn phí tiếng Anh ngày 12–13/01 và tiếng Pháp ngày 14–15/01, 15:00–16:00 giờ Geneva (21:00–22:00 giờ Việt Nam)."
+            ]
           }
         ],
         "en": [
@@ -27171,6 +27328,12 @@
             "heading": "What stays the same",
             "paragraphs": [
               "Fees still go to the Canadian office through its accepted payment methods, and filing requirements are unchanged. WIPO and Canada have announced English- and French-language webinars before the transition."
+            ]
+          },
+          {
+            "heading": "Update 28 December 2026: transition and workshops",
+            "paragraphs": [
+              "Transition reminder: applicants planning to use CIPO’s former PCT filing portal need to finish through that portal by 17 January 2027. From 18 January, file directly in ePCT or on paper. This is a channel change, not a patent filing deadline. Fees remain payable to CIPO via its patents general correspondence form; post-filing documents go through ePCT. WIPO’s free workshops run 12–13 January in English and 14–15 January in French, 15:00–16:00 Geneva (21:00–22:00 Vietnam)."
             ]
           }
         ]
@@ -27189,6 +27352,15 @@
             "en": "Direct filing through ePCT"
           },
           "credit": "Đồ họa gốc / Original graphic: VERTI"
+        }
+      ],
+      "references": [
+        {
+          "url": "https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/coming-2027-simpler-way-file-pct-applications",
+          "label": {
+            "vi": "Thông báo CIPO ngày 30/11/2026",
+            "en": "CIPO notice of 30 November 2026"
+          }
         }
       ]
     },
