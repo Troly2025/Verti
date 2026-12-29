@@ -50,13 +50,13 @@
     ]
   },
   "esa-iride-nimbus-sar-2026-12-28": {
-    "title": "Italien plant für den 28. Dezember sechs weitere Radarsatelliten für das Erdbeobachtungssystem IRIDE",
-    "summary": "Die Europäische Weltraumorganisation (ESA) kündigte die Liveübertragung des Starts am 28. Dezember 2026 an. Sechs italienische Nimbus-Satelliten mit Radar mit synthetischer Apertur (SAR) sollen um 10:44 Uhr MEZ (16:44 Uhr in Vietnam) vom europäischen Weltraumbahnhof in Französisch-Guayana abheben.",
+    "title": "Italien ergänzt sein Erdbeobachtungssystem IRIDE am 28. Dezember um sechs Nimbus-SAR-Radarsatelliten",
+    "summary": "Aktualisierung vom 28. Dezember 2026: Die Europäische Weltraumorganisation (ESA) bestätigt den erfolgreichen Start von sechs italienischen Nimbus-Satelliten mit Radar mit synthetischer Apertur (SAR) an Bord einer Vega-C vom europäischen Weltraumbahnhof in Französisch-Guayana. Damit befinden sich insgesamt 45 IRIDE-Satelliten im Orbit.",
     "body": [
       {
-        "heading": "Geplanter Start",
+        "heading": "Erfolgreicher Start",
         "paragraphs": [
-          "Es wäre der siebte IRIDE-Start seit Januar 2025. Bei Erfolg würden sich insgesamt 45 Satelliten des Systems im Orbit befinden. Die Nimbus-Satelliten sollen die Radarbildgebung für die Beobachtung von Bodenbewegungen, Wasserressourcen und Küstengebieten verbessern, unter anderem für öffentliche Dienste und Forschung."
+          "Dies war der siebte IRIDE-Start seit Januar 2025. Laut ESA wurden die sechs Nimbus-SAR-Satelliten in eine Umlaufbahn in rund 550 km Höhe gebracht; damit stieg die Gesamtzahl im Orbit auf 45. Das Radar mit synthetischer Apertur unterstützt die Beobachtung der Erdoberfläche, etwa von Bodenbewegungen, Wasserressourcen und Küstengebieten."
         ]
       },
       {
@@ -66,9 +66,9 @@
         ]
       },
       {
-        "heading": "Sendezeiten und Grenzen",
+        "heading": "Bestätigung und Grenzen",
         "paragraphs": [
-          "ESA-Ankündigung vom 23. Dezember, Web-TV-Plan am 27. Dezember geprüft: Sendebeginn 10:25 MEZ (16:25 Vietnam), Start 10:44 (16:44), Abtrennung 11:54–12:32 (17:54–18:32), Sendeschluss 12:43 (18:43). Zeitplan vorbehaltlich Änderungen. Start und Leistung der Satelliten nach dem Start wurden zum Redaktionszeitpunkt noch nicht bestätigt."
+          "Die ESA-Bestätigung vom 28. Dezember ersetzt den am 23. Dezember veröffentlichten vorläufigen Startplan. Der erfolgreiche Start und die Anzahl der Satelliten im Orbit sind bestätigt. Daraus folgt jedoch nicht, dass alle sechs neuen Satelliten vollständig betriebsbereit sind oder kommerzielle Dienste erbringen. Das NASA-Archivbild zeigt den Landsat-9-Start 2021, nicht IRIDE."
         ]
       }
     ],
@@ -78,7 +78,8 @@
     "referenceLabels": [
       "ESA Web TV",
       "ESA-IRIDE-Programm",
-      "NASA-Archivbildquelle"
+      "NASA-Archivbildquelle",
+      "ESA: Ankündigung vor dem Start vom 23. Dezember"
     ]
   },
   "trung-quoc-ba-du-thao-tieu-chuan-pin-lithium-wto-2397-2399": {

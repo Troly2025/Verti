@@ -50,13 +50,13 @@
     ]
   },
   "esa-iride-nimbus-sar-2026-12-28": {
-    "title": "L’Italia prevede di aggiungere sei satelliti radar al sistema di osservazione della Terra IRIDE il 28 dicembre",
-    "summary": "L’Agenzia spaziale europea (ESA) ha annunciato la diretta del lancio del 28 dicembre 2026. Sei satelliti italiani Nimbus con radar ad apertura sintetica (SAR) dovrebbero decollare alle 10:44 CET, le 16:44 in Vietnam, dallo spazioporto europeo nella Guyana francese.",
+    "title": "L’Italia aggiunge sei satelliti radar Nimbus SAR al sistema di osservazione della Terra IRIDE il 28 dicembre",
+    "summary": "Aggiornamento del 28 dicembre 2026: l’Agenzia spaziale europea (ESA) conferma il lancio riuscito di sei satelliti italiani Nimbus con radar ad apertura sintetica (SAR) a bordo di Vega-C, dallo spazioporto europeo nella Guyana francese. IRIDE conta ora 45 satelliti in orbita.",
     "body": [
       {
-        "heading": "Lancio previsto",
+        "heading": "Lancio riuscito",
         "paragraphs": [
-          "Sarebbe il settimo lancio del programma IRIDE dal gennaio 2025. In caso di successo, i satelliti del sistema in orbita diventerebbero 45. I Nimbus SAR estenderebbero la capacità di osservare con il radar i movimenti del suolo, le risorse idriche e le coste, a sostegno dei servizi pubblici e della ricerca."
+          "È il settimo lancio di IRIDE dal gennaio 2025. Secondo l’ESA, i sei satelliti Nimbus SAR sono stati immessi in orbita a un’altitudine di circa 550 km, portando a 45 il totale dei satelliti IRIDE in orbita. Il radar ad apertura sintetica contribuisce all’osservazione della superficie terrestre, compresi i movimenti del suolo, le risorse idriche e le coste."
         ]
       },
       {
@@ -66,9 +66,9 @@
         ]
       },
       {
-        "heading": "Orari e limiti",
+        "heading": "Conferma e limiti",
         "paragraphs": [
-          "L’annuncio ESA del 23 dicembre e il calendario Web TV verificato il 27 dicembre indicano: diretta alle 10:25 CET (16:25 in Vietnam), decollo alle 10:44 (16:44), separazione tra le 11:54 e le 12:32 (17:54–18:32), fine alle 12:43 (18:43). Gli orari possono cambiare. Il successo del lancio e le prestazioni dei satelliti non sono ancora confermati."
+          "La conferma dell’ESA del 28 dicembre sostituisce il calendario di lancio previsto pubblicato il 23 dicembre. Il successo del lancio e il numero dei satelliti in orbita sono confermati, ma ciò non dimostra che tutti e sei i nuovi satelliti siano pienamente operativi o forniscano servizi commerciali. L’immagine illustrativa è un archivio NASA del lancio di Landsat 9 nel 2021, non di IRIDE."
         ]
       }
     ],
@@ -78,7 +78,8 @@
     "referenceLabels": [
       "ESA Web TV",
       "Programma ESA IRIDE",
-      "Fonte immagine d’archivio NASA"
+      "Fonte immagine d’archivio NASA",
+      "ESA: annuncio del 23 dicembre prima del lancio"
     ]
   },
   "trung-quoc-ba-du-thao-tieu-chuan-pin-lithium-wto-2397-2399": {

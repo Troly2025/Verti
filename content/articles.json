@@ -1,6 +1,681 @@
 {
   "articles": [
     {
+      "slug": "aws-bedrock-managed-agents-openai-preview",
+      "category": "future-research",
+      "date": "2026-12-29",
+      "originalSourceDate": "2026-12-28",
+      "status": "published",
+      "title": {
+        "vi": "AWS thử nghiệm dịch vụ đám mây quản lý tác nhân OpenAI",
+        "en": "AWS previews managed cloud infrastructure for OpenAI agents"
+      },
+      "summary": {
+        "vi": "AWS giới thiệu phiên bản thử nghiệm của Amazon Bedrock Managed Agents for OpenAI ngày 28/12/2026, với khả năng lưu trạng thái phiên và thực thi công cụ trên hạ tầng do khách hàng kiểm soát.",
+        "en": "On 28 December 2026, AWS introduced a preview of Amazon Bedrock Managed Agents for OpenAI, with session-state management and tool execution on customer-controlled infrastructure."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Cách tổ chức hạ tầng",
+            "paragraphs": [
+              "AWS cho biết hệ thống chạy bộ điều phối Codex, suy luận mô hình và lưu trạng thái phiên trên Amazon Bedrock. Việc thực thi công cụ diễn ra trên tài nguyên tính toán do khách hàng kiểm soát, với quyền truy cập được quản lý bằng IAM. Dịch vụ cũng hỗ trợ sử dụng tác nhân phụ tùy chọn."
+            ]
+          },
+          {
+            "heading": "Giới hạn của đợt thử nghiệm",
+            "paragraphs": [
+              "Đây là bản thử nghiệm tại một số khu vực, chưa phải dịch vụ phổ biến chính thức. AWS không thu khoản phí quản lý riêng, nhưng chi phí suy luận và tài nguyên vẫn được tính. Điều này không có nghĩa là sử dụng dịch vụ hoàn toàn miễn phí."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "How the infrastructure is organized",
+            "paragraphs": [
+              "AWS says the service hosts the Codex harness, model inference and session state on Amazon Bedrock. Tools execute on customer-controlled compute governed by IAM permissions. Optional subagents are supported."
+            ]
+          },
+          {
+            "heading": "Limits of the preview",
+            "paragraphs": [
+              "The preview is available in selected regions and is not generally available. AWS says there is no separate management fee, but inference and computing resources still incur charges. It is not a fully free service."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "AWS Machine Learning Blog",
+        "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/"
+      },
+      "images": [
+        {
+          "src": "/images/aws-bedrock-managed-agents-openai-preview-editorial.png",
+          "alt": {
+            "vi": "Đồ họa dữ liệu do Verti biên tập: AWS thử nghiệm dịch vụ đám mây quản lý tác nhân OpenAI",
+            "en": "Original editorial data graphic: AWS previews managed cloud infrastructure for OpenAI agents"
+          },
+          "credit": "Verti, based on AWS announcement 28 December 2026; original Verti editorial graphic, no third-party imagery."
+        }
+      ],
+      "references": []
+    },
+    {
+      "slug": "gemini-bao-ve-mat-ma-ho-tro-chuyen-doi-phong-thu",
+      "category": "future-research",
+      "date": "2026-12-29",
+      "originalSourceDate": "2026-12-27",
+      "status": "published",
+      "title": {
+        "vi": "Gemini tăng cường bảo vệ mật mã, vẫn hỗ trợ chuyển đổi phòng thủ",
+        "en": "Gemini adds cryptanalysis safeguards while supporting defensive migration"
+      },
+      "summary": {
+        "vi": "Google DeepMind ngày 27/12/2026 công bố các biện pháp bảo vệ riêng dành cho yêu cầu phân tích mật mã trong Gemini Carbon và Neon.",
+        "en": "On 27 December 2026, Google DeepMind announced dedicated safeguards for cryptanalysis-related requests involving Gemini Carbon and Neon."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Cân bằng nghiên cứu và an toàn",
+            "paragraphs": [
+              "Các biện pháp nhằm giảm khả năng mô hình hỗ trợ phân tích mật mã có thể gây hại, đồng thời duy trì hỗ trợ công việc phòng thủ và chuyển đổi hệ thống bảo mật. Đây là trọng tâm của chính sách kiểm soát đầu ra của mô hình."
+            ]
+          },
+          {
+            "heading": "Những điều chưa được chứng minh",
+            "paragraphs": [
+              "Thông báo không chứng minh rằng các hệ mật mã đang được triển khai rộng rãi đã bị phá vỡ. Google lưu ý việc kiểm soát có thể từ chối cả một số yêu cầu hợp lệ. Không nên coi thông báo là kết quả kiểm thử độc lập về độ an toàn của mọi hệ thống."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Balancing legitimate research and safety",
+            "paragraphs": [
+              "The measures seek to reduce potentially harmful cryptanalysis assistance while retaining support for defensive security work and migration. The announcement concerns control of model outputs."
+            ]
+          },
+          {
+            "heading": "What is not established",
+            "paragraphs": [
+              "The announcement does not show that widely deployed cryptographic systems have been broken. Google notes that safeguards can also refuse some legitimate requests. It is not an independent evaluation of the security of every system."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+      },
+      "images": [
+        {
+          "src": "/images/gemini-bao-ve-mat-ma-ho-tro-chuyen-doi-phong-thu-editorial.png",
+          "alt": {
+            "vi": "Đồ họa dữ liệu do Verti biên tập: Gemini tăng cường bảo vệ mật mã, vẫn hỗ trợ chuyển đổi phòng thủ",
+            "en": "Original editorial data graphic: Gemini adds cryptanalysis safeguards while supporting defensive migration"
+          },
+          "credit": "Verti, based on Google DeepMind announcement 27 December 2026; original Verti editorial graphic, no third-party imagery."
+        }
+      ],
+      "references": []
+    },
+    {
+      "slug": "numericbridge-sai-khac-tinh-toan-gpu-npu",
+      "category": "future-research",
+      "date": "2026-12-29",
+      "originalSourceDate": "2026-12-24",
+      "status": "published",
+      "title": {
+        "vi": "NumericBridge: tác nhân AI tìm sai khác tính toán giữa GPU và NPU",
+        "en": "NumericBridge targets numerical discrepancies across GPU and NPU stacks"
+      },
+      "summary": {
+        "vi": "Bản tiền ấn phẩm ngày 24/12/2026 giới thiệu NumericBridge, một tác nhân AI nhằm phát hiện và khắc phục sai khác về kết quả tính toán giữa các hệ thống xử lý đồ họa và xử lý mạng nơ ron.",
+        "en": "A preprint dated 24 December 2026 introduces NumericBridge, an AI agent designed to identify and repair numerical inconsistencies across GPU and NPU software stacks."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Số liệu do nhóm tác giả công bố",
+            "paragraphs": [
+              "Tính đến 14/12, danh mục của nhóm gồm 1.109 trường hợp, 677 vấn đề và 279 bản sửa được xác thực. Tính đến 16/12, nhóm báo cáo 45 yêu cầu tích hợp mã gửi tới 21 dự án nguồn, trong đó 3 yêu cầu đã được tích hợp."
+            ]
+          },
+          {
+            "heading": "Giới hạn của kết quả",
+            "paragraphs": [
+              "Đây là bản tiền ấn phẩm đang trong quá trình bình duyệt ẩn danh hai chiều, không phải kết quả đã được xác nhận độc lập. Các con số phản ánh quy trình và phạm vi của nhóm tác giả; không thể suy rộng thành độ chính xác của mọi GPU và NPU."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Author-reported results",
+            "paragraphs": [
+              "As of 14 December, the catalog included 1,109 cases, 677 issues and 279 validated repairs. As of 16 December, the authors reported 45 pull or merge requests to 21 upstream projects, with three merged."
+            ]
+          },
+          {
+            "heading": "Limits of the findings",
+            "paragraphs": [
+              "This is a preprint under double-blind review and is not independently validated. The figures describe the authors’ workflow and scope; they cannot be generalized to the accuracy of all GPU and NPU systems."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "NumericBridge arXiv preprint v1",
+        "url": "https://arxiv.org/html/2612.41334v1"
+      },
+      "images": [
+        {
+          "src": "/images/numericbridge-sai-khac-tinh-toan-gpu-npu-editorial.png",
+          "alt": {
+            "vi": "Đồ họa dữ liệu do Verti biên tập: NumericBridge: tác nhân AI tìm sai khác tính toán giữa GPU và NPU",
+            "en": "Original editorial data graphic: NumericBridge targets numerical discrepancies across GPU and NPU stacks"
+          },
+          "credit": "Verti, based on NumericBridge preprint 24 December 2026; original Verti editorial graphic, no third-party imagery."
+        }
+      ],
+      "references": []
+    },
+    {
+      "slug": "to-chau-khanh-thanh-day-chuyen-quang-tu-silicon-200-mm",
+      "category": "future-research",
+      "date": "2026-12-29",
+      "originalSourceDate": "2026-12-28",
+      "status": "published",
+      "title": {
+        "vi": "Tô Châu khánh thành dây chuyền quang tử silicon 200 mm",
+        "en": "Suzhou inaugurates a 200 mm silicon-photonics line"
+      },
+      "summary": {
+        "vi": "Dây chuyền Xingyao công bố tấm wafer đầu tiên; kế hoạch sản lượng ban đầu là 60.000 tấm mỗi năm.",
+        "en": "Xingyao announces its first wafer; initial planned capacity is 60,000 wafers per year."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Khánh thành và công nghệ",
+            "paragraphs": [
+              "Theo chính quyền Tô Châu, dây chuyền quang tử silicon 200 mm của Xingyao được khánh thành ngày 26/12/2026, với tấm wafer đầu tiên được công bố. Báo cáo chính thức đăng ngày 28/12 nêu công nghệ 90 nm."
+            ]
+          },
+          {
+            "heading": "Năng lực dự kiến",
+            "paragraphs": [
+              "Thông tin ngày 27/12 nêu công suất ban đầu theo kế hoạch là 60.000 wafer mỗi năm. Quang tử silicon tích hợp các cấu trúc dẫn sáng trên nền silicon, có ứng dụng tiềm năng trong truyền dữ liệu và kết nối quang."
+            ]
+          },
+          {
+            "heading": "Giới hạn của thông tin",
+            "paragraphs": [
+              "Việc khánh thành và công bố wafer đầu tiên chưa chứng minh sản lượng thương mại, tỷ lệ sản phẩm đạt chuẩn hay khả năng cạnh tranh ngang bằng với các nhà sản xuất khác."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Inauguration and technology",
+            "paragraphs": [
+              "Suzhou's municipal government says Xingyao inaugurated its 200 mm silicon-photonics line on 26 December 2026 and announced its first wafer. The official report on 28 December identifies 90 nm technology."
+            ]
+          },
+          {
+            "heading": "Planned capacity",
+            "paragraphs": [
+              "Information published on 27 December describes an initial planned capacity of 60,000 wafers per year. Silicon photonics integrates light-guiding structures on silicon, with potential applications in data transmission and optical interconnects."
+            ]
+          },
+          {
+            "heading": "Limits of the information",
+            "paragraphs": [
+              "An inauguration and first wafer do not establish commercial output, production yield or parity with other manufacturers."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Suzhou Municipal Government",
+        "url": "https://www.suzhou.gov.cn/szsrmzf/qxkx/202612/1a687b6966494cf38abc4abfc50895ee.shtml"
+      },
+      "images": [
+        {
+          "src": "/images/suzhou-nist-photonic-wafer.jpg",
+          "alt": {
+            "vi": "Ảnh tư liệu wafer quang tử silicon NIST, không phải dây chuyền Tô Châu",
+            "en": "NIST silicon-photonics wafer archive, not the Suzhou line"
+          },
+          "credit": "N. Nader/NIST, 12 September 2025; archive, not Suzhou. NIST public information terms, resized. https://www.nist.gov/image/silicon-wafer-integrated-photonic-chips"
+        },
+        {
+          "src": "/images/to-chau-khanh-thanh-day-chuyen-quang-tu-silicon-200-mm-editorial.png",
+          "alt": {
+            "vi": "Đồ họa dữ liệu do Verti biên tập: Tô Châu khánh thành dây chuyền quang tử silicon 200 mm",
+            "en": "Original editorial data graphic: Suzhou inaugurates a 200 mm silicon-photonics line"
+          },
+          "credit": "Verti, based on Suzhou Government reports 27–28 December 2026; original Verti editorial graphic, no third-party imagery."
+        }
+      ],
+      "references": [
+        {
+          "url": "https://www.suzhou.gov.cn/szsrmzf/szjxn/202612/4a81d3467dc54232a8bba0819c279f6d.shtml",
+          "label": {
+            "vi": "Thông báo kế hoạch công suất ngày 27/12",
+            "en": "27 December capacity notice"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "mycronic-don-hang-7-may-ghi-mat-na-quang-khac",
+      "category": "future-research",
+      "date": "2026-12-29",
+      "originalSourceDate": "2026-12-28",
+      "status": "published",
+      "title": {
+        "vi": "Mycronic nhận đơn hàng 44–47 triệu USD cho 7 máy ghi mặt nạ quang khắc",
+        "en": "Mycronic receives $44–47m order for seven photomask writers"
+      },
+      "summary": {
+        "vi": "Đơn hàng từ khách hàng hiện hữu chưa nêu tên, dự kiến giao hàng trong các năm 2027, 2029 và 2030.",
+        "en": "An unnamed existing customer orders equipment for delivery in 2027, 2029 and 2030."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Đơn hàng",
+            "paragraphs": [
+              "Ngày 28/12/2026, Mycronic công bố đơn hàng 7 máy ghi mặt nạ thuộc dòng SLX, gồm SLX Kite, có tổng giá trị 44–47 triệu USD. Công ty cho biết đây là khách hàng hiện hữu nhưng không nêu tên."
+            ]
+          },
+          {
+            "heading": "Lịch giao hàng",
+            "paragraphs": [
+              "Hai máy dự kiến giao trong quý IV/2027, ba máy trong năm 2029 và hai máy năm 2030. Các điểm giao hàng nằm ở Hoa Kỳ, châu Âu và châu Á."
+            ]
+          },
+          {
+            "heading": "Ý nghĩa và giới hạn",
+            "paragraphs": [
+              "Mặt nạ quang khắc mang các mẫu dùng trong quá trình chế tạo chip. Đơn hàng cho thấy nhu cầu đối với thiết bị ghi mặt nạ của một khách hàng trong nhiều năm, chưa phải doanh thu ghi nhận hiện tại hay bằng chứng về nhu cầu ở một nút công nghệ cụ thể."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "The order",
+            "paragraphs": [
+              "On 28 December 2026, Mycronic announced an order for seven SLX photomask writers, including SLX Kite, worth USD 44–47 million. The company identifies the buyer as an existing customer but does not name it."
+            ]
+          },
+          {
+            "heading": "Delivery timeline",
+            "paragraphs": [
+              "Two systems are scheduled for delivery in the fourth quarter of 2027, three in 2029 and two in 2030. Delivery destinations are in the United States, Europe and Asia."
+            ]
+          },
+          {
+            "heading": "Meaning and limits",
+            "paragraphs": [
+              "Photomasks carry patterns used in chip manufacturing. The order indicates multiyear demand from one customer for mask-writing equipment, not current recognised revenue or evidence of demand for any specific process node."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Mycronic official press release",
+        "url": "https://www.mycronic.com/product-areas/photomask-equipment/press-releases/mycronic-receives-order-for-seven-slx-mask-writers/"
+      },
+      "images": [
+        {
+          "src": "/images/mycronic-don-hang-7-may-ghi-mat-na-quang-khac-editorial.png",
+          "alt": {
+            "vi": "Đồ họa dữ liệu do Verti biên tập: Mycronic nhận đơn hàng 44–47 triệu USD cho 7 máy ghi mặt nạ quang khắc",
+            "en": "Original editorial data graphic: Mycronic receives $44–47m order for seven photomask writers"
+          },
+          "credit": "Verti, based on Mycronic announcement 28 December 2026; original Verti editorial graphic, no third-party imagery."
+        },
+        {
+          "src": "/images/mycronic-nist-microfab.jpg",
+          "alt": {
+            "vi": "Ảnh tư liệu buồng xử lý wafer NIST, không phải máy Mycronic",
+            "en": "NIST wafer process chamber archive, not a Mycronic writer"
+          },
+          "credit": "NIST Boulder MicroFab, 7 September 2016, archive, not Mycronic. NIST public information terms. https://www.nist.gov/image/cleanroom-schmidtjpg"
+        }
+      ],
+      "references": []
+    },
+    {
+      "slug": "dexmal-dm1-flash-robot-nam-ty-tham-so",
+      "category": "future-research",
+      "date": "2026-12-29",
+      "originalSourceDate": "2026-12-28",
+      "status": "published",
+      "title": {
+        "vi": "Dexmal công bố mô hình robot 5 tỷ tham số: nhanh hơn nhưng chưa chính xác bằng đối thủ",
+        "en": "Dexmal’s five-billion-parameter robot model trades accuracy for speed"
+      },
+      "summary": {
+        "vi": "Mô hình DM1-Flash có trọng số mở; phép thử của nhà phát triển cho thấy đánh đổi về tỷ lệ thành công và thời gian.",
+        "en": "The open-weight DM1-Flash has developer benchmark results showing a trade-off in task success and time."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Mô hình mới",
+            "paragraphs": [
+              "Ngày 28/12/2026, Dexmal công bố trọng số và mã suy luận DM1-Flash, mô hình 5 tỷ tham số có chế độ suy nghĩ và không suy nghĩ. Đây là tài liệu do nhà phát triển công bố."
+            ]
+          },
+          {
+            "heading": "Phép thử vật lý",
+            "paragraphs": [
+              "Nhà phát triển thử 8 nhiệm vụ vật lý, gồm 4 nhiệm vụ một tay và 4 nhiệm vụ hai tay. Bảng kết quả ghi tỷ lệ thành công 35% so với 70% của mô hình dẫn đầu, thời gian trung bình 166,13 giây so với 754,35 giây."
+            ]
+          },
+          {
+            "heading": "Giới hạn kết quả",
+            "paragraphs": [
+              "Phép thử cho thấy đánh đổi về tốc độ và độ chính xác trong tập nhiệm vụ đó. Không thể suy rộng thành hiệu năng phổ quát; khả năng lặp lại độc lập chưa được xác minh."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "The new model",
+            "paragraphs": [
+              "On 28 December 2026, Dexmal released weights and inference code for DM1-Flash, a five-billion-parameter model with thinking and non-thinking modes. The materials are published by the developer."
+            ]
+          },
+          {
+            "heading": "Physical benchmark",
+            "paragraphs": [
+              "The developer tested eight physical tasks, four single-arm and four bimanual. Its results table reports a 35% success rate versus 70% for the top model, with mean times of 166.13 versus 754.35 seconds."
+            ]
+          },
+          {
+            "heading": "Limits of the results",
+            "paragraphs": [
+              "The benchmark suggests a speed–accuracy trade-off for this set of tasks. It does not establish universal performance, and independent repeatability is not verified."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Dexmal OpenDM developer repository",
+        "url": "https://github.com/dexmal/opendm"
+      },
+      "images": [
+        {
+          "src": "/images/dexmal-a-lab-archive-2023.jpg",
+          "alt": {
+            "vi": "Cánh tay robot trong phòng thí nghiệm A-Lab 2023, không phải phép thử Dexmal",
+            "en": "2023 A-Lab robot arm archive, not the Dexmal benchmark"
+          },
+          "credit": "Nathan J. Szymanski et al., Nature 2023, An autonomous laboratory for accelerated synthesis of novel materials, supplementary video; CC BY 4.0, still excerpt, not Dexmal. https://doi.org/10.1038/s41586-023-06734-w"
+        },
+        {
+          "src": "/images/dexmal-dm1-flash-robot-nam-ty-tham-so-editorial.png",
+          "alt": {
+            "vi": "Đồ họa dữ liệu do Verti biên tập: Dexmal công bố mô hình robot 5 tỷ tham số: nhanh hơn nhưng chưa chính xác bằng đối thủ",
+            "en": "Original editorial data graphic: Dexmal’s five-billion-parameter robot model trades accuracy for speed"
+          },
+          "credit": "Verti, based on Dexmal benchmark 28 December 2026; original Verti editorial graphic, no third-party imagery."
+        }
+      ],
+      "references": []
+    },
+    {
+      "slug": "unitree-dex5s-robot-xoay-but-mo-phong",
+      "category": "frontier-tech",
+      "date": "2026-12-29",
+      "originalSourceDate": "2026-12-28",
+      "status": "published",
+      "title": {
+        "vi": "Bàn tay robot Unitree học xoay bút: đạt 93,4% trong mô phỏng",
+        "en": "Unitree robotic hand learns pen spinning, reaching 93.4% in simulation"
+      },
+      "summary": {
+        "vi": "Kho mã của Unitree cập nhật ngày 28/12/2026, mô tả bàn tay Dex5-S 22 khớp sử dụng SuperMimic. Kết quả là thử nghiệm mô phỏng, không phải tỷ lệ thành công của phần cứng.",
+        "en": "A Unitree repository updated on 28 December 2026 describes a 22-joint Dex5-S hand using SuperMimic. The published figures are simulation results, not hardware success rates."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Thử nghiệm chuyển động tinh",
+            "paragraphs": [
+              "Nhóm dùng 10 đoạn chuyển động huấn luyện, 128 lượt thử cho mỗi đoạn và mỗi điều kiện, tổng cộng 1.280 lượt mỗi điều kiện."
+            ]
+          },
+          {
+            "heading": "Kết quả mô phỏng",
+            "paragraphs": [
+              "Tỷ lệ thành công trong điều kiện danh định là 93,4%, giảm xuống 86,3% khi có nhiễu."
+            ]
+          },
+          {
+            "heading": "Giới hạn của số liệu",
+            "paragraphs": [
+              "Có minh họa robot thật nhưng không công bố tỷ lệ thành công phần cứng tương đương. Lộ trình vẫn liệt kê mã triển khai thực; chưa thể suy ra độ tin cậy thực tế."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Dexterous movement",
+            "paragraphs": [
+              "Ten training motion clips were tested 128 times each per condition, yielding 1,280 trials per condition."
+            ]
+          },
+          {
+            "heading": "Simulation results",
+            "paragraphs": [
+              "Success reached 93.4% under nominal conditions and 86.3% with disturbances."
+            ]
+          },
+          {
+            "heading": "Limits",
+            "paragraphs": [
+              "A physical demonstration is shown, but no equivalent hardware success rate is reported. The roadmap still lists real deployment code; practical reliability remains unquantified."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Unitree Robotics — Dex5-S Pen Spin",
+        "url": "https://github.com/unitreerobotics/unitree_dex5s_pen_spin"
+      },
+      "images": [
+        {
+          "src": "/images/unitree-dex5s-robot-xoay-but-mo-phong-editorial.png",
+          "alt": {
+            "vi": "Đồ họa dữ liệu do Verti biên tập: Bàn tay robot Unitree học xoay bút: đạt 93,4% trong mô phỏng",
+            "en": "Original editorial data graphic: Unitree robotic hand learns pen spinning, reaching 93.4% in simulation"
+          },
+          "credit": "Verti, based on Unitree repository updated 28 December 2026; original Verti editorial graphic, no third-party imagery."
+        },
+        {
+          "src": "/images/unitree-nist-robot-hand.jpg",
+          "alt": {
+            "vi": "Ảnh tư liệu NIST kiểm tra lực tiếp xúc ngón robot, không phải Unitree Dex5-S",
+            "en": "NIST robotic finger contact-force test archive, not Unitree Dex5-S"
+          },
+          "credit": "NIST robot hand test, archive, not Unitree. NIST public information terms. https://www.nist.gov/image/15el005robothandlr2jpg"
+        }
+      ],
+      "references": [
+        {
+          "url": "https://www.unitree.com/Dex5-S/",
+          "label": {
+            "vi": "Bàn tay Dex5-S",
+            "en": "Dex5-S hardware"
+          }
+        },
+        {
+          "url": "https://github.com/orgs/unitreerobotics/repositories",
+          "label": {
+            "vi": "Danh sách kho mã, ngày cập nhật",
+            "en": "Repository update history"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "moderna-recordati-mrna3927-thu-nghiem-benh-hiem",
+      "category": "future-research",
+      "date": "2026-12-29",
+      "originalSourceDate": "2026-12-24",
+      "status": "published",
+      "title": {
+        "vi": "Liệu pháp mRNA thử nghiệm ghi nhận giảm 54% cơn mất bù chuyển hóa ở bệnh hiếm",
+        "en": "Investigational mRNA therapy reports 54% fewer metabolic crises in rare-disease study"
+      },
+      "summary": {
+        "vi": "Moderna và Recordati công bố ngày 24/12/2026 số liệu ban đầu của nghiên cứu mRNA-3927 trên 24 người mắc bệnh acid propionic máu. Đây chưa phải liệu pháp được phê duyệt.",
+        "en": "Moderna and Recordati released preliminary mRNA-3927 results on 24 December 2026 from a study of 24 people with propionic acidemia. The therapy is not approved."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Thiết kế nghiên cứu",
+            "paragraphs": [
+              "Các nhà phát triển so sánh khoảng 12 tháng dùng liệu pháp thử nghiệm với giai đoạn trước điều trị ở chính những người tham gia."
+            ]
+          },
+          {
+            "heading": "Số liệu công bố",
+            "paragraphs": [
+              "Tỷ suất cơn mất bù chuyển hóa tính theo năm giảm 54%; tỷ suất nhập viện liên quan bệnh giảm 52%."
+            ]
+          },
+          {
+            "heading": "Giới hạn bằng chứng",
+            "paragraphs": [
+              "Nghiên cứu nhỏ, không có nhóm đối chứng ngẫu nhiên. Dữ liệu hiệu quả và an toàn đầy đủ, cũng như đánh giá của cơ quan quản lý, vẫn chưa hoàn tất; không phải hướng dẫn điều trị."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Study design",
+            "paragraphs": [
+              "Developers compared approximately 12 months of investigational treatment with the same participants’ pretreatment periods."
+            ]
+          },
+          {
+            "heading": "Reported figures",
+            "paragraphs": [
+              "The annualized metabolic decompensation event rate fell 54%; the disease-related hospitalization rate fell 52%."
+            ]
+          },
+          {
+            "heading": "Evidence limitations",
+            "paragraphs": [
+              "This was a small study without a randomized comparator. Full efficacy and safety findings and regulatory review remain pending; these findings are not clinical guidance."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Moderna and Recordati — mRNA-3927 study results",
+        "url": "https://www.globenewswire.com/news-release/2026/12/24/3427316/0/en/moderna-and-recordati-announce-positive-results-from-pivotal-study-of-mrna-3927-in-propionic-acidemia.html"
+      },
+      "images": [
+        {
+          "src": "/images/moderna-recordati-mrna3927-thu-nghiem-benh-hiem-editorial.png",
+          "alt": {
+            "vi": "Đồ họa dữ liệu do Verti biên tập: Liệu pháp mRNA thử nghiệm ghi nhận giảm 54% cơn mất bù chuyển hóa ở bệnh hiếm",
+            "en": "Original editorial data graphic: Investigational mRNA therapy reports 54% fewer metabolic crises in rare-disease study"
+          },
+          "credit": "Verti, based on Moderna and Recordati top-line release 24 December 2026; original Verti editorial graphic, no third-party imagery."
+        }
+      ],
+      "references": [
+        {
+          "url": "https://clinicaltrials.gov/study/NCT04159103",
+          "label": {
+            "vi": "Hồ sơ nghiên cứu NCT04159103",
+            "en": "Study registration NCT04159103"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "nhat-ban-nedo-chuong-trinh-luong-tu-chiu-loi-2027",
+      "category": "frontier-tech",
+      "date": "2026-12-29",
+      "originalSourceDate": "2026-12-25",
+      "status": "published",
+      "title": {
+        "vi": "Nhật Bản dự kiến chương trình 5 năm phát triển máy tính lượng tử chịu lỗi",
+        "en": "Japan prepares five-year programme on fault-tolerant quantum computing"
+      },
+      "summary": {
+        "vi": "NEDO công bố thông báo trước ngày 25/12/2026, dự kiến mở các đợt tuyển đề xuất từ cuối tháng 1/2027. Chương trình phụ thuộc ngân sách.",
+        "en": "NEDO published an advance notice on 25 December 2026, expecting staggered calls from late January 2027. The programme is budget-dependent."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Hướng nghiên cứu",
+            "paragraphs": [
+              "Dự kiến hỗ trợ phần cứng, linh kiện, phần mềm trung gian, ứng dụng, phát triển nhân lực và phương pháp đánh giá hiệu năng cho tính toán lượng tử chịu lỗi."
+            ]
+          },
+          {
+            "heading": "Kế hoạch thời gian",
+            "paragraphs": [
+              "Thời gian dự kiến tối đa 5 năm tài khóa 2027–2031; các đợt tuyển đề xuất có lịch riêng và mỗi đợt dự kiến ít nhất một tháng. Hồ sơ qua J-Grants với G-Biz ID."
+            ]
+          },
+          {
+            "heading": "Điều chưa có",
+            "paragraphs": [
+              "Mức tài trợ, điều kiện tham gia chi tiết và các mốc chính thức chưa được công bố. Chưa có căn cứ xác định tổ chức Việt Nam đủ điều kiện, dự án đã được cấp vốn hay máy đã vận hành."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Research scope",
+            "paragraphs": [
+              "Planned areas include hardware, components, middleware, use cases, workforce development and benchmarking for fault-tolerant quantum computing."
+            ]
+          },
+          {
+            "heading": "Proposed timeline",
+            "paragraphs": [
+              "A maximum of five fiscal years from 2027 to 2031 is envisaged. Each call will have its own timing and is expected to last at least one month. Applications use J-Grants with a G-Biz ID."
+            ]
+          },
+          {
+            "heading": "What is not established",
+            "paragraphs": [
+              "Detailed eligibility, funding amounts and final dates have not been announced. No Vietnamese eligibility, award or operational system is established by this notice."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "NEDO — advance notice of quantum computing programme",
+        "url": "https://www.nedo.go.jp/koubo/CD1_100467.html"
+      },
+      "images": [
+        {
+          "src": "/images/nhat-ban-nedo-chuong-trinh-luong-tu-chiu-loi-2027-editorial.png",
+          "alt": {
+            "vi": "Đồ họa dữ liệu do Verti biên tập: Nhật Bản dự kiến chương trình 5 năm phát triển máy tính lượng tử chịu lỗi",
+            "en": "Original editorial data graphic: Japan prepares five-year programme on fault-tolerant quantum computing"
+          },
+          "credit": "Verti, based on NEDO advance notice 25 December 2026; original Verti editorial graphic, no third-party imagery."
+        }
+      ],
+      "references": []
+    },
+    {
       "slug": "trung-quoc-du-thao-an-toan-bo-sac-xe-may-dien-chn2401",
       "category": "wto-news",
       "date": "2026-12-28",
@@ -842,19 +1517,19 @@
       "originalSourceDate": "2026-12-23",
       "status": "published",
       "title": {
-        "vi": "Ý dự kiến bổ sung 6 vệ tinh radar cho hệ thống quan sát Trái Đất IRIDE vào ngày 28/12",
-        "en": "Italy plans to add six radar satellites to its IRIDE Earth observation system on 28 December"
+        "vi": "Ý bổ sung 6 vệ tinh radar Nimbus SAR vào hệ thống quan sát Trái Đất IRIDE ngày 28/12",
+        "en": "Italy adds six Nimbus SAR radar satellites to its IRIDE Earth observation system on 28 December"
       },
       "summary": {
-        "vi": "Cơ quan Vũ trụ châu Âu (ESA) thông báo sẽ phát trực tiếp chuyến phóng ngày 28/12/2026. Sáu vệ tinh Nimbus SAR của Ý dự kiến cất cánh lúc 10:44 giờ Trung Âu, tức 16:44 giờ Việt Nam, từ sân bay vũ trụ châu Âu tại Guyana thuộc Pháp.",
-        "en": "The European Space Agency (ESA) announced live coverage of the 28 December 2026 launch. Six Italian Nimbus synthetic aperture radar (SAR) satellites are scheduled to lift off at 10:44 Central European Time (CET), or 16:44 in Viet Nam, from Europe’s Spaceport in French Guiana."
+        "vi": "Cập nhật ngày 28/12/2026: Cơ quan Vũ trụ châu Âu (ESA) xác nhận 6 vệ tinh radar Nimbus SAR của Ý đã được phóng thành công từ sân bay vũ trụ châu Âu tại Guyana thuộc Pháp bằng tên lửa Vega-C. Tổng số vệ tinh IRIDE trên quỹ đạo đạt 45.",
+        "en": "Update on 28 December 2026: the European Space Agency (ESA) confirms that six Italian Nimbus synthetic aperture radar (SAR) satellites were successfully launched aboard Vega-C from Europe’s Spaceport in French Guiana. The orbital tally of IRIDE satellites has reached 45."
       },
       "body": {
         "vi": [
           {
-            "heading": "Chuyến phóng dự kiến",
+            "heading": "Chuyến phóng đã thành công",
             "paragraphs": [
-              "Đây sẽ là lần phóng thứ bảy của chương trình IRIDE kể từ tháng 1/2025. Nếu thành công, số vệ tinh thuộc chương trình trên quỹ đạo sẽ đạt 45. Nimbus SAR bổ sung khả năng quan sát bề mặt bằng radar khẩu độ tổng hợp, hỗ trợ theo dõi biến động mặt đất, tài nguyên nước và vùng ven biển. Các ứng dụng dự kiến phục vụ cơ quan công quyền, nghiên cứu và phát triển kinh tế."
+              "Đây là lần phóng thứ bảy của chương trình IRIDE kể từ tháng 1/2025. Theo ESA, sáu vệ tinh Nimbus SAR được đưa vào quỹ đạo ở độ cao khoảng 550 km, nâng số vệ tinh IRIDE trên quỹ đạo lên 45. Radar khẩu độ tổng hợp hỗ trợ quan sát bề mặt Trái Đất, theo dõi biến động mặt đất, tài nguyên nước và vùng ven biển."
             ]
           },
           {
@@ -864,17 +1539,17 @@
             ]
           },
           {
-            "heading": "Lịch phát sóng và giới hạn",
+            "heading": "Xác nhận và giới hạn",
             "paragraphs": [
-              "Lịch ESA ngày 23/12 và Web TV kiểm tra ngày 27/12: phát sóng 10:25 CET (16:25 Việt Nam), dự kiến cất cánh 10:44 CET (16:44), tách vệ tinh 11:54–12:32 CET (17:54–18:32), kết thúc phát sóng 12:43 CET (18:43). Lịch có thể thay đổi. Chưa có xác nhận chuyến phóng thành công tại thời điểm biên tập; không suy diễn hiệu năng của vệ tinh sau phóng."
+              "Thông báo ESA ngày 28/12 thay thế lịch phóng dự kiến công bố ngày 23/12. Kết quả phóng thành công và số lượng vệ tinh trên quỹ đạo đã được xác nhận, nhưng không đồng nghĩa cả sáu vệ tinh mới đều đã vận hành đầy đủ hay cung cấp dịch vụ thương mại. Ảnh minh họa là tư liệu NASA về lần phóng Landsat 9 năm 2021, không phải chuyến phóng IRIDE."
             ]
           }
         ],
         "en": [
           {
-            "heading": "Planned launch",
+            "heading": "Successful launch",
             "paragraphs": [
-              "This is scheduled to be the seventh IRIDE launch since January 2025. A successful mission would bring the system’s orbital tally to 45 satellites. Nimbus SAR extends its radar-imaging capabilities, helping monitor ground movement, water resources and coastlines for public services, research and economic development."
+              "This was the seventh IRIDE launch since January 2025. ESA reports that the six Nimbus SAR satellites were placed in orbit at an altitude of about 550 km, taking the IRIDE orbital tally to 45. Synthetic aperture radar supports Earth surface observation, including monitoring ground movement, water resources and coastal areas."
             ]
           },
           {
@@ -884,9 +1559,9 @@
             ]
           },
           {
-            "heading": "Broadcast schedule and limits",
+            "heading": "Confirmation and limits",
             "paragraphs": [
-              "The ESA announcement of 23 December and its Web TV schedule checked on 27 December list coverage at 10:25 CET (16:25 Viet Nam), liftoff at 10:44 CET (16:44), satellite separation at 11:54–12:32 CET (17:54–18:32) and coverage ending at 12:43 CET (18:43). All timings remain subject to change. The launch outcome and post-launch performance have not been confirmed at the time of editing."
+              "ESA’s 28 December confirmation supersedes the planned launch schedule published on 23 December. The successful launch and orbital tally are confirmed, but these do not establish that all six new satellites are fully operational or delivering commercial services. The illustration is a NASA archive image of the 2021 Landsat 9 launch, not IRIDE."
             ]
           }
         ]
@@ -903,7 +1578,7 @@
       ],
       "source": {
         "name": "ESA",
-        "url": "https://www.esa.int/it/articoli/about-us/directorates/earth-observation-programmes/iride/watch-live-italy-expands-iride-constellation"
+        "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride"
       },
       "references": [
         {
@@ -925,6 +1600,13 @@
           "label": {
             "vi": "Nguồn ảnh tư liệu NASA",
             "en": "NASA archive image source"
+          }
+        },
+        {
+          "url": "https://www.esa.int/it/articoli/about-us/directorates/earth-observation-programmes/iride/watch-live-italy-expands-iride-constellation",
+          "label": {
+            "vi": "ESA: thông báo trước chuyến phóng ngày 23/12",
+            "en": "ESA: pre-launch announcement of 23 December"
           }
         }
       ]

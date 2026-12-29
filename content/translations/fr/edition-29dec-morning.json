@@ -1,0 +1,247 @@
+{
+  "aws-bedrock-managed-agents-openai-preview": {
+    "title": "AWS préfigure une infrastructure cloud gérée pour les agents OpenAI",
+    "summary": "Le 28 décembre 2026, AWS a présenté une version préliminaire d’Amazon Bedrock Managed Agents for OpenAI, avec gestion des sessions et exécution des outils sur une infrastructure contrôlée par le client.",
+    "body": [
+      {
+        "heading": "Organisation de l’infrastructure",
+        "paragraphs": [
+          "AWS indique que le dispositif d’orchestration Codex, l’inférence et l’état des sessions sont hébergés dans Amazon Bedrock. Les outils s’exécutent sur des ressources contrôlées par le client, avec des autorisations IAM. Des sous-agents facultatifs sont également pris en charge."
+        ]
+      },
+      {
+        "heading": "Limites de la version préliminaire",
+        "paragraphs": [
+          "La préversion est proposée dans certaines régions seulement et n’est pas encore disponible de manière générale. AWS n’annonce aucun frais de gestion distinct, mais l’inférence et les ressources informatiques restent facturées. Le service n’est donc pas entièrement gratuit."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial de données : AWS préfigure une infrastructure cloud gérée pour les agents OpenAI"
+    ],
+    "referenceLabels": []
+  },
+  "gemini-bao-ve-mat-ma-ho-tro-chuyen-doi-phong-thu": {
+    "title": "Gemini renforce les protections liées à la cryptanalyse tout en soutenant la migration défensive",
+    "summary": "Le 27 décembre 2026, Google DeepMind a annoncé des mesures de protection spécifiques aux demandes de cryptanalyse concernant Gemini Carbon et Neon.",
+    "body": [
+      {
+        "heading": "Concilier recherche légitime et sécurité",
+        "paragraphs": [
+          "Ces mesures visent à limiter les formes d’assistance à la cryptanalyse potentiellement nuisibles tout en préservant l’aide aux travaux défensifs et aux migrations de sécurité. L’annonce porte sur le contrôle des réponses des modèles."
+        ]
+      },
+      {
+        "heading": "Ce qui n’est pas établi",
+        "paragraphs": [
+          "L’annonce ne démontre pas que les systèmes cryptographiques largement déployés ont été compromis. Google précise que les protections peuvent aussi refuser certaines demandes légitimes. Il ne s’agit pas d’une évaluation indépendante de la sécurité de tous les systèmes."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial de données : Gemini renforce les protections liées à la cryptanalyse tout en soutenant la migration défensive"
+    ],
+    "referenceLabels": []
+  },
+  "numericbridge-sai-khac-tinh-toan-gpu-npu": {
+    "title": "NumericBridge cible les écarts numériques entre les piles logicielles GPU et NPU",
+    "summary": "Une prépublication du 24 décembre 2026 présente NumericBridge, un agent d’IA visant à détecter et corriger des écarts de calcul entre les piles logicielles GPU et NPU.",
+    "body": [
+      {
+        "heading": "Résultats annoncés par les auteurs",
+        "paragraphs": [
+          "Au 14 décembre, le catalogue comprenait 1 109 cas, 677 problèmes et 279 corrections validées. Au 16 décembre, les auteurs indiquaient avoir soumis 45 demandes d’intégration de code à 21 projets en amont, dont trois avaient été intégrées."
+        ]
+      },
+      {
+        "heading": "Limites des résultats",
+        "paragraphs": [
+          "Il s’agit d’une prépublication en évaluation en double aveugle, qui n’a pas été validée de manière indépendante. Les chiffres correspondent au périmètre et à la méthode des auteurs; ils ne permettent pas de généraliser la précision à tous les GPU et NPU."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial de données : NumericBridge cible les écarts numériques entre les piles logicielles GPU et NPU"
+    ],
+    "referenceLabels": []
+  },
+  "to-chau-khanh-thanh-day-chuyen-quang-tu-silicon-200-mm": {
+    "title": "Suzhou inaugure une ligne de photonique sur silicium de 200 mm",
+    "summary": "Xingyao annonce sa première tranche ; la capacité initiale prévue est de 60 000 tranches par an.",
+    "body": [
+      {
+        "heading": "Inauguration et technologie",
+        "paragraphs": [
+          "Selon la municipalité de Suzhou, Xingyao a inauguré sa ligne de photonique sur silicium de 200 mm le 26 décembre 2026 et annoncé sa première tranche. Le rapport officiel du 28 décembre mentionne une technologie de 90 nm."
+        ]
+      },
+      {
+        "heading": "Capacité prévue",
+        "paragraphs": [
+          "Les informations du 27 décembre indiquent une capacité initiale prévue de 60 000 tranches par an. La photonique sur silicium intègre des structures de guidage de la lumière sur silicium, avec des applications potentielles dans la transmission de données et les interconnexions optiques."
+        ]
+      },
+      {
+        "heading": "Limites de l’information",
+        "paragraphs": [
+          "L’inauguration et la première tranche ne démontrent ni la production commerciale, ni le rendement de fabrication, ni une équivalence avec les autres fabricants."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Plaquette photonique en silicium du NIST, pas la ligne de Suzhou",
+      "Graphique éditorial de données : Suzhou inaugure une ligne de photonique sur silicium de 200 mm"
+    ],
+    "referenceLabels": [
+      "Annonce de capacité du 27 décembre"
+    ]
+  },
+  "mycronic-don-hang-7-may-ghi-mat-na-quang-khac": {
+    "title": "Mycronic reçoit une commande de 44 à 47 millions de dollars pour sept graveurs de photomasques",
+    "summary": "Un client existant non identifié commande des équipements à livrer en 2027, 2029 et 2030.",
+    "body": [
+      {
+        "heading": "La commande",
+        "paragraphs": [
+          "Le 28 décembre 2026, Mycronic a annoncé une commande de sept systèmes de gravure de photomasques SLX, dont SLX Kite, d’une valeur de 44 à 47 millions de dollars américains. Il s’agit d’un client existant dont le nom n’est pas communiqué."
+        ]
+      },
+      {
+        "heading": "Calendrier des livraisons",
+        "paragraphs": [
+          "Deux systèmes doivent être livrés au quatrième trimestre 2027, trois en 2029 et deux en 2030. Les destinations sont situées aux États-Unis, en Europe et en Asie."
+        ]
+      },
+      {
+        "heading": "Portée et limites",
+        "paragraphs": [
+          "Les photomasques portent les motifs utilisés pour fabriquer les puces. Cette commande indique une demande pluriannuelle d’un client pour ces équipements, et non un chiffre d’affaires déjà comptabilisé ou une demande prouvée pour un nœud technologique précis."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial de données : Mycronic reçoit une commande de 44 à 47 millions de dollars pour sept graveurs de photomasques",
+      "Chambre de traitement des plaquettes du NIST, pas une machine Mycronic"
+    ],
+    "referenceLabels": []
+  },
+  "dexmal-dm1-flash-robot-nam-ty-tham-so": {
+    "title": "Le modèle robotique de Dexmal à cinq milliards de paramètres privilégie la vitesse au détriment de la précision",
+    "summary": "DM1-Flash publie ses poids ; le test du développeur révèle un compromis entre réussite et temps.",
+    "body": [
+      {
+        "heading": "Le nouveau modèle",
+        "paragraphs": [
+          "Le 28 décembre 2026, Dexmal a publié les poids et le code d’inférence de DM1-Flash, un modèle à cinq milliards de paramètres doté de modes avec ou sans raisonnement. Les documents proviennent du développeur."
+        ]
+      },
+      {
+        "heading": "Test physique",
+        "paragraphs": [
+          "Le développeur a testé huit tâches physiques, quatre à un bras et quatre à deux bras. Son tableau affiche 35 % de réussite contre 70 % pour le meilleur modèle, et des temps moyens de 166,13 contre 754,35 secondes."
+        ]
+      },
+      {
+        "heading": "Limites des résultats",
+        "paragraphs": [
+          "Le test suggère un compromis vitesse-précision pour cet ensemble de tâches. Il ne démontre pas des performances universelles et sa reproductibilité indépendante n’est pas vérifiée."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Bras robotisé A-Lab en 2023, pas le test Dexmal",
+      "Graphique éditorial de données : Le modèle robotique de Dexmal à cinq milliards de paramètres privilégie la vitesse au détriment de la précision"
+    ],
+    "referenceLabels": []
+  },
+  "unitree-dex5s-robot-xoay-but-mo-phong": {
+    "title": "Une main robotique Unitree apprend à faire tourner un stylo : 93,4 % en simulation",
+    "summary": "Le dépôt Unitree mis à jour le 28 décembre 2026 décrit une main Dex5-S à 22 articulations utilisant SuperMimic. Les chiffres concernent la simulation, et non le matériel réel.",
+    "body": [
+      {
+        "heading": "Dextérité",
+        "paragraphs": [
+          "Dix séquences de mouvement d’entraînement ont été testées 128 fois chacune par condition, soit 1 280 essais par condition."
+        ]
+      },
+      {
+        "heading": "Résultats simulés",
+        "paragraphs": [
+          "Le taux de réussite atteint 93,4 % en conditions nominales et 86,3 % avec perturbations."
+        ]
+      },
+      {
+        "heading": "Limites",
+        "paragraphs": [
+          "Une démonstration physique est présentée, mais aucun taux de réussite matériel équivalent n’est publié. Le code de déploiement réel figure toujours dans la feuille de route."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial de données : Une main robotique Unitree apprend à faire tourner un stylo : 93,4 % en simulation",
+      "Essai de force de contact d’un doigt robotisé du NIST, pas Unitree Dex5-S"
+    ],
+    "referenceLabels": [
+      "Main Dex5-S",
+      "Historique des dépôts"
+    ]
+  },
+  "moderna-recordati-mrna3927-thu-nghiem-benh-hiem": {
+    "title": "Une thérapie expérimentale à ARN messager rapporte 54 % de crises métaboliques en moins dans une maladie rare",
+    "summary": "Moderna et Recordati ont annoncé le 24 décembre 2026 des résultats préliminaires du mRNA-3927 chez 24 personnes atteintes d’acidémie propionique. Le traitement n’est pas approuvé.",
+    "body": [
+      {
+        "heading": "Méthode",
+        "paragraphs": [
+          "Les développeurs ont comparé environ 12 mois de traitement expérimental avec la période antérieure chez les mêmes participants."
+        ]
+      },
+      {
+        "heading": "Résultats annoncés",
+        "paragraphs": [
+          "Le taux annualisé de crises de décompensation métabolique a diminué de 54 % et celui des hospitalisations liées à la maladie de 52 %."
+        ]
+      },
+      {
+        "heading": "Limites des preuves",
+        "paragraphs": [
+          "L’étude est de petite taille et sans comparateur randomisé. Les résultats complets d’efficacité et de sécurité et l’évaluation réglementaire restent attendus. Il ne s’agit pas de recommandations cliniques."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial de données : Une thérapie expérimentale à ARN messager rapporte 54 % de crises métaboliques en moins dans une maladie rare"
+    ],
+    "referenceLabels": [
+      "Registre NCT04159103"
+    ]
+  },
+  "nhat-ban-nedo-chuong-trinh-luong-tu-chiu-loi-2027": {
+    "title": "Le Japon prépare un programme de cinq ans sur le calcul quantique tolérant aux pannes",
+    "summary": "NEDO a publié un avis préalable le 25 décembre 2026, prévoyant des appels échelonnés dès la fin janvier 2027. Le programme dépend du budget.",
+    "body": [
+      {
+        "heading": "Axes de recherche",
+        "paragraphs": [
+          "Le matériel, les composants, les logiciels intermédiaires, les applications, la formation et l’évaluation des performances du calcul quantique tolérant aux pannes sont envisagés."
+        ]
+      },
+      {
+        "heading": "Calendrier prévisionnel",
+        "paragraphs": [
+          "Le programme couvrirait au maximum cinq exercices, de 2027 à 2031. Chaque appel aura son calendrier et devrait durer au moins un mois. Les candidatures passent par J-Grants avec un G-Biz ID."
+        ]
+      },
+      {
+        "heading": "Points non établis",
+        "paragraphs": [
+          "Les conditions détaillées, les montants et les dates définitives restent inconnus. L’avis n’établit ni l’éligibilité vietnamienne ni l’attribution de fonds ni l’existence d’un système opérationnel."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial de données : Le Japon prépare un programme de cinq ans sur le calcul quantique tolérant aux pannes"
+    ],
+    "referenceLabels": []
+  }
+}

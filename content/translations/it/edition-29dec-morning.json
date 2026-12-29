@@ -1,0 +1,247 @@
+{
+  "aws-bedrock-managed-agents-openai-preview": {
+    "title": "AWS presenta in anteprima un’infrastruttura cloud gestita per gli agenti OpenAI",
+    "summary": "Il 28 dicembre 2026 AWS ha presentato una versione preliminare di Amazon Bedrock Managed Agents for OpenAI, con gestione delle sessioni ed esecuzione degli strumenti su infrastrutture controllate dal cliente.",
+    "body": [
+      {
+        "heading": "Organizzazione dell’infrastruttura",
+        "paragraphs": [
+          "Secondo AWS, il sistema di orchestrazione Codex, l’inferenza del modello e lo stato delle sessioni sono ospitati su Amazon Bedrock. Gli strumenti operano su risorse di calcolo controllate dai clienti, con autorizzazioni IAM. Sono supportati anche sottoagenti facoltativi."
+        ]
+      },
+      {
+        "heading": "Limiti dell’anteprima",
+        "paragraphs": [
+          "L’anteprima è disponibile in alcune regioni e non è ancora una versione generale. AWS non prevede una commissione di gestione separata, ma l’inferenza e le risorse informatiche restano a pagamento. Il servizio non è interamente gratuito."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafico dati editoriale originale: AWS presenta in anteprima un’infrastruttura cloud gestita per gli agenti OpenAI"
+    ],
+    "referenceLabels": []
+  },
+  "gemini-bao-ve-mat-ma-ho-tro-chuyen-doi-phong-thu": {
+    "title": "Gemini rafforza le protezioni per la crittoanalisi e sostiene la migrazione difensiva",
+    "summary": "Il 27 dicembre 2026 Google DeepMind ha annunciato misure di protezione dedicate alle richieste di crittoanalisi rivolte a Gemini Carbon e Neon.",
+    "body": [
+      {
+        "heading": "Equilibrio tra ricerca legittima e sicurezza",
+        "paragraphs": [
+          "Le misure puntano a limitare l’assistenza potenzialmente dannosa nella crittoanalisi e a mantenere il sostegno alle attività difensive e alle migrazioni di sicurezza. L’annuncio riguarda il controllo delle risposte dei modelli."
+        ]
+      },
+      {
+        "heading": "Che cosa non è dimostrato",
+        "paragraphs": [
+          "L’annuncio non prova che i sistemi crittografici ampiamente utilizzati siano stati violati. Google rileva che le protezioni possono rifiutare anche alcune richieste legittime. Non è una valutazione indipendente della sicurezza di tutti i sistemi."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafico dati editoriale originale: Gemini rafforza le protezioni per la crittoanalisi e sostiene la migrazione difensiva"
+    ],
+    "referenceLabels": []
+  },
+  "numericbridge-sai-khac-tinh-toan-gpu-npu": {
+    "title": "NumericBridge individua discrepanze numeriche tra gli stack GPU e NPU",
+    "summary": "Un preprint del 24 dicembre 2026 presenta NumericBridge, un agente di IA progettato per individuare e correggere incongruenze numeriche tra stack software GPU e NPU.",
+    "body": [
+      {
+        "heading": "Risultati riportati dagli autori",
+        "paragraphs": [
+          "Al 14 dicembre il catalogo comprendeva 1.109 casi, 677 problemi e 279 correzioni convalidate. Al 16 dicembre gli autori riportavano 45 richieste di integrazione del codice in 21 progetti a monte, tre delle quali erano state integrate."
+        ]
+      },
+      {
+        "heading": "Limiti dei risultati",
+        "paragraphs": [
+          "È un preprint sottoposto a revisione in doppio cieco, non convalidato in modo indipendente. I dati riflettono il metodo e l’ambito dello studio e non dimostrano l’accuratezza di tutti i sistemi GPU e NPU."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafico dati editoriale originale: NumericBridge individua discrepanze numeriche tra gli stack GPU e NPU"
+    ],
+    "referenceLabels": []
+  },
+  "to-chau-khanh-thanh-day-chuyen-quang-tu-silicon-200-mm": {
+    "title": "Suzhou inaugura una linea di fotonica del silicio da 200 mm",
+    "summary": "Xingyao annuncia il primo wafer; la capacità iniziale prevista è di 60.000 wafer all’anno.",
+    "body": [
+      {
+        "heading": "Inaugurazione e tecnologia",
+        "paragraphs": [
+          "Secondo l’amministrazione comunale di Suzhou, Xingyao ha inaugurato la linea di fotonica del silicio da 200 mm il 26 dicembre 2026 e annunciato il primo wafer. Il rapporto ufficiale del 28 dicembre indica una tecnologia a 90 nm."
+        ]
+      },
+      {
+        "heading": "Capacità prevista",
+        "paragraphs": [
+          "Le informazioni del 27 dicembre indicano una capacità iniziale prevista di 60.000 wafer all’anno. La fotonica del silicio integra strutture di guida della luce sul silicio, con potenziali applicazioni nella trasmissione dei dati e nelle interconnessioni ottiche."
+        ]
+      },
+      {
+        "heading": "Limiti dell’informazione",
+        "paragraphs": [
+          "L’inaugurazione e il primo wafer non dimostrano né la produzione commerciale, né la resa produttiva, né la parità con altri produttori."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Wafer fotonico in silicio del NIST, non la linea di Suzhou",
+      "Grafico dati editoriale originale: Suzhou inaugura una linea di fotonica del silicio da 200 mm"
+    ],
+    "referenceLabels": [
+      "Annuncio della capacità del 27 dicembre"
+    ]
+  },
+  "mycronic-don-hang-7-may-ghi-mat-na-quang-khac": {
+    "title": "Mycronic riceve un ordine da 44–47 milioni di dollari per sette sistemi di scrittura di fotomaschere",
+    "summary": "Un cliente esistente non identificato ordina apparecchiature da consegnare nel 2027, 2029 e 2030.",
+    "body": [
+      {
+        "heading": "L’ordine",
+        "paragraphs": [
+          "Il 28 dicembre 2026 Mycronic ha annunciato un ordine per sette sistemi di scrittura di fotomaschere della serie SLX, tra cui SLX Kite, del valore di 44–47 milioni di dollari statunitensi. Il nome del cliente esistente non è stato comunicato."
+        ]
+      },
+      {
+        "heading": "Calendario delle consegne",
+        "paragraphs": [
+          "Due sistemi sono previsti nel quarto trimestre 2027, tre nel 2029 e due nel 2030. Le destinazioni si trovano negli Stati Uniti, in Europa e in Asia."
+        ]
+      },
+      {
+        "heading": "Significato e limiti",
+        "paragraphs": [
+          "Le fotomaschere contengono i motivi utilizzati per fabbricare i chip. L’ordine indica una domanda pluriennale di un cliente per tali apparecchiature, non ricavi già contabilizzati né una domanda dimostrata per uno specifico nodo di processo."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafico dati editoriale originale: Mycronic riceve un ordine da 44–47 milioni di dollari per sette sistemi di scrittura di fotomaschere",
+      "Camera di processo wafer NIST, non una macchina Mycronic"
+    ],
+    "referenceLabels": []
+  },
+  "dexmal-dm1-flash-robot-nam-ty-tham-so": {
+    "title": "Il modello robotico di Dexmal da cinque miliardi di parametri privilegia la velocità rispetto alla precisione",
+    "summary": "DM1-Flash pubblica i pesi; il test dello sviluppatore mostra un compromesso fra successo e tempo.",
+    "body": [
+      {
+        "heading": "Il nuovo modello",
+        "paragraphs": [
+          "Il 28 dicembre 2026 Dexmal ha pubblicato i pesi e il codice di inferenza di DM1-Flash, un modello da cinque miliardi di parametri con modalità con e senza ragionamento. I materiali provengono dallo sviluppatore."
+        ]
+      },
+      {
+        "heading": "Test fisico",
+        "paragraphs": [
+          "Lo sviluppatore ha testato otto compiti fisici, quattro a un braccio e quattro a due braccia. La tabella riporta il 35% di successo contro il 70% del modello migliore, con tempi medi di 166,13 contro 754,35 secondi."
+        ]
+      },
+      {
+        "heading": "Limiti dei risultati",
+        "paragraphs": [
+          "Il test suggerisce un compromesso velocità-precisione per questo insieme di compiti. Non dimostra prestazioni universali e la riproducibilità indipendente non è verificata."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Braccio robotico A-Lab del 2023, non il test Dexmal",
+      "Grafico dati editoriale originale: Il modello robotico di Dexmal da cinque miliardi di parametri privilegia la velocità rispetto alla precisione"
+    ],
+    "referenceLabels": []
+  },
+  "unitree-dex5s-robot-xoay-but-mo-phong": {
+    "title": "La mano robotica Unitree impara a far girare una penna: 93,4% in simulazione",
+    "summary": "Il repository Unitree aggiornato il 28 dicembre 2026 descrive la mano Dex5-S a 22 articolazioni con SuperMimic. I dati riguardano simulazioni, non prove sull’hardware.",
+    "body": [
+      {
+        "heading": "Movimenti di destrezza",
+        "paragraphs": [
+          "Dieci sequenze di addestramento sono state testate 128 volte ciascuna per condizione, per 1.280 prove a condizione."
+        ]
+      },
+      {
+        "heading": "Risultati simulati",
+        "paragraphs": [
+          "Il successo raggiunge il 93,4% in condizioni nominali e l’86,3% con perturbazioni."
+        ]
+      },
+      {
+        "heading": "Limiti",
+        "paragraphs": [
+          "È mostrata una dimostrazione fisica, ma non viene pubblicato un tasso hardware equivalente. Il codice per l’implementazione reale è ancora nella tabella di marcia."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafico dati editoriale originale: La mano robotica Unitree impara a far girare una penna: 93,4% in simulazione",
+      "Test NIST della forza di contatto di un dito robotico, non Unitree Dex5-S"
+    ],
+    "referenceLabels": [
+      "Mano Dex5-S",
+      "Cronologia dei repository"
+    ]
+  },
+  "moderna-recordati-mrna3927-thu-nghiem-benh-hiem": {
+    "title": "Una terapia sperimentale a mRNA riporta il 54% in meno di crisi metaboliche in una malattia rara",
+    "summary": "Moderna e Recordati hanno pubblicato il 24 dicembre 2026 risultati preliminari di mRNA-3927 su 24 persone con acidemia propionica. La terapia non è approvata.",
+    "body": [
+      {
+        "heading": "Disegno dello studio",
+        "paragraphs": [
+          "Gli sviluppatori hanno confrontato circa dodici mesi di trattamento sperimentale con il periodo precedente al trattamento negli stessi partecipanti."
+        ]
+      },
+      {
+        "heading": "Dati comunicati",
+        "paragraphs": [
+          "Il tasso annualizzato di crisi di scompenso metabolico è diminuito del 54%, quello dei ricoveri legati alla malattia del 52%."
+        ]
+      },
+      {
+        "heading": "Limiti",
+        "paragraphs": [
+          "Lo studio è piccolo e senza comparatore randomizzato. Sono attesi dati completi di efficacia e sicurezza e la valutazione regolatoria. Non sono indicazioni terapeutiche."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafico dati editoriale originale: Una terapia sperimentale a mRNA riporta il 54% in meno di crisi metaboliche in una malattia rara"
+    ],
+    "referenceLabels": [
+      "Registro NCT04159103"
+    ]
+  },
+  "nhat-ban-nedo-chuong-trinh-luong-tu-chiu-loi-2027": {
+    "title": "Il Giappone prepara un programma quinquennale per il calcolo quantistico tollerante ai guasti",
+    "summary": "NEDO ha pubblicato un preavviso il 25 dicembre 2026, prevedendo bandi scaglionati dalla fine di gennaio 2027. Il programma dipende dal bilancio.",
+    "body": [
+      {
+        "heading": "Ambiti di ricerca",
+        "paragraphs": [
+          "Sono previsti hardware, componenti, middleware, applicazioni, formazione del personale e valutazione delle prestazioni per il calcolo quantistico tollerante ai guasti."
+        ]
+      },
+      {
+        "heading": "Calendario previsto",
+        "paragraphs": [
+          "Si prospettano al massimo cinque esercizi finanziari dal 2027 al 2031. Ogni bando avrà tempi propri e dovrebbe durare almeno un mese. Le candidature avverranno tramite J-Grants con G-Biz ID."
+        ]
+      },
+      {
+        "heading": "Aspetti ancora incerti",
+        "paragraphs": [
+          "Requisiti dettagliati, importi e date definitive non sono ancora pubblicati. Il preavviso non stabilisce l’ammissibilità vietnamita, l’assegnazione di fondi o un sistema operativo."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafico dati editoriale originale: Il Giappone prepara un programma quinquennale per il calcolo quantistico tollerante ai guasti"
+    ],
+    "referenceLabels": []
+  }
+}

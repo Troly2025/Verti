@@ -1,0 +1,247 @@
+{
+  "aws-bedrock-managed-agents-openai-preview": {
+    "title": "AWS stellt Vorschau einer verwalteten Cloud-Infrastruktur für OpenAI-Agenten vor",
+    "summary": "Am 28. Dezember 2026 stellte AWS eine Vorschau von Amazon Bedrock Managed Agents for OpenAI mit Sitzungsverwaltung und Werkzeugausführung auf kundengesteuerter Infrastruktur vor.",
+    "body": [
+      {
+        "heading": "Aufbau der Infrastruktur",
+        "paragraphs": [
+          "Laut AWS werden die Codex-Laufzeit, Modellinferenz und der Sitzungszustand auf Amazon Bedrock gehostet. Werkzeuge laufen auf kundengesteuerten Rechenressourcen, deren Zugriff über IAM geregelt ist. Optionale Unteragenten werden unterstützt."
+        ]
+      },
+      {
+        "heading": "Grenzen der Vorschau",
+        "paragraphs": [
+          "Die Vorschau ist nur in ausgewählten Regionen verfügbar und noch nicht allgemein freigegeben. AWS erhebt keine separate Verwaltungsgebühr; Inferenz und Rechenressourcen werden jedoch berechnet. Der Dienst ist daher nicht vollständig kostenlos."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionell erstellte Datengrafik: AWS stellt Vorschau einer verwalteten Cloud-Infrastruktur für OpenAI-Agenten vor"
+    ],
+    "referenceLabels": []
+  },
+  "gemini-bao-ve-mat-ma-ho-tro-chuyen-doi-phong-thu": {
+    "title": "Gemini verstärkt Schutzmaßnahmen für Kryptoanalyse und unterstützt defensive Migration",
+    "summary": "Google DeepMind kündigte am 27. Dezember 2026 besondere Schutzmaßnahmen für Kryptoanalyse-Anfragen an Gemini Carbon und Neon an.",
+    "body": [
+      {
+        "heading": "Forschung und Sicherheit in Einklang bringen",
+        "paragraphs": [
+          "Die Maßnahmen sollen potenziell schädliche Unterstützung bei der Kryptoanalyse begrenzen und zugleich defensive Sicherheitsarbeit und Migration ermöglichen. Die Ankündigung betrifft die Kontrolle der Modellausgaben."
+        ]
+      },
+      {
+        "heading": "Was nicht belegt ist",
+        "paragraphs": [
+          "Die Ankündigung beweist nicht, dass weit verbreitete kryptografische Systeme gebrochen worden sind. Google weist darauf hin, dass auch legitime Anfragen abgelehnt werden können. Eine unabhängige Sicherheitsbewertung aller Systeme liegt damit nicht vor."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionell erstellte Datengrafik: Gemini verstärkt Schutzmaßnahmen für Kryptoanalyse und unterstützt defensive Migration"
+    ],
+    "referenceLabels": []
+  },
+  "numericbridge-sai-khac-tinh-toan-gpu-npu": {
+    "title": "NumericBridge untersucht numerische Abweichungen zwischen GPU- und NPU-Stacks",
+    "summary": "Ein Preprint vom 24. Dezember 2026 stellt NumericBridge vor, einen KI-Agenten zur Erkennung und Korrektur numerischer Abweichungen zwischen GPU- und NPU-Softwarestacks.",
+    "body": [
+      {
+        "heading": "Von den Autoren berichtete Ergebnisse",
+        "paragraphs": [
+          "Am 14. Dezember umfasste der Katalog 1.109 Fälle, 677 Probleme und 279 validierte Korrekturen. Am 16. Dezember meldeten die Autoren 45 Pull- oder Merge-Requests an 21 vorgelagerte Projekte, von denen drei übernommen worden waren."
+        ]
+      },
+      {
+        "heading": "Grenzen der Ergebnisse",
+        "paragraphs": [
+          "Es handelt sich um einen Preprint im doppelt anonymisierten Begutachtungsverfahren ohne unabhängige Validierung. Die Zahlen beziehen sich auf die Methode und den Umfang der Studie und belegen nicht die Genauigkeit aller GPU- und NPU-Systeme."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionell erstellte Datengrafik: NumericBridge untersucht numerische Abweichungen zwischen GPU- und NPU-Stacks"
+    ],
+    "referenceLabels": []
+  },
+  "to-chau-khanh-thanh-day-chuyen-quang-tu-silicon-200-mm": {
+    "title": "Suzhou eröffnet eine 200-mm-Siliziumphotonik-Linie",
+    "summary": "Xingyao meldet den ersten Wafer; geplant sind zunächst 60.000 Wafer jährlich.",
+    "body": [
+      {
+        "heading": "Eröffnung und Technologie",
+        "paragraphs": [
+          "Nach Angaben der Stadtverwaltung Suzhou eröffnete Xingyao am 26. Dezember 2026 eine 200-mm-Siliziumphotonik-Linie und meldete den ersten Wafer. Der offizielle Bericht vom 28. Dezember nennt eine 90-nm-Technologie."
+        ]
+      },
+      {
+        "heading": "Geplante Kapazität",
+        "paragraphs": [
+          "Die Mitteilung vom 27. Dezember nennt eine anfänglich geplante Kapazität von 60.000 Wafern pro Jahr. Siliziumphotonik integriert lichtführende Strukturen auf Silizium und bietet potenzielle Anwendungen in Datenübertragung und optischen Verbindungen."
+        ]
+      },
+      {
+        "heading": "Grenzen der Aussage",
+        "paragraphs": [
+          "Die Eröffnung und der erste Wafer belegen weder eine kommerzielle Produktionsmenge noch die Ausbeute oder eine Gleichwertigkeit mit anderen Herstellern."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Silizium-Photonikwafer des NIST, nicht die Anlage in Suzhou",
+      "Redaktionell erstellte Datengrafik: Suzhou eröffnet eine 200-mm-Siliziumphotonik-Linie"
+    ],
+    "referenceLabels": [
+      "Kapazitätsmitteilung vom 27. Dezember"
+    ]
+  },
+  "mycronic-don-hang-7-may-ghi-mat-na-quang-khac": {
+    "title": "Mycronic erhält Auftrag über 44–47 Mio. US-Dollar für sieben Fotomaskenschreiber",
+    "summary": "Ein nicht genannter Bestandskunde bestellt Geräte zur Lieferung in den Jahren 2027, 2029 und 2030.",
+    "body": [
+      {
+        "heading": "Der Auftrag",
+        "paragraphs": [
+          "Mycronic meldete am 28. Dezember 2026 einen Auftrag über sieben Fotomaskenschreiber der SLX-Reihe, darunter SLX Kite, im Wert von 44 bis 47 Millionen US-Dollar. Der Bestandskunde wurde nicht namentlich genannt."
+        ]
+      },
+      {
+        "heading": "Lieferplan",
+        "paragraphs": [
+          "Zwei Systeme sollen im vierten Quartal 2027, drei im Jahr 2029 und zwei im Jahr 2030 geliefert werden. Die Lieferorte liegen in den USA, Europa und Asien."
+        ]
+      },
+      {
+        "heading": "Aussage und Grenzen",
+        "paragraphs": [
+          "Fotomasken tragen die für die Chipherstellung verwendeten Muster. Der Auftrag weist auf mehrjährigen Bedarf eines Kunden an Maskenschreibgeräten hin, nicht auf aktuellen verbuchten Umsatz oder belegten Bedarf an einem bestimmten Prozessknoten."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionell erstellte Datengrafik: Mycronic erhält Auftrag über 44–47 Mio. US-Dollar für sieben Fotomaskenschreiber",
+      "NIST-Wafer-Prozesskammer, nicht die Mycronic-Anlage"
+    ],
+    "referenceLabels": []
+  },
+  "dexmal-dm1-flash-robot-nam-ty-tham-so": {
+    "title": "Dexmals Robotermodell mit fünf Milliarden Parametern tauscht Genauigkeit gegen Tempo",
+    "summary": "DM1-Flash veröffentlicht Modellgewichte; der Entwicklertest zeigt einen Zielkonflikt zwischen Erfolgsquote und Zeit.",
+    "body": [
+      {
+        "heading": "Das neue Modell",
+        "paragraphs": [
+          "Am 28. Dezember 2026 veröffentlichte Dexmal Gewichte und Inferenzcode für DM1-Flash, ein Modell mit fünf Milliarden Parametern und Modi mit beziehungsweise ohne Schlussfolgerungsschritt. Die Unterlagen stammen vom Entwickler."
+        ]
+      },
+      {
+        "heading": "Physischer Benchmark",
+        "paragraphs": [
+          "Der Entwickler prüfte acht physische Aufgaben, vier einarmige und vier zweiarmige. Seine Ergebnistabelle nennt 35 % Erfolg gegenüber 70 % beim führenden Modell und mittlere Zeiten von 166,13 gegenüber 754,35 Sekunden."
+        ]
+      },
+      {
+        "heading": "Grenzen der Ergebnisse",
+        "paragraphs": [
+          "Der Test deutet auf einen Zielkonflikt zwischen Tempo und Genauigkeit für diese Aufgaben hin. Er belegt keine allgemeine Leistungsfähigkeit; die unabhängige Reproduzierbarkeit ist nicht bestätigt."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Roboterarm des A-Lab 2023, nicht der Dexmal-Benchmark",
+      "Redaktionell erstellte Datengrafik: Dexmals Robotermodell mit fünf Milliarden Parametern tauscht Genauigkeit gegen Tempo"
+    ],
+    "referenceLabels": []
+  },
+  "unitree-dex5s-robot-xoay-but-mo-phong": {
+    "title": "Unitree-Roboterhand lernt Stiftdrehen: 93,4 % Erfolg in der Simulation",
+    "summary": "Das am 28. Dezember 2026 aktualisierte Unitree-Repository beschreibt eine Dex5-S-Hand mit 22 Gelenken und SuperMimic. Die Zahlen stammen aus Simulationen, nicht aus Hardwaretests.",
+    "body": [
+      {
+        "heading": "Feinmotorik",
+        "paragraphs": [
+          "Zehn Trainingsbewegungen wurden je Bedingung 128-mal getestet, insgesamt 1.280 Versuche pro Bedingung."
+        ]
+      },
+      {
+        "heading": "Simulationsergebnisse",
+        "paragraphs": [
+          "Unter Nominalbedingungen lag die Erfolgsrate bei 93,4 %, mit Störungen bei 86,3 %."
+        ]
+      },
+      {
+        "heading": "Grenzen",
+        "paragraphs": [
+          "Eine reale Demonstration ist zu sehen, aber eine vergleichbare Hardware-Erfolgsrate fehlt. Code für den realen Einsatz steht weiterhin auf der Roadmap."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionell erstellte Datengrafik: Unitree-Roboterhand lernt Stiftdrehen: 93,4 % Erfolg in der Simulation",
+      "NIST-Test der Kontaktkraft eines Roboterfingers, nicht Unitree Dex5-S"
+    ],
+    "referenceLabels": [
+      "Dex5-S-Hardware",
+      "Repository-Aktualisierungen"
+    ]
+  },
+  "moderna-recordati-mrna3927-thu-nghiem-benh-hiem": {
+    "title": "Experimentelle mRNA-Therapie meldet 54 % weniger Stoffwechselkrisen bei seltener Erkrankung",
+    "summary": "Moderna und Recordati veröffentlichten am 24. Dezember 2026 vorläufige mRNA-3927-Daten von 24 Menschen mit Propionazidämie. Die Therapie ist nicht zugelassen.",
+    "body": [
+      {
+        "heading": "Studiendesign",
+        "paragraphs": [
+          "Die Entwickler verglichen rund zwölf Monate experimenteller Behandlung mit der Vorbehandlungszeit derselben Teilnehmenden."
+        ]
+      },
+      {
+        "heading": "Gemeldete Ergebnisse",
+        "paragraphs": [
+          "Die annualisierte Rate metabolischer Dekompensationen sank um 54 %, die Rate krankheitsbedingter Krankenhausaufenthalte um 52 %."
+        ]
+      },
+      {
+        "heading": "Grenzen",
+        "paragraphs": [
+          "Die kleine Studie hatte keine randomisierte Vergleichsgruppe. Vollständige Wirksamkeits- und Sicherheitsdaten sowie die regulatorische Prüfung stehen aus. Keine Behandlungsempfehlung."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionell erstellte Datengrafik: Experimentelle mRNA-Therapie meldet 54 % weniger Stoffwechselkrisen bei seltener Erkrankung"
+    ],
+    "referenceLabels": [
+      "Studienregister NCT04159103"
+    ]
+  },
+  "nhat-ban-nedo-chuong-trinh-luong-tu-chiu-loi-2027": {
+    "title": "Japan plant ein Fünfjahresprogramm für fehlertolerantes Quantencomputing",
+    "summary": "NEDO veröffentlichte am 25. Dezember 2026 eine Vorankündigung mit gestaffelten Ausschreibungen ab Ende Januar 2027. Das Programm steht unter Haushaltsvorbehalt.",
+    "body": [
+      {
+        "heading": "Forschungsbereiche",
+        "paragraphs": [
+          "Vorgesehen sind Hardware, Komponenten, Middleware, Anwendungsfälle, Fachkräfteentwicklung und Leistungsvergleiche für fehlertolerantes Quantencomputing."
+        ]
+      },
+      {
+        "heading": "Geplanter Zeitraum",
+        "paragraphs": [
+          "Maximal fünf Haushaltsjahre von 2027 bis 2031 sind vorgesehen. Jede Ausschreibung hat einen eigenen Zeitplan und soll mindestens einen Monat laufen. Anträge erfolgen über J-Grants mit G-Biz ID."
+        ]
+      },
+      {
+        "heading": "Offene Punkte",
+        "paragraphs": [
+          "Detaillierte Teilnahmebedingungen, Förderbeträge und endgültige Termine sind noch nicht bekannt. Die Ankündigung belegt keine vietnamesische Teilnahmeberechtigung, Förderung oder ein betriebsbereites System."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Redaktionell erstellte Datengrafik: Japan plant ein Fünfjahresprogramm für fehlertolerantes Quantencomputing"
+    ],
+    "referenceLabels": []
+  }
+}
