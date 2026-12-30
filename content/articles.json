@@ -1,6 +1,102 @@
 {
   "articles": [
     {
+      "slug": "wipo-budapest-latvia-phi-luu-giu-vi-sinh-30-12",
+      "category": "wipo-news",
+      "date": "2026-12-30",
+      "originalSourceDate": "2026-11-30",
+      "status": "published",
+      "title": {
+        "vi": "Latvia áp dụng biểu phí lưu giữ mẫu vi sinh mới từ 30/12/2026",
+        "en": "Latvia's updated microorganism deposit fees take effect on 30 December 2026"
+      },
+      "summary": {
+        "vi": "Từ ngày 30/12/2026, biểu phí của Bộ sưu tập chủng vi sinh vật Latvia (MSCL), một cơ quan lưu giữ quốc tế theo Hiệp ước Budapest, có hiệu lực theo Quy tắc 12.2(c).",
+        "en": "On 30 December 2026, the revised fee schedule of the Microbial Strain Collection of Latvia (MSCL), an international depositary authority under the Budapest Treaty, takes effect under Rule 12.2(c)."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Biểu phí và phạm vi",
+            "paragraphs": [
+              "Biểu phí chưa bao gồm VAT: lưu giữ mẫu 495,87 EUR; cấp văn bản xác nhận khả năng sống 49,59 EUR; cung cấp mẫu 49,59 EUR cộng chi phí gửi mẫu. Đây là biểu phí của riêng MSCL, không phải mức phí chung của WIPO hoặc tất cả các cơ quan lưu giữ quốc tế. Thông báo Budapest số 381 được WIPO công bố ngày 30/11/2026; ngày 30/12 là mốc hiệu lực, không phải ngày ban hành thông báo mới."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Fees and scope",
+            "paragraphs": [
+              "Fees exclude VAT: storage EUR 495.87; issuance of a viability statement EUR 49.59; furnishing a sample EUR 49.59 plus dispatch costs. The schedule applies only to MSCL, not to all international depositary authorities or to WIPO charges generally. WIPO published Budapest Notification No. 381 on 30 November 2026; 30 December marks its effective date rather than a new notification."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "WIPO - Budapest Notification No. 381 (30 Nov 2026)",
+        "url": "https://www.wipo.int/wipolex/en/treaties/notifications/details/treaty_budapest_381"
+      },
+      "images": [
+        {
+          "src": "/images/wipo-budapest-latvia-phi-luu-giu-vi-sinh-30-12-editorial.svg",
+          "alt": {
+            "vi": "Đồ họa dữ liệu gốc Verti, không phải ảnh sự kiện: Latvia áp dụng biểu phí lưu giữ mẫu vi sinh mới từ 30/12/2026",
+            "en": "Original Verti data graphic, not event footage: Latvia's updated microorganism deposit fees take effect on 30 December 2026"
+          },
+          "credit": "Original Verti editorial data graphic, based on the linked source; no third-party imagery and not event footage."
+        }
+      ],
+      "references": []
+    },
+    {
+      "slug": "viet-nam-ngoai-giao-cong-nghe-geneva-wipo-itu",
+      "category": "cooperation",
+      "date": "2026-12-30",
+      "originalSourceDate": "2026-12-29",
+      "status": "published",
+      "title": {
+        "vi": "Việt Nam định hướng ngoại giao công nghệ: Kết nối với WIPO và ITU tại Geneva",
+        "en": "Vietnam outlines technology diplomacy priorities, including WIPO and ITU in Geneva"
+      },
+      "summary": {
+        "vi": "Ngày 29/12/2026, Bộ Khoa học và Công nghệ Việt Nam tổ chức cuộc gặp với các đại sứ và trưởng cơ quan đại diện Việt Nam ở nước ngoài để trao đổi định hướng hợp tác quốc tế về khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số.",
+        "en": "On 29 December 2026, Vietnam’s Ministry of Science and Technology met ambassadors and heads of Vietnamese missions abroad to discuss international cooperation in science, technology, innovation and digital transformation."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Định hướng và giới hạn",
+            "paragraphs": [
+              "Các ưu tiên gồm hỗ trợ doanh nghiệp tiếp nhận công nghệ tiên tiến, thu hút đầu tư gắn với nghiên cứu và phát triển, mở rộng đồng tài trợ nghiên cứu thông qua NAFOSTED và thu hút chuyên gia quốc tế. Tại Geneva, việc kết nối với Tổ chức Sở hữu trí tuệ thế giới (WIPO), Liên minh Viễn thông quốc tế (ITU) và cộng đồng chuyên gia Việt Nam được xác định là một hướng hợp tác đáng chú ý. Cuộc gặp cũng đề cập công tác chuẩn bị Diễn đàn Đổi mới sáng tạo trong khuôn khổ APEC 2027. Đây là tín hiệu về định hướng chính sách, không phải thông báo hợp đồng, dự án song phương Việt Nam–Thụy Sĩ hay chương trình tuyển chọn đối tác đã mở."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Priorities and scope",
+            "paragraphs": [
+              "The priorities include helping businesses acquire advanced technologies, attracting investment linked to research and development, expanding jointly funded research through NAFOSTED and engaging international experts. In Geneva, cooperation with the World Intellectual Property Organization (WIPO), the International Telecommunication Union (ITU) and the Vietnamese expert community was identified as an important direction. The meeting also addressed preparations for the APEC 2027 Innovation Summit. This is a policy signal, not the announcement of a contract, a bilateral Swiss–Vietnamese project or an open call for partners."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Bộ Khoa học và Công nghệ Việt Nam - official announcement (29 Dec 2026)",
+        "url": "https://mst.gov.vn/tang-cuong-ngoai-giao-cong-nghe-gop-phan-trien-khai-nghi-quyet-57-nq-tw-197261229220235634.htm"
+      },
+      "images": [
+        {
+          "src": "/images/viet-nam-ngoai-giao-cong-nghe-geneva-wipo-itu-editorial.svg",
+          "alt": {
+            "vi": "Đồ họa dữ liệu gốc Verti, không phải ảnh sự kiện: Việt Nam định hướng ngoại giao công nghệ: Kết nối với WIPO và ITU tại Geneva",
+            "en": "Original Verti data graphic, not event footage: Vietnam outlines technology diplomacy priorities, including WIPO and ITU in Geneva"
+          },
+          "credit": "Original Verti editorial data graphic, based on the linked source; no third-party imagery and not event footage."
+        }
+      ],
+      "references": []
+    },
+    {
       "slug": "ant-llada3-live-giong-noi-hai-chieu",
       "category": "frontier-tech",
       "date": "2026-12-30",
