@@ -1,0 +1,43 @@
+{
+  "parent": "9509147a932b4bc1672eb59a3381dff02c4fc118",
+  "pages": [
+    "articles/wipo-budapest-latvia-phi-luu-giu-vi-sinh-30-12/",
+    "en/articles/wipo-budapest-latvia-phi-luu-giu-vi-sinh-30-12/",
+    "fr/articles/wipo-budapest-latvia-phi-luu-giu-vi-sinh-30-12/",
+    "de/articles/wipo-budapest-latvia-phi-luu-giu-vi-sinh-30-12/",
+    "it/articles/wipo-budapest-latvia-phi-luu-giu-vi-sinh-30-12/",
+    "images/wipo-budapest-latvia-phi-luu-giu-vi-sinh-30-12-editorial.svg",
+    "articles/viet-nam-ngoai-giao-cong-nghe-geneva-wipo-itu/",
+    "en/articles/viet-nam-ngoai-giao-cong-nghe-geneva-wipo-itu/",
+    "fr/articles/viet-nam-ngoai-giao-cong-nghe-geneva-wipo-itu/",
+    "de/articles/viet-nam-ngoai-giao-cong-nghe-geneva-wipo-itu/",
+    "it/articles/viet-nam-ngoai-giao-cong-nghe-geneva-wipo-itu/",
+    "images/viet-nam-ngoai-giao-cong-nghe-geneva-wipo-itu-editorial.svg",
+    "articles/eudr-ap-dung-30-12-2026-chuoi-cung-ung-viet-nam/",
+    "en/articles/eudr-ap-dung-30-12-2026-chuoi-cung-ung-viet-nam/",
+    "fr/articles/eudr-ap-dung-30-12-2026-chuoi-cung-ung-viet-nam/",
+    "de/articles/eudr-ap-dung-30-12-2026-chuoi-cung-ung-viet-nam/",
+    "it/articles/eudr-ap-dung-30-12-2026-chuoi-cung-ung-viet-nam/",
+    "images/eudr-ap-dung-30-12-2026-chuoi-cung-ung-viet-nam-editorial.svg"
+  ],
+  "expected_sha256": {
+    "articles/wipo-budapest-latvia-phi-luu-giu-vi-sinh-30-12/": "8735da95367389ec041ae0a3c29bf8d3930e86606752c964edac024838840a63",
+    "en/articles/wipo-budapest-latvia-phi-luu-giu-vi-sinh-30-12/": "7f9237ea7a96c678d9ef4f1e08aafc315e16dfd1c9e3699ae797bc3661c9624b",
+    "fr/articles/wipo-budapest-latvia-phi-luu-giu-vi-sinh-30-12/": "d6bfb117acea23361a511cf2bb8d91beeebc85cd5da75f2087c8d8f86d3fc0d0",
+    "de/articles/wipo-budapest-latvia-phi-luu-giu-vi-sinh-30-12/": "7a428dfd0a6527ee57b0064c4eddc842fe46fa0551b5753b661ab5d23e0b13f1",
+    "it/articles/wipo-budapest-latvia-phi-luu-giu-vi-sinh-30-12/": "22bc6480700eaf63492cb97941c2b589605686e79d80a4b537104e1e6f7fb152",
+    "images/wipo-budapest-latvia-phi-luu-giu-vi-sinh-30-12-editorial.svg": "db677a8953e74773510f0c21775fbb4aad75ae1ef3b7b1332b0b1bec6f892737",
+    "articles/viet-nam-ngoai-giao-cong-nghe-geneva-wipo-itu/": "f42f091ed1a87af16f1a9b983addce45f4128dbf6c2770294b015927fcdd3d11",
+    "en/articles/viet-nam-ngoai-giao-cong-nghe-geneva-wipo-itu/": "f8ea0b396709332f20a8ee5a8b8268428c0a880d37b6c0053bbe8f000c6e463a",
+    "fr/articles/viet-nam-ngoai-giao-cong-nghe-geneva-wipo-itu/": "1c60fc968e1432471917cfd48f592654346aaebd94b4c01e80ec914b80e42a03",
+    "de/articles/viet-nam-ngoai-giao-cong-nghe-geneva-wipo-itu/": "098945862289f410025a13155096900192282e2526a36baec32cb3b421aa994f",
+    "it/articles/viet-nam-ngoai-giao-cong-nghe-geneva-wipo-itu/": "d03e41855784be4f3c65d6067d56db157c630e9b3670508fa514ac60133b9794",
+    "images/viet-nam-ngoai-giao-cong-nghe-geneva-wipo-itu-editorial.svg": "7335e2c165200ef4cd4cee0651b836a184cb84fee70db1b9f2c38e322c9c863f",
+    "articles/eudr-ap-dung-30-12-2026-chuoi-cung-ung-viet-nam/": "c07cfd14005a6dbe93a531ef9c262ba30b26ab4f46462044764a71723aa0b15d",
+    "en/articles/eudr-ap-dung-30-12-2026-chuoi-cung-ung-viet-nam/": "be66fc70173ac0eb6579ee488aabdb6c1e973d0e896d7938b10d5b5c9627e3b4",
+    "fr/articles/eudr-ap-dung-30-12-2026-chuoi-cung-ung-viet-nam/": "2035a659fccb5f0a6c95b617da49f79456a0f97a677a9e76f016dd31eeb6a98a",
+    "de/articles/eudr-ap-dung-30-12-2026-chuoi-cung-ung-viet-nam/": "1ba4e507a8a98d483c3c3b0b85d9eaa54675171d96eb33fe9f231d8b2c8bf288",
+    "it/articles/eudr-ap-dung-30-12-2026-chuoi-cung-ung-viet-nam/": "f08532cd5382aabc3cd4a9f80b26a66d3ed9055bfc1db51b837404ff1e6e7084",
+    "images/eudr-ap-dung-30-12-2026-chuoi-cung-ung-viet-nam-editorial.svg": "8102fe0d6c313f9f27d9e34f92b3752326be3538325360adb96f92e39d67c361"
+  }
+}
