@@ -1,0 +1,182 @@
+{
+  "ant-llada3-live-giong-noi-hai-chieu": {
+    "title": "Ant Group expérimente une IA vocale qui écoute et parle simultanément",
+    "summary": "Le 28 décembre 2026, Inclusion AI, une équipe d'Ant Group, a publié sa recherche LLaDA3.0-Live. Le système est conçu pour continuer à écouter pendant qu'il répond et pour confier des tâches à des agents en arrière-plan.",
+    "body": [
+      {
+        "heading": "Résultats et méthode",
+        "paragraphs": [
+          "Latence : L'équipe annonce un modèle linguistique de 7,9 milliards de paramètres, dont 1,3 milliard actifs. Lors de son test conversationnel, l'interruption puis la reprise ont pris environ 600 et 990 millisecondes respectivement. Ces mesures du développeur ne garantissent pas la même rapidité sur chaque appareil."
+        ]
+      },
+      {
+        "heading": "Portée et limites",
+        "paragraphs": [
+          "Limites : La documentation indique le chinois et l'anglais. La prise en charge du vietnamien, la fiabilité en situation réelle et l'exécution correcte de tâches complexes n'ont pas fait l'objet d'une validation indépendante. Les autorisations d'accès aux outils et aux données nécessitent des contrôles distincts."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial original Verti, pas une image de l’événement : Ant Group expérimente une IA vocale qui écoute et parle simultanément"
+    ],
+    "referenceLabels": [
+      "Inclusion AI GitHub model repository",
+      "Inclusion AI Hugging Face model"
+    ]
+  },
+  "frore-broadcom-lam-mat-chip-ai-tren-3kw": {
+    "title": "Frore et Broadcom collaborent sur le refroidissement d'accélérateurs IA de plus de 3 kW",
+    "summary": "Frore Systems a annoncé le 28 décembre 2026, puis diffusé son communiqué le 29, une collaboration avec Broadcom pour adapter une plaque de refroidissement liquide LiquidJet à son futur accélérateur IA à intégration 3.5D.",
+    "body": [
+      {
+        "heading": "Résultats et méthode",
+        "paragraphs": [
+          "Contraintes thermiques : Le fournisseur décrit une puissance supérieure à 3 000 W, des points chauds du circuit de calcul dépassant 400 W/cm² et un flux thermique supérieur à 100 W/cm² au niveau de la mémoire à haut débit. Il annonce une résistance thermique de 0,0079 °C/W calculée à partir de la température maximale de la plaque."
+        ]
+      },
+      {
+        "heading": "Portée et limites",
+        "paragraphs": [
+          "Portée : La collaboration souligne l'intégration croissante des choix de semi-conducteurs, d'assemblage et de refroidissement. Ces chiffres d'entreprise n'établissent ni l'efficacité énergétique du système complet ni les volumes installés, la consommation d'eau ou la fiabilité à long terme."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial original Verti, pas une image de l’événement : Frore et Broadcom collaborent sur le refroidissement d'accélérateurs IA de plus de 3 kW"
+    ],
+    "referenceLabels": [
+      "Frore official release via PR Newswire"
+    ]
+  },
+  "chip-ai-bertha-500-hyperaccel-ces-2027": {
+    "title": "Bertha 500 vise une production à grande échelle en 2027.",
+    "summary": "HyperAccel prévoit de présenter son accélérateur d’inférence au CES du 6 au 9 janvier.",
+    "body": [
+      {
+        "heading": "Informations et limites",
+        "paragraphs": [
+          "La société annonce un début de production en septembre 2026 avec SEMIFIVE sur le procédé Samsung de 4 nm, puis une montée en cadence au troisième trimestre 2027. Un pilote logistique en Thaïlande traite la vidéo sur place; les gains de performance et d’énergie restent à vérifier indépendamment."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial original Verti, pas une image de l’événement : Bertha 500 vise une production à grande échelle en 2027."
+    ],
+    "referenceLabels": []
+  },
+  "may-tinh-luong-tu-108-qubit-rigetti-cdac-an-do": {
+    "title": "Le C-DAC indien réceptionne un ordinateur quantique de 108 qubits.",
+    "summary": "Rigetti annonce l’installation et la réception par le client de son système supraconducteur à Bengaluru.",
+    "body": [
+      {
+        "heading": "Informations et limites",
+        "paragraphs": [
+          "Cette infrastructure élargit les moyens de recherche, mais le nombre de qubits physiques ne suffit pas à mesurer leur qualité. Aucun test comparatif indépendant de la machine installée n’est communiqué."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial original Verti, pas une image de l’événement : Le C-DAC indien réceptionne un ordinateur quantique de 108 qubits."
+    ],
+    "referenceLabels": [
+      "Rigetti official investor announcement"
+    ]
+  },
+  "mang-luong-tu-150km-polyu-hong-kong": {
+    "title": "Hong Kong teste la distribution quantique de clés sur plus de 150 km.",
+    "summary": "PolyU annonce un système à puces quantiques testé sur la fibre commerciale avec deux opérateurs locaux.",
+    "body": [
+      {
+        "heading": "Informations et limites",
+        "paragraphs": [
+          "Il associe distribution quantique de clés, cryptographie post-quantique et chiffrement AES. Le déploiement et les essais se poursuivent; aucune protection multicouche ne garantit une sécurité absolue."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial original Verti, pas une image de l’événement : Hong Kong teste la distribution quantique de clés sur plus de 150 km."
+    ],
+    "referenceLabels": []
+  },
+  "israel-thu-nghiem-luong-tu-trong-tai-chinh": {
+    "title": "Israël lance un bac à sable pour les technologies quantiques en finance",
+    "summary": "Le 29 décembre, la Banque d’Israël et l’Autorité de l’innovation ont annoncé un cadre d’essai supervisé pour les entreprises technologiques nationales, avec des données financières synthétiques et une interface sécurisée prévues.",
+    "body": [
+      {
+        "heading": "Informations et limites",
+        "paragraphs": [
+          "Les pilotes, financés par l’Autorité et encadrés par la banque centrale, viseront la sécurité résistante au quantique et l’optimisation quantique ou hybride des paiements, de la liquidité et des portefeuilles. Aucun avantage de calcul mesuré ni budget spécifique n’a été confirmé."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial original Verti, pas une image de l’événement : Israël lance un bac à sable pour les technologies quantiques en finance"
+    ],
+    "referenceLabels": []
+  },
+  "hep-phi-sword-thu-vat-lieu-nhiet-hach": {
+    "title": "Hefei annonce un progrès dans les essais de matériaux de fusion",
+    "summary": "Le 29 décembre, les Instituts de sciences physiques de Hefei ont annoncé un fonctionnement continu stable de SWORD à un flux de 1,48 × 10²⁵ particules par mètre carré et par seconde.",
+    "body": [
+      {
+        "heading": "Informations et limites",
+        "paragraphs": [
+          "Selon l’institut, les essais de matériaux du divertor passent de l’ordre de 10²⁴ à celui de 10²⁵. Ce progrès concerne l’infrastructure expérimentale ; il ne signifie ni production électrique ni gain énergétique net. La durée d’exposition et la dégradation réelle des matériaux restent à évaluer."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial original Verti, pas une image de l’événement : Hefei annonce un progrès dans les essais de matériaux de fusion"
+    ],
+    "referenceLabels": []
+  },
+  "khung-in-sinh-hoc-oxy-hoa-tai-tao-xuong": {
+    "title": "Une structure bio-imprimée soutient les cellules souches dans la régénération osseuse",
+    "summary": "Le 29 décembre, l’Académie chinoise des sciences a présenté une étude parue le 2 décembre dans Advanced Materials sur une structure bio-imprimée destinée aux défauts osseux liés à l’ostéoporose.",
+    "body": [
+      {
+        "heading": "Informations et limites",
+        "paragraphs": [
+          "L’équipe de Shenzhen et de Pékin favorise un apport initial d’oxygène puis la formation de vaisseaux. L’institut rapporte une meilleure survie des cellules souches et une formation osseuse accrue chez l’animal. Il s’agit de données précliniques, sans efficacité ni sécurité établie chez l’humain."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial original Verti, pas une image de l’événement : Une structure bio-imprimée soutient les cellules souches dans la régénération osseuse"
+    ],
+    "referenceLabels": [
+      "Advanced Materials - DOI"
+    ]
+  },
+  "eudr-ap-dung-30-12-2026-chuoi-cung-ung-viet-nam": {
+    "title": "Le règlement européen contre la déforestation s'applique à partir du 30 décembre : que préparer au Vietnam ?",
+    "summary": "À compter du 30 décembre 2026, les obligations du règlement européen contre la déforestation s'appliquent aux grandes et moyennes entreprises, ainsi qu'aux micro et petites entreprises déjà couvertes par l'ancien règlement sur le bois. Il s'agit d'une échéance annoncée, pas d'une nouvelle interdiction visant les produits vietnamiens.",
+    "body": [
+      {
+        "heading": "Responsabilités :",
+        "paragraphs": [
+          "Pour les marchandises concernées, l'opérateur qui les introduit pour la première fois sur le marché de l'UE ou les exporte depuis l'UE doit exercer la diligence raisonnée correspondant à son rôle juridique. Les éléments portent notamment sur l'origine, la production légale et l'absence de déforestation après le 31/12/2020. Les autres micro et petites entreprises sont concernées à partir du 30/6/2027, sous réserve des dispositions transitoires pour le bois."
+        ]
+      },
+      {
+        "heading": "Préparation des fournisseurs :",
+        "paragraphs": [
+          "L'importateur européen aura souvent besoin de données d'origine, de géolocalisation et de traçabilité des lots provenant du fournisseur vietnamien. Les parties peuvent vérifier les codes de produits, convenir du format des données et définir les responsabilités avant l'expédition. Le fournisseur en amont n'est pas nécessairement celui qui dépose la déclaration ; un certificat seul ne garantit pas la conformité."
+        ]
+      },
+      {
+        "heading": "Produits concernés :",
+        "paragraphs": [
+          "Le café, le caoutchouc, le bois et certains produits dérivés sont des exemples pertinents. Consulter l'annexe I et les orientations actualisées. Cette échéance ne signifie ni rejet automatique des produits vietnamiens ni conformité déjà établie."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique Verti sur l’échéance du RDUE, archive café à Hawaï (2023, CC0), pas une image de l’événement."
+    ],
+    "referenceLabels": [
+      "WTO EU Trade Policy Review - paragraph 3.399",
+      "Rapport de l’UE à l’OMC - paragraphe 7.78"
+    ]
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "ant-llada3-live-giong-noi-hai-chieu": {
+    "title": "Ant Group sperimenta un'IA vocale che ascolta e parla contemporaneamente",
+    "summary": "Il 28 dicembre 2026 Inclusion AI di Ant Group ha pubblicato la ricerca LLaDA3.0-Live. Il modello è progettato per ascoltare durante la risposta e delegare attività ad agenti in background.",
+    "body": [
+      {
+        "heading": "Risultati e metodo",
+        "paragraphs": [
+          "Latenza: Il gruppo indica 7,9 miliardi di parametri nel modello linguistico, di cui 1,3 miliardi attivi. Nel test conversazionale, interruzione e ripresa hanno richiesto circa 600 e 990 millisecondi rispettivamente. Queste misure degli sviluppatori non garantiscono la medesima velocità su ogni dispositivo."
+        ]
+      },
+      {
+        "heading": "Ambito e limiti",
+        "paragraphs": [
+          "Limiti: La documentazione indica cinese e inglese. Non sono stati verificati indipendentemente supporto al vietnamita, affidabilità nell'uso reale o completamento corretto delle attività complesse delegate. L'accesso a strumenti e dati richiede controlli separati."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafica editoriale originale Verti, non un'immagine dell'evento: Ant Group sperimenta un'IA vocale che ascolta e parla contemporaneamente"
+    ],
+    "referenceLabels": [
+      "Inclusion AI GitHub model repository",
+      "Inclusion AI Hugging Face model"
+    ]
+  },
+  "frore-broadcom-lam-mat-chip-ai-tren-3kw": {
+    "title": "Frore e Broadcom collaborano al raffreddamento liquido per acceleratori IA oltre 3 kW",
+    "summary": "Frore Systems ha annunciato il 28 dicembre 2026, con comunicato diffuso il 29, una collaborazione con Broadcom per adattare una piastra di raffreddamento LiquidJet al futuro acceleratore IA con integrazione 3.5D.",
+    "body": [
+      {
+        "heading": "Risultati e metodo",
+        "paragraphs": [
+          "Sfida termica: Il fornitore indica una potenza del dispositivo superiore a 3.000 W, punti caldi del circuito di calcolo oltre 400 W/cm² e flusso termico della memoria ad alta larghezza di banda oltre 100 W/cm². Dichiara una resistenza termica di 0,0079 °C/W basata sulla temperatura massima della piastra."
+        ]
+      },
+      {
+        "heading": "Ambito e limiti",
+        "paragraphs": [
+          "Limiti: Il progetto sottolinea l'integrazione fra progettazione dei chip, assemblaggio e ingegneria termica. Le misure aziendali non costituiscono verifiche indipendenti dell'intero sistema. Volumi installati, consumo d'acqua e affidabilità a lungo termine restano da accertare."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafica editoriale originale Verti, non un'immagine dell'evento: Frore e Broadcom collaborano al raffreddamento liquido per acceleratori IA oltre 3 kW"
+    ],
+    "referenceLabels": [
+      "Frore official release via PR Newswire"
+    ]
+  },
+  "chip-ai-bertha-500-hyperaccel-ces-2027": {
+    "title": "Bertha 500 punta alla produzione su larga scala nel 2027.",
+    "summary": "HyperAccel presenterà l’acceleratore di inferenza al CES dal 6 al 9 gennaio.",
+    "body": [
+      {
+        "heading": "Dettagli e limiti",
+        "paragraphs": [
+          "Secondo l’azienda, la produzione iniziale con SEMIFIVE sul processo Samsung a 4 nm è partita nel settembre 2026; l’obiettivo è la produzione su larga scala nel terzo trimestre 2027. Un progetto pilota in Thailandia elabora i video in loco; servono confronti indipendenti su prestazioni e consumi."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafica editoriale originale Verti, non un'immagine dell'evento: Bertha 500 punta alla produzione su larga scala nel 2027."
+    ],
+    "referenceLabels": []
+  },
+  "may-tinh-luong-tu-108-qubit-rigetti-cdac-an-do": {
+    "title": "Il C-DAC indiano riceve un computer quantistico da 108 qubit.",
+    "summary": "Rigetti annuncia l’installazione e l’accettazione da parte del cliente del sistema a qubit superconduttivi a Bengaluru.",
+    "body": [
+      {
+        "heading": "Dettagli e limiti",
+        "paragraphs": [
+          "L’infrastruttura di ricerca cresce, ma il numero di qubit fisici non basta a misurare la qualità del calcolo. Non sono stati pubblicati benchmark indipendenti della macchina installata."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafica editoriale originale Verti, non un'immagine dell'evento: Il C-DAC indiano riceve un computer quantistico da 108 qubit."
+    ],
+    "referenceLabels": [
+      "Rigetti official investor announcement"
+    ]
+  },
+  "mang-luong-tu-150km-polyu-hong-kong": {
+    "title": "Hong Kong sperimenta la distribuzione quantistica di chiavi su oltre 150 km.",
+    "summary": "PolyU annuncia un sistema basato su chip quantistici, testato su fibra commerciale con due operatori locali.",
+    "body": [
+      {
+        "heading": "Dettagli e limiti",
+        "paragraphs": [
+          "Integra distribuzione quantistica di chiavi, crittografia post-quantistica e cifratura AES. La fase di sperimentazione e implementazione continua; più livelli di difesa non garantiscono sicurezza assoluta."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafica editoriale originale Verti, non un'immagine dell'evento: Hong Kong sperimenta la distribuzione quantistica di chiavi su oltre 150 km."
+    ],
+    "referenceLabels": []
+  },
+  "israel-thu-nghiem-luong-tu-trong-tai-chinh": {
+    "title": "Israele avvia un ambiente di sperimentazione quantistica per la finanza",
+    "summary": "Il 29 dicembre la Banca d’Israele e l’Autorità per l’innovazione hanno annunciato un ambiente di prova supervisionato per aziende tecnologiche nazionali, con dati finanziari sintetici e un’interfaccia sicura previsti.",
+    "body": [
+      {
+        "heading": "Dettagli e limiti",
+        "paragraphs": [
+          "Il finanziamento dell’Autorità e la supervisione della banca centrale sosterranno studi sulla sicurezza resistente al calcolo quantistico e sull’ottimizzazione quantistica o ibrida di pagamenti, liquidità e portafogli. Non è confermato un vantaggio computazionale misurato né un bilancio specifico."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafica editoriale originale Verti, non un'immagine dell'evento: Israele avvia un ambiente di sperimentazione quantistica per la finanza"
+    ],
+    "referenceLabels": []
+  },
+  "hep-phi-sword-thu-vat-lieu-nhiet-hach": {
+    "title": "Hefei annuncia un progresso nelle prove sui materiali per la fusione",
+    "summary": "Il 29 dicembre gli Istituti di scienze fisiche di Hefei hanno comunicato il funzionamento stabile e continuo dell’impianto lineare SWORD con un flusso di 1,48 × 10²⁵ particelle per metro quadrato al secondo.",
+    "body": [
+      {
+        "heading": "Dettagli e limiti",
+        "paragraphs": [
+          "Secondo l’istituto, la capacità di prova dei materiali del divertore passa dall’ordine di 10²⁴ a 10²⁵. È un progresso dell’infrastruttura sperimentale, non una dimostrazione di produzione elettrica o energia netta. Durata di esposizione e deterioramento restano da valutare."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafica editoriale originale Verti, non un'immagine dell'evento: Hefei annuncia un progresso nelle prove sui materiali per la fusione"
+    ],
+    "referenceLabels": []
+  },
+  "khung-in-sinh-hoc-oxy-hoa-tai-tao-xuong": {
+    "title": "Strutture biostampate sostengono cellule staminali nella ricerca sulla rigenerazione ossea",
+    "summary": "Il 29 dicembre l’Accademia cinese delle scienze ha illustrato uno studio pubblicato il 2 dicembre su Advanced Materials relativo a strutture biostampate per difetti ossei osteoporotici.",
+    "body": [
+      {
+        "heading": "Dettagli e limiti",
+        "paragraphs": [
+          "Il gruppo di Shenzhen e Pechino combina l’apporto iniziale di ossigeno con la successiva formazione di vasi sanguigni. L’istituto riferisce maggiore sopravvivenza cellulare e formazione di nuovo osso negli animali. Non sono dimostrate sicurezza ed efficacia nell’uomo."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafica editoriale originale Verti, non un'immagine dell'evento: Strutture biostampate sostengono cellule staminali nella ricerca sulla rigenerazione ossea"
+    ],
+    "referenceLabels": [
+      "Advanced Materials - DOI"
+    ]
+  },
+  "eudr-ap-dung-30-12-2026-chuoi-cung-ung-viet-nam": {
+    "title": "Regolamento UE contro la deforestazione dal 30 dicembre: cosa preparare nelle filiere vietnamite?",
+    "summary": "Dal 30 dicembre 2026 iniziano ad applicarsi gli obblighi alle grandi e medie imprese e alle micro e piccole imprese già soggette alla precedente normativa europea sul legno. È una scadenza annunciata, non un nuovo divieto per le merci vietnamite.",
+    "body": [
+      {
+        "heading": "Responsabilità:",
+        "paragraphs": [
+          "Per i prodotti elencati, l'operatore che li immette per la prima volta sul mercato dell'UE o li esporta dall'UE deve svolgere la dovuta diligenza prevista dal proprio ruolo giuridico. Gli elementi riguardano origine, legalità della produzione e assenza di deforestazione dopo il 31/12/2020. Le altre micro e piccole imprese rientrano negli obblighi dal 30/6/2027, salve le disposizioni transitorie per il legno."
+        ]
+      },
+      {
+        "heading": "Preparazione:",
+        "paragraphs": [
+          "Gli importatori europei avranno spesso bisogno di dati di origine, localizzazione degli appezzamenti e tracciabilità dei lotti dei fornitori vietnamiti. Prima della spedizione si possono concordare codici delle merci, formati dei dati, responsabilità e documentazione. Il fornitore a monte non è automaticamente tenuto a presentare la dichiarazione; un singolo certificato non garantisce la conformità."
+        ]
+      },
+      {
+        "heading": "Prodotti:",
+        "paragraphs": [
+          "Caffè, gomma, legno e alcuni prodotti derivati sono esempi pertinenti. Verificare l'allegato I e le indicazioni aggiornate. La scadenza non significa rifiuto automatico delle merci vietnamite né conformità già dimostrata."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafico Verti sulla scadenza EUDR, immagine d’archivio del caffè alle Hawaii (2023, CC0), non dell’evento."
+    ],
+    "referenceLabels": [
+      "WTO EU Trade Policy Review - paragraph 3.399",
+      "Relazione UE all’OMC - paragrafo 7.78"
+    ]
+  }
+}

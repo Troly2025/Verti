@@ -1,0 +1,182 @@
+{
+  "ant-llada3-live-giong-noi-hai-chieu": {
+    "title": "Ant Group erprobt eine Sprach-KI, die gleichzeitig zuhört und spricht",
+    "summary": "Am 28. Dezember 2026 veröffentlichte Inclusion AI von Ant Group die Forschung zu LLaDA3.0-Live. Das Modell soll während einer Antwort weiter zuhören und Aufgaben an Agenten im Hintergrund übertragen können.",
+    "body": [
+      {
+        "heading": "Ergebnisse und Ansatz",
+        "paragraphs": [
+          "Latenz: Das Team nennt 7,9 Milliarden Parameter im Sprachmodell, davon 1,3 Milliarden aktiv. Im Gesprächstest lag die Unterbrechungszeit bei etwa 600 Millisekunden, die Wiederaufnahme bei 990 Millisekunden. Diese Entwicklerangaben garantieren keine entsprechende Geschwindigkeit auf jedem Gerät."
+        ]
+      },
+      {
+        "heading": "Umfang und Grenzen",
+        "paragraphs": [
+          "Offene Fragen: Dokumentiert sind Chinesisch und Englisch. Vietnamesisch, Zuverlässigkeit im Alltag und die erfolgreiche Erledigung komplexer delegierter Aufgaben sind nicht unabhängig bestätigt. Werkzeug- und Datenberechtigungen müssen separat kontrolliert werden."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Originale Verti-Redaktionsgrafik, keine Ereignisaufnahme: Ant Group erprobt eine Sprach-KI, die gleichzeitig zuhört und spricht"
+    ],
+    "referenceLabels": [
+      "Inclusion AI GitHub model repository",
+      "Inclusion AI Hugging Face model"
+    ]
+  },
+  "frore-broadcom-lam-mat-chip-ai-tren-3kw": {
+    "title": "Frore und Broadcom arbeiten an der Flüssigkühlung für KI-Beschleuniger über 3 kW",
+    "summary": "Frore Systems erklärte am 28. Dezember 2026, gefolgt von einer Pressemitteilung am 29., es habe gemeinsam mit Broadcom eine LiquidJet-Kühlplatte für den nächsten KI-Beschleuniger mit 3.5D-Integration angepasst.",
+    "body": [
+      {
+        "heading": "Ergebnisse und Ansatz",
+        "paragraphs": [
+          "Wärmebelastung: Der Anbieter nennt mehr als 3.000 W Geräteleistung, über 400 W/cm² an heißen Stellen des Rechenchips und über 100 W/cm² am Hochbandbreitenspeicher. Er gibt einen Wärmewiderstand von 0,0079 °C/W auf Basis der höchsten Kühlplattentemperatur an."
+        ]
+      },
+      {
+        "heading": "Umfang und Grenzen",
+        "paragraphs": [
+          "Einordnung: Das Projekt zeigt, wie eng Chipdesign, Packaging und thermische Entwicklung zusammenhängen. Die Unternehmenswerte sind keine unabhängigen Systemmessungen; tatsächliche Stückzahlen, Wasserverbrauch und langfristige Zuverlässigkeit bleiben unbestätigt."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Originale Verti-Redaktionsgrafik, keine Ereignisaufnahme: Frore und Broadcom arbeiten an der Flüssigkühlung für KI-Beschleuniger über 3 kW"
+    ],
+    "referenceLabels": [
+      "Frore official release via PR Newswire"
+    ]
+  },
+  "chip-ai-bertha-500-hyperaccel-ces-2027": {
+    "title": "Bertha 500: Ausbau der KI-Chip-Produktion für 2027 geplant.",
+    "summary": "HyperAccel will seinen Inferenzbeschleuniger vom 6.",
+    "body": [
+      {
+        "heading": "Details und Grenzen",
+        "paragraphs": [
+          "bis 9. Januar auf der CES zeigen. Laut Unternehmen begann die Fertigung im September 2026 mit SEMIFIVE im 4-nm-Verfahren von Samsung; die Großserie ist für das dritte Quartal 2027 vorgesehen. Ein Pilot in Thailand verarbeitet Videodaten vor Ort. Unabhängige Leistungs- und Energievergleiche fehlen."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Originale Verti-Redaktionsgrafik, keine Ereignisaufnahme: Bertha 500: Ausbau der KI-Chip-Produktion für 2027 geplant."
+    ],
+    "referenceLabels": []
+  },
+  "may-tinh-luong-tu-108-qubit-rigetti-cdac-an-do": {
+    "title": "Indiens C-DAC nimmt Quantencomputer mit 108 Qubits ab.",
+    "summary": "Rigetti meldet Installation und Kundenabnahme des supraleitenden Systems in Bengaluru.",
+    "body": [
+      {
+        "heading": "Details und Grenzen",
+        "paragraphs": [
+          "Die Forschungsinfrastruktur wächst; die Zahl physischer Qubits allein sagt jedoch wenig über die Rechenqualität aus. Unabhängige Benchmarks des installierten Systems wurden nicht veröffentlicht."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Originale Verti-Redaktionsgrafik, keine Ereignisaufnahme: Indiens C-DAC nimmt Quantencomputer mit 108 Qubits ab."
+    ],
+    "referenceLabels": [
+      "Rigetti official investor announcement"
+    ]
+  },
+  "mang-luong-tu-150km-polyu-hong-kong": {
+    "title": "Hongkong testet Quantenschlüsselverteilung über mehr als 150 km.",
+    "summary": "PolyU meldet den Test eines chipbasierten Systems auf kommerziellen Glasfasern mit zwei lokalen Betreibern.",
+    "body": [
+      {
+        "heading": "Details und Grenzen",
+        "paragraphs": [
+          "Es kombiniert Quantenschlüsselverteilung mit Post-Quanten-Kryptografie und AES. Einführung und Tests laufen weiter; mehrere Schutzschichten garantieren keine absolute Sicherheit."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Originale Verti-Redaktionsgrafik, keine Ereignisaufnahme: Hongkong testet Quantenschlüsselverteilung über mehr als 150 km."
+    ],
+    "referenceLabels": []
+  },
+  "israel-thu-nghiem-luong-tu-trong-tai-chinh": {
+    "title": "Israel startet eine Quanten-Testumgebung für die Finanzbranche",
+    "summary": "Am 29. Dezember kündigten die Bank of Israel und die Innovationsbehörde eine beaufsichtigte Testumgebung für einheimische Technologieunternehmen mit geplanten synthetischen Finanzdaten und einer sicheren Programmierschnittstelle an.",
+    "body": [
+      {
+        "heading": "Details und Grenzen",
+        "paragraphs": [
+          "Die Innovationsbehörde finanziert Pilotprojekte, die Zentralbank begleitet sie fachlich und regulatorisch. Untersucht werden quantenresistente Sicherheit sowie Quanten- oder Hybridoptimierung für Zahlungsverkehr, Liquidität und Portfolios. Ein nachgewiesener Quantenvorteil oder ein spezifisches Budget wurde nicht bestätigt."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Originale Verti-Redaktionsgrafik, keine Ereignisaufnahme: Israel startet eine Quanten-Testumgebung für die Finanzbranche"
+    ],
+    "referenceLabels": []
+  },
+  "hep-phi-sword-thu-vat-lieu-nhiet-hach": {
+    "title": "Hefei meldet Fortschritt bei Fusion-Materialtests",
+    "summary": "Am 29. Dezember meldeten die Hefei Institutes of Physical Science einen stabilen Dauerbetrieb der linearen Plasmaanlage SWORD bei einem Teilchenfluss von 1,48 × 10²⁵ pro Quadratmeter und Sekunde.",
+    "body": [
+      {
+        "heading": "Details und Grenzen",
+        "paragraphs": [
+          "Laut Institut erweitert sich der Prüfbereich für Divertormaterialien von der Größenordnung 10²⁴ auf 10²⁵. Das ist ein Fortschritt der Forschungsinfrastruktur, kein Nachweis von Stromerzeugung oder Nettoenergie. Expositionsdauer und Materialverschleiß bleiben gesondert zu prüfen."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Originale Verti-Redaktionsgrafik, keine Ereignisaufnahme: Hefei meldet Fortschritt bei Fusion-Materialtests"
+    ],
+    "referenceLabels": []
+  },
+  "khung-in-sinh-hoc-oxy-hoa-tai-tao-xuong": {
+    "title": "Biogedruckte Gerüste unterstützen Stammzellen in der Knochenforschung",
+    "summary": "Am 29. Dezember stellte die Chinesische Akademie der Wissenschaften eine am 2. Dezember in Advanced Materials veröffentlichte Studie über biogedruckte Strukturen bei osteoporotischen Knochendefekten vor.",
+    "body": [
+      {
+        "heading": "Details und Grenzen",
+        "paragraphs": [
+          "Das Team aus Shenzhen und Peking kombiniert die frühe Sauerstoffversorgung mit späterer Förderung der Gefäßbildung. Laut Institut verbesserten sich in Tierversuchen das Stammzellüberleben und die Knochenneubildung. Sicherheit und Wirksamkeit beim Menschen sind nicht belegt."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Originale Verti-Redaktionsgrafik, keine Ereignisaufnahme: Biogedruckte Gerüste unterstützen Stammzellen in der Knochenforschung"
+    ],
+    "referenceLabels": [
+      "Advanced Materials - DOI"
+    ]
+  },
+  "eudr-ap-dung-30-12-2026-chuoi-cung-ung-viet-nam": {
+    "title": "EU-Entwaldungsverordnung ab 30. Dezember: Was können vietnamesische Lieferketten vorbereiten?",
+    "summary": "Am 30. Dezember 2026 beginnen die Verpflichtungen für große und mittlere Unternehmen sowie Kleinst- und Kleinunternehmen, die bereits unter die frühere EU-Holzverordnung fallen. Das ist ein angekündigter Anwendungstermin und kein neues Verbot vietnamesischer Waren.",
+    "body": [
+      {
+        "heading": "Zuständigkeit:",
+        "paragraphs": [
+          "Für erfasste Produkte hat der Marktteilnehmer, der sie erstmals auf dem EU-Markt in Verkehr bringt oder aus der EU ausführt, die zu seiner Rechtsstellung gehörenden Sorgfaltspflichten zu erfüllen. Zu prüfen sind unter anderem Herkunft, rechtmäßige Erzeugung und Entwaldung nach dem 31.12.2020. Andere Kleinst- und Kleinunternehmen sind ab dem 30.6.2027 betroffen; Übergangsregeln für Holz sind zu beachten."
+        ]
+      },
+      {
+        "heading": "Vorbereitung:",
+        "paragraphs": [
+          "EU-Importeure benötigen häufig Herkunfts-, Standort- und Chargendaten vietnamesischer Lieferanten. Vor dem Versand können beide Seiten Warencodes, Datenformate, Verantwortlichkeiten und Nachweise abstimmen. Ein vorgelagerter Lieferant muss die Erklärung nicht automatisch selbst einreichen; ein einzelnes Zertifikat garantiert keine Konformität."
+        ]
+      },
+      {
+        "heading": "Umfang:",
+        "paragraphs": [
+          "Kaffee, Kautschuk, Holz und ausgewählte Folgeprodukte sind relevante Beispiele. Maßgeblich sind Anhang I und aktuelle Umsetzungshinweise. Die Anwendung bedeutet weder eine automatische Zurückweisung vietnamesischer Waren noch eine bestätigte Konformität jeder Lieferung."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Verti-Grafik zum EUDR-Anwendungstermin, Kaffee-Archiv aus Hawaii (2023, CC0), kein Ereignisfoto."
+    ],
+    "referenceLabels": [
+      "WTO EU Trade Policy Review - paragraph 3.399",
+      "EU-Bericht an die WTO - Absatz 7.78"
+    ]
+  }
+}

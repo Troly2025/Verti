@@ -1,6 +1,540 @@
 {
   "articles": [
     {
+      "slug": "ant-llada3-live-giong-noi-hai-chieu",
+      "category": "frontier-tech",
+      "date": "2026-12-30",
+      "originalSourceDate": "2026-12-28",
+      "status": "published",
+      "title": {
+        "vi": "Ant Group thử nghiệm trợ lý AI nghe và nói đồng thời",
+        "en": "Ant Group explores a voice AI that listens and speaks simultaneously"
+      },
+      "summary": {
+        "vi": "Ngày 28/12/2026, nhóm Inclusion AI của Ant Group công bố bản thảo LLaDA3.0-Live và phát hành mô hình nghiên cứu. Mô hình được thiết kế để tiếp tục nghe khi đang nói, đồng thời giao việc cho tác nhân chạy nền.",
+        "en": "Inclusion AI at Ant Group released LLaDA3.0-Live research on 28 December 2026. Its speech interaction can listen during a reply while background agents handle delegated work."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Kết quả và phương pháp",
+            "paragraphs": [
+              "Độ trễ: Nhóm báo cáo mô hình ngôn ngữ nền có 7,9 tỷ tham số, trong đó 1,3 tỷ được kích hoạt; phép thử hội thoại ghi nhận khoảng 600 mili giây để ngừng nói khi bị ngắt lời và 990 mili giây để tiếp tục. Đây là kết quả do nhà phát triển báo cáo, không phải cam kết thời gian phản hồi trên mọi thiết bị."
+            ]
+          },
+          {
+            "heading": "Phạm vi và giới hạn",
+            "paragraphs": [
+              "Còn phải kiểm tra: Tài liệu mô hình xác định hai ngôn ngữ Trung và Anh. Chưa xác minh hỗ trợ tiếng Việt, độ ổn định trong tình huống thực hoặc việc tác nhân hoàn thành nhiệm vụ chính xác. Quyền truy cập công cụ và dữ liệu cần được kiểm soát riêng."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Findings and approach",
+            "paragraphs": [
+              "Latency: The team reports a 7.9-billion-parameter backbone, with 1.3 billion parameters active. In its conversational benchmark, interruption and resumption took about 600 and 990 milliseconds, respectively. These developer-reported timings do not guarantee the same performance on every device."
+            ]
+          },
+          {
+            "heading": "Scope and limitations",
+            "paragraphs": [
+              "What remains to test: The model card identifies Chinese and English. Vietnamese support, real-world reliability and successful completion of complex delegated tasks have not been independently established. Tool and data permissions remain a separate control requirement."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "LLaDA3.0-Live - arXiv preprint",
+        "url": "https://arxiv.org/abs/2612.44721"
+      },
+      "images": [
+        {
+          "src": "/images/ant-llada3-live-giong-noi-hai-chieu-editorial.svg",
+          "alt": {
+            "vi": "Đồ họa dữ liệu gốc Verti, không phải ảnh sự kiện: Ant Group thử nghiệm trợ lý AI nghe và nói đồng thời",
+            "en": "Original Verti data graphic, not event footage: Ant Group explores a voice AI that listens and speaks simultaneously"
+          },
+          "credit": "Original Verti editorial data graphic, based on the linked source; no third-party imagery and not event footage."
+        }
+      ],
+      "references": [
+        {
+          "url": "https://github.com/inclusionAI/LLaDA3.0-Live",
+          "label": {
+            "vi": "Inclusion AI GitHub model repository",
+            "en": "Inclusion AI GitHub model repository"
+          }
+        },
+        {
+          "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live",
+          "label": {
+            "vi": "Inclusion AI Hugging Face model",
+            "en": "Inclusion AI Hugging Face model"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "frore-broadcom-lam-mat-chip-ai-tren-3kw",
+      "category": "frontier-tech",
+      "date": "2026-12-30",
+      "originalSourceDate": "2026-12-28",
+      "status": "published",
+      "title": {
+        "vi": "Frore và Broadcom hợp tác làm mát bộ tăng tốc AI công suất trên 3 kW",
+        "en": "Frore and Broadcom collaborate on liquid cooling for AI accelerators above 3 kW"
+      },
+      "summary": {
+        "vi": "Frore Systems công bố ngày 28/12/2026, phát qua hãng tin ngày 29/12, đã phối hợp với Broadcom thiết kế tấm làm mát chất lỏng LiquidJet phù hợp với bộ tăng tốc AI đóng gói 3.5D thế hệ mới.",
+        "en": "Frore Systems announced on 28 December 2026, with a company newswire release on 29 December, that it worked with Broadcom on a LiquidJet cold plate customized for its next-generation 3.5D AI accelerator."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Kết quả và phương pháp",
+            "paragraphs": [
+              "Bài toán nhiệt: Theo nhà cung cấp, thiết bị có công suất trên 3.000 W; mật độ dòng nhiệt vượt 400 W/cm² tại điểm nóng của chip tính toán và 100 W/cm² ở bộ nhớ băng thông cao. Họ báo cáo điện trở nhiệt tấm làm mát 0,0079 °C/W, tính theo nhiệt độ cực đại của tấm."
+            ]
+          },
+          {
+            "heading": "Phạm vi và giới hạn",
+            "paragraphs": [
+              "Ý nghĩa và giới hạn: Hợp tác làm nổi bật việc phải phối hợp thiết kế bán dẫn, đóng gói và tản nhiệt. Đây là các thông số do doanh nghiệp báo cáo, chưa đo độc lập hiệu quả cả hệ thống, chưa xác nhận sản lượng triển khai, mức tiêu thụ nước hay độ bền dài hạn."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Findings and approach",
+            "paragraphs": [
+              "Thermal challenge: The supplier describes more than 3,000 W device power, compute hot spots exceeding 400 W/cm² and high-bandwidth memory heat flux above 100 W/cm². It reports 0.0079°C/W thermal resistance based on the maximum cold-plate temperature."
+            ]
+          },
+          {
+            "heading": "Scope and limitations",
+            "paragraphs": [
+              "Significance and limits: The collaboration points to closer integration of chip, packaging and thermal engineering. These corporate figures are not independent measurements of whole-system efficiency; actual deployment volumes, water use and long-term reliability remain unverified."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Frore Systems - official company announcement",
+        "url": "https://www.froresystems.com/cn/media-room/frore-systems-collaborates-with-broadcom-to-deliver-liquidjet-to-cool-next-generation-3-5d-ai-xpus"
+      },
+      "images": [
+        {
+          "src": "/images/frore-broadcom-lam-mat-chip-ai-tren-3kw-editorial.svg",
+          "alt": {
+            "vi": "Đồ họa dữ liệu gốc Verti, không phải ảnh sự kiện: Frore và Broadcom hợp tác làm mát bộ tăng tốc AI công suất trên 3 kW",
+            "en": "Original Verti data graphic, not event footage: Frore and Broadcom collaborate on liquid cooling for AI accelerators above 3 kW"
+          },
+          "credit": "Original Verti editorial data graphic, based on the linked source; no third-party imagery and not event footage."
+        }
+      ],
+      "references": [
+        {
+          "url": "https://www.prnewswire.com/news-releases/frore-systems-collaborates-with-broadcom-to-deliver-liquidjet-to-cool-next-generation-3-5d-ai-xpus-302975480.html",
+          "label": {
+            "vi": "Frore official release via PR Newswire",
+            "en": "Frore official release via PR Newswire"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "chip-ai-bertha-500-hyperaccel-ces-2027",
+      "category": "frontier-tech",
+      "date": "2026-12-30",
+      "originalSourceDate": "2026-12-28",
+      "status": "published",
+      "title": {
+        "vi": "Chíp AI Bertha 500 hướng tới sản xuất quy mô lớn năm 2027.",
+        "en": "Bertha 500 AI chip targets a 2027 production scale-up."
+      },
+      "summary": {
+        "vi": "HyperAccel sẽ đưa bộ tăng tốc suy luận Bertha 500 tới triển lãm CES từ 6–9/1/2027.",
+        "en": "South Korean HyperAccel plans to exhibit its inference accelerator at CES on 6–9 January."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Thông tin và giới hạn",
+            "paragraphs": [
+              "Công ty Hàn Quốc cho biết đã bắt đầu sản xuất ban đầu từ tháng 9/2026 với SEMIFIVE trên quy trình 4 nm của Samsung, đặt mục tiêu mở rộng trong quý III/2027. Việc thử nghiệm tại một trung tâm logistics Thái Lan sử dụng xử lý video tại chỗ. Đây là tín hiệu thương mại hóa, chưa phải bằng chứng độc lập về ưu thế hiệu năng hay điện năng."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Details and limitations",
+            "paragraphs": [
+              "The startup says initial Samsung 4 nm production with SEMIFIVE started in September 2026; it aims for full-scale production in Q3 2027. Its Thai logistics pilot processes video locally. Independent performance and energy comparisons are still needed."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "HyperAccel - company release via PR Newswire",
+        "url": "https://www.prnewswire.com/news-releases/hyperaccel-to-showcase-samsung-4nm-lpu-bertha-500-at-ces-2027-advancing-toward-full-scale-production-in-2027-302974627.html"
+      },
+      "images": [
+        {
+          "src": "/images/chip-ai-bertha-500-hyperaccel-ces-2027-editorial.svg",
+          "alt": {
+            "vi": "Đồ họa dữ liệu gốc Verti, không phải ảnh sự kiện: Chíp AI Bertha 500 hướng tới sản xuất quy mô lớn năm 2027.",
+            "en": "Original Verti data graphic, not event footage: Bertha 500 AI chip targets a 2027 production scale-up."
+          },
+          "credit": "Original Verti editorial data graphic, based on the linked source; no third-party imagery and not event footage."
+        }
+      ],
+      "references": []
+    },
+    {
+      "slug": "may-tinh-luong-tu-108-qubit-rigetti-cdac-an-do",
+      "category": "frontier-tech",
+      "date": "2026-12-30",
+      "originalSourceDate": "2026-12-29",
+      "status": "published",
+      "title": {
+        "vi": "Ấn Độ tiếp nhận máy tính lượng tử 108 qubit.",
+        "en": "India’s C-DAC accepts a 108-qubit quantum computer."
+      },
+      "summary": {
+        "vi": "Rigetti công bố đã lắp đặt hệ thống siêu dẫn 108 qubit tại trung tâm siêu máy tính C-DAC ở Bengaluru và khách hàng đã nghiệm thu.",
+        "en": "Rigetti reports installation and customer acceptance of its superconducting system at C-DAC’s Bengaluru facility."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Thông tin và giới hạn",
+            "paragraphs": [
+              "Đây là bước tiến hạ tầng nghiên cứu lượng tử, nhưng số qubit vật lý không tự động cho biết chất lượng tính toán. Thông cáo chưa nêu kết quả benchmark độc lập của hệ thống tại Ấn Độ."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Details and limitations",
+            "paragraphs": [
+              "The milestone expands research infrastructure, but physical qubit count alone does not establish computing quality. Independent local-machine benchmarks are undisclosed."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Rigetti - SEC exhibit",
+        "url": "https://www.sec.gov/Archives/edgar/data/1838359/000110465926141165/tm2632842d1_ex99-1.htm"
+      },
+      "images": [
+        {
+          "src": "/images/may-tinh-luong-tu-108-qubit-rigetti-cdac-an-do-editorial.svg",
+          "alt": {
+            "vi": "Đồ họa dữ liệu gốc Verti, không phải ảnh sự kiện: Ấn Độ tiếp nhận máy tính lượng tử 108 qubit.",
+            "en": "Original Verti data graphic, not event footage: India’s C-DAC accepts a 108-qubit quantum computer."
+          },
+          "credit": "Original Verti editorial data graphic, based on the linked source; no third-party imagery and not event footage."
+        }
+      ],
+      "references": [
+        {
+          "url": "https://investors.rigetti.com/news-releases/news-release-details/rigetti-deploys-indias-largest-operational-quantum-computer-108",
+          "label": {
+            "vi": "Rigetti official investor announcement",
+            "en": "Rigetti official investor announcement"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "mang-luong-tu-150km-polyu-hong-kong",
+      "category": "frontier-tech",
+      "date": "2026-12-30",
+      "originalSourceDate": "2026-12-29",
+      "status": "published",
+      "title": {
+        "vi": "Hồng Kông thử nghiệm mạng phân phối khóa lượng tử trên 150 km.",
+        "en": "Hong Kong tests quantum key distribution across more than 150 km."
+      },
+      "summary": {
+        "vi": "Đại học Bách khoa Hồng Kông công bố đã thử nghiệm hệ thống dựa trên chíp lượng tử ở cự ly trên 150 km trên mạng cáp quang thương mại, với hai nhà mạng địa phương.",
+        "en": "PolyU reports a chip-based system tested across commercial optical fibre with two local telecom operators."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Thông tin và giới hạn",
+            "paragraphs": [
+              "Thiết kế kết hợp phân phối khóa lượng tử, mật mã hậu lượng tử và mã hóa AES. Hệ thống đang ở giai đoạn triển khai, thử nghiệm; nhiều lớp bảo vệ không đồng nghĩa an toàn tuyệt đối."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Details and limitations",
+            "paragraphs": [
+              "It combines quantum key distribution with post-quantum cryptography and AES. Deployment and testing continue; layered protection does not guarantee absolute security."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Hong Kong Polytechnic University - research announcement",
+        "url": "https://www.polyu.edu.hk/media/media-releases/2026/1229_polyu-establishes-150km-high-speed-quantum-chip-network/"
+      },
+      "images": [
+        {
+          "src": "/images/mang-luong-tu-150km-polyu-hong-kong-editorial.svg",
+          "alt": {
+            "vi": "Đồ họa dữ liệu gốc Verti, không phải ảnh sự kiện: Hồng Kông thử nghiệm mạng phân phối khóa lượng tử trên 150 km.",
+            "en": "Original Verti data graphic, not event footage: Hong Kong tests quantum key distribution across more than 150 km."
+          },
+          "credit": "Original Verti editorial data graphic, based on the linked source; no third-party imagery and not event footage."
+        }
+      ],
+      "references": []
+    },
+    {
+      "slug": "israel-thu-nghiem-luong-tu-trong-tai-chinh",
+      "category": "frontier-tech",
+      "date": "2026-12-30",
+      "originalSourceDate": "2026-12-29",
+      "status": "published",
+      "title": {
+        "vi": "Israel mở môi trường thử nghiệm công nghệ lượng tử trong tài chính",
+        "en": "Israel launches a quantum technology sandbox for finance"
+      },
+      "summary": {
+        "vi": "Ngân hàng Trung ương Israel và Cơ quan Đổi mới sáng tạo Israel công bố ngày 29/12 chương trình thí điểm dành cho doanh nghiệp công nghệ trong nước. Môi trường kiểm soát dự kiến cung cấp dữ liệu tài chính tổng hợp và giao diện lập trình bảo mật.",
+        "en": "On 29 December, the Bank of Israel and Israel Innovation Authority announced a supervised testing programme for domestic technology firms, offering planned synthetic finance data and a secure application programming interface."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Thông tin và giới hạn",
+            "paragraphs": [
+              "Hai hướng thử nghiệm gồm bảo vệ hệ thống tài chính trước rủi ro từ máy tính lượng tử và dùng tính toán lượng tử hoặc kết hợp cổ điển để thử giải bài toán về thanh toán, thanh khoản hoặc danh mục đầu tư. Cơ quan đổi mới sáng tạo tài trợ các thí điểm; ngân hàng trung ương hỗ trợ chuyên môn và giám sát. Chưa có kết quả so sánh hiệu suất hay số tiền ngân sách cụ thể được xác minh."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Details and limitations",
+            "paragraphs": [
+              "Innovation Authority funding and central-bank oversight will support experiments in quantum-resistant security and quantum or hybrid optimization for payments, liquidity and portfolios. No measured quantum advantage or programme-specific budget was confirmed."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Bank of Israel - official announcement",
+        "url": "https://www.boi.org.il/publications/pressreleases/29-12-26/"
+      },
+      "images": [
+        {
+          "src": "/images/israel-thu-nghiem-luong-tu-trong-tai-chinh-editorial.svg",
+          "alt": {
+            "vi": "Đồ họa dữ liệu gốc Verti, không phải ảnh sự kiện: Israel mở môi trường thử nghiệm công nghệ lượng tử trong tài chính",
+            "en": "Original Verti data graphic, not event footage: Israel launches a quantum technology sandbox for finance"
+          },
+          "credit": "Original Verti editorial data graphic, based on the linked source; no third-party imagery and not event footage."
+        }
+      ],
+      "references": []
+    },
+    {
+      "slug": "hep-phi-sword-thu-vat-lieu-nhiet-hach",
+      "category": "future-research",
+      "date": "2026-12-30",
+      "originalSourceDate": "2026-12-29",
+      "status": "published",
+      "title": {
+        "vi": "Hợp Phì báo cáo bước tiến trong thử nghiệm vật liệu nhiệt hạch",
+        "en": "Hefei reports a step forward in fusion materials testing"
+      },
+      "summary": {
+        "vi": "Ngày 29/12, Viện Khoa học Vật lý Hợp Phì thông báo thiết bị plasma tuyến tính SWORD vận hành liên tục ổn định ở mật độ dòng hạt 1,48 × 10²⁵ hạt trên mỗi mét vuông mỗi giây.",
+        "en": "On 29 December, Hefei Institutes of Physical Science reported stable continuous operation of the SWORD linear plasma facility at a particle flux of 1.48 × 10²⁵ per square metre per second."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Thông tin và giới hạn",
+            "paragraphs": [
+              "Theo viện, thông số này nâng phạm vi thử nghiệm vật liệu bộ phận thoát nhiệt và tạp chất từ bậc 10²⁴ lên 10²⁵. Thiết bị giúp đánh giá vật liệu trong môi trường khắc nghiệt; mật độ dòng hạt không phải công suất điện phát ra. Thời gian phơi nhiễm ở mức mới và độ bền vật liệu trong lò thực tế vẫn cần kiểm chứng."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Details and limitations",
+            "paragraphs": [
+              "The institute says the figure extends tests of plasma-facing divertor materials from the 10²⁴ to 10²⁵ range. The result is a research-infrastructure milestone, not electricity generation or net energy. Exposure duration at the new level and actual material degradation remain separate questions."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Hefei Institutes of Physical Science - institute announcement",
+        "url": "https://www.hf.cas.cn/zhxw/jrtt/202612/t20261229_8332097.html"
+      },
+      "images": [
+        {
+          "src": "/images/hep-phi-sword-thu-vat-lieu-nhiet-hach-editorial.svg",
+          "alt": {
+            "vi": "Đồ họa dữ liệu gốc Verti, không phải ảnh sự kiện: Hợp Phì báo cáo bước tiến trong thử nghiệm vật liệu nhiệt hạch",
+            "en": "Original Verti data graphic, not event footage: Hefei reports a step forward in fusion materials testing"
+          },
+          "credit": "Original Verti editorial data graphic, based on the linked source; no third-party imagery and not event footage."
+        }
+      ],
+      "references": []
+    },
+    {
+      "slug": "khung-in-sinh-hoc-oxy-hoa-tai-tao-xuong",
+      "category": "future-research",
+      "date": "2026-12-30",
+      "originalSourceDate": "2026-12-02",
+      "status": "published",
+      "title": {
+        "vi": "Khung in sinh học hỗ trợ tế bào gốc trong nghiên cứu tái tạo xương",
+        "en": "Bioprinted scaffolds support stem cells in bone regeneration research"
+      },
+      "summary": {
+        "vi": "Ngày 29/12, Viện Hàn lâm Khoa học Trung Quốc giới thiệu nghiên cứu đăng ngày 2/12 trên Advanced Materials về khung in sinh học giúp cải thiện môi trường sống của tế bào trong tổn thương xương do loãng xương.",
+        "en": "On 29 December, the Chinese Academy of Sciences highlighted a 2 December Advanced Materials paper on a bioprinted construct designed to support stem cells in osteoporotic bone defects."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Thông tin và giới hạn",
+            "paragraphs": [
+              "Nhóm Thâm Quyến và Bệnh viện Hữu nghị Bắc Kinh thiết kế cấu trúc giúp cung cấp oxy ở giai đoạn đầu, sau đó hỗ trợ phát triển mạch máu. Theo báo cáo, các thí nghiệm động vật ghi nhận tế bào gốc sống tốt hơn và tạo xương mới. Chưa xác nhận an toàn hoặc hiệu quả ở người."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Details and limitations",
+            "paragraphs": [
+              "The Shenzhen–Beijing team engineered early oxygen provision followed by support for blood-vessel growth. The institute reports improved cell survival and new bone formation in animal experiments. This is preclinical and does not establish safety or effectiveness in people."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Chinese Academy of Sciences - research announcement",
+        "url": "https://english.cas.cn/newsroom/research-news/202612/t20261229_1254826.shtml"
+      },
+      "images": [
+        {
+          "src": "/images/khung-in-sinh-hoc-oxy-hoa-tai-tao-xuong-editorial.svg",
+          "alt": {
+            "vi": "Đồ họa dữ liệu gốc Verti, không phải ảnh sự kiện: Khung in sinh học hỗ trợ tế bào gốc trong nghiên cứu tái tạo xương",
+            "en": "Original Verti data graphic, not event footage: Bioprinted scaffolds support stem cells in bone regeneration research"
+          },
+          "credit": "Original Verti editorial data graphic, based on the linked source; no third-party imagery and not event footage."
+        }
+      ],
+      "references": [
+        {
+          "url": "https://doi.org/10.1002/adma.75926",
+          "label": {
+            "vi": "Advanced Materials - DOI",
+            "en": "Advanced Materials - DOI"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "eudr-ap-dung-30-12-2026-chuoi-cung-ung-viet-nam",
+      "category": "wto-news",
+      "date": "2026-12-30",
+      "originalSourceDate": "2026-12-30",
+      "status": "published",
+      "title": {
+        "vi": "EU áp dụng nghĩa vụ chống phá rừng từ 30/12: Chuỗi cung ứng Việt Nam cần chuẩn bị gì?",
+        "en": "EU deforestation rules begin applying on 30 December: What can Vietnamese supply chains prepare?"
+      },
+      "summary": {
+        "vi": "Từ ngày 30/12/2026, EU bắt đầu áp dụng các nghĩa vụ theo Quy định chống phá rừng (EUDR) đối với doanh nghiệp lớn, vừa và doanh nghiệp siêu nhỏ và nhỏ đã thuộc phạm vi quy định gỗ trước đây. Đây là mốc thực thi đã được thông báo, không phải lệnh cấm mới đối với hàng Việt Nam.",
+        "en": "The EU's deforestation-related obligations start applying on 30 December 2026 to large and medium-sized businesses and micro or small businesses already covered by its previous timber regime. This is a scheduled implementation milestone, not a new ban on Vietnamese goods."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Ai phải làm gì?",
+            "paragraphs": [
+              "Đối với sản phẩm thuộc danh mục quy định, bên đưa hàng ra thị trường EU lần đầu hoặc xuất hàng từ EU phải thực hiện thẩm định theo vai trò pháp lý của mình. Nội dung gồm nguồn gốc không liên quan đến phá rừng sau 31/12/2020, tính hợp pháp ở nước sản xuất, và thông tin bắt buộc cho hồ sơ điện tử. Doanh nghiệp siêu nhỏ và nhỏ khác bắt đầu áp dụng từ 30/6/2027; cần kiểm tra ngoại lệ chuyển tiếp đối với hàng gỗ."
+            ]
+          },
+          {
+            "heading": "Nhà cung cấp Việt Nam:",
+            "paragraphs": [
+              "Nhà nhập khẩu EU thường cần dữ liệu từ vùng trồng, số lô, nguồn gốc và hồ sơ liên quan. Nhà cung cấp có thể chủ động thống nhất mã hàng, vai trò từng bên, biểu mẫu vị trí vùng sản xuất và khả năng đối chiếu dữ liệu với nhà nhập khẩu trước khi giao hàng. Không phải mọi nhà cung cấp ngoài EU đều trực tiếp nộp hồ sơ; không nên coi chứng nhận hay bộ dữ liệu riêng lẻ là bảo đảm tuân thủ."
+            ]
+          },
+          {
+            "heading": "Phạm vi:",
+            "paragraphs": [
+              "Cà phê, cao su, gỗ và một số sản phẩm từ các nguyên liệu này là những ví dụ liên quan. Tra mã hàng tại Phụ lục I và hướng dẫn cập nhật thay vì suy đoán mọi sản phẩm chế biến đều thuộc phạm vi. Mốc thực thi không đồng nghĩa hàng Việt tự động bị từ chối, hay mọi lô hàng đã được xác nhận đáp ứng."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Who is responsible?",
+            "paragraphs": [
+              "For listed products, the operator first placing goods on the EU market or exporting them from the EU must carry out due diligence appropriate to its legal role. Evidence concerns post-2020 deforestation, lawful production and the required digital filing information. Other micro and small businesses come under the obligations on 30 June 2027, subject to timber transition rules."
+            ]
+          },
+          {
+            "heading": "What suppliers can prepare:",
+            "paragraphs": [
+              "EU buyers will often need origin, plot-location and lot-traceability information from Vietnamese suppliers. Before shipment, suppliers and importers can align product codes, legal responsibilities, location-data formats and the supporting records. An upstream supplier does not automatically become the party filing in the EU, and one certificate cannot establish compliance on its own."
+            ]
+          },
+          {
+            "heading": "Scope:",
+            "paragraphs": [
+              "Coffee, rubber, wood and selected derived goods are relevant examples. Check the current Annex I product code and implementation guidance. Today's milestone is neither automatic rejection of Vietnamese goods nor evidence that all shipments comply."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "European Commission - EUDR implementation guidance",
+        "url": "https://environment.ec.europa.eu/topics/forests/eu-deforestation-regulation-eudr_en"
+      },
+      "images": [
+        {
+          "src": "/images/eudr-ap-dung-30-12-2026-chuoi-cung-ung-viet-nam-editorial.svg",
+          "alt": {
+            "vi": "Đồ họa Verti về mốc thực thi EUDR, ảnh tư liệu cà phê tại Hawaii năm 2023 (CC0), không phải ảnh sự kiện.",
+            "en": "Verti graphic on the EUDR application milestone, with archival coffee image from Hawaii, 2023 (CC0), not event footage."
+          },
+          "credit": "Original Verti editorial graphic with archival coffee sorting image, Hawaii, USA, 2023, AlexanderKlink (CC0), https://commons.wikimedia.org/wiki/File:Color_sorter_coffeebeans.webm. Not Viet Nam or EUDR enforcement footage."
+        }
+      ],
+      "references": [
+        {
+          "url": "https://www-server1.wto.org/english/news_e/news_docs/S492.pdf#page=143",
+          "label": {
+            "vi": "WTO EU Trade Policy Review - paragraph 3.399",
+            "en": "WTO EU Trade Policy Review - paragraph 3.399"
+          }
+        },
+        {
+          "url": "https://www-server1.wto.org/english/news_e/news_docs/G492.pdf#page=32",
+          "label": {
+            "vi": "Báo cáo của EU tại WTO - đoạn 7.78",
+            "en": "EU report to the WTO - paragraph 7.78"
+          }
+        }
+      ]
+    },
+    {
       "slug": "bun-do-thu-hoi-dat-hiem-quy-trinh-bayer",
       "category": "future-research",
       "date": "2026-12-29",
