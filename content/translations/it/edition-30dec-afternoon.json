@@ -1,0 +1,106 @@
+{
+  "riken-sony-cam-bien-tia-x-cmos-xep-chong-3d": {
+    "title": "RIKEN e Sony sviluppano un sensore CMOS a raggi X impilato in 3D",
+    "summary": "La nuova raccolta di carica distingue i metalli senza distruggere il campione.",
+    "body": [
+      {
+        "heading": "Risultati",
+        "paragraphs": [
+          "Il 28 dicembre RIKEN ha illustrato il lavoro con Sony. Il rivelatore combina silicio spesso 650 µm, un elettrodo di raccolta da 0,2 µm e un collegamento in rame tra due chip. L'esperimento ha distinto titanio, ferro, nichel, rame e oro; una misura ottimizzata separata ha raggiunto una risoluzione energetica di 260 eV a 8 keV."
+        ]
+      },
+      {
+        "heading": "Significato e limiti",
+        "paragraphs": [
+          "La tecnica favorisce l'analisi non distruttiva dei materiali. Rivelatori CITIUS dotati di questo sensore sono installati in centri di ricerca in Giappone, Stati Uniti e Francia. RIKEN prevede una brillanza circa cento volte maggiore a SPring-8-II, senza dimostrare un impiego industriale diffuso."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafica editoriale originale Verti, non un’immagine dell’evento: RIKEN e Sony sviluppano un sensore CMOS a raggi X impilato in 3D"
+    ],
+    "referenceLabels": []
+  },
+  "leiden-do-song-am-gigahertz-trong-gallium-arsenide": {
+    "title": "Leiden mappa la propagazione acustica a gigahertz nel GaAs",
+    "summary": "Una misura ottica identifica i modi superficiali e volumetrici misurati con scarti RMS inferiori allo 0,5%.",
+    "body": [
+      {
+        "heading": "Risultati sperimentali",
+        "paragraphs": [
+          "Il 28 dicembre 2026 ricercatori dell'Università di Leiden hanno pubblicato un metodo per misurare la velocità acustica in funzione della direzione nell'arseniuro di gallio (GaAs). In un cristallo orientato (001) hanno eccitato onde a 1,03205 GHz, impiegato diffusori distribuiti casualmente e misurato otticamente le vibrazioni. L'analisi di Fourier ha distinto i modi superficiali e volumetrici misurati, con scarti quadratici medi dalla teoria inferiori allo 0,5% per ciascun modo."
+        ]
+      },
+      {
+        "heading": "Significato e limiti",
+        "paragraphs": [
+          "Il metodo potrebbe contribuire alla progettazione di filtri per telecomunicazioni, sensori e dispositivi acustici quantistici. Un modo volumetrico non è stato osservato. È una misura di laboratorio, non una dimostrazione di prestazioni migliori per un processore quantistico completo."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafica editoriale originale Verti, non un’immagine dell’evento: Leiden mappa la propagazione acustica a gigahertz nel GaAs"
+    ],
+    "referenceLabels": [
+      "Journal of Applied Physics — full text"
+    ]
+  },
+  "sco-hop-tac-ai-astana-29-12-2026": {
+    "title": "La SCO sottolinea la cooperazione nell’IA ad Astana, dalla formazione alle infrastrutture",
+    "summary": "Il 28 dicembre 2026, il segretario generale della SCO Nurlan Yermekbayev ha illustrato agli studenti di Astana gli sviluppi dell’IA e i meccanismi di cooperazione esistenti. Il segretariato ha pubblicato il resoconto il 29 dicembre.",
+    "body": [
+      {
+        "heading": "Il nuovo segnale",
+        "paragraphs": [
+          "Yermekbayev ha citato la possibilità di corsi congiunti, tirocini e ricerca studentesca, indicando inoltre che il segretariato aveva iniziato a usare l’IA nel lavoro quotidiano. È un aggiornamento sulle priorità e sulle attività, non l’annuncio di un nuovo progetto finanziato."
+        ]
+      },
+      {
+        "heading": "I meccanismi esistenti",
+        "paragraphs": [
+          "Il programma firmato a Samarcanda il 16 settembre 2022 riguarda ricerca congiunta e formazione. Le dichiarazioni di Tianjin del 1º settembre 2025 affrontano scambi universitari, laboratori comuni e disponibilità a progetti pilota in agricoltura, energia, istruzione e sanità. A Bishkek il 1º settembre 2026 i leader hanno firmato un memorandum intergovernativo sull’IA e adottato un quadro per centri regionali di elaborazione dati e calcolo ad alte prestazioni. Queste tappe precedono la conferenza."
+        ]
+      },
+      {
+        "heading": "Cosa osservare",
+        "paragraphs": [
+          "Occorre attendere partner nominati, budget, scadenze e condizioni di accesso. La conferenza non conferma nuovi bandi, contratti, finanziamenti o accessi alle infrastrutture, né l’avvio di un progetto preciso."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafica editoriale originale Verti, non un’immagine dell’evento: La SCO sottolinea la cooperazione nell’IA ad Astana, dalla formazione alle infrastrutture"
+    ],
+    "referenceLabels": []
+  },
+  "california-ha-tang-luong-tu-dung-chung-30-trieu-usd": {
+    "title": "La California annuncia 30 milioni di dollari per infrastrutture quantistiche condivise",
+    "summary": "Il 29 dicembre 2026, il governatore Gavin Newsom ha annunciato 30 milioni di dollari di investimenti pubblici nell’ecosistema quantistico californiano, collegando strutture condivise, formazione, università e imprese. È un modello di cooperazione interna agli Stati Uniti.",
+    "body": [
+      {
+        "heading": "Struttura del finanziamento",
+        "paragraphs": [
+          "Sono previsti 23,5 milioni di dollari tramite l’Università della California per una rete di infrastrutture condivise, sulla base di un accordo ancora in corso di definizione. I restanti 6,5 milioni sostengono l’espansione di Quantum California coordinata da GO-Biz, inclusi nove ulteriori finanziamenti Quantum FAST e investimenti strategici. La rete mira all’accesso al calcolo quantistico in tutti e dieci i campus UC."
+        ]
+      },
+      {
+        "heading": "Dalla ricerca alle competenze",
+        "paragraphs": [
+          "UC Santa Barbara si occuperà di packaging e prototipazione; UCLA e UC Berkeley di reti e comunicazioni quantistiche; UC San Diego dell’accesso al calcolo e della formazione. IBM ha annunciato una collaborazione con UCLA e University of Southern California per formare studenti nello sviluppo di software e algoritmi quantistici a tolleranza d’errore. I progetti formativi Quantum FAST dovrebbero raggiungere gli studenti da febbraio 2027."
+        ]
+      },
+      {
+        "heading": "Cosa osservare",
+        "paragraphs": [
+          "Non è un nuovo accordo internazionale, né prova di erogazioni o di un computer quantistico a tolleranza d’errore già operativo. Il modello collega accesso alle strutture, formazione e fabbisogno industriale. Occorre verificare accordi attuativi, condizioni di accesso, capacità effettive e risultati. I tre importi dettagliati totalizzano 22,75 milioni rispetto ai 23,5 annunciati; la fonte non spiega la differenza di 0,75 milioni. Non sommare gli importi formativi ai 30 milioni."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafica editoriale originale Verti, non un’immagine dell’evento: La California annuncia 30 milioni di dollari per infrastrutture quantistiche condivise"
+    ],
+    "referenceLabels": [
+      "IBM Newsroom, 29 Dec 2026"
+    ]
+  }
+}

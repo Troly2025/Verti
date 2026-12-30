@@ -1,0 +1,106 @@
+{
+  "riken-sony-cam-bien-tia-x-cmos-xep-chong-3d": {
+    "title": "RIKEN et Sony développent un capteur CMOS à rayons X empilé en 3D",
+    "summary": "La nouvelle collecte de charges distingue des métaux sans détruire l'échantillon.",
+    "body": [
+      {
+        "heading": "Résultats",
+        "paragraphs": [
+          "Le 28 décembre, RIKEN a présenté ses travaux avec Sony. Le dispositif associe du silicium de 650 µm, une électrode de collecte de 0,2 µm et une liaison cuivre entre deux puces. L'expérience distingue cinq métaux : titane, fer, nickel, cuivre et or. Une mesure optimisée distincte atteint une résolution énergétique de 260 eV à 8 keV."
+        ]
+      },
+      {
+        "heading": "Portée et limites",
+        "paragraphs": [
+          "Cette technique facilite l'analyse non destructive. Des détecteurs CITIUS équipés de ce capteur sont déjà installés dans des centres de recherche japonais, américains et français. RIKEN prévoit une luminosité environ cent fois supérieure à SPring-8-II, sans démonstration actuelle d'un déploiement industriel généralisé."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial original Verti, pas une image de l’événement : RIKEN et Sony développent un capteur CMOS à rayons X empilé en 3D"
+    ],
+    "referenceLabels": []
+  },
+  "leiden-do-song-am-gigahertz-trong-gallium-arsenide": {
+    "title": "Leiden cartographie la propagation acoustique gigahertz dans le GaAs",
+    "summary": "Une mesure optique distingue les modes de surface et de volume mesurés avec un écart inférieur à 0,5 %.",
+    "body": [
+      {
+        "heading": "Résultats expérimentaux",
+        "paragraphs": [
+          "Le 28 décembre, des chercheurs de l'université de Leiden ont publié une méthode de mesure de la vitesse acoustique selon la direction dans l'arséniure de gallium (GaAs). Sur un cristal orienté (001), ils ont excité les ondes à 1,03205 GHz, utilisé des diffuseurs répartis aléatoirement et cartographié les vibrations par interférométrie optique. L'analyse de Fourier distingue les modes de surface et de volume mesurés, avec un écart quadratique moyen inférieur à 0,5 % par rapport à la théorie."
+        ]
+      },
+      {
+        "heading": "Portée et limites",
+        "paragraphs": [
+          "L'approche pourrait aider à concevoir filtres de télécommunication, capteurs et dispositifs quantiques acoustiques. Un mode de volume reste non observé. Il s'agit d'une mesure en laboratoire, sans preuve de gain de performance d'un processeur quantique complet."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial original Verti, pas une image de l’événement : Leiden cartographie la propagation acoustique gigahertz dans le GaAs"
+    ],
+    "referenceLabels": [
+      "Journal of Applied Physics — full text"
+    ]
+  },
+  "sco-hop-tac-ai-astana-29-12-2026": {
+    "title": "L’OCS met en avant la coopération en intelligence artificielle à Astana",
+    "summary": "Le 28 décembre 2026, le secrétaire général de l’OCS, Nurlan Yermekbayev, a présenté aux étudiants d’Astana les évolutions de l’IA et les mécanismes de coopération existants. Le secrétariat a publié son compte rendu le 29 décembre.",
+    "body": [
+      {
+        "heading": "Le nouveau signal",
+        "paragraphs": [
+          "Il a évoqué la possibilité de cours communs, de stages et de recherches menées par des étudiants, et indiqué que le secrétariat avait commencé à utiliser l’IA au quotidien. Il s’agit d’une mise à jour des orientations et des activités, non de l’annonce d’un nouveau projet financé."
+        ]
+      },
+      {
+        "heading": "Les mécanismes existants",
+        "paragraphs": [
+          "Le programme signé à Samarcande le 16 septembre 2022 couvre la recherche commune et la formation. Les déclarations de Tianjin du 1er septembre 2025 évoquent les échanges universitaires, les laboratoires communs et des expérimentations en agriculture, énergie, éducation et santé. À Bichkek, le 1er septembre 2026, les dirigeants ont signé un mémorandum intergouvernemental sur l’IA et adopté un concept de centres régionaux de traitement des données et de calcul haute performance. Ces étapes sont antérieures à la conférence."
+        ]
+      },
+      {
+        "heading": "À suivre",
+        "paragraphs": [
+          "Il faudra rechercher des partenaires nommés, des budgets, des échéances et des conditions d’accès. La conférence ne confirme ni nouvel appel, contrat, financement ou accès aux infrastructures, ni démarrage d’un projet précis."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial original Verti, pas une image de l’événement : L’OCS met en avant la coopération en intelligence artificielle à Astana"
+    ],
+    "referenceLabels": []
+  },
+  "california-ha-tang-luong-tu-dung-chung-30-trieu-usd": {
+    "title": "La Californie annonce 30 millions de dollars pour des infrastructures quantiques mutualisées",
+    "summary": "Le 29 décembre 2026, le gouverneur Gavin Newsom a annoncé un investissement public de 30 millions de dollars dans l’écosystème quantique californien, associant équipements partagés, formation, universités et entreprises. Il s’agit d’un modèle de coopération intérieure aux États-Unis.",
+    "body": [
+      {
+        "heading": "Structure du financement",
+        "paragraphs": [
+          "23,5 millions de dollars sont prévus via l’Université de Californie pour un réseau d’infrastructures partagées, sous réserve d’un accord en cours de finalisation. Les 6,5 millions restants soutiennent l’expansion de Quantum California, pilotée par GO-Biz, notamment neuf subventions supplémentaires Quantum FAST et des investissements stratégiques. Le réseau vise l’accès au calcul quantique dans les dix campus de l’université."
+        ]
+      },
+      {
+        "heading": "De la recherche aux compétences",
+        "paragraphs": [
+          "UC Santa Barbara se concentrera sur l’encapsulation et le prototypage; UCLA et UC Berkeley sur les réseaux et communications; UC San Diego sur l’accès au calcul et la formation. IBM a annoncé une collaboration avec UCLA et l’Université de Californie du Sud pour former les étudiants aux logiciels et algorithmes quantiques tolérants aux fautes. Les projets de formation Quantum FAST devraient atteindre les apprenants à partir de février 2027."
+        ]
+      },
+      {
+        "heading": "À suivre",
+        "paragraphs": [
+          "Il ne s’agit ni d’un nouvel accord international, ni de la preuve d’un décaissement ou d’un ordinateur quantique tolérant aux fautes déjà opérationnel. L’intérêt est de relier accès aux équipements, formation et besoins industriels. Il faudra vérifier les accords d’exécution, les conditions d’accès, les capacités et les résultats. Les trois montants détaillés totalisent 22,75 millions, contre 23,5 millions annoncés; l’écart de 0,75 million n’est pas expliqué dans la source. Ne pas additionner les montants de formation au total de 30 millions."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial original Verti, pas une image de l’événement : La Californie annonce 30 millions de dollars pour des infrastructures quantiques mutualisées"
+    ],
+    "referenceLabels": [
+      "IBM Newsroom, 29 Dec 2026"
+    ]
+  }
+}

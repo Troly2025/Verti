@@ -1,6 +1,286 @@
 {
   "articles": [
     {
+      "slug": "riken-sony-cam-bien-tia-x-cmos-xep-chong-3d",
+      "category": "future-research",
+      "date": "2026-12-30",
+      "originalSourceDate": "2026-12-28",
+      "status": "published",
+      "title": {
+        "vi": "RIKEN và Sony phát triển cảm biến tia X CMOS xếp chồng 3D",
+        "en": "RIKEN and Sony develop 3D-stacked X-ray CMOS sensor"
+      },
+      "summary": {
+        "vi": "Cấu trúc thu điện tích mới giúp phân biệt kim loại mà không phá hủy mẫu.",
+        "en": "A new charge collection design distinguishes metals without destroying samples."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Kết quả",
+            "paragraphs": [
+              "RIKEN công bố ngày 28/12 nghiên cứu cảm biến tia X cùng Sony. Cấu trúc thu điện tích mới sử dụng silicon dày 650 µm, điện cực thu đường kính 0,2 µm và kết nối đồng giữa hai chíp. Thử nghiệm phân biệt bản đồ phân bố của titan, sắt, niken, đồng và vàng; phép đo tối ưu riêng đạt độ phân giải năng lượng 260 eV đối với tia X 8 keV."
+            ]
+          },
+          {
+            "heading": "Ý nghĩa và giới hạn",
+            "paragraphs": [
+              "Đây là kỹ thuật đo không phá hủy cho khoa học vật liệu; thiết bị CITIUS dùng cảm biến đã được đưa vào các cơ sở nghiên cứu ở Nhật, Mỹ và Pháp. RIKEN dự kiến nâng cấp SPring-8-II với độ sáng khoảng 100 lần hiện nay. Công bố không chứng minh việc triển khai đại trà trong nhà máy."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Results",
+            "paragraphs": [
+              "On 28 December RIKEN reported joint work with Sony on an X-ray detector. The charge collection design combines 650 µm silicon, a 0.2 µm collection electrode and copper bonding between two chips. An experiment mapped titanium, iron, nickel, copper and gold separately; a distinct optimized measurement gave 260 eV energy resolution at 8 keV."
+            ]
+          },
+          {
+            "heading": "Significance and limits",
+            "paragraphs": [
+              "The technique supports nondestructive materials analysis. CITIUS detectors incorporating this sensor are installed at research facilities in Japan, the US and France. RIKEN plans an approximately hundredfold brightness increase at SPring-8-II, but this report does not establish widespread factory adoption."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "RIKEN, 28 Dec 2026",
+        "url": "https://www.riken.jp/press/2026/20261228_1/index.html"
+      },
+      "images": [
+        {
+          "src": "/images/riken-sony-cam-bien-tia-x-cmos-xep-chong-3d-editorial.svg",
+          "alt": {
+            "vi": "Đồ họa dữ liệu gốc Verti, không phải ảnh sự kiện: RIKEN và Sony phát triển cảm biến tia X CMOS xếp chồng 3D",
+            "en": "Original Verti editorial data graphic, not event footage: RIKEN and Sony develop 3D-stacked X-ray CMOS sensor"
+          },
+          "credit": "Original Verti editorial data graphic; source RIKEN. Not experiment footage."
+        }
+      ],
+      "references": []
+    },
+    {
+      "slug": "leiden-do-song-am-gigahertz-trong-gallium-arsenide",
+      "category": "future-research",
+      "date": "2026-12-30",
+      "originalSourceDate": "2026-12-28",
+      "status": "published",
+      "title": {
+        "vi": "Leiden đo đường truyền sóng âm gigahertz trong vật liệu GaAs",
+        "en": "Leiden maps gigahertz sound propagation in GaAs"
+      },
+      "summary": {
+        "vi": "Phương pháp quang học xác định các chế độ sóng bề mặt và trong khối với sai lệch RMS dưới 0,5%.",
+        "en": "Optical measurement identifies surface and bulk modes with RMS deviations below 0.5%."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Kết quả thí nghiệm",
+            "paragraphs": [
+              "Nhóm Đại học Leiden ngày 28/12 công bố phương pháp đo vận tốc sóng âm theo hướng trong tinh thể gallium arsenide (GaAs). Trên mẫu GaAs cắt theo mặt (001), nhóm kích thích sóng ở 1,03205 GHz, dùng các cấu trúc tán xạ ngẫu nhiên và giao thoa kế quang học quét để đo trường dao động. Phân tích Fourier phân biệt các chế độ sóng bề mặt và trong khối; độ lệch RMS so với lý thuyết dưới 0,5% cho từng chế độ đã đo."
+            ]
+          },
+          {
+            "heading": "Ý nghĩa và giới hạn",
+            "paragraphs": [
+              "Kỹ thuật có thể hỗ trợ thiết kế bộ lọc viễn thông, cảm biến và thiết bị âm học lượng tử. Một chế độ sóng trong khối vẫn chưa quan sát được. Đây là kết quả phòng thí nghiệm, chưa chứng minh cải thiện hiệu năng của bộ xử lý lượng tử hoàn chỉnh."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Experimental results",
+            "paragraphs": [
+              "On 28 December Leiden University researchers published a method for measuring direction-dependent acoustic velocities in gallium arsenide (GaAs). On a (001)-cut crystal, they excited waves at 1.03205 GHz, used randomly arranged scatterers and scanned the vibration field optically. Fourier analysis distinguished surface and bulk modes, yielding root-mean-square deviations below 0.5% from theory for each measured mode."
+            ]
+          },
+          {
+            "heading": "Significance and limits",
+            "paragraphs": [
+              "The technique may inform telecommunications filters, sensors and quantum acoustic devices. One bulk mode remained unobserved. It is a laboratory measurement, not a demonstration of improved performance in a complete quantum processor."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Journal of Applied Physics 140, 245102 (2026), 28 Dec 2026",
+        "url": "https://doi.org/10.1063/5.0355427"
+      },
+      "images": [
+        {
+          "src": "/images/leiden-do-song-am-gigahertz-trong-gallium-arsenide-editorial.svg",
+          "alt": {
+            "vi": "Đồ họa dữ liệu gốc Verti, không phải ảnh sự kiện: Leiden đo đường truyền sóng âm gigahertz trong vật liệu GaAs",
+            "en": "Original Verti editorial data graphic, not event footage: Leiden maps gigahertz sound propagation in GaAs"
+          },
+          "credit": "Original Verti editorial data graphic; source Journal of Applied Physics. Not experiment footage."
+        }
+      ],
+      "references": [
+        {
+          "url": "https://aipp.silverchair-cdn.com/article-minimal/3411190",
+          "label": {
+            "vi": "Journal of Applied Physics — full text",
+            "en": "Journal of Applied Physics — full text"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "sco-hop-tac-ai-astana-29-12-2026",
+      "category": "cooperation",
+      "date": "2026-12-30",
+      "originalSourceDate": "2026-12-29",
+      "status": "published",
+      "title": {
+        "vi": "SCO nhấn mạnh hợp tác AI tại Astana: từ đào tạo đến hạ tầng nghiên cứu",
+        "en": "SCO highlights AI cooperation in Astana, from training to research infrastructure"
+      },
+      "summary": {
+        "vi": "Ngày 28/12/2026, Tổng Thư ký Tổ chức Hợp tác Thượng Hải (SCO) trao đổi với sinh viên tại Astana về phát triển AI và các cơ chế hợp tác đã hình thành. Thông tin được Ban Thư ký công bố ngày 29/12.",
+        "en": "On 28 December 2026, SCO Secretary-General Nurlan Yermekbayev discussed AI development and established cooperation mechanisms with students in Astana. The Secretariat reported the lecture on 29 December."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Tín hiệu mới tại Astana",
+            "paragraphs": [
+              "Tổng Thư ký Nurlan Yermekbayev đề cập khả năng các trường đại học tổ chức lớp học chung, thực tập và cho sinh viên tham gia nghiên cứu. Ông cũng cho biết Ban Thư ký đã bắt đầu sử dụng AI trong hoạt động hằng ngày. Đây là cập nhật định hướng và hoạt động, không phải công bố một dự án mới được cấp vốn."
+            ]
+          },
+          {
+            "heading": "Những cơ chế đã có",
+            "paragraphs": [
+              "Chương trình hợp tác AI ký tại Samarkand ngày 16/09/2022 đặt nền tảng nghiên cứu chung và đào tạo. Các tuyên bố ngày 01/09/2025 tại Thiên Tân đề cập trao đổi đại học, phòng thí nghiệm chung và thí điểm AI trong nông nghiệp, năng lượng, giáo dục, y tế. Tại Bishkek ngày 01/09/2026, các lãnh đạo ký bản ghi nhớ liên chính phủ về AI và thông qua định hướng trung tâm xử lý dữ liệu khu vực, tính toán hiệu năng cao. Các mốc này có trước bài giảng."
+            ]
+          },
+          {
+            "heading": "Điều cần theo dõi tiếp",
+            "paragraphs": [
+              "Theo dõi thông báo có đối tác cụ thể, ngân sách, thời hạn và điều kiện tham gia lớp học, thực tập, nghiên cứu hay sử dụng hạ tầng. Bài giảng không xác nhận cơ hội tuyển chọn, hợp đồng, khoản tài trợ hoặc quyền truy cập hạ tầng mới; không nên diễn giải thành dự án đã triển khai."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "The new signal",
+            "paragraphs": [
+              "Yermekbayev suggested that universities could organise joint classes, internships and student research. He also said the Secretariat had started using AI in its everyday activities. This is a policy and activity update, not a newly funded project announcement."
+            ]
+          },
+          {
+            "heading": "Existing mechanisms",
+            "paragraphs": [
+              "The AI cooperation programme signed in Samarkand on 16 September 2022 covers joint research and training. Tianjin statements of 1 September 2025 address university exchanges, shared laboratories and readiness for AI pilots in agriculture, energy, education and healthcare. In Bishkek on 1 September 2026, leaders signed an intergovernmental AI memorandum and adopted a concept for regional data processing centres and high-performance computing. These milestones preceded the lecture."
+            ]
+          },
+          {
+            "heading": "What to watch next",
+            "paragraphs": [
+              "Watch for named partners, budgets, deadlines and eligibility for classes, internships, research or infrastructure access. The lecture does not confirm a new call, contract, grant or infrastructure access arrangement; it is not evidence that a specific project has started."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "SCO Secretariat, 29 Dec 2026",
+        "url": "https://eng.sectsco.org/20261229/2649238.html"
+      },
+      "images": [
+        {
+          "src": "/images/sco-hop-tac-ai-astana-29-12-2026-editorial.svg",
+          "alt": {
+            "vi": "Đồ họa dữ liệu gốc Verti, không phải ảnh sự kiện: SCO nhấn mạnh hợp tác AI tại Astana: từ đào tạo đến hạ tầng nghiên cứu",
+            "en": "Original Verti editorial data graphic, not event footage: SCO highlights AI cooperation in Astana, from training to research infrastructure"
+          },
+          "credit": "Original Verti editorial data graphic; source SCO Secretariat. Not event imagery."
+        }
+      ],
+      "references": []
+    },
+    {
+      "slug": "california-ha-tang-luong-tu-dung-chung-30-trieu-usd",
+      "category": "cooperation",
+      "date": "2026-12-30",
+      "originalSourceDate": "2026-12-29",
+      "status": "published",
+      "title": {
+        "vi": "California công bố 30 triệu USD cho mô hình hạ tầng lượng tử dùng chung",
+        "en": "California announces $30 million for a shared quantum infrastructure model"
+      },
+      "summary": {
+        "vi": "Ngày 29/12/2026, Thống đốc Gavin Newsom công bố khoản đầu tư công 30 triệu USD vào hệ sinh thái lượng tử California, kết hợp cơ sở vật chất dùng chung, đào tạo và kết nối đại học với doanh nghiệp. Đây là mô hình hợp tác nội địa của Mỹ.",
+        "en": "On 29 December 2026, Governor Gavin Newsom announced $30 million in public investment in California’s quantum ecosystem, linking shared facilities, workforce training, universities and industry. This is a US domestic cooperation model."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Cấu trúc khoản đầu tư",
+            "paragraphs": [
+              "23,5 triệu USD dự kiến thông qua Đại học California để hình thành mạng lưới hạ tầng dùng chung, theo thỏa thuận đang chờ hoàn tất. Mức 6,5 triệu USD còn lại hỗ trợ mở rộng sáng kiến do GO-Biz điều phối, gồm 9 khoản hỗ trợ bổ sung của Quantum FAST Challenge và đầu tư chiến lược. Mạng lưới hướng đến khả năng sử dụng máy tính lượng tử cho cả 10 cơ sở Đại học California."
+            ]
+          },
+          {
+            "heading": "Từ phòng nghiên cứu đến kỹ năng thực hành",
+            "paragraphs": [
+              "UC Santa Barbara phụ trách hướng đóng gói và tạo mẫu; UCLA và UC Berkeley tập trung mạng lượng tử và truyền thông; UC San Diego hướng đến tiếp cận máy tính lượng tử và đào tạo. IBM cùng UCLA và Đại học Nam California (USC) cho biết sẽ hỗ trợ sinh viên phát triển phần mềm và thuật toán lượng tử chịu lỗi. Các dự án đào tạo thuộc Quantum FAST dự kiến bắt đầu tiếp cận người học từ tháng 2/2027."
+            ]
+          },
+          {
+            "heading": "Điều cần theo dõi tiếp",
+            "paragraphs": [
+              "Đây không phải thỏa thuận quốc tế mới, không phải khoản vốn đã giải ngân và không đồng nghĩa với máy tính lượng tử chịu lỗi đã hoạt động. Mô hình đáng theo dõi vì kết hợp quyền sử dụng cơ sở vật chất, đào tạo và nhu cầu doanh nghiệp; cần có thỏa thuận triển khai, điều kiện truy cập, công suất thực tế và kết quả đào tạo mới đánh giá được hiệu quả. Bản công bố nêu tổng 23,5 triệu USD nhưng ba hạng mục chi tiết liệt kê cộng thành 22,75 triệu USD; phần chênh 0,75 triệu USD chưa được giải thích trong nguồn. Không cộng thêm số liệu đào tạo vào 30 triệu USD."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Funding structure",
+            "paragraphs": [
+              "$23.5 million is planned through the University of California for a shared infrastructure network under a pending agreement. The remaining $6.5 million supports the GO-Biz-led expansion of Quantum California, including nine additional Quantum FAST Challenge awards and strategic investments. The network aims to make quantum computing accessible across all ten UC campuses."
+            ]
+          },
+          {
+            "heading": "From laboratories to practical skills",
+            "paragraphs": [
+              "UC Santa Barbara will focus on packaging and prototyping; UCLA and UC Berkeley on quantum networks and communications; UC San Diego on computing access and training. IBM announced that it will work with UCLA and the University of Southern California (USC) to help students develop fault-tolerant quantum software and algorithms. Quantum FAST workforce projects are expected to reach learners starting in February 2027."
+            ]
+          },
+          {
+            "heading": "What to watch next",
+            "paragraphs": [
+              "This is not a new international agreement, proof of disbursement or evidence of an operational fault-tolerant quantum computer. The model deserves attention because it connects facility access with training and industry demand; assess implementation agreements, access terms, real capacity and training outcomes. The announcement states $23.5 million, but its three itemised figures sum to $22.75 million; the source does not explain the $0.75 million difference. Do not add the separate workforce figures to the $30 million headline."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Governor of California, 29 Dec 2026",
+        "url": "https://www.gov.ca.gov/2026/12/29/californias-quantum-leadership-governor-newsom-announces-30-million-investment-to-catalyze-the-states-quantum-economy/"
+      },
+      "images": [
+        {
+          "src": "/images/california-ha-tang-luong-tu-dung-chung-30-trieu-usd-editorial.svg",
+          "alt": {
+            "vi": "Đồ họa dữ liệu gốc Verti, không phải ảnh sự kiện: California công bố 30 triệu USD cho mô hình hạ tầng lượng tử dùng chung",
+            "en": "Original Verti editorial data graphic, not event footage: California announces $30 million for a shared quantum infrastructure model"
+          },
+          "credit": "Original Verti editorial data graphic; California Governor’s Office and IBM. Not event imagery."
+        }
+      ],
+      "references": [
+        {
+          "url": "https://newsroom.ibm.com/2026-12-29-ibm-to-collaborate-with-state-of-california-to-advance-its-quantum-ecosystem",
+          "label": {
+            "vi": "IBM Newsroom, 29 Dec 2026",
+            "en": "IBM Newsroom, 29 Dec 2026"
+          }
+        }
+      ]
+    },
+    {
       "slug": "wipo-budapest-latvia-phi-luu-giu-vi-sinh-30-12",
       "category": "wipo-news",
       "date": "2026-12-30",
