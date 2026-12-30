@@ -554,15 +554,15 @@
         "en": "EU deforestation rules begin applying on 30 December: What can Vietnamese supply chains prepare?"
       },
       "summary": {
-        "vi": "Từ ngày 30/12/2026, EU bắt đầu áp dụng các nghĩa vụ theo Quy định chống phá rừng (EUDR) đối với doanh nghiệp lớn, vừa và doanh nghiệp siêu nhỏ và nhỏ đã thuộc phạm vi quy định gỗ trước đây. Đây là mốc thực thi đã được thông báo, không phải lệnh cấm mới đối với hàng Việt Nam.",
-        "en": "The EU's deforestation-related obligations start applying on 30 December 2026 to large and medium-sized businesses and micro or small businesses already covered by its previous timber regime. This is a scheduled implementation milestone, not a new ban on Vietnamese goods."
+        "vi": "Từ ngày 30/12/2026, các nghĩa vụ chính theo Quy định chống phá rừng của EU (EUDR) bắt đầu áp dụng. Một số chủ thể kinh doanh siêu nhỏ và nhỏ có thời hạn chuyển tiếp riêng, tùy điều kiện và sản phẩm. Đây là mốc thực thi đã được thông báo, không phải lệnh cấm mới đối với hàng Việt Nam.",
+        "en": "The EU's main deforestation-related obligations begin applying on 30 December 2026. Certain micro and small operators have a later application date, depending on eligibility and product scope. This is a scheduled implementation milestone, not a new ban on Vietnamese goods."
       },
       "body": {
         "vi": [
           {
             "heading": "Ai phải làm gì?",
             "paragraphs": [
-              "Đối với sản phẩm thuộc danh mục quy định, bên đưa hàng ra thị trường EU lần đầu hoặc xuất hàng từ EU phải thực hiện thẩm định theo vai trò pháp lý của mình. Nội dung gồm nguồn gốc không liên quan đến phá rừng sau 31/12/2020, tính hợp pháp ở nước sản xuất, và thông tin bắt buộc cho hồ sơ điện tử. Doanh nghiệp siêu nhỏ và nhỏ khác bắt đầu áp dụng từ 30/6/2027; cần kiểm tra ngoại lệ chuyển tiếp đối với hàng gỗ."
+              "Đối với sản phẩm thuộc danh mục quy định, bên đưa hàng ra thị trường EU lần đầu hoặc xuất hàng từ EU phải thực hiện thẩm định theo vai trò pháp lý của mình. Nội dung gồm nguồn gốc không liên quan đến phá rừng sau 31/12/2020, tính hợp pháp ở nước sản xuất, và thông tin bắt buộc cho hồ sơ điện tử. Mốc 30/6/2027 chỉ áp dụng cho các chủ thể kinh doanh (operator) đã được thành lập với tư cách doanh nghiệp siêu nhỏ hoặc nhỏ chậm nhất vào 31/12/2024, theo Điều 3(1) hoặc (2) của Chỉ thị 2013/34/EU. Ngoại lệ là các sản phẩm thuộc Phụ lục Quy định gỗ trước đây (EU) số 995/2010: áp dụng EUDR từ 30/12/2026, tùy quy định chuyển tiếp đối với gỗ."
             ]
           },
           {
@@ -582,7 +582,7 @@
           {
             "heading": "Who is responsible?",
             "paragraphs": [
-              "For listed products, the operator first placing goods on the EU market or exporting them from the EU must carry out due diligence appropriate to its legal role. Evidence concerns post-2020 deforestation, lawful production and the required digital filing information. Other micro and small businesses come under the obligations on 30 June 2027, subject to timber transition rules."
+              "For listed products, the operator first placing goods on the EU market or exporting them from the EU must carry out due diligence appropriate to its legal role. Evidence concerns post-2020 deforestation, lawful production and the required digital filing information. The 30 June 2027 date applies only to operators established as micro or small undertakings by 31 December 2024 under Article 3(1) or (2) of Directive 2013/34/EU. Products covered by the annex to the former timber Regulation (EU) No 995/2010 are excepted from that deferral: the EUDR applies from 30 December 2026, subject to the timber transition rules."
             ]
           },
           {
@@ -626,6 +626,20 @@
           "label": {
             "vi": "Báo cáo của EU tại WTO - đoạn 7.78",
             "en": "EU report to the WTO - paragraph 7.78"
+          }
+        },
+        {
+          "url": "https://trade.ec.europa.eu/access-to-markets/en/news/eudr-regulation-takes-effect-30-december-2026",
+          "label": {
+            "vi": "Ủy ban châu Âu – mốc áp dụng EUDR (17/12/2026)",
+            "en": "European Commission – EUDR application dates (17 Dec 2026)"
+          }
+        },
+        {
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52026XC03896",
+          "label": {
+            "vi": "Hướng dẫn EUDR của Ủy ban châu Âu – mục 3 (20/7/2026)",
+            "en": "European Commission EUDR guidance – section 3 (20 July 2026)"
           }
         }
       ]
