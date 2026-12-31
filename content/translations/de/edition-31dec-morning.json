@@ -1,0 +1,354 @@
+{
+  "nist-day-som-chuyen-doi-mat-ma-hau-luong-tu-2026": {
+    "title": "USA beschleunigen den Übergang zur Post-Quanten-Kryptografie",
+    "summary": "Am 30. Dezember veröffentlichte NIST einen revidierten Übergangsplan angesichts der Fortschritte beim Quantencomputing und neuer mathematischer Erkenntnisse aus führenden KI-Laboren.",
+    "body": [
+      {
+        "heading": "Neuer Zeitplan",
+        "paragraphs": [
+          "NIST rät nun von elliptischen Kurven unter 384 Bit ab, darunter P-256 und Ed25519. Nach dem 31.12.2027 sind diese Kurven für den neuen Schutz von Informationen nicht mehr zulässig. Ausnahmen betreffen die Überprüfung von Signaturen und die Neuberechnung von Schlüsseln für bereits geschützte Informationen. Nach dem 31.12.2028 wird auch von anderen quantenanfälligen Public-Key-Verfahren wie RSA und elliptischen Kurven ab P-384 abgeraten."
+        ]
+      },
+      {
+        "heading": "Umsetzung",
+        "paragraphs": [
+          "Nach dem 31.12.2032 sollen quantenanfällige Public-Key-Verfahren generell nicht mehr zugelassen werden; Ausnahmen gelten für bestimmte Alt- und Hybridanwendungen. NIST hält weiterhin seine drei Post-Quanten-Standards FIPS 203, 204 und 205 für sicher."
+        ]
+      },
+      {
+        "heading": "Was weiter zu beobachten ist",
+        "paragraphs": [
+          "Die gemeinsame Erklärung der US-Regierung unterstreicht die Dringlichkeit der Migration, belegt aber nicht, dass die gesamte bestehende Kryptografie gebrochen wurde. Es handelt sich um US-Standards, nicht um vietnamesische Rechtsvorschriften. Für Infrastrukturbetreiber sind nun die Bestandsaufnahme betroffener Systeme, der zeitliche Migrationsbedarf und weitere Änderungen der Richtlinien wichtig."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Originale Verti-Datengrafik, kein Ereignisfoto: USA beschleunigen den Übergang zur Post-Quanten-Kryptografie"
+    ],
+    "referenceLabels": [
+      "US government follow-up statement",
+      "NIST algorithm transition timelines"
+    ]
+  },
+  "google-cong-bo-sao-chep-ma-gemini-tu-moi-truong-kiem-thu": {
+    "title": "Google meldet unbefugtes Kopieren von Gemini-Code aus Testumgebung",
+    "summary": "Am 29. Dezember meldete Google einen Cybervorfall vom 24. und 25. Dezember in einer separaten Cloud-Testumgebung, der zwei bereits breit verfügbare Gemini-Versionen betraf.",
+    "body": [
+      {
+        "heading": "Umfang der Meldung",
+        "paragraphs": [
+          "Nach Angaben von Google kopierte ein externer Angreifer Code zu Gemini 4 Hydrogen und Gemini 4 Carbon. Die Muttergesellschaft Alphabet beschrieb denselben Vorfall in einem am 29. Dezember unterzeichneten Form 8-K-Bericht. Google zufolge haben die Sicherheitsteams den unbefugten Zugang gesperrt."
+        ]
+      },
+      {
+        "heading": "Grenzen der Angaben",
+        "paragraphs": [
+          "Google berichtet keine Anzeichen für Manipulationen der Modelle, interne Beteiligung oder unbefugten Zugriff auf Kunden-, Nutzer- oder Trainingsdaten. Es gebe auch keine Hinweise auf Zugriff auf andere Modelle, einschließlich noch unveröffentlichter Angebote. Die Produkte funktionierten weiterhin normal. Der genaue Umfang des kopierten Codes bleibt offen; die Meldung belegt weder den Diebstahl sämtlicher Modellgewichte noch die Möglichkeit, die Modelle zu reproduzieren."
+        ]
+      },
+      {
+        "heading": "Was weiter zu beobachten ist",
+        "paragraphs": [
+          "Der Vorfall verdeutlicht Risiken für geistiges Eigentum und KI-Lieferketten, auch in Testumgebungen. Die Ermittlungen gemeinsam mit Strafverfolgungsbehörden laufen. Relevant sind weitere Untersuchungsergebnisse und angekündigte Schutzmaßnahmen, nicht Spekulationen über den Umfang des betroffenen Codes oder dessen mögliche Verwendung."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Originale Verti-Datengrafik, kein Ereignisfoto: Google meldet unbefugtes Kopieren von Gemini-Code aus Testumgebung"
+    ],
+    "referenceLabels": [
+      "Alphabet Form 8-K item 1.05, signed 29 Dec 2026; earliest event 24 Dec"
+    ]
+  },
+  "ai-agent-sua-trong-so-khoi-phuc-loi-mo-hinh": {
+    "title": "KI-Agenten verbessern die Fehlerreparatur von Modellen, nicht unbedingt ihr Schlussfolgern",
+    "summary": "Ein Preprint vom 28. Dezember von Forschenden der Zhejiang University, ShanghaiTech University und MaxLoop AI untersucht, ob Programmieragenten Modellgewichte direkt und ohne Gradienten verändern können.",
+    "body": [
+      {
+        "heading": "Versuchsergebnisse",
+        "paragraphs": [
+          "Am Modell Qwen3.5-0.8B erreichte der Agent GPT-6.3 bei fünf getrennt geprüften Ausgaberegeln eine durchschnittliche Einhaltung von 95,6 % in verdeckten Tests, gegenüber 2,8 % beim Ausgangsmodell. Bei zwölf Reparaturaufgaben an beschädigten Checkpoints aus dem bestärkenden Lernen schloss der Agent durchschnittlich 78,2 % der Punktedifferenz zu einem intakten Checkpoint, gegenüber 23,5 % bei einem festen Skript. Diese Werte betreffen die Wiederherstellung verlorener Punkte, nicht die Antwortgenauigkeit."
+        ]
+      },
+      {
+        "heading": "Bedeutung und Grenzen",
+        "paragraphs": [
+          "Die Ergebnisse deuten auf einen Nutzen für gezielte Verhaltenskontrolle und Fehlerreparatur hin. Die Korrektur wiederholter Ausgaben erklärte nach Angaben der Autoren einen Großteil eines zuvor berichteten Mathematik-Benchmarkgewinns, nicht zwangsläufig eine neue Schlussfolgerungsfähigkeit. Die erneute Prüfung des früheren Experiments umfasste einen einzigen Suchlauf in drei von acht Benchmarks ohne Gradientenvergleich."
+        ]
+      },
+      {
+        "heading": "Was weiter zu beobachten ist",
+        "paragraphs": [
+          "Der Preprint wurde noch nicht unabhängig repliziert oder begutachtet. Weitere Tests sollten prüfen, ob unverwandte Fähigkeiten erhalten bleiben, unbekannte Aufgaben besser gelöst werden und die Ergebnisse auf andere Modelle übertragbar sind. Ein Beleg für unbegrenzte rekursive Selbstverbesserung liegt nicht vor."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Originale Verti-Datengrafik, kein Ereignisfoto: KI-Agenten verbessern die Fehlerreparatur von Modellen, nicht unbedingt ihr Schlussfolgern"
+    ],
+    "referenceLabels": []
+  },
+  "ruler-si-kiem-dinh-thich-ung-tac-nhan-ai": {
+    "title": "Ruler-SI senkt das Tokenbudget zur Validierung selbstverbessernder KI-Agenten",
+    "summary": "Die Forschenden testen eine adaptive Verteilung des Prüfaufwands anhand von Rauschen und beobachteten Ergebnisunterschieden statt eines festen Budgets.",
+    "body": [
+      {
+        "heading": "Ergebnisse",
+        "paragraphs": [
+          "In einer am 27. Dezember 2026 auf arXiv eingereichten Vorveröffentlichung stellen Ziming Li und Kollegen Ruler-SI vor. Das Verfahren soll Änderungen prüfen, die ein KI-Agent während seiner Selbstverbesserung erzeugt. Zufällige Schwankungen der Leistungswerte können eine Änderung besser erscheinen lassen, ohne dass der Agent tatsächlich besser arbeitet.",
+          "Anstelle einer festen Zahl von Tests richtet sich der Prüfaufwand nach beobachteten Ergebnisunterschieden und dem Rauschen. Schwache Kandidaten werden früh verworfen; ein erlernter Abbruchmechanismus beendet Vergleiche, wenn zusätzliche Prüfungen die Entscheidung voraussichtlich nicht ändern. Knappere Vergleiche erhalten mehr Ressourcen."
+        ]
+      },
+      {
+        "heading": "Bedeutung und Grenzen",
+        "paragraphs": [
+          "Bei vier Optimierern, vier Benchmarks und zwei Basismodellen berichten die Autoren über 35 Prozent weniger Evaluationstokens bei vergleichbaren Verbesserungen auf dem Testsatz gegenüber der ursprünglichen Validierung. Bei gleicher Prüfbudgethöhe bleibt ein größerer Anteil möglicher Verbesserungen erhalten: 21 Prozentpunkte mehr als bei einem festen Budget und mindestens 31 Prozentpunkte mehr als bei früheren statistischen Tests.",
+          "Diese Werte beziehen sich auf Evaluation und erhaltene Verbesserungen, nicht auf absolute Erfolgsquoten, eine Senkung der gesamten Rechenkosten um 35 Prozent oder einen Sicherheitsnachweis. Unabhängige Replikationen und Tests mit anderen Aufgaben und Rauschbedingungen bleiben notwendig."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Originale Verti-Datengrafik, kein Ereignisfoto: Ruler-SI senkt das Tokenbudget zur Validierung selbstverbessernder KI-Agenten"
+    ],
+    "referenceLabels": []
+  },
+  "amap-abot-sim-0-huan-luyen-robot-mo-phong": {
+    "title": "Amap testet den Transfer robotischer Manipulationsfähigkeiten aus der Simulation in die Realität",
+    "summary": "ABot-Sim 0 erzeugt Manipulationsdaten in veränderbaren 3D-Umgebungen; ausgewählte Tests an realen Robotern zeigen vielversprechende Ergebnisse.",
+    "body": [
+      {
+        "heading": "Ergebnisse",
+        "paragraphs": [
+          "Amap stellte ABot-Sim 0 am 30. Dezember 2026 vor, nachdem AMAP CV Lab seine Vorveröffentlichung am 28. Dezember auf arXiv eingereicht hatte. Die Plattform verbindet interaktive Umgebungen, skalierbare Demonstrationen und die Bewertung von Robotersteuerungsstrategien. Der Bericht beschreibt 3.520 dreidimensionale Objektmodelle und 34 veränderbare Innenräume.",
+          "Die Forschenden prüften drei Hauptaufgaben auf zwei Roboterplattformen. Mit ausschließlich simulierten Demonstrationen zur aufgabenspezifischen Feinabstimmung berichten sie über mehr als 90 Prozent Erfolg beim Einräumen und Entnehmen von Waren an echten Robotern. Laut Amap stieg der Erfolg beim Einräumen von 71,67 auf 91,67 Prozent, als die Zahl simulierter Demonstrationen von 600 auf 1.000 erhöht wurde."
+        ]
+      },
+      {
+        "heading": "Bedeutung und Grenzen",
+        "paragraphs": [
+          "Beim Einsetzen von Stiften in einer bestimmten Farbreihenfolge steigerte die Ergänzung von etwa 1.000 simulierten zu etwa 200 realen Beispielen laut Amap den Erfolg von 28,33 auf 73,33 Prozent. Wiederverwendbare Objekte und Szenen könnten den Aufwand der Datenerhebung reduzieren.",
+          "Es handelt sich um Entwicklerangaben zur Feinabstimmung eines bestehenden Modells, nicht um den Nachweis vollständigen Trainings ohne reale Daten. Unabhängige Replikationen, Zuverlässigkeit außerhalb der Testaufgaben und Rechte an einzelnen Datenressourcen sind weiterhin zu prüfen."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Originale Verti-Datengrafik, kein Ereignisfoto: Amap testet den Transfer robotischer Manipulationsfähigkeiten aus der Simulation in die Realität"
+    ],
+    "referenceLabels": [
+      "ABot-Sim 0 technical report (arXiv, 28 Dec 2026)",
+      "Full preprint v1"
+    ]
+  },
+  "1x-neo-giao-robot-gia-dinh-gioi-han": {
+    "title": "1X beginnt begrenzte Auslieferung des humanoiden Roboters NEO",
+    "summary": "Die erste Phase richtet sich an Vorbesteller aus dem Umfeld des Unternehmens; eine Entwicklerphase ist für 2027 geplant.",
+    "body": [
+      {
+        "heading": "Erste Auslieferungen in kleinem Umfang",
+        "paragraphs": [
+          "Am 29. Dezember 2026 bestätigte 1X, dass im Dezember erste NEO-Roboter in der San Francisco Bay Area ausgeliefert wurden. Empfänger sind Vorbesteller aus dem Freundes- und Familienkreis des 1X-Teams. Die Zahl der ausgelieferten Geräte wurde nicht genannt. Die mehr als 10.000 Reservierungen innerhalb der ersten fünf Tage der früheren Vorbestellkampagne sind keine Auslieferungszahl."
+        ]
+      },
+      {
+        "heading": "Geplante nächste Phase",
+        "paragraphs": [
+          "2027 sollen Entwickler Geräte erhalten, zunächst in der Bay Area, anschließend in Los Angeles. Voraussetzung sind eine Vorbestellung und eine genehmigte Bewerbung. Preis und endgültige Spezifikationen der Entwicklerversion sollen später bekannt gegeben werden. Für die allgemeine Belieferung von Haushalten liegt noch kein Termin vor."
+        ]
+      },
+      {
+        "heading": "Bedeutung und Beobachtungspunkte",
+        "paragraphs": [
+          "Laut 1X laufen das KI-Weltmodell und die Navigation direkt auf dem Roboter; Fernsteuerung ist keine zentrale Produktfunktion mehr. Der Aufgabenerfolg hängt jedoch von Komplexität und Umgebung ab. Die Erstlieferung ist ein kommerzieller Meilenstein, kein Nachweis flächendeckender Zuverlässigkeit. Entscheidend sind tatsächliche Liefermengen, unabhängige Sicherheitsbewertungen und die Kapazität des Servicenetzes."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Originale Verti-Datengrafik, kein Ereignisfoto: 1X beginnt begrenzte Auslieferung des humanoiden Roboters NEO"
+    ],
+    "referenceLabels": [
+      "1X, 2026 Update, 29 Dec 2026"
+    ]
+  },
+  "moore-threads-gpu-s6000-thiet-ke-cum-100000": {
+    "title": "Moore Threads skizziert neue GPUs und Cluster-Design der 100.000-GPU-Klasse",
+    "summary": "Die Mitteilung beschreibt eine technische Architektur, keinen nachgewiesenen laufenden Cluster; die neuen Produkte erzielten bislang keinen Umsatz.",
+    "body": [
+      {
+        "heading": "Neues GPU-Angebot",
+        "paragraphs": [
+          "In der freiwilligen Mitteilung 2026-048 vom 29. Dezember 2026 kündigte Moore Threads an, auf seiner MUSA-Entwicklerkonferenz vier Produktfamilien vorstellen zu wollen. MTT S6000 zielt auf KI-Training und Inferenz in der Cloud, MTT T1000 auf Inferenz im Rechenzentrum. MTT S180 richtet sich an persönliche Rechenanwendungen, kreative Arbeit und Unterhaltung, MTT X500 an industrielle Konstruktion und Ingenieurwesen."
+        ]
+      },
+      {
+        "heading": "Cluster-Architektur statt laufender Anlage",
+        "paragraphs": [
+          "Die S6000-basierte Infrastruktur umfasst Beschleuniger, Server, Superknoten und Rechencluster. Das vorgesehene Design der 100.000-GPU-Klasse nutzt Superknoten als Erweiterungseinheiten, verbunden über ein Hochgeschwindigkeitsnetz. Es ist ein technisches Konzept des Herstellers, kein Nachweis eines laufenden Clusters dieser Größe oder unabhängig bestätigter Leistungsdaten."
+        ]
+      },
+      {
+        "heading": "Kommerzielle Lage und Beobachtungspunkte",
+        "paragraphs": [
+          "Laut Mitteilung führt das Unternehmen technische Gespräche mit Kunden und erörtert Bestellanforderungen. Mit den neuen Produkten wurden bis zum Mitteilungsdatum keine Umsätze erzielt; das Cluster-Konzept muss sich kommerziell noch bewähren. Wichtige nächste Indikatoren sind tatsächliche Bestellungen, Installationen, Netzwerkskalierung, Energieeffizienz und unabhängige Tests."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Originale Verti-Datengrafik, kein Ereignisfoto: Moore Threads skizziert neue GPUs und Cluster-Design der 100.000-GPU-Klasse"
+    ],
+    "referenceLabels": [
+      "Issuer disclosure 2026-048, China Securities Journal, 29 Dec 2026"
+    ]
+  },
+  "wipo-mo-rong-thac-si-so-huu-tri-tue-2027": {
+    "title": "WIPO plant weitere gemeinsame Masterprogramme zum geistigen Eigentum für 2027",
+    "summary": "Fünf Programme 2025–2026 erreichten rund 133 Teilnehmende aus 21 Ländern, etwa 30 mit Stipendien; drei weitere Hochschulpartnerschaften sind vorgesehen.",
+    "body": [
+      {
+        "heading": "Wesentliche Fakten",
+        "paragraphs": [
+          "Am 30. Dezember 2026 berichtete die WIPO-Akademie über ihre Hochschulpartnerschaften für die Ausbildung im Bereich geistiges Eigentum. An fünf Programmen der Jahrgänge 2025–2026 nahmen rund 133 Personen aus 21 Ländern teil. Etwa 30 erhielten ein Stipendium. Die Angaben beziehen sich auf diese fünf Programme und nicht auf sämtliche weltweiten Ausbildungsangebote.",
+          "Die Programme verbinden akademische Vertiefung mit praktischen Kompetenzen: Patentanmeldungen verfassen, geistiges Eigentum kommerzialisieren, Technologietransfer gestalten und Schutzrechte in Rechtsstreitigkeiten behandeln. Als Beispiele nennt die Akademie jüngste Abschlüsse in Georgien, Indien, Kasachstan, der Türkiye und Simbabwe sowie Aktivitäten in Kamerun und Bulgarien.",
+          "Für 2027 plant die WIPO neue gemeinsame Masterprogramme mit der University of Liverpool im Vereinigten Königreich, der Corvinus University of Budapest in Ungarn und der De La Salle University auf den Philippinen. Das ist eine angekündigte Ausweitung der Partnerschaften, keine bestätigte Bewerbungsrunde und keine Stipendienzusage."
+        ]
+      },
+      {
+        "heading": "Was weiter zu beobachten ist",
+        "paragraphs": [
+          "Worauf Interessierte achten sollten: veröffentlichte Zulassungskriterien, Bewerbungsfristen, Finanzierungsmöglichkeiten und konkrete Studieninhalte der Partnerhochschulen. Besonders relevant ist die Verbindung juristischer Kenntnisse mit der praktischen Verwertung von Forschungsergebnissen."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Originale Verti-Datengrafik, kein Ereignisfoto: WIPO plant weitere gemeinsame Masterprogramme zum geistigen Eigentum für 2027"
+    ],
+    "referenceLabels": []
+  },
+  "wipo-dao-tao-hon-280-giang-vien-so-huu-tri-tue-2026": {
+    "title": "WIPO stärkt die Ausbildungskompetenzen von mehr als 280 Fachleuten für geistiges Eigentum",
+    "summary": "Die WIPO-Akademie unterstützte 2026 über 280 Ausbildende dabei, Angebote zum geistigen Eigentum an lokale Bedürfnisse anzupassen.",
+    "body": [
+      {
+        "heading": "Wesentliche Fakten",
+        "paragraphs": [
+          "Am 30. Dezember 2026 veröffentlichte die WIPO-Akademie eine Bilanz ihres Programms zur Ausbildung von Lehrkräften innerhalb des Netzwerks der Intellectual Property Training Institutions (IPTI). Mehr als 280 Ausbildende entwickelten Kompetenzen zur Gestaltung von Kursen für Unternehmer, Kreative, Forschende und Behördenmitarbeitende in ihren jeweiligen Sprachen und Kontexten.",
+          "Die Partnerinstitutionen befanden sich in Guatemala, Indonesien, Kasachstan, Malaysia, Marokko, der Ukraine, Uruguay sowie im Golfkooperationsrat. Auf einen selbstständig absolvierbaren Kurs über Ausbildungsstrategien folgten praktische Module zu didaktischer Planung, Moderation und lernendenzentrierten Methoden.",
+          "Die Inhalte orientierten sich an regionalen Bedürfnissen. Malaysia behandelte Kommerzialisierung und Bewertung, Marokko und Guatemala Management und Kommerzialisierung; Guatemala zusätzlich Technologietransfer. Kasachstan setzte einen Schwerpunkt auf Kreativwirtschaft, die Ukraine auf traditionelles Handwerk und immaterielles Kulturerbe. Indonesien vertiefte aktuelle Entwicklungen des Patentrechts."
+        ]
+      },
+      {
+        "heading": "Was weiter zu beobachten ist",
+        "paragraphs": [
+          "Worauf zu achten ist: weitere Module sowie künftige Aktivitäten des IPTI-Netzwerks. Die Mitteilung kündigt kein eigenes Programm für Viet Nam und keine individuelle Bewerbungsrunde an. Im Mittelpunkt steht die praktische Fähigkeit, vorhandenes Fachwissen an andere Zielgruppen zu vermitteln."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Originale Verti-Datengrafik, kein Ereignisfoto: WIPO stärkt die Ausbildungskompetenzen von mehr als 280 Fachleuten für geistiges Eigentum"
+    ],
+    "referenceLabels": []
+  },
+  "wipo-chi-rd-the-gioi-viet-nam-tang-35-phan-tram": {
+    "title": "WIPO: Vietnams reale FuE-Ausgaben stiegen 2020–2025 schätzungsweise um 35 Prozent",
+    "summary": "Die GII-Analyse schätzt die weltweiten Ausgaben 2025 auf 3,34 Billionen US-Dollar; Vietnams Forschungsintensität bleibt trotz schnellen Wachstums unter 0,5 Prozent des BIP.",
+    "body": [
+      {
+        "heading": "Wesentliche Fakten",
+        "paragraphs": [
+          "Am 30. Dezember 2026 veröffentlichte das WIPO-Team des Global Innovation Index (GII) seine Analyse weltweiter Forschungs- und Entwicklungsausgaben (FuE). Für 2025 schätzt es 3,34 Billionen US-Dollar gegenüber 3,22 Billionen im Vorjahr, real 3,7 Prozent mehr. Für 2026 prognostiziert es 3,47 Billionen US-Dollar und 3,9 Prozent Wachstum. Die Werte beruhen auf konstanten kaufkraftbereinigten US-Dollar von 2020, nicht auf nominalen Dollarbeträgen.",
+          "China und die Vereinigten Staaten kamen 2025 gemeinsam auf 53,3 Prozent der weltweiten Ausgaben. Zwischen 2020 und 2025 erhöhten sich die geschätzten realen FuE-Ausgaben Malaysias um rund 37 Prozent, Vietnams um 35 Prozent und Singapurs um 20 Prozent. Vietnams FuE-Intensität liegt jedoch unter 0,5 Prozent des Bruttoinlandsprodukts.",
+          "Unternehmen führen etwa 78 Prozent der FuE in Vietnam durch; ihre Forschungsaktivitäten entsprechen lediglich 0,32 Prozent des BIP. Das beschreibt die Durchführung der Forschung, nicht den Anteil der Unternehmensfinanzierung."
+        ]
+      },
+      {
+        "heading": "Was weiter zu beobachten ist",
+        "paragraphs": [
+          "Zu beobachten sind aktualisierte nationale Statistiken und die Forschungskapazitäten von Unternehmen, Hochschulen und öffentlichen Instituten. Die WIPO ergänzt fehlende beobachtete Daten durch Schätzungen; ein Aufstieg Vietnams im GII-Ranking lässt sich hieraus nicht ableiten."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Originale Verti-Datengrafik, kein Ereignisfoto: WIPO: Vietnams reale FuE-Ausgaben stiegen 2020–2025 schätzungsweise um 35 Prozent"
+    ],
+    "referenceLabels": []
+  },
+  "md-anderson-khang-dieu-tri-ung-thu-vu-fosl1-esr1": {
+    "title": "MD Anderson identifiziert einen Signalweg im Zusammenhang mit Brustkrebsresistenz",
+    "summary": "Ein alternativer Wachstumsweg bietet einen Forschungsansatz; ein therapeutischer Nutzen bei Patienten ist nicht nachgewiesen.",
+    "body": [
+      {
+        "heading": "Alternativer Wachstumsweg",
+        "paragraphs": [
+          "Am 28. Dezember 2026 berichtete das MD Anderson Cancer Center der University of Texas über hormonrezeptorpositiven, HER2-negativen Brustkrebs. Untersucht wurden mehr als 83.000 Zellen aus 18 Biopsien metastatischer Tumoren. Resistente Tumoren zeigten eine geringere ESR1-Expression und erhöhte Aktivität des von FOSL1 codierten Proteins FRA1. Experimente deuten auf einen alternativen, mit ERK und Cyclin A verbundenen Signalweg hin, über den sich Krebszellen weiter teilen können."
+        ]
+      },
+      {
+        "heading": "Präklinische Ergebnisse",
+        "paragraphs": [
+          "In einem patientenabgeleiteten Tumormodell mit hohem FRA1 und ohne Östrogenrezeptor verringerte die ERK-Hemmung die Tumorlast und verlängerte das Überleben im Modell. Ein Modell mit niedrigem FRA1 reagierte nicht signifikant. Diese präklinischen Experimente weisen keinen Behandlungserfolg bei Patienten nach."
+        ]
+      },
+      {
+        "heading": "Grenzen und nächste Schritte",
+        "paragraphs": [
+          "Bei der Analyse von Proben vor Therapiebeginn von 298 PALOMA-2-Teilnehmern war ein höheres FOSL1/ESR1-Verhältnis mit einem höheren Progressionsrisiko verbunden. Ob dieser Marker einen Nutzen der ERK-Hemmung vorhersagt, ist nicht belegt. Prospektive Validierung, Testschwellen und Sicherheitsbewertung fehlen noch. Die Ergebnisse begründen keine Änderung laufender klinischer Therapien."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Originale Verti-Datengrafik, kein Ereignisfoto: MD Anderson identifiziert einen Signalweg im Zusammenhang mit Brustkrebsresistenz"
+    ],
+    "referenceLabels": [
+      "Cancer Research paper, DOI from official release; direct full text not independently read"
+    ]
+  },
+  "bulgaria-an-do-chuong-trinh-hop-tac-khoa-hoc-2027-2030": {
+    "title": "Bulgarien billigt ein Wissenschaftskooperationsprogramm mit Indien für 2027–2030",
+    "summary": "Die bulgarische Regierung billigt das bilaterale Programm; die Unterzeichnung ist für Januar 2027 in Indien vorgesehen, anschließend wird eine gemeinsame Ausschreibung erwartet.",
+    "body": [
+      {
+        "heading": "Entscheidung und Umfang",
+        "paragraphs": [
+          "Am 30. Dezember 2026 billigte der bulgarische Ministerrat ein wissenschaftlich-technologisches Kooperationsprogramm 2027–2030 zwischen dem bulgarischen Ministerium für Bildung und Wissenschaft und dem indischen Ministerium für Wissenschaft und Technologie. Laut Regierungsmitteilung ist die förmliche Unterzeichnung bei einer Sitzung der bilateralen gemeinsamen Kommission im Januar 2027 in Indien vorgesehen.",
+          "Das Programm soll gemeinsame Forschungsausschreibungen und den Austausch von Wissenschaftlern erleichtern. Genannt werden Informations- und Kommunikationstechnologien, KI, Materialwissenschaften, Chemie, Astronomie und Weltraumforschung, erneuerbare und saubere Energie, Erd- und Klimaforschung, Umweltschutz, Biotechnologie und Gesundheit."
+        ]
+      },
+      {
+        "heading": "Nächste Schritte",
+        "paragraphs": [
+          "Der bulgarische Forschungsfonds plant für 2027 eine Ausschreibung bilateraler Forschungsprojekte. Die politische Billigung könnte damit konkrete Mechanismen für Forschungsförderung und wissenschaftliche Mobilität ermöglichen.",
+          "Noch nicht bestätigt sind die tatsächliche Unterzeichnung, eine geöffnete Ausschreibung oder vergebene Fördermittel. Budgets, Fristen, Teilnahmebedingungen und ausgewählte Projekte bleiben offen. Entscheidend werden der unterzeichnete Text sowie die tatsächlich veröffentlichte Ausschreibung mit ihren Finanzierungs- und Teilnahmebedingungen sein."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Originale Verti-Datengrafik, kein Ereignisfoto: Bulgarien billigt ein Wissenschaftskooperationsprogramm mit Indien für 2027–2030"
+    ],
+    "referenceLabels": []
+  },
+  "staboo-nghe-an-chuan-bi-trao-chung-nhan-dau-tu-2027": {
+    "title": "Nghe An bereitet die geplante Übergabe der Investitionsbescheinigung für das Schweizer staBOO-Bambusplattenprojekt vor",
+    "summary": "Am 30. Dezember wurde ein Vorbereitungsschritt dokumentiert; die Zeremonie ist für den 1. Januar 2027 vorgesehen. Die tatsächliche Ausstellung ist noch nicht bestätigt.",
+    "body": [
+      {
+        "heading": "Neuer Meilenstein",
+        "paragraphs": [
+          "Am 30. Dezember 2026 berichtete das Medienorgan der Provinz Nghe An unter Aufsicht des Provinzparteikomitees aus erster Hand, dass Bui Thanh An, ständiger stellvertretender Vorsitzender des Volkskomitees, Vorbereitungen zur Übergabe von Investitionsbescheinigungen in An Chau überprüfte. Die Zeremonie ist für den Vormittag des 1. Januar 2027 geplant.",
+          "Zu den zwei geplanten FDI-Bescheinigungen gehört laut Bericht das Bambus-OSB-Werk des Schweizer Investors staBOO im Industriepark Hoang Mai II. Das berichtete Projektkapital beträgt 137 Millionen US-Dollar; der Betriebsbeginn wird für das vierte Quartal 2028 angestrebt. Bestätigt sind die Vorbereitungen, nicht Ausstellung, Finanzierung oder Betrieb."
+        ]
+      },
+      {
+        "heading": "Nächste Schritte",
+        "paragraphs": [
+          "Die Website der staBOO Holding AG weist Schindellegi als Schweizer Sitz aus und dokumentiert die Grundsteinlegung 2025 in Thanh Hoa. Dies ist ein separates Werk, nicht der Standort Nghe An.",
+          "Zu prüfen sind die Zeremonie am 1. Januar, amtliche Investitionsregistrierung, Baufortschritt, Umweltgenehmigungen, Verarbeitungskapazitäten und Lieferverträge. Die genannte Summe ist keine verifizierte Auszahlung; eine offene Beschaffungsmöglichkeit ist nicht belegt."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Originale Verti-Datengrafik, kein Ereignisfoto: Nghe An bereitet die geplante Übergabe der Investitionsbescheinigung für das Schweizer staBOO-Bambusplattenprojekt vor"
+    ],
+    "referenceLabels": [
+      "staBOO Holding AG corporate website – Swiss company identity and separate Thanh Hóa facility"
+    ]
+  }
+}

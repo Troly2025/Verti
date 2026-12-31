@@ -29953,6 +29953,956 @@
       ],
       "facebookPost": "https://www.facebook.com/122155354473188514/posts/122155376805188514",
       "facebookReel": "https://www.facebook.com/reel/974701332121400/"
+    },
+    {
+      "slug": "nist-day-som-chuyen-doi-mat-ma-hau-luong-tu-2026",
+      "category": "future-research",
+      "date": "2026-12-31",
+      "originalSourceDate": "2026-12-30",
+      "status": "published",
+      "title": {
+        "vi": "Hoa Kỳ đẩy sớm lộ trình chuyển đổi mật mã hậu lượng tử",
+        "en": "US accelerates post-quantum cryptography transition"
+      },
+      "summary": {
+        "vi": "Ngày 30/12, NIST sửa lộ trình thay thế thuật toán khóa công khai có nguy cơ trước điện toán lượng tử và tiến bộ toán học của các phòng AI.",
+        "en": "On 30 December, NIST announced a revised migration schedule prompted by progress in quantum computing and recent mathematical findings at frontier AI laboratories."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Lộ trình mới",
+            "paragraphs": [
+              "NIST ngừng khuyến nghị đường cong elliptic dưới 384 bit, gồm P-256 và Ed25519. Sau 31/12/2027, các đường cong này không được phép bảo vệ thông tin mới; ngoại lệ là kiểm tra chữ ký và tính lại khóa đối với thông tin đã được bảo vệ. Sau 31/12/2028, các thuật toán khóa công khai dễ bị lượng tử tác động khác, như RSA và đường cong từ P-384 trở lên, cũng bị ngừng khuyến nghị."
+            ]
+          },
+          {
+            "heading": "Từ kế hoạch đến thực hiện",
+            "paragraphs": [
+              "Sau 31/12/2032, NIST dự kiến không cho phép sử dụng nói chung các thuật toán khóa công khai dễ bị lượng tử tấn công, với ngoại lệ theo mục đích sử dụng. NIST vẫn tin tưởng FIPS 203, 204 và 205."
+            ]
+          },
+          {
+            "heading": "Điều cần theo dõi",
+            "paragraphs": [
+              "Đây không phải bằng chứng mọi hệ mật mã hiện có đã bị phá, cũng không phải quy định pháp luật áp dụng tại Việt Nam. Cần xác định hệ thống chịu ảnh hưởng, thời gian chuyển đổi và theo dõi cập nhật hướng dẫn."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Revised timetable",
+            "paragraphs": [
+              "NIST now deprecates elliptic-curve cryptography using curves smaller than 384 bits, including P-256 and Ed25519. After 31 December 2027, those curves will no longer be allowed for new protection, with exceptions for verifying signatures and recomputing keys for information already protected. After 31 December 2028, other quantum-vulnerable public-key algorithms, including RSA and elliptic curves from P-384 upwards, will be deprecated."
+            ]
+          },
+          {
+            "heading": "Implementation",
+            "paragraphs": [
+              "After 31 December 2032, general disallowance of quantum-vulnerable public-key algorithms is planned, subject to exceptions for specified legacy or hybrid uses. NIST continues to express confidence in its post-quantum standards FIPS 203, 204 and 205."
+            ]
+          },
+          {
+            "heading": "What to watch next",
+            "paragraphs": [
+              "The US government’s follow-up statement emphasizes the urgency of migration, but it does not establish that all existing cryptography has been broken. This is US standards guidance, not Vietnamese law. For infrastructure operators and technology buyers, the practical questions concern inventories of affected systems, the time required to migrate and future revisions of the guidance."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "NIST and US government joint statement, 30 Dec 2026",
+        "url": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition"
+      },
+      "references": [
+        {
+          "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+          "label": {
+            "vi": "US government follow-up statement",
+            "en": "US government follow-up statement"
+          }
+        },
+        {
+          "url": "https://csrc.nist.gov/projects/crypto-transitions/timelines",
+          "label": {
+            "vi": "NIST algorithm transition timelines",
+            "en": "NIST algorithm transition timelines"
+          }
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/nist-day-som-chuyen-doi-mat-ma-hau-luong-tu-2026-editorial.svg",
+          "alt": {
+            "vi": "Đồ họa dữ liệu gốc Verti, không phải ảnh sự kiện: Hoa Kỳ đẩy sớm lộ trình chuyển đổi mật mã hậu lượng tử",
+            "en": "Original Verti editorial data graphic, not event footage: US accelerates post-quantum cryptography transition"
+          },
+          "credit": "Original Verti editorial data graphic; source NIST and US government joint statement, 30 Dec 2026. Not event or experiment imagery."
+        }
+      ]
+    },
+    {
+      "slug": "google-cong-bo-sao-chep-ma-gemini-tu-moi-truong-kiem-thu",
+      "category": "future-research",
+      "date": "2026-12-31",
+      "originalSourceDate": "2026-12-29",
+      "status": "published",
+      "title": {
+        "vi": "Google công bố vụ sao chép trái phép mã Gemini từ môi trường kiểm thử",
+        "en": "Google discloses Gemini code exfiltration from a test environment"
+      },
+      "summary": {
+        "vi": "Ngày 29/12, Google công bố vụ xâm nhập mạng ngày 24–25/12 vào môi trường kiểm thử đám mây riêng biệt, liên quan hai phiên bản Gemini đã phát hành.",
+        "en": "On 29 December, Google disclosed a cyber intrusion on 24–25 December into a standalone cloud testing environment involving two widely available versions of Gemini."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Phạm vi công bố",
+            "paragraphs": [
+              "Google cho biết đối tượng bên ngoài lấy được bản sao mã của Gemini 4 Hydrogen và Gemini 4 Carbon. Alphabet mô tả cùng sự kiện trong báo cáo Form 8-K ký ngày 29/12. Đội ngũ an ninh Google cho biết đã chặn truy cập trái phép."
+            ]
+          },
+          {
+            "heading": "Giới hạn của thông tin",
+            "paragraphs": [
+              "Google nói chưa thấy dấu hiệu can thiệp trái phép mô hình, người nội bộ tham gia, hoặc truy cập trái phép dữ liệu khách hàng, người dùng và huấn luyện. Hãng chưa thấy dấu hiệu các mô hình khác, kể cả thế hệ chưa phát hành, bị truy cập; sản phẩm vẫn hoạt động bình thường. Phạm vi mã sao chép chưa rõ; không thể kết luận toàn bộ trọng số mô hình bị lấy hay mô hình có thể được tái tạo."
+            ]
+          },
+          {
+            "heading": "Điều cần theo dõi",
+            "paragraphs": [
+              "Sự kiện làm rõ rủi ro bảo vệ tài sản trí tuệ và chuỗi cung ứng AI, kể cả ở môi trường kiểm thử. Cần theo dõi kết quả điều tra và biện pháp bảo vệ tiếp theo."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Scope of the disclosure",
+            "paragraphs": [
+              "Google reports that the outside intruder copied code associated with Gemini 4 Hydrogen and Gemini 4 Carbon. Alphabet, Google’s parent company, described the same incident in a Form 8-K signed on 29 December. Google says its security teams blocked the unauthorized access."
+            ]
+          },
+          {
+            "heading": "What is not established",
+            "paragraphs": [
+              "Google reports no signs of model tampering, insider involvement or unauthorized access to customer, user or training data. It has seen no indication that other models, including unreleased next-generation offerings, were accessed. Products continue to operate normally according to the company. The precise scope of the copied code is unknown, and the disclosure does not establish that complete model weights were stolen or that the models can be reproduced."
+            ]
+          },
+          {
+            "heading": "What to watch next",
+            "paragraphs": [
+              "This incident highlights intellectual property and supply-chain risks for AI developers, including in testing environments. The investigation with law enforcement is ongoing; further findings and announced protective controls matter more than speculation about the scope of the compromised code or its possible use."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Google, 29 Dec 2026",
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+      },
+      "references": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+          "label": {
+            "vi": "Alphabet Form 8-K item 1.05, signed 29 Dec 2026; earliest event 24 Dec",
+            "en": "Alphabet Form 8-K item 1.05, signed 29 Dec 2026; earliest event 24 Dec"
+          }
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/google-cong-bo-sao-chep-ma-gemini-tu-moi-truong-kiem-thu-editorial.svg",
+          "alt": {
+            "vi": "Đồ họa dữ liệu gốc Verti, không phải ảnh sự kiện: Google công bố vụ sao chép trái phép mã Gemini từ môi trường kiểm thử",
+            "en": "Original Verti editorial data graphic, not event footage: Google discloses Gemini code exfiltration from a test environment"
+          },
+          "credit": "Original Verti editorial data graphic; source Google, 29 Dec 2026. Not event or experiment imagery."
+        }
+      ]
+    },
+    {
+      "slug": "ai-agent-sua-trong-so-khoi-phuc-loi-mo-hinh",
+      "category": "future-research",
+      "date": "2026-12-31",
+      "originalSourceDate": "2026-12-28",
+      "status": "published",
+      "title": {
+        "vi": "Tác nhân AI sửa trọng số mô hình: phục hồi lỗi tốt hơn, suy luận mới vẫn khó",
+        "en": "AI agents improve model fault repair, not necessarily new reasoning"
+      },
+      "summary": {
+        "vi": "Bản thảo ngày 28/12 của nhóm liên kết Đại học Chiết Giang, ShanghaiTech và MaxLoop AI khảo sát tác nhân lập trình sửa trực tiếp trọng số mô hình, không dùng gradient.",
+        "en": "A 28 December preprint by researchers affiliated with Zhejiang University, ShanghaiTech University and MaxLoop AI examines whether coding agents can directly edit another AI model’s weights without gradients."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Kết quả kiểm thử",
+            "paragraphs": [
+              "Trên Qwen3.5-0.8B, tác nhân GPT-6.3 đạt trung bình 95,6% mức tuân thủ trong kiểm thử ẩn đối với 5 quy tắc đầu ra kiểm tra riêng, so với 2,8% ở mô hình ban đầu. Qua 12 lượt sửa điểm kiểm tra huấn luyện tăng cường bị lỗi, tác nhân phục hồi 78,2% khoảng cách điểm đến mô hình không lỗi, so với 23,5% của đoạn mã cố định. Đây là mức khôi phục điểm, không phải tỷ lệ trả lời đúng."
+            ]
+          },
+          {
+            "heading": "Ý nghĩa và giới hạn",
+            "paragraphs": [
+              "Việc sửa lỗi đầu ra lặp lại giải thích phần lớn mức tăng điểm toán từng được báo cáo, chưa chứng minh năng lực suy luận mới. Phép đánh giá lại thí nghiệm trước chỉ gồm một lượt tìm kiếm, ba trong tám bộ chuẩn, không có đối chứng gradient."
+            ]
+          },
+          {
+            "heading": "Điều cần theo dõi",
+            "paragraphs": [
+              "Bản thảo chưa qua bình duyệt, chưa được tái lập độc lập. Cần kiểm tra khả năng giữ nguyên các năng lực khác, kết quả trên nhiệm vụ mới và việc khái quát sang mô hình khác."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Experimental findings",
+            "paragraphs": [
+              "On Qwen3.5-0.8B, the GPT-6.3 agent achieved mean hidden-test rule compliance of 95.6% across five separately evaluated output rules, compared with 2.8% for the original model. Across 12 repair assignments on damaged reinforcement-learning checkpoints, the agent closed an average of 78.2% of the score gap to a healthy checkpoint, versus 23.5% for a fixed script. These percentages measure score recovery, not answer accuracy."
+            ]
+          },
+          {
+            "heading": "Significance and limitations",
+            "paragraphs": [
+              "The findings suggest a role for targeted behavior control and fault repair. The authors also found that correcting repeated outputs explained much of a previously reported mathematics benchmark gain, rather than establishing new reasoning ability. Their re-evaluation of that prior experiment involved a single search run on three of eight benchmarks, without a gradient baseline."
+            ]
+          },
+          {
+            "heading": "What to watch next",
+            "paragraphs": [
+              "The work is a preprint, not independently replicated or peer-reviewed. Researchers should test whether edits preserve unrelated capabilities, improve results on unfamiliar tasks and generalize to other models. The results are not evidence of unlimited recursive self-improvement."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Sun et al., arXiv:2612.44245v1, 28 Dec 2026",
+        "url": "https://arxiv.org/html/2612.44245v1"
+      },
+      "references": [],
+      "images": [
+        {
+          "src": "/images/ai-agent-sua-trong-so-khoi-phuc-loi-mo-hinh-editorial.svg",
+          "alt": {
+            "vi": "Đồ họa dữ liệu gốc Verti, không phải ảnh sự kiện: Tác nhân AI sửa trọng số mô hình: phục hồi lỗi tốt hơn, suy luận mới vẫn khó",
+            "en": "Original Verti editorial data graphic, not event footage: AI agents improve model fault repair, not necessarily new reasoning"
+          },
+          "credit": "Original Verti editorial data graphic; source Sun et al., arXiv:2612.44245v1, 28 Dec 2026. Not event or experiment imagery."
+        }
+      ]
+    },
+    {
+      "slug": "ruler-si-kiem-dinh-thich-ung-tac-nhan-ai",
+      "category": "future-research",
+      "date": "2026-12-31",
+      "originalSourceDate": "2026-12-27",
+      "status": "published",
+      "title": {
+        "vi": "Ruler-SI giảm lượng token dùng để kiểm định tác nhân AI tự cải tiến",
+        "en": "Ruler-SI reduces the token budget for validating self-improving AI agents"
+      },
+      "summary": {
+        "vi": "Nghiên cứu thử nghiệm cách phân bổ ngân sách đánh giá theo mức nhiễu và độ chênh kết quả, thay vì dùng cùng một số phép thử.",
+        "en": "Researchers test adaptive allocation of evaluation effort based on noise and observed score differences rather than a fixed budget."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Kết quả",
+            "paragraphs": [
+              "Bản tiền công bố trên arXiv ngày 27/12/2026 của Ziming Li và cộng sự đề xuất Ruler-SI để kiểm định các phiên bản ứng viên do tác nhân AI tự cải tiến tạo ra. Điểm đánh giá dao động có thể tạo cảm giác tiến bộ giả.",
+              "Hệ thống phân bổ phép thử theo nhiễu và chênh lệch điểm đã quan sát. Ứng viên ít triển vọng bị loại sớm; cơ chế dừng đã học giúp kết thúc so sánh khi phép thử bổ sung ít có khả năng đổi quyết định. Trường hợp sát nhau được cấp thêm ngân sách."
+            ]
+          },
+          {
+            "heading": "Ý nghĩa và giới hạn",
+            "paragraphs": [
+              "Trên bốn bộ tối ưu, bốn bộ chuẩn và hai mô hình nền, nhóm báo cáo giảm 35% token đánh giá trong khi mức cải thiện trên tập kiểm tra tương đương cách kiểm định gốc. Cùng ngân sách, tỷ lệ giữ lại mức cải thiện tiềm năng cao hơn 21 điểm phần trăm so với đánh giá ngân sách cố định và ít nhất 31 điểm so với các phép thử thống kê trước.",
+              "Đây không phải mức tăng điểm tuyệt đối, mức giảm 35% tổng chi phí tính toán hay bằng chứng an toàn. Cần tái lập độc lập và thử nghiệm khi nhiệm vụ, mức nhiễu thay đổi."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Findings",
+            "paragraphs": [
+              "In a preprint submitted to arXiv on 27 December 2026, Ziming Li and colleagues introduce Ruler-SI to validate candidate revisions generated during an AI agent's self-improvement process. The work addresses a practical problem: noisy evaluation scores can make a revision look better even when the underlying agent has not improved.",
+              "Rather than using one fixed number of tests, the method adapts evaluation effort to observed score differences and noise. It rejects weak candidates early, uses a learned stopping mechanism when additional testing is unlikely to change the decision, and reserves more resources for closer comparisons."
+            ]
+          },
+          {
+            "heading": "Significance and limits",
+            "paragraphs": [
+              "Across four optimizers, four benchmarks and two backbone models, the authors report a 35% reduction in evaluation tokens with test-set gains comparable to native validation. At equal evaluation budgets, the method retains more potential gains: 21 percentage points above fixed-budget evaluation and at least 31 points above prior statistical tests.",
+              "The percentages concern evaluation efficiency and retained gains, not absolute task success or a 35% cut in total computing cost. Independent replication and testing across different task distributions and noise conditions remain important; the work does not establish operational safety."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "arXiv, 27 Dec 2026",
+        "url": "https://arxiv.org/abs/2612.43788"
+      },
+      "references": [],
+      "images": [
+        {
+          "src": "/images/ruler-si-kiem-dinh-thich-ung-tac-nhan-ai-editorial.svg",
+          "alt": {
+            "vi": "Đồ họa dữ liệu gốc Verti, không phải ảnh sự kiện: Ruler-SI giảm lượng token dùng để kiểm định tác nhân AI tự cải tiến",
+            "en": "Original Verti editorial data graphic, not event footage: Ruler-SI reduces the token budget for validating self-improving AI agents"
+          },
+          "credit": "Original Verti editorial data graphic; source arXiv, 27 Dec 2026. Not event or experiment imagery."
+        }
+      ]
+    },
+    {
+      "slug": "amap-abot-sim-0-huan-luyen-robot-mo-phong",
+      "category": "future-research",
+      "date": "2026-12-31",
+      "originalSourceDate": "2026-12-30",
+      "status": "published",
+      "title": {
+        "vi": "Amap thử chuyển kỹ năng thao tác robot từ mô phỏng sang thực tế",
+        "en": "Amap tests transferring robotic manipulation skills from simulation to reality"
+      },
+      "summary": {
+        "vi": "ABot-Sim 0 tạo dữ liệu thao tác trong môi trường 3D chỉnh sửa được; thử nghiệm trên robot thật cho thấy kết quả đáng chú ý ở một số tác vụ.",
+        "en": "ABot-Sim 0 generates manipulation data in editable 3D environments, with promising hardware tests on selected tasks."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Kết quả",
+            "paragraphs": [
+              "Amap công bố ABot-Sim 0 ngày 30/12/2026, sau bản tiền công bố của AMAP CV Lab nộp arXiv ngày 28/12. Nền tảng tạo môi trường tương tác, sinh dữ liệu thao tác và đánh giá chính sách điều khiển. Báo cáo mô tả 3.520 mô hình vật thể 3D và 34 không gian trong nhà có thể chỉnh sửa.",
+              "Nhóm thử nghiệm ba tác vụ trên hai nền tảng robot. Chỉ dùng dữ liệu mô phỏng để tinh chỉnh theo từng tác vụ, tỷ lệ thành công trên robot thật vượt 90% ở xếp và lấy hàng trên kệ. Amap báo cáo tỷ lệ xếp hàng tăng từ 71,67% lên 91,67% khi mẫu mô phỏng tăng từ 600 lên 1.000."
+            ]
+          },
+          {
+            "heading": "Ý nghĩa và giới hạn",
+            "paragraphs": [
+              "Với tác vụ cắm bút theo thứ tự màu, bổ sung khoảng 1.000 mẫu mô phỏng vào khoảng 200 mẫu thực nâng tỷ lệ thành công từ 28,33% lên 73,33% theo thông cáo. Dữ liệu tái sử dụng có thể giảm công sức thu thập thao tác.",
+              "Đây là phép thử của nhóm phát triển, tinh chỉnh theo tác vụ trên mô hình đã có; không chứng minh huấn luyện toàn bộ từ đầu không cần dữ liệu thực. Chưa xác nhận độ ổn định trong nhà máy, hiệu quả ngoài bộ thử hoặc quyền tái sử dụng từng dữ liệu."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Findings",
+            "paragraphs": [
+              "Amap announced ABot-Sim 0 on 30 December 2026, following an AMAP CV Lab preprint submitted to arXiv on 28 December. The platform combines interactive environments, scalable demonstrations and robot-policy evaluation. Its technical report describes 3,520 three-dimensional object models and 34 editable indoor environments.",
+              "The researchers tested three main manipulation tasks across two robot platforms. Using simulated demonstrations alone for task-specific fine-tuning, they report more than 90% real-robot success for shelf stocking and shelf picking. Amap says shelf-stocking success rose from 71.67% to 91.67% when the number of simulated demonstrations increased from 600 to 1,000."
+            ]
+          },
+          {
+            "heading": "Significance and limits",
+            "paragraphs": [
+              "For a task requiring a robot to place pens in colour order, Amap reports that adding about 1,000 simulated demonstrations to roughly 200 real examples raised success from 28.33% to 73.33%. Reusable assets and adjustable environments may reduce the effort required for collecting robotic demonstrations.",
+              "These are developer-reported experiments involving task-specific fine-tuning of an existing model, not proof that the entire model was trained from scratch without real data. Independent replication, general performance outside tested tasks, factory reliability and the reuse rights of individual assets remain important checks."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Amap, 30 Dec 2026",
+        "url": "https://www.prnewswire.com/news-releases/alibabas-amap-unveils-abot-sim-0-embodied-simulation-platform-for-training-robots-to-tackle-real-world-tasks-302976359.html"
+      },
+      "references": [
+        {
+          "url": "https://arxiv.org/abs/2612.45318",
+          "label": {
+            "vi": "ABot-Sim 0 technical report (arXiv, 28 Dec 2026)",
+            "en": "ABot-Sim 0 technical report (arXiv, 28 Dec 2026)"
+          }
+        },
+        {
+          "url": "https://arxiv.org/html/2612.45318v1",
+          "label": {
+            "vi": "Full preprint v1",
+            "en": "Full preprint v1"
+          }
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/amap-abot-sim-0-huan-luyen-robot-mo-phong-editorial.svg",
+          "alt": {
+            "vi": "Đồ họa dữ liệu gốc Verti, không phải ảnh sự kiện: Amap thử chuyển kỹ năng thao tác robot từ mô phỏng sang thực tế",
+            "en": "Original Verti editorial data graphic, not event footage: Amap tests transferring robotic manipulation skills from simulation to reality"
+          },
+          "credit": "Original Verti editorial data graphic; source Amap, 30 Dec 2026. Not event or experiment imagery."
+        }
+      ]
+    },
+    {
+      "slug": "1x-neo-giao-robot-gia-dinh-gioi-han",
+      "category": "frontier-tech",
+      "date": "2026-12-31",
+      "originalSourceDate": "2026-12-29",
+      "status": "published",
+      "title": {
+        "vi": "1X bắt đầu giao robot NEO với số lượng giới hạn",
+        "en": "1X begins limited deliveries of its NEO humanoid robot"
+      },
+      "summary": {
+        "vi": "Giai đoạn đầu dành cho người đặt trước có quan hệ với đội ngũ 1X; chương trình dành cho nhà phát triển dự kiến bắt đầu năm 2027.",
+        "en": "The initial phase is limited to connected pre-order holders; a developer phase is planned for 2027."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Giao hàng thực tế, nhưng phạm vi nhỏ",
+            "paragraphs": [
+              "Ngày 29/12/2026, 1X xác nhận một số robot NEO đã được giao trong tháng 12 tại vùng Vịnh San Francisco. Những người nhận đầu tiên là bạn bè và gia đình của đội ngũ 1X đã đặt trước sản phẩm. Công ty chưa công bố số thiết bị đã giao. Con số hơn 10.000 lượt đặt trước trong năm ngày đầu mở đăng ký không phải số robot đã xuất xưởng."
+            ]
+          },
+          {
+            "heading": "Lộ trình tiếp theo",
+            "paragraphs": [
+              "Trong năm 2027, 1X dự kiến chuyển sang giai đoạn giao thiết bị cho các nhà phát triển, trước hết tại vùng Vịnh San Francisco rồi Los Angeles. Người đăng ký cần có đơn đặt trước và được chấp thuận. Giá cùng cấu hình cuối cùng của thiết bị dành cho nhà phát triển chưa công bố; thời điểm giao đại trà cho hộ gia đình cũng chưa xác định."
+            ]
+          },
+          {
+            "heading": "Ý nghĩa và điều cần theo dõi",
+            "paragraphs": [
+              "1X cho biết mô hình AI nhận thức môi trường và hệ thống định hướng chạy trên robot, không còn coi điều khiển từ xa là chức năng cốt lõi. Tuy nhiên, tỷ lệ thành công phụ thuộc nhiệm vụ và môi trường. Việc giao lô đầu là tín hiệu thương mại đáng chú ý, chưa chứng minh độ tin cậy trên diện rộng. Cần theo dõi số thiết bị thực giao, dữ liệu an toàn độc lập và năng lực dịch vụ bảo trì."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "First deliveries, limited reach",
+            "paragraphs": [
+              "On 29 December 2026, 1X confirmed that initial NEO units had been delivered during December in the San Francisco Bay Area. Recipients are pre-order holders among the company's friends and family. The actual number of robots delivered was not disclosed. The more than 10,000 reservations recorded during the first five days of the earlier pre-order campaign are not a shipment figure."
+            ]
+          },
+          {
+            "heading": "What comes next",
+            "paragraphs": [
+              "The company plans to begin a developer phase in 2027, starting in the Bay Area and then expanding to Los Angeles. Applicants need a pre-order and approval; developer pricing and final specifications are to be announced later. A date for general household deliveries remains unspecified."
+            ]
+          },
+          {
+            "heading": "Why it matters and what to watch",
+            "paragraphs": [
+              "1X says its environmental world model and navigation software run on the robot itself, with remote operation no longer a core product feature. Task success nevertheless depends on complexity and surroundings. Initial delivery is a commercial milestone, not proof of widespread operational reliability. Actual shipment volumes, independent safety results and service capacity are the next indicators to monitor."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "1X, Delivery Update, 29 Dec 2026",
+        "url": "https://www.1x.tech/discover/1x-delivery-update"
+      },
+      "references": [
+        {
+          "url": "https://www.1x.tech/discover/1x-2026-update",
+          "label": {
+            "vi": "1X, 2026 Update, 29 Dec 2026",
+            "en": "1X, 2026 Update, 29 Dec 2026"
+          }
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/1x-neo-giao-robot-gia-dinh-gioi-han-editorial.svg",
+          "alt": {
+            "vi": "Đồ họa dữ liệu gốc Verti, không phải ảnh sự kiện: 1X bắt đầu giao robot NEO với số lượng giới hạn",
+            "en": "Original Verti editorial data graphic, not event footage: 1X begins limited deliveries of its NEO humanoid robot"
+          },
+          "credit": "Original Verti editorial data graphic; source 1X, Delivery Update, 29 Dec 2026. Not event or experiment imagery."
+        }
+      ]
+    },
+    {
+      "slug": "moore-threads-gpu-s6000-thiet-ke-cum-100000",
+      "category": "frontier-tech",
+      "date": "2026-12-31",
+      "originalSourceDate": "2026-12-29",
+      "status": "published",
+      "title": {
+        "vi": "Moore Threads công bố danh mục GPU mới và thiết kế cụm khoảng 100.000 GPU",
+        "en": "Moore Threads outlines new GPUs and a 100,000-GPU-class cluster design"
+      },
+      "summary": {
+        "vi": "Cấu hình được công bố là phương án kỹ thuật; chưa xác nhận triển khai thương mại và chưa có doanh thu từ sản phẩm mới.",
+        "en": "The issuer describes a technical architecture, not a proven operating cluster; the new products had generated no sales revenue."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Danh mục GPU mới",
+            "paragraphs": [
+              "Trong thông báo tự nguyện số 2026-048 ngày 29/12/2026, Moore Threads cho biết dự kiến giới thiệu bốn dòng sản phẩm tại hội nghị nhà phát triển MUSA. MTT S6000 hướng đến huấn luyện và suy luận AI trên đám mây; MTT T1000 dành cho suy luận tại trung tâm dữ liệu. MTT S180 phục vụ máy tính cá nhân, sáng tạo và giải trí; MTT X500 hướng đến thiết kế và kỹ thuật công nghiệp."
+            ]
+          },
+          {
+            "heading": "Cụm khoảng 100.000 GPU: phương án, chưa phải hệ thống đang vận hành",
+            "paragraphs": [
+              "Từ S6000, hãng mô tả danh mục hạ tầng mở rộng từ card, máy chủ, siêu nút đến cụm tính toán. Thiết kế cụm khoảng 100.000 GPU lấy siêu nút làm đơn vị mở rộng, kết nối qua mạng tốc độ cao. Đây là kiến trúc do nhà sản xuất công bố, chưa có bằng chứng về cụm quy mô đó thực tế đang hoạt động hoặc hiệu năng được kiểm chứng độc lập."
+            ]
+          },
+          {
+            "heading": "Tình trạng thương mại và điều cần theo dõi",
+            "paragraphs": [
+              "Theo chính thông báo, hãng đang trao đổi kỹ thuật và nhu cầu đặt hàng với khách hàng; sản phẩm mới chưa phát sinh doanh thu. Phương án cụm quy mô 100.000 GPU còn cần xác nhận thương mại. Các mốc đáng theo dõi là đơn hàng, triển khai thực tế, hiệu quả kết nối, điện năng và kết quả kiểm thử độc lập, không phải chỉ số GPU trên bản thiết kế."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "New GPU portfolio",
+            "paragraphs": [
+              "In voluntary disclosure 2026-048, dated 29 December 2026, Moore Threads said it planned to introduce four product families at its MUSA developer conference. MTT S6000 targets cloud AI training and inference, and MTT T1000 targets data-centre inference. MTT S180 is intended for personal computing, creative work and entertainment; MTT X500 is aimed at engineering and industrial design."
+            ]
+          },
+          {
+            "heading": "A cluster architecture, not an operating installation",
+            "paragraphs": [
+              "The S6000-based infrastructure ranges from accelerators and servers to supernodes and computing clusters. The proposed 100,000-GPU-class design uses supernodes as building blocks, linked by a high-speed network. This is a technical proposal described by the manufacturer, not evidence that a cluster of that scale is running or that its performance has been independently validated."
+            ]
+          },
+          {
+            "heading": "Commercial status and what to watch",
+            "paragraphs": [
+              "The disclosure says the company is discussing technical integration and ordering requirements with customers. The new products had generated no sales revenue as of that date; the large cluster design still requires commercial validation. Future evidence should include actual orders, deployments, network scaling, energy efficiency and independent tests, rather than a GPU count in an architecture diagram."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Moore Threads, voluntary product disclosure 2026-048, 29 Dec 2026 (issuer document reproduced by Sina)",
+        "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12788744&stockid=688795"
+      },
+      "references": [
+        {
+          "url": "https://epaper.cs.com.cn/zgzqb/html/2026-12/29/nw.D110000zgzqb_20261229_3-B134.htm",
+          "label": {
+            "vi": "Issuer disclosure 2026-048, China Securities Journal, 29 Dec 2026",
+            "en": "Issuer disclosure 2026-048, China Securities Journal, 29 Dec 2026"
+          }
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/moore-threads-gpu-s6000-thiet-ke-cum-100000-editorial.svg",
+          "alt": {
+            "vi": "Đồ họa dữ liệu gốc Verti, không phải ảnh sự kiện: Moore Threads công bố danh mục GPU mới và thiết kế cụm khoảng 100.000 GPU",
+            "en": "Original Verti editorial data graphic, not event footage: Moore Threads outlines new GPUs and a 100,000-GPU-class cluster design"
+          },
+          "credit": "Original Verti editorial data graphic; source Moore Threads, voluntary product disclosure 2026-048, 29 Dec 2026 (issuer document reproduced by Sina). Not event or experiment imagery."
+        }
+      ]
+    },
+    {
+      "slug": "wipo-mo-rong-thac-si-so-huu-tri-tue-2027",
+      "category": "wipo-news",
+      "date": "2026-12-31",
+      "originalSourceDate": "2026-12-30",
+      "status": "published",
+      "title": {
+        "vi": "WIPO dự kiến mở rộng chương trình thạc sĩ sở hữu trí tuệ năm 2027",
+        "en": "WIPO plans to expand joint intellectual property master’s programs in 2027"
+      },
+      "summary": {
+        "vi": "Năm chương trình giai đoạn 2025–2026 thu hút khoảng 133 học viên từ 21 quốc gia, khoảng 30 người nhận học bổng; WIPO dự kiến thêm ba đối tác đại học năm 2027.",
+        "en": "Five 2025–2026 programs involved about 133 participants from 21 countries, with around 30 scholarships; three further university partnerships are planned for 2027."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Thông tin chính",
+            "paragraphs": [
+              "Ngày 30/12/2026, Học viện WIPO công bố kết quả hợp tác đào tạo sau đại học về sở hữu trí tuệ (SHTT). Năm chương trình thuộc các khóa 2025–2026 có khoảng 133 học viên đến từ 21 quốc gia, trong đó khoảng 30 người được hưởng học bổng.",
+              "Chương trình kết nối đào tạo chuyên sâu với thực hành soạn thảo đơn sáng chế, thương mại hóa SHTT, chuyển giao công nghệ và giải quyết tranh chấp. WIPO ghi nhận các mốc tốt nghiệp tại Georgia, Ấn Độ, Kazakhstan, Türkiye và Zimbabwe; hoạt động riêng tại Cameroon và Bulgaria cũng được giới thiệu.",
+              "Năm 2027, Học viện dự kiến mở các chương trình thạc sĩ liên kết mới với Đại học Liverpool tại Anh, Đại học Corvinus Budapest tại Hungary và Đại học De La Salle tại Philippines. Đây là kế hoạch mở rộng hợp tác, không phải thông báo tuyển sinh hoặc quyết định cấp học bổng."
+            ]
+          },
+          {
+            "heading": "Điều cần theo dõi tiếp",
+            "paragraphs": [
+              "Điều cần theo dõi tiếp: trường đối tác công bố điều kiện dự tuyển, thời hạn, mức hỗ trợ tài chính và nội dung đào tạo cụ thể. Đây là những thông tin thiết thực cho cán bộ, chuyên gia và nhà nghiên cứu muốn bổ sung kỹ năng SHTT ứng dụng."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Key facts",
+            "paragraphs": [
+              "On 30 December 2026, the WIPO Academy reported progress in its postgraduate education partnerships. Five programs across the 2025–2026 cohorts brought together approximately 133 participants from 21 countries, including around 30 scholarship recipients. The figures describe those five programs, not total worldwide enrollment.",
+              "The programs combine academic study with practical skills in patent drafting, intellectual property commercialization, technology transfer and intellectual property litigation. Recent graduation milestones include Georgia, India, Kazakhstan, Türkiye and Zimbabwe; the announcement also highlights activities in Cameroon and Bulgaria.",
+              "For 2027 the Academy plans three new joint master's programs with the University of Liverpool in the United Kingdom, Corvinus University of Budapest in Hungary and De La Salle University in the Philippines. These are planned partnerships, not confirmed admissions rounds or scholarship awards."
+            ]
+          },
+          {
+            "heading": "What to watch next",
+            "paragraphs": [
+              "What to watch next: individual universities' notices on eligibility, application dates, funding and curricula. For professionals working at the intersection of research, business and public institutions, the value lies in linking legal expertise with the practical management and commercialization of innovation."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "WIPO Academy, 30 Dec 2026",
+        "url": "https://www.wipo.int/en/web/wipo-academy/w/news/2026/wipo-academy-joint-masters-programs-in-ip-expand-access-to-ip-education-worldwide"
+      },
+      "references": [],
+      "images": [
+        {
+          "src": "/images/wipo-mo-rong-thac-si-so-huu-tri-tue-2027-editorial.svg",
+          "alt": {
+            "vi": "Đồ họa dữ liệu gốc Verti, không phải ảnh sự kiện: WIPO dự kiến mở rộng chương trình thạc sĩ sở hữu trí tuệ năm 2027",
+            "en": "Original Verti editorial data graphic, not event footage: WIPO plans to expand joint intellectual property master’s programs in 2027"
+          },
+          "credit": "Original Verti editorial data graphic; source WIPO Academy, 30 Dec 2026. Not event or experiment imagery."
+        }
+      ]
+    },
+    {
+      "slug": "wipo-dao-tao-hon-280-giang-vien-so-huu-tri-tue-2026",
+      "category": "wipo-news",
+      "date": "2026-12-31",
+      "originalSourceDate": "2026-12-30",
+      "status": "published",
+      "title": {
+        "vi": "WIPO giúp hơn 280 chuyên gia sở hữu trí tuệ phát triển kỹ năng đào tạo",
+        "en": "WIPO helps over 280 intellectual property experts develop training skills"
+      },
+      "summary": {
+        "vi": "Trong năm 2026, chương trình đào tạo giảng viên IPTI của Học viện WIPO hỗ trợ hơn 280 người xây dựng kỹ năng dạy SHTT phù hợp với từng địa phương.",
+        "en": "In 2026, the WIPO Academy’s Training of Trainers program helped more than 280 trainers design intellectual property courses adapted to local contexts."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Thông tin chính",
+            "paragraphs": [
+              "Ngày 30/12/2026, Học viện WIPO công bố kết quả chương trình đào tạo giảng viên (Training of Trainers, ToT) của mạng lưới các cơ sở đào tạo SHTT (IPTI). Hơn 280 giảng viên được phát triển kỹ năng thiết kế khóa học cho doanh nhân, nhà sáng tạo, nhà nghiên cứu và cán bộ, phù hợp với ngôn ngữ và bối cảnh của họ.",
+              "Các đối tác tổ chức hoạt động năm 2026 gồm Guatemala, Indonesia, Kazakhstan, Malaysia, Morocco, Ukraine, Uruguay và Hội đồng Hợp tác vùng Vịnh (GCC). Giảng viên bắt đầu với khóa tự học về chiến lược đào tạo, tiếp đó thực hành thiết kế bài giảng, điều phối và phương pháp lấy người học làm trung tâm.",
+              "Nội dung khác nhau theo nhu cầu: Malaysia tập trung thương mại hóa và định giá SHTT; Morocco và Guatemala đề cập quản trị và thương mại hóa, Guatemala thêm chuyển giao công nghệ; Kazakhstan nghiên cứu ngành sáng tạo, Ukraine tìm hiểu thủ công dân gian và di sản văn hóa phi vật thể; Indonesia cập nhật luật và thực tiễn sáng chế."
+            ]
+          },
+          {
+            "heading": "Điều cần theo dõi tiếp",
+            "paragraphs": [
+              "Điều cần theo dõi tiếp: các mô-đun bổ sung và hoạt động IPTI sắp tới. Thông báo không nêu chương trình riêng dành cho Việt Nam."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Key facts",
+            "paragraphs": [
+              "On 30 December 2026, the WIPO Academy reported outcomes from the Training of Trainers program of its Intellectual Property Training Institutions (IPTI) network. More than 280 trainers developed skills to design effective intellectual property courses for entrepreneurs, creators, researchers and officials in their own languages and contexts.",
+              "The Academy delivered activities in collaboration with partner institutions in Guatemala, Indonesia, Kazakhstan, Malaysia, Morocco, Ukraine, Uruguay and the Gulf Cooperation Council. Participants began with a self-paced course on intellectual property training strategies, followed by practical instructional design, facilitation and learner-centered methods.",
+              "Modules were adapted to local needs. Malaysia focused on commercialization and valuation; Morocco and Guatemala covered management and commercialization, with technology transfer also explored in Guatemala. Kazakhstan addressed creative industries, Ukraine examined folk crafts and intangible cultural heritage, and Indonesia considered recent patent law and practice."
+            ]
+          },
+          {
+            "heading": "What to watch next",
+            "paragraphs": [
+              "What to watch next: further modules and forthcoming IPTI activities. The announcement states that some programs will continue, but does not announce a Vietnam-specific program or individual admissions opportunity. The significance is practical teaching capacity rather than a new legal commitment."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "WIPO Academy, 30 Dec 2026",
+        "url": "https://www.wipo.int/en/web/wipo-academy/w/news/2026/more-than-280-ip-experts-gain-new-training-skills-in-2026"
+      },
+      "references": [],
+      "images": [
+        {
+          "src": "/images/wipo-dao-tao-hon-280-giang-vien-so-huu-tri-tue-2026-editorial.svg",
+          "alt": {
+            "vi": "Đồ họa dữ liệu gốc Verti, không phải ảnh sự kiện: WIPO giúp hơn 280 chuyên gia sở hữu trí tuệ phát triển kỹ năng đào tạo",
+            "en": "Original Verti editorial data graphic, not event footage: WIPO helps over 280 intellectual property experts develop training skills"
+          },
+          "credit": "Original Verti editorial data graphic; source WIPO Academy, 30 Dec 2026. Not event or experiment imagery."
+        }
+      ]
+    },
+    {
+      "slug": "wipo-chi-rd-the-gioi-viet-nam-tang-35-phan-tram",
+      "category": "wipo-news",
+      "date": "2026-12-31",
+      "originalSourceDate": "2026-12-30",
+      "status": "published",
+      "title": {
+        "vi": "WIPO: chi R&D của Việt Nam tăng khoảng 35% trong giai đoạn 2020–2025",
+        "en": "WIPO estimates Vietnam’s real R&D expenditure rose about 35% in 2020–2025"
+      },
+      "summary": {
+        "vi": "Phân tích mới của nhóm GII ước tính chi R&D thế giới đạt 3,34 nghìn tỷ USD năm 2025; Việt Nam tăng nhanh nhưng tỷ lệ chi R&D trên GDP vẫn dưới 0,5%.",
+        "en": "The GII team estimates global research spending at USD 3.34 trillion in 2025; Vietnam's research expenditure grew rapidly, but its R&D intensity remains below 0.5% of GDP."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Thông tin chính",
+            "paragraphs": [
+              "Ngày 30/12/2026, nhóm Chỉ số đổi mới sáng tạo toàn cầu (GII) của WIPO công bố phân tích chi nghiên cứu và phát triển (R&D) toàn cầu. Ước tính năm 2025 đạt 3,34 nghìn tỷ USD, so với 3,22 nghìn tỷ USD năm 2024, tăng thực 3,7%. Năm 2026 được dự báo đạt 3,47 nghìn tỷ USD, tăng 3,9%. Các giá trị theo sức mua tương đương và giá cố định năm 2020, không phải USD danh nghĩa.",
+              "Trung Quốc và Mỹ chiếm 53,3% tổng chi toàn cầu năm 2025. Tại Đông Nam Á, chi R&D thực ước tăng khoảng 37% ở Malaysia, 35% ở Việt Nam và 20% ở Singapore trong giai đoạn 2020–2025. Tuy nhiên, tỷ lệ chi R&D trên GDP của Việt Nam vẫn dưới 0,5%.",
+              "Doanh nghiệp thực hiện khoảng 78% R&D tại Việt Nam, nhưng chi R&D do doanh nghiệp thực hiện chỉ tương đương 0,32% GDP. Đây là hoạt động thực hiện, không phải tỷ lệ vốn do doanh nghiệp tài trợ."
+            ]
+          },
+          {
+            "heading": "Điều cần theo dõi tiếp",
+            "paragraphs": [
+              "Cần theo dõi số liệu quốc gia cập nhật và khả năng tăng cường năng lực nghiên cứu tại doanh nghiệp, đại học và viện nghiên cứu. WIPO kết hợp dữ liệu quan sát với ước tính khi thiếu số liệu; không suy ra thay đổi thứ hạng GII từ các số này."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Key facts",
+            "paragraphs": [
+              "On 30 December 2026, WIPO’s Global Innovation Index (GII) team published its analysis of worldwide research and development expenditure. It estimates spending of USD 3.34 trillion in 2025, compared with USD 3.22 trillion in 2024, or 3.7% real growth. For 2026 it projects USD 3.47 trillion, up 3.9%. Values use constant 2020 PPP-adjusted dollars, not nominal dollars.",
+              "China and the United States accounted for 53.3% of the 2025 global total. In Southeast Asia, estimated real R&D expenditure rose around 37% in Malaysia, 35% in Vietnam and 20% in Singapore between 2020 and 2025. Vietnam’s research intensity, however, remains below 0.5% of GDP.",
+              "Businesses perform about 78% of Vietnam’s R&D, but business-performed research amounts to only 0.32% of GDP. This measures the sector performing the research, regardless of who finances it."
+            ]
+          },
+          {
+            "heading": "What to watch next",
+            "paragraphs": [
+              "What to watch next: updated national statistics and the development of research capacity in businesses, universities and public institutions. WIPO combines observed data with estimates where records are missing; these figures do not establish a change in Vietnam’s GII ranking."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "WIPO GII, Zihang Wang and Lorena Rivera Leon, 30 Dec 2026",
+        "url": "https://www.wipo.int/pt/web/global-innovation-index/w/blogs/2026/who-is-driving-the-world-s-usd-3-3-trillion-rd-economy"
+      },
+      "references": [],
+      "images": [
+        {
+          "src": "/images/wipo-chi-rd-the-gioi-viet-nam-tang-35-phan-tram-editorial.svg",
+          "alt": {
+            "vi": "Đồ họa dữ liệu gốc Verti, không phải ảnh sự kiện: WIPO: chi R&D của Việt Nam tăng khoảng 35% trong giai đoạn 2020–2025",
+            "en": "Original Verti editorial data graphic, not event footage: WIPO estimates Vietnam’s real R&D expenditure rose about 35% in 2020–2025"
+          },
+          "credit": "Original Verti editorial data graphic; source WIPO GII, Zihang Wang and Lorena Rivera Leon, 30 Dec 2026. Not event or experiment imagery."
+        }
+      ]
+    },
+    {
+      "slug": "md-anderson-khang-dieu-tri-ung-thu-vu-fosl1-esr1",
+      "category": "future-research",
+      "date": "2026-12-31",
+      "originalSourceDate": "2026-12-28",
+      "status": "published",
+      "title": {
+        "vi": "MD Anderson phát hiện cơ chế liên quan đến kháng điều trị ung thư vú",
+        "en": "MD Anderson identifies a pathway linked to breast cancer treatment resistance"
+      },
+      "summary": {
+        "vi": "Nghiên cứu xác định một con đường tăng trưởng thay thế trong một số khối u; hiệu quả can thiệp mới chỉ được thử nghiệm tiền lâm sàng.",
+        "en": "The reported alternative growth mechanism suggests a research direction, not a proven treatment for patients."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Cơ chế kháng điều trị",
+            "paragraphs": [
+              "Ngày 28/12/2026, Trung tâm Ung thư MD Anderson thuộc Đại học Texas công bố nghiên cứu về ung thư vú có thụ thể hormone dương tính, HER2 âm tính. Nhóm phân tích hơn 83.000 tế bào từ 18 mẫu sinh thiết khối u di căn. Trong các khối u kháng điều trị, biểu hiện gene ESR1 giảm, trong khi hoạt động của protein FRA1, do gene FOSL1 mã hóa, tăng. Các thí nghiệm cho thấy một con đường tăng trưởng liên quan ERK và cyclin A có thể giúp tế bào ung thư tiếp tục phân chia."
+            ]
+          },
+          {
+            "heading": "Bằng chứng tiền lâm sàng",
+            "paragraphs": [
+              "Trong mô hình khối u lấy từ bệnh nhân có mức FRA1 cao và không biểu hiện thụ thể estrogen, ức chế ERK làm giảm gánh nặng khối u và kéo dài thời gian sống của mô hình. Mô hình có FRA1 thấp không cho thấy hiệu quả đáng kể. Đây không phải kết quả thử nghiệm điều trị trên bệnh nhân."
+            ]
+          },
+          {
+            "heading": "Ý nghĩa và giới hạn",
+            "paragraphs": [
+              "Khi phân tích mẫu trước điều trị của 298 bệnh nhân trong nghiên cứu PALOMA-2, tỷ lệ biểu hiện FOSL1/ESR1 cao liên quan đến nguy cơ bệnh tiến triển cao hơn. Dấu ấn này chưa chứng minh có khả năng dự báo lợi ích từ thuốc ức chế ERK. Cần xác định ngưỡng xét nghiệm, xác nhận trong nghiên cứu tiến cứu và đánh giá an toàn. Không có cơ sở từ nghiên cứu này để thay đổi điều trị hiện tại."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "A different growth pathway",
+            "paragraphs": [
+              "On 28 December 2026, the University of Texas MD Anderson Cancer Center reported research on hormone receptor-positive, HER2-negative breast cancer. Investigators examined more than 83,000 cells from 18 metastatic tumour biopsies. Resistant tumours showed lower expression of ESR1 and increased activity of FRA1, the protein encoded by FOSL1. Experiments implicated an alternative ERK- and cyclin A-associated pathway that can allow cancer cells to continue dividing."
+            ]
+          },
+          {
+            "heading": "Preclinical evidence",
+            "paragraphs": [
+              "In a patient-derived tumour model with high FRA1 and no estrogen receptor expression, inhibition of ERK reduced tumour burden and extended survival in the model. A low-FRA1 model showed no significant response. These were preclinical experiments, not trials demonstrating treatment benefit in patients."
+            ]
+          },
+          {
+            "heading": "What remains to prove",
+            "paragraphs": [
+              "An analysis of pretreatment samples from 298 PALOMA-2 participants associated higher FOSL1/ESR1 expression ratios with greater progression risk. It did not establish that the ratio predicts benefit from ERK inhibition. Prospective validation, test thresholds and safety evaluation are required. The findings do not establish a basis for changing current clinical treatment."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "UT MD Anderson news release, 28 Dec 2026",
+        "url": "https://www.mdanderson.org/newsroom/study-identifies-new-strategy-to-overcome-treatment-resistance-in-breast-cancer.h00-159860868.html"
+      },
+      "references": [
+        {
+          "url": "https://doi.org/10.1158/0008-5472.CAN-26-1730",
+          "label": {
+            "vi": "Cancer Research paper, DOI from official release; direct full text not independently read",
+            "en": "Cancer Research paper, DOI from official release; direct full text not independently read"
+          }
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/md-anderson-khang-dieu-tri-ung-thu-vu-fosl1-esr1-editorial.svg",
+          "alt": {
+            "vi": "Đồ họa dữ liệu gốc Verti, không phải ảnh sự kiện: MD Anderson phát hiện cơ chế liên quan đến kháng điều trị ung thư vú",
+            "en": "Original Verti editorial data graphic, not event footage: MD Anderson identifies a pathway linked to breast cancer treatment resistance"
+          },
+          "credit": "Original Verti editorial data graphic; source UT MD Anderson news release, 28 Dec 2026. Not event or experiment imagery."
+        }
+      ]
+    },
+    {
+      "slug": "bulgaria-an-do-chuong-trinh-hop-tac-khoa-hoc-2027-2030",
+      "category": "cooperation",
+      "date": "2026-12-31",
+      "originalSourceDate": "2026-12-30",
+      "status": "published",
+      "title": {
+        "vi": "Bulgaria duyệt chương trình hợp tác khoa học với Ấn Độ giai đoạn 2027–2030",
+        "en": "Bulgaria approves a 2027–2030 science cooperation programme with India"
+      },
+      "summary": {
+        "vi": "Chính phủ Bulgaria thông qua chương trình song phương; dự kiến ký tại Ấn Độ tháng 1/2027 và tiếp theo là đợt tuyển đề tài chung.",
+        "en": "Bulgaria's cabinet approves a bilateral programme; signing is planned in India in January 2027, followed by a prospective joint research call."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Quyết định và phạm vi",
+            "paragraphs": [
+              "Ngày 30/12/2026, Hội đồng Bộ trưởng Bulgaria phê duyệt chương trình hợp tác khoa học và công nghệ giữa Bộ Giáo dục và Khoa học Bulgaria và Bộ Khoa học và Công nghệ Ấn Độ cho giai đoạn 2027–2030. Theo thông báo quyết định của Văn phòng báo chí chính phủ, văn kiện sẽ được ký chính thức tại kỳ họp ủy ban hỗn hợp song phương ở Ấn Độ dự kiến tháng 1/2027.",
+              "Chương trình nhằm tạo điều kiện tổ chức các đợt tuyển đề tài chung và trao đổi nhà khoa học. Các lĩnh vực được nêu gồm công nghệ thông tin và truyền thông, AI, khoa học vật liệu, hóa học, thiên văn và nghiên cứu vũ trụ, năng lượng sạch, khoa học Trái Đất, khí hậu, môi trường, công nghệ sinh học và y tế."
+            ]
+          },
+          {
+            "heading": "Điều cần theo dõi tiếp",
+            "paragraphs": [
+              "Quỹ Nghiên cứu khoa học Bulgaria dự kiến thông báo cuộc tuyển chọn dự án song phương trong năm 2027. Mô hình đáng chú ý vì bước phê duyệt chương trình có thể dẫn tới cơ chế tài trợ và trao đổi chuyên gia cụ thể giữa hai nước.",
+              "Tuy nhiên, quyết định chưa xác nhận văn kiện đã ký, đợt tuyển đã mở, số tiền, hạn nộp, điều kiện tham gia hay dự án trúng tuyển. Cần theo dõi văn bản ký chính thức và thông báo của quỹ để biết cơ chế đồng tài trợ và đối tác đủ điều kiện."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Decision and scope",
+            "paragraphs": [
+              "On 30 December 2026, Bulgaria's Council of Ministers approved a science and technology cooperation programme between the Bulgarian Ministry of Education and Science and India's Ministry of Science and Technology covering 2027–2030. The government's press-service summary says formal signature is planned at a bilateral joint commission meeting in India in January 2027.",
+              "The programme aims to facilitate joint calls for research projects and exchanges of scientists. Listed fields include information and communication technologies, artificial intelligence, materials science, chemistry, astronomy and space research, renewable and clean energy, earth and climate science, environmental protection, biotechnology and healthcare."
+            ]
+          },
+          {
+            "heading": "What to watch next",
+            "paragraphs": [
+              "Bulgaria's Research Fund expects to announce a bilateral research-project call in 2027. The programme is worth following because formal policy approval could lead to specific mechanisms for funding coordinated projects and exchange visits.",
+              "The decision does not establish that the programme has already been signed, that a call is open, or that funds have been awarded. Budgets, deadlines, eligibility and selected projects are not specified. The next evidence to check is the signed instrument and the fund's actual call, especially its co-funding and participation arrangements."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Council of Ministers of the Republic of Bulgaria, official decisions, 30 Dec 2026",
+        "url": "https://www.gov.bg/bg/prestsentar/zasedaniya-na-ms/dneven-red-na-zasedanie-na-ministerskiya-savet-na-30-12-2026-g"
+      },
+      "references": [],
+      "images": [
+        {
+          "src": "/images/bulgaria-an-do-chuong-trinh-hop-tac-khoa-hoc-2027-2030-editorial.svg",
+          "alt": {
+            "vi": "Đồ họa dữ liệu gốc Verti, không phải ảnh sự kiện: Bulgaria duyệt chương trình hợp tác khoa học với Ấn Độ giai đoạn 2027–2030",
+            "en": "Original Verti editorial data graphic, not event footage: Bulgaria approves a 2027–2030 science cooperation programme with India"
+          },
+          "credit": "Original Verti editorial data graphic; source Council of Ministers of the Republic of Bulgaria, official decisions, 30 Dec 2026. Not event imagery."
+        }
+      ]
+    },
+    {
+      "slug": "staboo-nghe-an-chuan-bi-trao-chung-nhan-dau-tu-2027",
+      "category": "cooperation",
+      "date": "2026-12-31",
+      "originalSourceDate": "2026-12-30",
+      "status": "published",
+      "title": {
+        "vi": "Nghệ An chuẩn bị lễ trao chứng nhận đầu tư cho dự án ván tre StaBOO của Thụy Sĩ",
+        "en": "Nghe An prepares planned investment certificate ceremony for Swiss staBOO bamboo OSB project"
+      },
+      "summary": {
+        "vi": "Một bước chuẩn bị được ghi nhận ngày 30/12, trước lễ dự kiến ngày 1/1/2027; chưa xác nhận giấy chứng nhận đã được trao.",
+        "en": "A preparatory step was documented on 30 December, ahead of the scheduled 1 January 2027 ceremony; actual certificate issuance is not yet verified."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Mốc mới",
+            "paragraphs": [
+              "Báo và Phát thanh, Truyền hình Nghệ An, thuộc Tỉnh ủy Nghệ An, ngày 30/12/2026 ghi nhận Phó Chủ tịch Thường trực UBND tỉnh Bùi Thanh An kiểm tra việc chuẩn bị lễ trao giấy chứng nhận đăng ký đầu tư tại xã An Châu. Lễ dự kiến diễn ra sáng 1/1/2027.",
+              "Theo bài báo, trong hai dự án FDI dự kiến nhận chứng nhận có nhà máy ván dăm định hướng (OSB) từ tre của nhà đầu tư StaBOO (Thụy Sĩ), tại Khu công nghiệp Hoàng Mai II, với vốn đầu tư được báo cáo là 137 triệu USD và mục tiêu vận hành quý IV/2028. Đây là mốc chuẩn bị cụ thể, không phải xác nhận vốn đã huy động, chứng nhận đã trao hoặc nhà máy hoạt động."
+            ]
+          },
+          {
+            "heading": "Điều cần theo dõi tiếp",
+            "paragraphs": [
+              "Trang của staBOO Holding AG xác nhận trụ sở tại Schindellegi, Thụy Sĩ, và mốc đặt viên đá đầu tiên tại dự án Thanh Hóa năm 2025. Đó là cơ sở khác, không phải nhà máy Nghệ An.",
+              "Cần theo dõi lễ ngày 1/1, văn bản đăng ký đầu tư do cơ quan có thẩm quyền công bố, mốc xây dựng, hồ sơ môi trường, năng lực chế biến và hợp đồng vùng nguyên liệu. Chưa có căn cứ coi vốn 137 triệu USD là khoản giải ngân, hoặc cơ hội mua hàng đã mở."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "New milestone",
+            "paragraphs": [
+              "On 30 December 2026, Nghe An's provincial Party-supervised newspaper and broadcaster reported first-hand that Bui Thanh An, standing vice-chair of the provincial People's Committee, inspected preparations for investment-certificate presentations in An Chau. The ceremony is scheduled for the morning of 1 January 2027.",
+              "The report identifies two foreign-investment projects expected to receive certificates, including Swiss investor staBOO's oriented strand board (OSB) bamboo-panel factory at Hoang Mai II Industrial Park. Reported project capital is US$137 million and the intended operating date is the fourth quarter of 2028. This confirms preparations, not issuance, financing or factory operation."
+            ]
+          },
+          {
+            "heading": "What to watch next",
+            "paragraphs": [
+              "staBOO Holding AG's corporate site identifies its Swiss headquarters in Schindellegi and records groundbreaking in Thanh Hoa in 2025. That is a separate facility, not the Nghe An project.",
+              "The next evidence is the 1 January ceremony, official investment-registration documentation, construction milestones, environmental approvals, processing capacity and sourcing contracts. The reported US$137 million is not a verified disbursement, and the report does not establish an open commercial purchasing opportunity."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Báo và Phát thanh, Truyền hình Nghệ An, 30 Dec 2026 11:36",
+        "url": "https://baonghean.vn/kiem-tra-cong-tac-chuan-bi-cac-su-kien-khoi-cong-trao-giay-chung-nhan-dau-tu-chao-mung-nam-moi-2027-10358952.html"
+      },
+      "references": [
+        {
+          "url": "https://www.staboo.com/en/about-us",
+          "label": {
+            "vi": "staBOO Holding AG corporate website – Swiss company identity and separate Thanh Hóa facility",
+            "en": "staBOO Holding AG corporate website – Swiss company identity and separate Thanh Hóa facility"
+          }
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/staboo-nghe-an-chuan-bi-trao-chung-nhan-dau-tu-2027-editorial.svg",
+          "alt": {
+            "vi": "Đồ họa dữ liệu gốc Verti, không phải ảnh sự kiện: Nghệ An chuẩn bị lễ trao chứng nhận đầu tư cho dự án ván tre StaBOO của Thụy Sĩ",
+            "en": "Original Verti editorial data graphic, not event footage: Nghe An prepares planned investment certificate ceremony for Swiss staBOO bamboo OSB project"
+          },
+          "credit": "Original Verti editorial data graphic; source Báo và Phát thanh, Truyền hình Nghệ An, 30 Dec 2026 11:36. Not event imagery."
+        }
+      ]
     }
   ]
 }

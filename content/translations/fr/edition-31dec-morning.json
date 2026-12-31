@@ -1,0 +1,354 @@
+{
+  "nist-day-som-chuyen-doi-mat-ma-hau-luong-tu-2026": {
+    "title": "Les États-Unis accélèrent la transition vers la cryptographie post-quantique",
+    "summary": "Le 30 décembre, le NIST a annoncé un calendrier de transition révisé en raison des progrès quantiques et de découvertes mathématiques récentes réalisées dans des laboratoires d’IA de pointe.",
+    "body": [
+      {
+        "heading": "Un calendrier révisé",
+        "paragraphs": [
+          "Le NIST déconseille désormais les algorithmes à courbes elliptiques de moins de 384 bits, dont P-256 et Ed25519. Après le 31/12/2027, leur utilisation sera interdite pour protéger de nouvelles informations, sauf pour la vérification des signatures et le recalcul de clés concernant des informations déjà protégées. Après le 31/12/2028, les autres algorithmes à clé publique vulnérables aux ordinateurs quantiques, dont RSA et les courbes à partir de P-384, seront également déconseillés."
+        ]
+      },
+      {
+        "heading": "Mise en œuvre",
+        "paragraphs": [
+          "Après le 31/12/2032, leur interdiction générale est prévue, avec des exceptions pour certains usages historiques ou hybrides. Le NIST maintient sa confiance dans ses trois normes post-quantiques FIPS 203, 204 et 205."
+        ]
+      },
+      {
+        "heading": "À surveiller",
+        "paragraphs": [
+          "La déclaration du gouvernement américain souligne l’urgence de cette migration, sans établir que tous les systèmes cryptographiques existants sont compromis. Il s’agit de recommandations américaines, non d’une obligation juridique au Vietnam. Pour les exploitants d’infrastructures, les prochaines étapes concernent l’inventaire des systèmes concernés, le temps nécessaire à la transition et les futures mises à jour des recommandations."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial original Verti, pas une image de l’événement : Les États-Unis accélèrent la transition vers la cryptographie post-quantique"
+    ],
+    "referenceLabels": [
+      "US government follow-up statement",
+      "NIST algorithm transition timelines"
+    ]
+  },
+  "google-cong-bo-sao-chep-ma-gemini-tu-moi-truong-kiem-thu": {
+    "title": "Google révèle une copie non autorisée de code Gemini dans un environnement de test",
+    "summary": "Le 29 décembre, Google a révélé une intrusion informatique survenue les 24 et 25 décembre dans un environnement de test cloud isolé, concernant deux versions de Gemini déjà largement disponibles.",
+    "body": [
+      {
+        "heading": "Périmètre de la déclaration",
+        "paragraphs": [
+          "Selon Google, un intrus externe a copié du code associé à Gemini 4 Hydrogen et Gemini 4 Carbon. Alphabet, société mère de Google, a décrit le même incident dans un rapport Form 8-K signé le 29 décembre. Google indique que ses équipes de sécurité ont bloqué l’accès non autorisé."
+        ]
+      },
+      {
+        "heading": "Limites des informations",
+        "paragraphs": [
+          "Google déclare n’avoir détecté aucun signe d’altération des modèles, d’implication interne ou d’accès non autorisé aux données des clients, des utilisateurs ou d’entraînement. Aucun accès aux autres modèles, y compris ceux non publiés, n’a été identifié. Selon l’entreprise, les produits fonctionnent normalement. La portée précise du code copié reste inconnue; rien ne permet d’affirmer que l’ensemble des poids des modèles ont été dérobés ou que les modèles peuvent être reproduits."
+        ]
+      },
+      {
+        "heading": "À surveiller",
+        "paragraphs": [
+          "L’incident illustre les risques pesant sur la propriété intellectuelle et la chaîne d’approvisionnement de l’IA, y compris dans les environnements de test. L’enquête menée avec les autorités se poursuit; il faudra suivre ses résultats et les mesures de protection annoncées, sans spéculer sur l’étendue du code compromis."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial original Verti, pas une image de l’événement : Google révèle une copie non autorisée de code Gemini dans un environnement de test"
+    ],
+    "referenceLabels": [
+      "Alphabet Form 8-K item 1.05, signed 29 Dec 2026; earliest event 24 Dec"
+    ]
+  },
+  "ai-agent-sua-trong-so-khoi-phuc-loi-mo-hinh": {
+    "title": "Les agents IA améliorent la réparation des modèles, pas nécessairement leur raisonnement",
+    "summary": "Une prépublication du 28 décembre, signée par des chercheurs affiliés à l’Université du Zhejiang, à ShanghaiTech et à MaxLoop AI, étudie la modification directe des poids d’un modèle par un agent de programmation, sans gradients.",
+    "body": [
+      {
+        "heading": "Résultats expérimentaux",
+        "paragraphs": [
+          "Sur Qwen3.5-0.8B, l’agent GPT-6.3 a obtenu un taux moyen de conformité de 95,6 % lors de tests cachés portant séparément sur cinq règles de sortie, contre 2,8 % pour le modèle initial. Lors de 12 tâches de réparation de points de contrôle endommagés issus de l’apprentissage par renforcement, l’agent a comblé en moyenne 78,2 % de l’écart de score avec un point de contrôle sain, contre 23,5 % pour un script fixe. Ces chiffres mesurent la récupération du score, non l’exactitude des réponses."
+        ]
+      },
+      {
+        "heading": "Portée et limites",
+        "paragraphs": [
+          "Les résultats suggèrent un intérêt pour la réparation ciblée. Les auteurs constatent également qu’une correction des sorties répétitives explique une grande partie d’un gain mathématique précédemment rapporté. La réévaluation de cette expérience antérieure ne comportait qu’une recherche sur trois des huit tests, sans référence utilisant des gradients."
+        ]
+      },
+      {
+        "heading": "À surveiller",
+        "paragraphs": [
+          "Cette prépublication n’a pas encore fait l’objet d’une réplication indépendante ni d’une évaluation par les pairs. Il faut vérifier la préservation des capacités non concernées, les performances sur de nouvelles tâches et la généralisation à d’autres modèles. Elle ne démontre pas une auto-amélioration récursive illimitée."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial original Verti, pas une image de l’événement : Les agents IA améliorent la réparation des modèles, pas nécessairement leur raisonnement"
+    ],
+    "referenceLabels": []
+  },
+  "ruler-si-kiem-dinh-thich-ung-tac-nhan-ai": {
+    "title": "Ruler-SI réduit le budget de jetons pour valider les agents IA auto-améliorants",
+    "summary": "Les chercheurs testent une allocation adaptative des évaluations selon le bruit et les écarts de résultats, plutôt qu'un budget fixe.",
+    "body": [
+      {
+        "heading": "Résultats",
+        "paragraphs": [
+          "Dans une prépublication déposée sur arXiv le 27 décembre 2026, Ziming Li et ses collègues présentent Ruler-SI pour valider les modifications candidates produites lorsqu'un agent IA cherche à s'améliorer. Des résultats bruités peuvent donner l'impression d'un progrès qui n'existe pas réellement.",
+          "Au lieu d'imposer un budget de tests fixe, la méthode adapte l'effort aux écarts de scores et au bruit observés. Elle écarte rapidement les candidats peu prometteurs, s'appuie sur un mécanisme d'arrêt appris lorsque des tests supplémentaires risquent peu de modifier le verdict et réserve davantage de ressources aux comparaisons serrées."
+        ]
+      },
+      {
+        "heading": "Portée et limites",
+        "paragraphs": [
+          "Les auteurs rapportent, sur quatre optimiseurs, quatre bancs d'essai et deux modèles de base, une réduction de 35 % des jetons d'évaluation, avec des gains sur l'ensemble de test comparables à la validation d'origine. À budget égal, la part des gains potentiels conservée dépasse de 21 points de pourcentage celle de l'évaluation à budget fixe et d'au moins 31 points celle de tests statistiques antérieurs.",
+          "Il ne s'agit ni d'un gain absolu de réussite des agents, ni d'une réduction de 35 % du coût informatique total, ni d'une preuve de sûreté. Des réplications indépendantes et des essais sur d'autres tâches et niveaux de bruit restent nécessaires."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial original Verti, pas une image de l’événement : Ruler-SI réduit le budget de jetons pour valider les agents IA auto-améliorants"
+    ],
+    "referenceLabels": []
+  },
+  "amap-abot-sim-0-huan-luyen-robot-mo-phong": {
+    "title": "Amap teste le transfert de compétences de manipulation robotique de la simulation au réel",
+    "summary": "ABot-Sim 0 génère des données de manipulation dans des environnements 3D modifiables, avec des essais prometteurs sur certaines tâches réelles.",
+    "body": [
+      {
+        "heading": "Résultats",
+        "paragraphs": [
+          "Amap a présenté ABot-Sim 0 le 30 décembre 2026, après une prépublication d'AMAP CV Lab déposée sur arXiv le 28 décembre. La plateforme associe des environnements interactifs, des démonstrations de manipulation générées à grande échelle et l'évaluation des politiques de commande. Le rapport décrit 3 520 objets 3D et 34 espaces intérieurs modifiables.",
+          "Les auteurs ont expérimenté trois tâches principales sur deux plateformes robotiques. En utilisant uniquement des démonstrations simulées pour l'ajustement spécifique à la tâche, ils rapportent plus de 90 % de réussite sur des robots réels pour ranger et retirer des articles en rayon. Selon Amap, le rangement passe de 71,67 % à 91,67 % lorsque les démonstrations simulées augmentent de 600 à 1 000."
+        ]
+      },
+      {
+        "heading": "Portée et limites",
+        "paragraphs": [
+          "Pour placer des stylos dans l'ordre des couleurs, Amap indique que l'ajout d'environ 1 000 démonstrations simulées à quelque 200 exemples réels augmente la réussite de 28,33 % à 73,33 %. Des ressources réutilisables pourraient réduire le travail de collecte.",
+          "Ces résultats proviennent des développeurs et concernent l'ajustement d'un modèle existant, non l'entraînement intégral sans données réelles. Des réplications indépendantes, des essais de fiabilité industrielle et la vérification des droits propres aux ressources restent nécessaires."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial original Verti, pas une image de l’événement : Amap teste le transfert de compétences de manipulation robotique de la simulation au réel"
+    ],
+    "referenceLabels": [
+      "ABot-Sim 0 technical report (arXiv, 28 Dec 2026)",
+      "Full preprint v1"
+    ]
+  },
+  "1x-neo-giao-robot-gia-dinh-gioi-han": {
+    "title": "1X commence les livraisons limitées de son robot humanoïde NEO",
+    "summary": "Les premières unités sont réservées à des proches de l'équipe ayant précommandé; une phase développeurs est prévue en 2027.",
+    "body": [
+      {
+        "heading": "Premières livraisons, portée limitée",
+        "paragraphs": [
+          "Le 29 décembre 2026, 1X a confirmé la livraison de premières unités NEO pendant le mois de décembre dans la baie de San Francisco. Les bénéficiaires sont des proches de l'équipe ayant précommandé le robot. L'entreprise n'a pas communiqué le nombre d'unités livrées. Les plus de 10 000 réservations enregistrées durant les cinq premiers jours de la campagne initiale ne constituent pas un volume de livraisons."
+        ]
+      },
+      {
+        "heading": "Prochaine étape",
+        "paragraphs": [
+          "En 2027, 1X prévoit une phase destinée aux développeurs, d'abord dans la baie de San Francisco, puis à Los Angeles. Une précommande et une candidature approuvée seront nécessaires. Le prix et les caractéristiques finales de cette version restent à préciser. Aucun calendrier n'est annoncé pour les livraisons aux ménages au sens large."
+        ]
+      },
+      {
+        "heading": "Portée et points à suivre",
+        "paragraphs": [
+          "Selon 1X, le modèle de compréhension de l'environnement et la navigation fonctionnent à bord du robot; le télépilotage n'est plus central. Toutefois, la réussite varie selon les tâches et les environnements. Ces livraisons marquent une étape commerciale, sans établir une fiabilité généralisée. Les volumes effectivement livrés, les évaluations indépendantes de sécurité et les capacités de maintenance seront déterminants."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial original Verti, pas une image de l’événement : 1X commence les livraisons limitées de son robot humanoïde NEO"
+    ],
+    "referenceLabels": [
+      "1X, 2026 Update, 29 Dec 2026"
+    ]
+  },
+  "moore-threads-gpu-s6000-thiet-ke-cum-100000": {
+    "title": "Moore Threads présente de nouveaux GPU et un projet de grappe d'environ 100 000 GPU",
+    "summary": "L'émetteur décrit une architecture technique, sans preuve de déploiement opérationnel; les nouveaux produits n'ont encore généré aucun chiffre d'affaires.",
+    "body": [
+      {
+        "heading": "Nouvelle gamme de GPU",
+        "paragraphs": [
+          "Dans sa communication volontaire 2026-048, datée du 29 décembre 2026, Moore Threads annonce son intention de présenter quatre gammes lors de sa conférence MUSA. Le MTT S6000 vise l'entraînement et l'inférence de modèles sur le cloud, tandis que le MTT T1000 cible l'inférence en centre de données. Le MTT S180 s'adresse aux usages personnels, créatifs et ludiques; le MTT X500 à la conception industrielle."
+        ]
+      },
+      {
+        "heading": "Une architecture, pas une installation opérationnelle",
+        "paragraphs": [
+          "L'infrastructure fondée sur le S6000 s'étend des accélérateurs et des serveurs aux supernœuds et aux grappes de calcul. Le projet de grappe d'environ 100 000 GPU utilise des supernœuds reliés par un réseau à haut débit. Il s'agit d'une conception technique communiquée par le fabricant, sans preuve qu'une grappe de cette taille fonctionne ni que ses performances soient validées indépendamment."
+        ]
+      },
+      {
+        "heading": "Situation commerciale et points à suivre",
+        "paragraphs": [
+          "L'entreprise indique être en discussion technique avec des clients et examiner leurs besoins de commande. Les nouveaux produits n'ont généré aucun chiffre d'affaires à la date du communiqué. Le projet doit encore être validé commercialement. Les commandes effectives, les déploiements, la mise à l'échelle du réseau, l'énergie et les essais indépendants seront les indicateurs décisifs."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial original Verti, pas une image de l’événement : Moore Threads présente de nouveaux GPU et un projet de grappe d'environ 100 000 GPU"
+    ],
+    "referenceLabels": [
+      "Issuer disclosure 2026-048, China Securities Journal, 29 Dec 2026"
+    ]
+  },
+  "wipo-mo-rong-thac-si-so-huu-tri-tue-2027": {
+    "title": "L’OMPI prévoit d’élargir ses masters conjoints en propriété intellectuelle en 2027",
+    "summary": "Cinq programmes de 2025–2026 ont réuni environ 133 participants de 21 pays, dont quelque 30 boursiers ; trois nouveaux partenariats universitaires sont prévus.",
+    "body": [
+      {
+        "heading": "Faits essentiels",
+        "paragraphs": [
+          "Le 30 décembre 2026, l’Académie de l’OMPI a dressé le bilan de ses partenariats universitaires en propriété intellectuelle. Cinq programmes des promotions 2025–2026 ont accueilli environ 133 participants de 21 pays, dont quelque 30 ont bénéficié d’une bourse. Ces chiffres ne correspondent pas aux effectifs mondiaux de toutes les formations.",
+          "Les cursus associent enseignement spécialisé et pratique : rédaction de demandes de brevet, commercialisation de la propriété intellectuelle, transfert de technologie et contentieux. L’Académie relève notamment des remises de diplômes en Géorgie, en Inde, au Kazakhstan, en Türkiye et au Zimbabwe, ainsi que des activités au Cameroun et en Bulgarie.",
+          "Pour 2027, trois nouveaux masters conjoints sont envisagés avec l’Université de Liverpool au Royaume-Uni, l’Université Corvinus de Budapest en Hongrie et l’Université De La Salle aux Philippines. Il s’agit d’un projet de partenariats, non d’un appel à candidatures ni d’une attribution de bourses."
+        ]
+      },
+      {
+        "heading": "À surveiller",
+        "paragraphs": [
+          "À suivre : les conditions d’admission, dates de candidature, financements et programmes précis annoncés par les partenaires."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial original Verti, pas une image de l’événement : L’OMPI prévoit d’élargir ses masters conjoints en propriété intellectuelle en 2027"
+    ],
+    "referenceLabels": []
+  },
+  "wipo-dao-tao-hon-280-giang-vien-so-huu-tri-tue-2026": {
+    "title": "L’OMPI accompagne plus de 280 experts en propriété intellectuelle dans leur rôle de formateur",
+    "summary": "En 2026, le programme de formation de formateurs de l’Académie de l’OMPI a aidé plus de 280 personnes à concevoir des cours adaptés aux besoins locaux.",
+    "body": [
+      {
+        "heading": "Faits essentiels",
+        "paragraphs": [
+          "Le 30 décembre 2026, l’Académie de l’OMPI a publié le bilan de la formation de formateurs du réseau des institutions de formation à la propriété intellectuelle (IPTI). Plus de 280 formateurs ont acquis des compétences pour concevoir des cours destinés aux entrepreneurs, créateurs, chercheurs et agents publics, dans leurs langues et contextes respectifs.",
+          "Les activités ont été organisées avec des partenaires au Guatemala, en Indonésie, au Kazakhstan, en Malaisie, au Maroc, en Ukraine, en Uruguay et au sein du Conseil de coopération du Golfe. Après un cours autonome sur les stratégies de formation, les participants ont travaillé la conception pédagogique, l’animation et les méthodes centrées sur l’apprenant.",
+          "Les modules répondent aux besoins locaux : commercialisation et évaluation en Malaisie, gestion et valorisation au Maroc et au Guatemala, avec le transfert technologique également au Guatemala. Le Kazakhstan a abordé les industries créatives, l’Ukraine l’artisanat et le patrimoine immatériel, et l’Indonésie la pratique des brevets."
+        ]
+      },
+      {
+        "heading": "À surveiller",
+        "paragraphs": [
+          "À suivre : les prochains modules et activités du réseau. Aucun programme propre au Viet Nam ni appel individuel à candidatures n’est annoncé dans ce bilan."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial original Verti, pas une image de l’événement : L’OMPI accompagne plus de 280 experts en propriété intellectuelle dans leur rôle de formateur"
+    ],
+    "referenceLabels": []
+  },
+  "wipo-chi-rd-the-gioi-viet-nam-tang-35-phan-tram": {
+    "title": "OMPI : les dépenses réelles de R&D du Viet Nam auraient augmenté d’environ 35 % entre 2020 et 2025",
+    "summary": "L’équipe de l’Indice mondial de l’innovation estime les dépenses mondiales de R&D à 3 340 milliards de dollars en 2025 ; au Viet Nam, l’effort de recherche reste inférieur à 0,5 % du PIB.",
+    "body": [
+      {
+        "heading": "Faits essentiels",
+        "paragraphs": [
+          "Le 30 décembre 2026, l’équipe de l’Indice mondial de l’innovation (GII) de l’OMPI a publié une analyse des dépenses mondiales de recherche et développement (R&D). Elle estime leur montant à 3 340 milliards de dollars en 2025, contre 3 220 milliards en 2024, soit une hausse réelle de 3,7 %. La prévision 2026 atteint 3 470 milliards, en hausse de 3,9 %. Les valeurs sont exprimées en dollars constants de 2020, ajustés en parité de pouvoir d’achat, non en dollars courants.",
+          "La Chine et les États-Unis représentent ensemble 53,3 % du total mondial de 2025. Entre 2020 et 2025, les dépenses réelles estimées ont augmenté d’environ 37 % en Malaisie, 35 % au Viet Nam et 20 % à Singapour. L’intensité de R&D vietnamienne reste cependant inférieure à 0,5 % du PIB.",
+          "Les entreprises réalisent environ 78 % de la R&D vietnamienne, pour seulement 0,32 % du PIB. Il s’agit du secteur exécutant la recherche, indépendamment de son financement."
+        ]
+      },
+      {
+        "heading": "À surveiller",
+        "paragraphs": [
+          "À suivre : la mise à jour des statistiques nationales et les capacités de recherche des entreprises, universités et instituts publics. Les estimations de l’OMPI ne démontrent pas un changement du classement GII du Viet Nam."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial original Verti, pas une image de l’événement : OMPI : les dépenses réelles de R&D du Viet Nam auraient augmenté d’environ 35 % entre 2020 et 2025"
+    ],
+    "referenceLabels": []
+  },
+  "md-anderson-khang-dieu-tri-ung-thu-vu-fosl1-esr1": {
+    "title": "MD Anderson identifie une voie associée à la résistance au traitement du cancer du sein",
+    "summary": "Une voie de croissance alternative ouvre une piste de recherche; aucun bénéfice thérapeutique chez les patients n'est démontré.",
+    "body": [
+      {
+        "heading": "Un autre mécanisme de croissance",
+        "paragraphs": [
+          "Le 28 décembre 2026, le centre anticancéreux MD Anderson de l'université du Texas a présenté une étude sur les cancers du sein à récepteurs hormonaux positifs et HER2 négatifs. Les chercheurs ont analysé plus de 83 000 cellules provenant de 18 biopsies de tumeurs métastatiques. Les tumeurs résistantes présentaient une moindre expression d'ESR1 et une activité accrue de FRA1, protéine codée par FOSL1. Les expériences mettent en cause une voie alternative liée à ERK et à la cycline A."
+        ]
+      },
+      {
+        "heading": "Résultats précliniques",
+        "paragraphs": [
+          "Dans un modèle tumoral dérivé de patients, présentant un niveau élevé de FRA1 et dépourvu de récepteur aux œstrogènes, l'inhibition d'ERK a réduit la charge tumorale et prolongé la survie du modèle. Un modèle à FRA1 faible n'a pas répondu de manière significative. Il ne s'agit pas d'une démonstration de bénéfice clinique chez les patients."
+        ]
+      },
+      {
+        "heading": "Limites et prochaines étapes",
+        "paragraphs": [
+          "L'analyse de prélèvements avant traitement de 298 participants de PALOMA-2 associe un rapport FOSL1/ESR1 élevé à un risque de progression supérieur. Elle ne démontre pas que ce rapport prédit un bénéfice des inhibiteurs d'ERK. Une validation prospective, des seuils de test et une évaluation de la sécurité restent nécessaires. Ces résultats ne justifient pas de modifier un traitement clinique en cours."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial original Verti, pas une image de l’événement : MD Anderson identifie une voie associée à la résistance au traitement du cancer du sein"
+    ],
+    "referenceLabels": [
+      "Cancer Research paper, DOI from official release; direct full text not independently read"
+    ]
+  },
+  "bulgaria-an-do-chuong-trinh-hop-tac-khoa-hoc-2027-2030": {
+    "title": "La Bulgarie approuve un programme de coopération scientifique avec l'Inde pour 2027–2030",
+    "summary": "Le gouvernement bulgare approuve le programme bilatéral ; une signature est prévue en Inde en janvier 2027, avant un futur appel à projets communs.",
+    "body": [
+      {
+        "heading": "Décision et portée",
+        "paragraphs": [
+          "Le 30 décembre 2026, le Conseil des ministres bulgare a approuvé un programme de coopération scientifique et technologique pour 2027–2030 entre le ministère bulgare de l'Éducation et des Sciences et le ministère indien de la Science et de la Technologie. Selon le compte rendu du service de presse gouvernemental, la signature formelle est prévue lors de la commission mixte bilatérale, en Inde, en janvier 2027.",
+          "Le programme entend faciliter les appels à projets communs et les échanges de chercheurs. Les domaines mentionnés comprennent les technologies de l'information et de la communication, l'IA, les matériaux, la chimie, l'astronomie et la recherche spatiale, les énergies propres, les sciences de la Terre et du climat, l'environnement, les biotechnologies et la santé."
+        ]
+      },
+      {
+        "heading": "À suivre",
+        "paragraphs": [
+          "Le fonds bulgare de la recherche scientifique prévoit un appel à projets bilatéraux en 2027. L'approbation politique pourrait ainsi déboucher sur des mécanismes concrets de financement et de mobilité scientifique.",
+          "La décision ne confirme ni une signature effective, ni un appel déjà ouvert, ni des aides attribuées. Montants, dates limites, critères d'éligibilité et projets sélectionnés ne sont pas précisés. Il faudra consulter le texte signé et l'appel publié pour connaître les modalités de cofinancement et de participation."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial original Verti, pas une image de l’événement : La Bulgarie approuve un programme de coopération scientifique avec l'Inde pour 2027–2030"
+    ],
+    "referenceLabels": []
+  },
+  "staboo-nghe-an-chuan-bi-trao-chung-nhan-dau-tu-2027": {
+    "title": "Nghe An prépare la remise prévue du certificat d’investissement pour le projet de panneaux de bambou de staBOO (Suisse)",
+    "summary": "Une étape préparatoire a été documentée le 30 décembre, avant la cérémonie prévue le 1er janvier 2027 ; la délivrance effective du certificat n’est pas encore vérifiée.",
+    "body": [
+      {
+        "heading": "Nouveau jalon",
+        "paragraphs": [
+          "Le 30 décembre 2026, le journal et radiodiffuseur provincial de Nghe An, placé sous l'autorité du comité provincial du Parti, a rapporté directement que Bui Thanh An, vice-président permanent du Comité populaire provincial, avait inspecté les préparatifs de remise des certificats d'investissement à An Chau. La cérémonie est prévue le matin du 1er janvier 2027.",
+          "Parmi les deux projets d'investissement étranger qui devraient recevoir un certificat figure l'usine de panneaux OSB en bambou de l'investisseur suisse staBOO, dans la zone industrielle Hoang Mai II. Le capital annoncé par le reportage est de 137 millions de dollars, avec mise en service visée au quatrième trimestre 2028. Seuls les préparatifs sont confirmés."
+        ]
+      },
+      {
+        "heading": "À suivre",
+        "paragraphs": [
+          "Le site de staBOO Holding AG indique son siège à Schindellegi, en Suisse, et la pose de la première pierre à Thanh Hoa en 2025. Il s'agit d'une installation distincte du projet de Nghe An.",
+          "Il faudra vérifier la cérémonie du 1er janvier, les documents officiels d'enregistrement de l'investissement, la construction, les autorisations environnementales, les capacités et les contrats d'approvisionnement. Aucun décaissement ni appel commercial ouvert n'est établi."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial original Verti, pas une image de l’événement : Nghe An prépare la remise prévue du certificat d’investissement pour le projet de panneaux de bambou de staBOO (Suisse)"
+    ],
+    "referenceLabels": [
+      "staBOO Holding AG corporate website – Swiss company identity and separate Thanh Hóa facility"
+    ]
+  }
+}
