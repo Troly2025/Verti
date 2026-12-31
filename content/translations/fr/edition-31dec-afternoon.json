@@ -1,0 +1,133 @@
+{
+  "xiaomi-robotics-2-gap-hop-20-gio": {
+    "title": "Xiaomi annonce 3 294 boîtes pliées en 20 heures : la fiabilité des robots polyvalents reste à prouver",
+    "summary": "Le 30 décembre 2026, Xiaomi a annoncé que deux robots utilisant Xiaomi-Robotics-2 avaient plié 3 294 boîtes en 20 heures dans un poste de son usine de véhicules électriques. Une évaluation distincte a atteint 54,2 % de réussite, et non 100 %.",
+    "body": [
+      {
+        "heading": "Des démonstrations au fonctionnement continu",
+        "paragraphs": [
+          "Xiaomi décrit deux robots fonctionnant de manière autonome à un poste de pliage de boîtes, grâce à un modèle de base robotique polyvalent. Le constructeur indique avoir accompli plus de 200 tâches dans des environnements inédits, sans ajustement supplémentaire. Ce nombre ne représente pas un taux de réussite global."
+        ]
+      },
+      {
+        "heading": "Avancement et réussite ne se confondent pas",
+        "paragraphs": [
+          "Dans une évaluation distincte de 48 tâches ouvertes, chacune répétée deux fois, le modèle a réussi 52 essais sur 96 (54,2 %) et atteint un avancement moyen de 78,1 %. Sur six tâches complexes, après ajustement avec moins de deux heures de données par tâche en moyenne, Xiaomi indique un taux de réussite moyen supérieur au double de celui de ses deux modèles de comparaison. Cela ne garantit pas la même efficacité pour toutes les tâches."
+        ]
+      },
+      {
+        "heading": "Points à suivre",
+        "paragraphs": [
+          "L’essai de 20 heures indique un potentiel pour un poste précis, non une fiabilité universelle en usine. Xiaomi n’a pas publié le nombre d’interventions, le coût total ni le taux de boîtes défectueuses. La diffusion publique du modèle et la fourniture de services API sont prévues, mais pas confirmées comme réalisées. Il faudra vérifier la répétabilité, les coûts et le besoin d’assistance humaine de façon indépendante."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial original Verti, pas une image de l’événement ou de l’expérience : Xiaomi annonce 3 294 boîtes pliées en 20 heures : la fiabilité des robots polyvalents reste à prouver"
+    ],
+    "referenceLabels": []
+  },
+  "hongik-cham-luong-tu-do-khong-cadmi": {
+    "title": "Points quantiques rouges sans cadmium : le rendement optique proche de 100 % ne vaut pas rendement électrique",
+    "summary": "Un communiqué de recherche du 30 décembre 2026 met en lumière un article de l’Université Hongik (Corée du Sud), publié en ligne le 13 octobre. Les points quantiques rouges atteignent un rendement quantique de photoluminescence proche de 100 %, contre une efficacité quantique externe maximale de 13,8 % pour un dispositif électrique prototype.",
+    "body": [
+      {
+        "heading": "Conversion du matériau et protection de surface",
+        "paragraphs": [
+          "Les chercheurs ont remplacé une partie des ions argent par du cuivre dans des nanocristaux préformés contenant argent, indium, gallium et soufre. Le cœur converti émet à 629 nm ; des couches GaSx et ZnS réduisent la largeur spectrale à 37 nm et améliorent la stabilité lors d’essais thermiques et sous rayonnement ultraviolet. Le résumé déposé auprès de l’université décrit le mécanisme et les résultats."
+        ]
+      },
+      {
+        "heading": "Deux mesures à distinguer",
+        "paragraphs": [
+          "Le rendement quantique de photoluminescence proche de 100 % compare le nombre de photons émis au nombre de photons absorbés sous excitation optique. La diode électroluminescente prototype utilise un autre mécanisme : son efficacité quantique externe atteint 13,8 % au maximum, avec une luminance maximale de 14 007 cd/m². Le rendement optique du matériau ne doit pas être confondu avec l’efficacité du dispositif électrique."
+        ]
+      },
+      {
+        "heading": "Perspectives et limites",
+        "paragraphs": [
+          "Des émetteurs sans cadmium pourraient diversifier les matériaux pour écrans présentant une haute pureté du rouge. Il s’agit de résultats de laboratoire et d’un prototype, non d’écrans commercialisés. L’article est paru en ligne le 13 octobre 2026 et a été mis en avant le 30 décembre ; le DOI original n’a pas pu être ouvert lors de la vérification, mais le résumé de l’université confirme les chiffres. Il reste à examiner la durée de vie, les performances à forte luminance et la reproductibilité industrielle."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial original Verti, pas une image de l’événement ou de l’expérience : Points quantiques rouges sans cadmium : le rendement optique proche de 100 % ne vaut pas rendement électrique"
+    ],
+    "referenceLabels": [
+      "Communiqué éditorial Opto-Electronic Journals, 30/12/2026"
+    ]
+  },
+  "kaist-dien-cuc-vang-keo-dai-ba-lan": {
+    "title": "Des électrodes en or restent conductrices lorsqu’on triple leur longueur",
+    "summary": "Le KAIST et POSTECH mettent au point un gel compatible avec le vide pour des interfaces électroniques souples avec le corps.",
+    "body": [
+      {
+        "heading": "Le mécanisme",
+        "paragraphs": [
+          "Le 30 décembre, le KAIST a présenté une étude menée avec POSTECH, publiée en ligne le 17 décembre dans Nature Materials. Le gel, aussi souple que les tissus, contient de l’eau et du glycérol; ses zones hydrophobes limitent la perte d’eau lors du dépôt métallique sous vide. Après ce dépôt, l’eau représentait 24,8 % de sa masse. Des plis microscopiques se forment dans la couche d’or, dont la résistance reste presque constante lorsqu’elle passe de 1 à 3 cm (déformation de 200 %)."
+        ]
+      },
+      {
+        "heading": "Intérêt et limites",
+        "paragraphs": [
+          "L’équipe a mesuré des signaux cardiaques et musculaires sur la peau et testé chez le rat un dispositif de surveillance de la vessie et de stimulation nerveuse automatique. Ce sont des démonstrations de recherche, non une autorisation d’implant ou une preuve de production en série. La durabilité, la sécurité, l’industrialisation et l’efficacité chez l’humain restent à vérifier."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial original Verti, pas une image de l’événement ou de l’expérience : Des électrodes en or restent conductrices lorsqu’on triple leur longueur"
+    ],
+    "referenceLabels": [
+      "Nature Materials, 17 Dec 2026, indexed abstract",
+      "Journal article DOI"
+    ]
+  },
+  "han-quoc-them-luong-tu-hang-khong-vu-tru-quy-tang-truong": {
+    "title": "La Corée du Sud élargit son fonds de croissance au quantique et à l’aérospatial",
+    "summary": "Le Conseil des ministres a approuvé la modification le 29 décembre; l’enveloppe annuelle prévue de l’ensemble du fonds atteint 40 000 milliards de wons pour 2027.",
+    "body": [
+      {
+        "heading": "Un périmètre élargi",
+        "paragraphs": [
+          "Le 29 décembre, le gouvernement sud-coréen a approuvé une modification du décret d’application de la loi sur la Korea Development Bank, faisant passer de 12 à 14 le nombre de secteurs stratégiques éligibles au National Growth Fund. Les deux nouveaux secteurs sont l’aérospatial et le quantique. Pour ce dernier, les exemples incluent le calcul, les communications, les capteurs quantiques ainsi que les fournisseurs de matériaux, composants, équipements, systèmes et logiciels associés. La promulgation et l’entrée en vigueur sont prévues début janvier 2027."
+        ]
+      },
+      {
+        "heading": "Un modèle, pas des crédits déjà versés",
+        "paragraphs": [
+          "Le fonds combine investissement et financement du développement pour favoriser la démonstration, la production et l’accès au marché après la recherche. Son volume annuel global devrait passer de 30 000 à 40 000 milliards de wons à compter de 2027. Ce montant n’est ni réservé aux deux nouveaux secteurs ni un engagement de décaissement précis; il ne s’agit pas d’un accord international. Il faudra suivre les projets effectivement approuvés, les critères d’accès et les financements accordés."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial original Verti, pas une image de l’événement ou de l’expérience : La Corée du Sud élargit son fonds de croissance au quantique et à l’aérospatial"
+    ],
+    "referenceLabels": [
+      "Earlier policy announcement, 10 Dec 2026"
+    ]
+  },
+  "hai-phong-dien-dan-dau-tu-thuy-si-thang-6-2027": {
+    "title": "Hải Phòng explore des liens d’investissement avec la Suisse, avec un forum envisagé en juin 2027",
+    "summary": "Une délégation du Conseil populaire de la ville a discuté de technologie et de relations entre entreprises avec l’ambassadrice vietnamienne en Suisse.",
+    "body": [
+      {
+        "heading": "Un signal préliminaire",
+        "paragraphs": [
+          "Le 28 décembre 2026 en Suisse, une délégation du Conseil populaire de Hải Phòng, conduite par Lê Văn Hiệu, s’est entretenue avec l’ambassadrice du Vietnam, Châu Mai Anh, sur les relations entre entreprises et la promotion des investissements. L’ambassadrice a exprimé le souhait d’organiser en juin 2027 un forum présentant Hải Phòng aux entreprises suisses. Parmi les domaines évoqués figurent les technologies avancées, l’innovation et les applications éventuelles du revêtement par plasma pour les navires. Le port en eau profonde et le secteur logistique de Hải Phòng offrent un cadre pour étudier des applications industrielles pertinentes."
+        ]
+      },
+      {
+        "heading": "Enjeu et prochaines étapes",
+        "paragraphs": [
+          "Il s’agit d’un signal préliminaire de promotion des investissements, non d’un projet de transfert technologique ou d’un contrat confirmé. À suivre : annonce officielle du forum, programme, entreprises et projets participants. Aucune date précise, aucun lieu, fournisseur, engagement financier ou contrat n’a été confirmé."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial original Verti, pas une image de l’événement ou de l’expérience : Hải Phòng explore des liens d’investissement avec la Suisse, avec un forum envisagé en juin 2027"
+    ],
+    "referenceLabels": [
+      "Báo Hải Phòng, 29 Dec 2026"
+    ]
+  }
+}

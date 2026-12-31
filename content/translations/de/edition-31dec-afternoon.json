@@ -1,0 +1,133 @@
+{
+  "xiaomi-robotics-2-gap-hop-20-gio": {
+    "title": "Xiaomi meldet 3.294 gefaltete Boxen in 20 Stunden: Vielseitigkeit und Zuverlässigkeit bleiben zu prüfen",
+    "summary": "Am 30. Dezember 2026 meldete Xiaomi, dass zwei Roboter mit Xiaomi-Robotics-2 an einer Station im Elektroautowerk in 20 Stunden insgesamt 3.294 Boxen gefaltet hätten. In einer separaten Prüfung offener Aufgaben lag die Erfolgsquote bei 54,2 %, nicht bei 100 %.",
+    "body": [
+      {
+        "heading": "Von Vorführungen zum Dauerbetrieb",
+        "paragraphs": [
+          "Xiaomi beschreibt zwei autonom arbeitende Roboter an der Boxenfaltstation, gesteuert durch ein vielseitiges Robotik-Grundmodell. Das Unternehmen berichtet, ohne zusätzliches Feinabstimmen mehr als 200 Aufgaben in zuvor unbekannten Umgebungen abgeschlossen zu haben. Diese Zahl ist keine allgemeine Erfolgsquote."
+        ]
+      },
+      {
+        "heading": "Aufgabenfortschritt ist nicht gleich Aufgabenerfolg",
+        "paragraphs": [
+          "In einer gesonderten Bewertung von 48 offenen Aufgaben mit jeweils zwei Versuchen gelangen 52 von 96 Versuchen (54,2 %); der durchschnittliche Aufgabenfortschritt betrug 78,1 %. Nach dem Feinabstimmen für sechs komplexe Aufgaben mit durchschnittlich weniger als zwei Stunden Daten je Aufgabe meldet Xiaomi eine mehr als doppelt so hohe durchschnittliche Erfolgsquote wie bei den beiden Vergleichsmodellen. Das garantiert nicht die gleiche Lerneffizienz für alle Aufgaben."
+        ]
+      },
+      {
+        "heading": "Worauf zu achten ist",
+        "paragraphs": [
+          "Der 20-Stunden-Lauf zeigt Potenzial an einem bestimmten Arbeitsplatz, belegt aber keine Zuverlässigkeit in allen Fabriken. Xiaomi veröffentlichte keine Zahlen zu Eingriffen, Gesamtkosten oder fehlerhaft gefalteten Boxen. Die öffentliche Freigabe des Modells und API-Dienste sind geplant, eine vollständige Freigabe ist nicht bestätigt. Unabhängige Wiederholung, Betriebskosten und menschlicher Unterstützungsbedarf bleiben wesentlich."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Originale Verti-Datengrafik, kein Ereignis- oder Experimentbild: Xiaomi meldet 3.294 gefaltete Boxen in 20 Stunden: Vielseitigkeit und Zuverlässigkeit bleiben zu prüfen"
+    ],
+    "referenceLabels": []
+  },
+  "hongik-cham-luong-tu-do-khong-cadmi": {
+    "title": "Cadmiumfreie rote Quantenpunkte: nahezu 100 % optische Quantenausbeute ist keine elektrische Effizienz",
+    "summary": "Eine Forschungsmitteilung vom 30. Dezember 2026 stellt einen am 13. Oktober online erschienenen Artikel der Hongik University (Südkorea) vor. Die roten Quantenpunkte erreichten eine Photolumineszenz-Quantenausbeute nahe 100 %, die elektrisch betriebene Prototypdiode dagegen maximal 13,8 % externe Quanteneffizienz.",
+    "body": [
+      {
+        "heading": "Materialumwandlung und Oberflächenschutz",
+        "paragraphs": [
+          "Die Forschenden ersetzten einen Teil der Silberionen durch Kupfer in vorgeformten Nanokristallen aus Silber, Indium, Gallium und Schwefel. Der umgewandelte Kern emittiert bei 629 nm; zusätzliche GaSx- und ZnS-Schalen verengen die spektrale Linienbreite auf 37 nm und erhöhen die Stabilität bei Wärme- und UV-Tests. Der institutionelle Abstract beschreibt Mechanismus und Ergebnisse."
+        ]
+      },
+      {
+        "heading": "Zwei unterschiedliche Messgrößen",
+        "paragraphs": [
+          "Die Photolumineszenz-Quantenausbeute nahe 100 % beschreibt das Verhältnis emittierter zu absorbierten Photonen bei optischer Anregung. Die elektrisch betriebene Prototypdiode arbeitet anders: Sie erreichte maximal 13,8 % externe Quanteneffizienz und eine Spitzenleuchtdichte von 14.007 cd/m². Die optische Ausbeute des Materials ist nicht mit der Effizienz des elektrischen Bauteils gleichzusetzen."
+        ]
+      },
+      {
+        "heading": "Perspektiven und Grenzen",
+        "paragraphs": [
+          "Cadmiumfreie Emitter könnten das Materialspektrum für Displays mit hoher Rotfarbreinheit erweitern. Dies sind Labor- und Prototypergebnisse, keine kommerziellen Bildschirme. Der Artikel erschien online am 13. Oktober 2026 und wurde am 30. Dezember vorgestellt; der ursprüngliche DOI ließ sich bei der Überprüfung nicht öffnen, doch die Zusammenfassung im Hochschulrepositorium bestätigt die Zahlen. Lebensdauer, Leistung bei hoher Helligkeit und Reproduzierbarkeit im Fertigungsmaßstab bleiben zu untersuchen."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Originale Verti-Datengrafik, kein Ereignis- oder Experimentbild: Cadmiumfreie rote Quantenpunkte: nahezu 100 % optische Quantenausbeute ist keine elektrische Effizienz"
+    ],
+    "referenceLabels": [
+      "Redaktionelle Mitteilung Opto-Electronic Journals, 30.12.2026"
+    ]
+  },
+  "kaist-dien-cuc-vang-keo-dai-ba-lan": {
+    "title": "Goldelektroden leiten auch bei dreifacher Länge nahezu unverändert",
+    "summary": "KAIST und POSTECH entwickeln ein vakuumverarbeitbares Gel für weiche elektronische Schnittstellen zum Körper.",
+    "body": [
+      {
+        "heading": "Funktionsweise",
+        "paragraphs": [
+          "Am 30. Dezember stellte KAIST eine gemeinsame Studie mit POSTECH vor, die am 17. Dezember online in Nature Materials veröffentlicht worden war. Das gewebeähnlich weiche Gel enthält Wasser und Glycerin; wasserabweisende Bereiche reduzieren den Feuchtigkeitsverlust beim Aufdampfen von Metall im Vakuum. Nach der Beschichtung enthielt es noch 24,8 Gewichtsprozent Wasser. Mikroskopische Falten in der Goldschicht sorgen dafür, dass der elektrische Widerstand beim Dehnen von 1 auf 3 cm (200 % Dehnung) nahezu unverändert bleibt."
+        ]
+      },
+      {
+        "heading": "Bedeutung und Grenzen",
+        "paragraphs": [
+          "Das Team erfasste Herz- und Muskelsignale auf der Haut und erprobte bei Ratten eine automatische Blasenüberwachung und Nervenstimulation. Das sind Forschungsdemonstrationen, keine Zulassung eines Implantats oder ein Nachweis der Serienfertigung. Langzeitbeständigkeit, Sicherheit, Skalierbarkeit und Wirksamkeit am Menschen müssen noch untersucht werden."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Eigene redaktionelle Verti-Grafik, kein Ereignis- oder Experimentbild: Goldelektroden leiten auch bei dreifacher Länge nahezu unverändert"
+    ],
+    "referenceLabels": [
+      "Nature Materials, 17 Dec 2026, indexed abstract",
+      "Journal article DOI"
+    ]
+  },
+  "han-quoc-them-luong-tu-hang-khong-vu-tru-quy-tang-truong": {
+    "title": "Südkorea öffnet seinen Wachstumsfonds für Quantenindustrie sowie Luft- und Raumfahrt",
+    "summary": "Das Kabinett billigte die Änderung am 29. Dezember; für 2027 sind jährlich 40 Billionen Won für den gesamten Fonds geplant.",
+    "body": [
+      {
+        "heading": "Erweiterter Förderbereich",
+        "paragraphs": [
+          "Am 29. Dezember billigte Südkoreas Kabinett eine Änderung der Durchführungsverordnung zum Gesetz über die Korea Development Bank. Damit steigt die Zahl der strategischen Branchen mit Zugang zum National Growth Fund von 12 auf 14. Neu sind die Luft- und Raumfahrt sowie die Quantenindustrie. Beispiele im Quantensektor sind Quantencomputer, Kommunikation, Sensorik und Anbieter entsprechender Materialien, Komponenten, Ausrüstung, Systeme und Software. Verkündung und Inkrafttreten sind für Anfang Januar 2027 vorgesehen."
+        ]
+      },
+      {
+        "heading": "Modell und Grenzen",
+        "paragraphs": [
+          "Der Fonds verbindet Investitionen und Entwicklungsfinanzierung, um Forschung in Demonstration, Fertigung und Markteintritt zu überführen. Sein jährliches Gesamtvolumen soll ab 2027 von 30 auf 40 Billionen Won steigen. Die Summe ist weder ausschließlich für die beiden neuen Branchen bestimmt noch eine konkrete Auszahlungszusage; auch handelt es sich nicht um ein internationales Abkommen. Entscheidend bleiben genehmigte Projekte, Zugangskriterien und tatsächlich bereitgestellte Mittel."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Eigene redaktionelle Verti-Grafik, kein Ereignis- oder Experimentbild: Südkorea öffnet seinen Wachstumsfonds für Quantenindustrie sowie Luft- und Raumfahrt"
+    ],
+    "referenceLabels": [
+      "Earlier policy announcement, 10 Dec 2026"
+    ]
+  },
+  "hai-phong-dien-dan-dau-tu-thuy-si-thang-6-2027": {
+    "title": "Hải Phòng prüft Investitionskontakte zur Schweiz: Forum für Juni 2027 angedacht",
+    "summary": "Eine Delegation des Volksrats der Stadt erörterte mit der vietnamesischen Botschafterin in der Schweiz Technologie und Unternehmenskontakte.",
+    "body": [
+      {
+        "heading": "Ein frühes Signal",
+        "paragraphs": [
+          "Am 28. Dezember 2026 sprach eine von Lê Văn Hiệu geleitete Delegation des Volksrats der Stadt Hải Phòng in der Schweiz mit der vietnamesischen Botschafterin Châu Mai Anh über Unternehmenskontakte und Investitionsförderung. Die Botschafterin äußerte den Wunsch, Hải Phòng den Schweizer Unternehmen im Juni 2027 auf einem Forum vorzustellen. Zur Sprache kamen Hochtechnologie, Innovation und mögliche Anwendungen von Plasmabeschichtungen für Schiffe. Der Tiefwasserhafen und die Logistikbranche von Hải Phòng bieten einen Rahmen, um geeignete industrielle Anwendungen zu prüfen."
+        ]
+      },
+      {
+        "heading": "Einordnung und nächste Schritte",
+        "paragraphs": [
+          "Dies ist ein frühes Signal der Investitionsförderung, kein bestätigtes Technologietransferprojekt und kein Vertrag. Zu beobachten sind die offizielle Ankündigung des Forums, das Programm sowie teilnehmende Unternehmen und Projekte. Ein genauer Termin, Veranstaltungsort, Lieferant, eine Finanzierungszusage oder ein Vertrag wurden bislang nicht bestätigt."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Eigene redaktionelle Verti-Grafik, kein Ereignis- oder Experimentbild: Hải Phòng prüft Investitionskontakte zur Schweiz: Forum für Juni 2027 angedacht"
+    ],
+    "referenceLabels": [
+      "Báo Hải Phòng, 29 Dec 2026"
+    ]
+  }
+}

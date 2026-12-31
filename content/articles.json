@@ -1,6 +1,369 @@
 {
   "articles": [
     {
+      "slug": "xiaomi-robotics-2-gap-hop-20-gio",
+      "category": "frontier-tech",
+      "date": "2026-12-31",
+      "originalSourceDate": "2026-12-30",
+      "status": "published",
+      "title": {
+        "vi": "Xiaomi thử robot gấp 3.294 hộp trong 20 giờ: còn khoảng cách tới tự động hóa đa nhiệm",
+        "en": "Xiaomi reports 3,294 boxes folded in 20 hours: general-purpose robotics still faces a reliability test"
+      },
+      "summary": {
+        "vi": "Ngày 30/12/2026, Xiaomi công bố hai robot sử dụng mô hình Xiaomi-Robotics-2 gấp tổng cộng 3.294 hộp trong 20 giờ tại một công đoạn nhà máy xe điện. Thử nghiệm nhiệm vụ mới cho tỷ lệ hoàn thành 54,2%, không phải 100%.",
+        "en": "On 30 December 2026 Xiaomi reported two robots using Xiaomi-Robotics-2 folded 3,294 boxes in 20 hours at an EV factory station. A separate open-task evaluation achieved 54.2% completion, not 100%."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Từ trình diễn đến vận hành liên tục",
+            "paragraphs": [
+              "Xiaomi mô tả hai robot hoạt động tự chủ tại trạm gấp hộp trong nhà máy xe điện, sử dụng một mô hình nền điều khiển robot đa nhiệm. Hãng cho biết mô hình từng hoàn thành hơn 200 nhiệm vụ trong môi trường chưa gặp mà không cần tinh chỉnh thêm. Con số này không phải tỷ lệ thành công của mọi nhiệm vụ."
+            ]
+          },
+          {
+            "heading": "Phân biệt tiến độ nhiệm vụ và hoàn thành",
+            "paragraphs": [
+              "Trong đánh giá riêng gồm 48 nhiệm vụ mở, mỗi nhiệm vụ được thực hiện hai lần, mô hình đạt 52/96 lượt thành công (54,2%) và tiến độ trung bình 78,1%. Trong sáu nhiệm vụ phức tạp được tinh chỉnh với ít hơn 2 giờ dữ liệu mỗi nhiệm vụ tính trung bình, Xiaomi báo cáo tỷ lệ thành công trung bình cao hơn gấp đôi hai mô hình đối chứng. Điều đó không đồng nghĩa robot làm được mọi việc với ít dữ liệu."
+            ]
+          },
+          {
+            "heading": "Điều cần theo dõi",
+            "paragraphs": [
+              "Thử nghiệm 20 giờ cho thấy tiềm năng vận hành tại một công đoạn cụ thể, không chứng minh độ tin cậy ở mọi nhà máy. Xiaomi chưa nêu số lần cần can thiệp, tổng chi phí hay tỷ lệ hộp lỗi; hãng dự định công bố mã/trọng số mô hình và dịch vụ API, chưa xác nhận phát hành đầy đủ. Cần kiểm chứng độc lập khả năng lặp lại, chi phí và mức độ cần hỗ trợ của con người."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "From demonstrations to sustained operation",
+            "paragraphs": [
+              "Xiaomi describes two robots working autonomously at a box-folding station in its electric-vehicle plant, powered by a general-purpose robot foundation model. The company reports completing more than 200 tasks in previously unseen environments without additional fine-tuning. That number is not an overall success rate."
+            ]
+          },
+          {
+            "heading": "Progress is not the same as completion",
+            "paragraphs": [
+              "In a separate evaluation covering 48 open tasks, with two trials each, the model succeeded in 52 of 96 attempts (54.2%) and averaged 78.1% task progress. On six complex tasks fine-tuned with an average of less than two hours of data per task, Xiaomi reports more than twice the average success rate of its two comparison models. This is not a guarantee of equally efficient learning for all tasks."
+            ]
+          },
+          {
+            "heading": "What to watch next",
+            "paragraphs": [
+              "The 20-hour run is evidence of potential at one workstation, not reliability across every factory. Xiaomi has not reported intervention counts, total cost or defective-box rates. It plans to release the model and provide API services, but a full public release is not confirmed. Independent repeatability, operating costs and the need for human support are the next tests."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Xiaomi Robotics technical report, 30 December 2026",
+        "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html"
+      },
+      "references": [],
+      "images": [
+        {
+          "src": "/images/xiaomi-robotics-2-gap-hop-20-gio-editorial.svg",
+          "alt": {
+            "vi": "Đồ họa dữ liệu gốc Verti, không phải ảnh sự kiện hoặc thí nghiệm: Xiaomi thử robot gấp 3.294 hộp trong 20 giờ: còn khoảng cách tới tự động hóa đa nhiệm",
+            "en": "Original Verti editorial data graphic, not event or experiment imagery: Xiaomi reports 3,294 boxes folded in 20 hours: general-purpose robotics still faces a reliability test"
+          },
+          "credit": "Original Verti editorial data graphic based on Xiaomi Robotics technical report, 30 December 2026; not event or experiment imagery."
+        }
+      ]
+    },
+    {
+      "slug": "hongik-cham-luong-tu-do-khong-cadmi",
+      "category": "frontier-tech",
+      "date": "2026-12-31",
+      "originalSourceDate": "2026-10-13",
+      "status": "published",
+      "title": {
+        "vi": "Chấm lượng tử đỏ không cadmi: hiệu suất quang gần 100% không đồng nghĩa hiệu suất điện",
+        "en": "Cadmium-free red quantum dots: near-unity optical yield is not electrical efficiency"
+      },
+      "summary": {
+        "vi": "Bản công bố giới thiệu nghiên cứu ngày 30/12/2026 của nhóm Đại học Hongik (Hàn Quốc), đăng trực tuyến ngày 13/10, nêu chấm lượng tử đỏ với hiệu suất lượng tử quang phát quang gần 100%; thiết bị phát sáng bằng điện nguyên mẫu đạt tối đa 13,8% hiệu suất lượng tử ngoài.",
+        "en": "A 30 December 2026 research release highlights a Hongik University (South Korea) paper published online on 13 October. The red quantum dots achieved near-unity photoluminescence quantum yield, while a prototype electrically driven device reached up to 13.8% external quantum efficiency."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Chuyển đổi vật liệu và bảo vệ bề mặt",
+            "paragraphs": [
+              "Nhóm nghiên cứu chuyển đổi tinh thể nano chứa bạc, indi, gali và lưu huỳnh bằng cách trao đổi một phần ion bạc với đồng. Lõi mới phát ánh sáng đỏ ở 629 nm; bổ sung các lớp vỏ GaSx và ZnS giúp thu hẹp độ rộng phổ xuống 37 nm và tăng độ ổn định trong các thử nghiệm nhiệt, tia cực tím. Cơ chế và kết quả được mô tả trong tóm tắt nghiên cứu do trường lưu trữ."
+            ]
+          },
+          {
+            "heading": "Hai phép đo khác nhau",
+            "paragraphs": [
+              "Hiệu suất lượng tử quang phát quang gần 100% mô tả số photon phát ra so với số photon hấp thụ khi vật liệu được kích thích bằng ánh sáng. Thiết bị diode phát sáng bằng điện thử nghiệm khác về cơ chế: hiệu suất lượng tử ngoài đạt tối đa 13,8%, độ chói cực đại 14.007 cd/m². Không được lấy hiệu suất vật liệu thay cho hiệu suất điện của thiết bị."
+            ]
+          },
+          {
+            "heading": "Triển vọng và giới hạn",
+            "paragraphs": [
+              "Đây là nghiên cứu vật liệu không cadmi, có thể mở thêm lựa chọn cho màn hình màu đỏ có độ tinh khiết cao. Kết quả mới là thí nghiệm và thiết bị nguyên mẫu, chưa phải màn hình thương mại. Bài nghiên cứu đăng trực tuyến ngày 13/10/2026, được giới thiệu lại ngày 30/12; DOI gốc chưa mở được trong lần kiểm tra nhưng tóm tắt nguồn Đại học Hongik xác nhận các số liệu. Cần theo dõi tuổi thọ, hiệu năng ở độ sáng cao và khả năng tái lập khi mở rộng sản xuất."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Material conversion and surface protection",
+            "paragraphs": [
+              "The researchers partially exchanged silver ions for copper in preformed nanocrystals containing silver, indium, gallium and sulfur. The converted core emitted at 629 nm; adding GaSx and ZnS shells narrowed the spectral linewidth to 37 nm and improved stability in heat and ultraviolet-light tests. The institutional repository describes the mechanism and results in the paper abstract."
+            ]
+          },
+          {
+            "heading": "Two measurements must be distinguished",
+            "paragraphs": [
+              "Near-unity photoluminescence quantum yield describes the photons emitted relative to photons absorbed during optical excitation. The prototype electrically driven diode uses a different mechanism: it reached up to 13.8% external quantum efficiency, with peak luminance of 14,007 cd/m². Material-level optical yield must not be confused with electrical device efficiency."
+            ]
+          },
+          {
+            "heading": "Potential and limitations",
+            "paragraphs": [
+              "Cadmium-free emitters could broaden material choices for displays with high red-color purity. These are laboratory and prototype results, not commercial displays. The study appeared online on 13 October 2026 and was publicized on 30 December; the original DOI did not open during verification, but Hongik University’s repository abstract confirms the reported figures. Watch for device lifetime, high-brightness performance and reproducibility at manufacturing scale."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Hongik University ScholarWorks institutional repository, research article published 13 October 2026",
+        "url": "https://hongik.scholarworks.kr/item/e0b6e4ba-d768-4200-baf3-adaf6018f47c"
+      },
+      "references": [
+        {
+          "url": "https://www.einpresswire.com/article/965082279/new-template-conversion-strategy-creates-bright-color-pure-red-quantum-dots-for-next-generation-displays",
+          "label": {
+            "vi": "Thông cáo giới thiệu của Ban biên tập Opto-Electronic Journals, 30/12/2026",
+            "en": "Opto-Electronic Journals editorial release, 30 Dec 2026"
+          }
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/hongik-cham-luong-tu-do-khong-cadmi-editorial.svg",
+          "alt": {
+            "vi": "Đồ họa dữ liệu gốc Verti, không phải ảnh sự kiện hoặc thí nghiệm: Chấm lượng tử đỏ không cadmi: hiệu suất quang gần 100% không đồng nghĩa hiệu suất điện",
+            "en": "Original Verti editorial data graphic, not event or experiment imagery: Cadmium-free red quantum dots: near-unity optical yield is not electrical efficiency"
+          },
+          "credit": "Original Verti editorial data graphic based on Hongik University ScholarWorks institutional repository, research article published 13 October 2026; not event or experiment imagery."
+        }
+      ]
+    },
+    {
+      "slug": "kaist-dien-cuc-vang-keo-dai-ba-lan",
+      "category": "future-research",
+      "date": "2026-12-31",
+      "originalSourceDate": "2026-12-30",
+      "status": "published",
+      "title": {
+        "vi": "Điện cực vàng vẫn dẫn điện khi kéo dài gấp ba",
+        "en": "Gold electrodes stay conductive when stretched to triple their length"
+      },
+      "summary": {
+        "vi": "KAIST và POSTECH phát triển gel chịu chân không để chế tạo điện tử mềm tiếp xúc với cơ thể.",
+        "en": "KAIST and POSTECH developed a vacuum-processable gel for soft electronics interfacing with the body."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Cách làm",
+            "paragraphs": [
+              "Ngày 30/12, KAIST giới thiệu nghiên cứu với POSTECH, đăng trực tuyến trên Nature Materials ngày 17/12. Gel chứa nước và glycerol mềm như mô sinh học; mạng vật liệu có các miền kỵ nước giúp hạn chế mất nước khi phủ kim loại trong chân không. Sau khi phủ, gel còn 24,8% nước theo khối lượng. Nhờ các nếp nhăn vi mô tự hình thành, lớp vàng có điện trở gần như không đổi khi kéo từ 1 cm lên 3 cm (độ biến dạng 200%)."
+            ]
+          },
+          {
+            "heading": "Ý nghĩa và điều cần theo dõi",
+            "paragraphs": [
+              "Nhóm đã đo tín hiệu tim và cơ trên da, đồng thời thử hệ thống theo dõi bàng quang và kích thích thần kinh tự động trên chuột. Đây là minh chứng nghiên cứu, chưa phải thiết bị cấy ghép được cấp phép hay sản phẩm hàng loạt. Cần kiểm chứng độ bền lâu dài, an toàn, khả năng sản xuất và hiệu quả trên người."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "How it works",
+            "paragraphs": [
+              "On 30 December, KAIST reported research with POSTECH published online in Nature Materials on 17 December. The team used a tissue-like gel containing water and glycerol; water-repelling regions reduce moisture loss during vacuum metal deposition. The gel retained 24.8% water by weight after deposition. Microscopic wrinkles formed in the gold layer, keeping resistance nearly unchanged as it stretched from 1 cm to 3 cm (200% strain)."
+            ]
+          },
+          {
+            "heading": "Significance and next steps",
+            "paragraphs": [
+              "The team recorded heart and muscle signals on skin and tested automatic bladder monitoring and nerve stimulation in rats. These are research demonstrations, not approval of an implant or evidence of mass production. Long-term durability, safety, scalability and effectiveness in humans still require validation."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "KAIST, research news 30 December 2026",
+        "url": "https://www.kaist.ac.kr/newsen/html/news/?GotoPage=1&mng_no=72390&mode=V&sval=program"
+      },
+      "references": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43206519/",
+          "label": {
+            "vi": "Nature Materials, 17 Dec 2026, indexed abstract",
+            "en": "Nature Materials, 17 Dec 2026, indexed abstract"
+          }
+        },
+        {
+          "url": "https://doi.org/10.1038/s41563-026-02828-8",
+          "label": {
+            "vi": "Journal article DOI",
+            "en": "Journal article DOI"
+          }
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/kaist-dien-cuc-vang-keo-dai-ba-lan-editorial.svg",
+          "alt": {
+            "vi": "Đồ họa dữ liệu gốc Verti, không phải ảnh sự kiện hoặc thí nghiệm: Điện cực vàng vẫn dẫn điện khi kéo dài gấp ba",
+            "en": "Original Verti editorial data graphic, not event or experiment imagery: Gold electrodes stay conductive when stretched to triple their length"
+          },
+          "credit": "Original Verti editorial graphic; source KAIST, research news 30 December 2026. Not event or experiment imagery."
+        }
+      ]
+    },
+    {
+      "slug": "han-quoc-them-luong-tu-hang-khong-vu-tru-quy-tang-truong",
+      "category": "cooperation",
+      "date": "2026-12-31",
+      "originalSourceDate": "2026-12-29",
+      "status": "published",
+      "title": {
+        "vi": "Hàn Quốc mở rộng quỹ tăng trưởng sang lượng tử và hàng không vũ trụ",
+        "en": "South Korea extends growth fund eligibility to quantum and aerospace"
+      },
+      "summary": {
+        "vi": "Nội các thông qua sửa đổi ngày 29/12; quy mô toàn quỹ năm 2027 dự kiến 40 nghìn tỷ won.",
+        "en": "The Cabinet approved the amendment on 29 December; the overall fund’s planned annual scale for 2027 is KRW 40 trillion."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Phạm vi mới",
+            "paragraphs": [
+              "Ngày 29/12, Nội các Hàn Quốc thông qua sửa đổi nghị định hướng dẫn Luật Ngân hàng Phát triển Hàn Quốc, mở rộng các ngành đủ điều kiện của Quỹ Tăng trưởng Quốc gia từ 12 lên 14. Hai ngành mới là hàng không vũ trụ và lượng tử. Riêng lượng tử, các ví dụ gồm máy tính, truyền thông và cảm biến lượng tử, doanh nghiệp cung cấp vật liệu, linh kiện, thiết bị, hệ thống và phần mềm liên quan. Việc công bố và thi hành dự kiến đầu tháng 1/2027."
+            ]
+          },
+          {
+            "heading": "Mô hình và giới hạn",
+            "paragraphs": [
+              "Quỹ kết hợp đầu tư và tài chính phát triển để giúp nghiên cứu chuyển sang trình diễn, sản xuất và thị trường. Quy mô vận hành toàn quỹ dự kiến tăng từ 30 nghìn tỷ won/năm lên 40 nghìn tỷ won/năm từ 2027. Đây không phải khoản dành riêng cho hai ngành mới hoặc cam kết giải ngân cụ thể. Không phải thỏa thuận quốc tế. Cần theo dõi các dự án được duyệt, điều kiện tham gia và lượng vốn thực tế."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Expanded scope",
+            "paragraphs": [
+              "On 29 December, South Korea’s Cabinet approved an amendment to the enforcement decree under the Korea Development Bank Act, expanding National Growth Fund eligibility from 12 to 14 strategic industries. Aerospace and quantum are the two additions. Examples in the quantum sector include computing, communications, sensing and companies supplying related materials, components, equipment, systems and software. Promulgation and entry into force are planned for early January 2027."
+            ]
+          },
+          {
+            "heading": "Model and limits",
+            "paragraphs": [
+              "The fund combines investment and development finance to help research advance towards demonstration, manufacturing and market entry. Its overall annual operating scale is planned to increase from KRW 30 trillion to KRW 40 trillion from 2027. This is not a dedicated allocation for the two sectors, a specific disbursement commitment or an international agreement. Follow the projects actually approved, access requirements and financing delivered."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Financial Services Commission, Republic of Korea, 29 December 2026",
+        "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795806"
+      },
+      "references": [
+        {
+          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977683",
+          "label": {
+            "vi": "Earlier policy announcement, 10 Dec 2026",
+            "en": "Earlier policy announcement, 10 Dec 2026"
+          }
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/han-quoc-them-luong-tu-hang-khong-vu-tru-quy-tang-truong-editorial.svg",
+          "alt": {
+            "vi": "Đồ họa dữ liệu gốc Verti, không phải ảnh sự kiện hoặc thí nghiệm: Hàn Quốc mở rộng quỹ tăng trưởng sang lượng tử và hàng không vũ trụ",
+            "en": "Original Verti editorial data graphic, not event or experiment imagery: South Korea extends growth fund eligibility to quantum and aerospace"
+          },
+          "credit": "Original Verti editorial graphic; source Financial Services Commission, Republic of Korea, 29 December 2026. Not event or experiment imagery."
+        }
+      ]
+    },
+    {
+      "slug": "hai-phong-dien-dan-dau-tu-thuy-si-thang-6-2027",
+      "category": "cooperation",
+      "date": "2026-12-31",
+      "originalSourceDate": "2026-12-29",
+      "status": "published",
+      "title": {
+        "vi": "Hải Phòng tìm cơ hội kết nối đầu tư với Thụy Sĩ, hướng tới diễn đàn tháng 6/2027",
+        "en": "Hai Phong explores Swiss investment links, with a forum proposed for June 2027"
+      },
+      "summary": {
+        "vi": "Đoàn Hội đồng nhân dân thành phố trao đổi với Đại sứ Việt Nam tại Thụy Sĩ về công nghệ và kết nối doanh nghiệp.",
+        "en": "The city’s People’s Council delegation discussed technology and business links with the Vietnamese ambassador in Switzerland."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Tín hiệu xúc tiến đầu tư",
+            "paragraphs": [
+              "Tại buổi làm việc ngày 28/12/2026 ở Thụy Sĩ, đoàn Hội đồng nhân dân thành phố Hải Phòng do ông Lê Văn Hiệu dẫn đầu đã trao đổi với Đại sứ Việt Nam Châu Mai Anh về khả năng kết nối doanh nghiệp và thu hút đầu tư. Đại sứ bày tỏ mong muốn tổ chức một diễn đàn giới thiệu Hải Phòng với doanh nghiệp Thụy Sĩ vào tháng 6/2027. Các lĩnh vực được nêu gồm công nghệ cao, hệ sinh thái đổi mới sáng tạo và khả năng ứng dụng công nghệ phủ bề mặt bằng plasma cho tàu biển. Hải Phòng có thế mạnh về cảng nước sâu và logistics, tạo cơ sở để tìm hiểu các ứng dụng công nghiệp phù hợp."
+            ]
+          },
+          {
+            "heading": "Ý nghĩa và điều cần theo dõi",
+            "paragraphs": [
+              "Đây là tín hiệu xúc tiến đầu tư ở giai đoạn chuẩn bị, chưa phải dự án chuyển giao công nghệ hay hợp đồng. Điều cần theo dõi tiếp: thông báo chính thức về diễn đàn, chương trình, doanh nghiệp và dự án tham gia. Chưa có ngày tổ chức cụ thể, địa điểm, nhà cung cấp, cam kết tài chính hoặc hợp đồng được xác nhận."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "An early investment-promotion signal",
+            "paragraphs": [
+              "On 28 December 2026 in Switzerland, a delegation from Hai Phong’s People’s Council, led by Le Van Hieu, discussed business connections and investment promotion with Vietnamese Ambassador Chau Mai Anh. The ambassador expressed interest in a forum introducing Hai Phong to Swiss companies in June 2027. Areas highlighted included advanced technology, innovation and possible plasma-coating applications for ships. Hai Phong’s deep-water port and logistics sector provide a setting for exploring relevant industrial applications."
+            ]
+          },
+          {
+            "heading": "Why it matters and what to watch",
+            "paragraphs": [
+              "This is an early investment-promotion signal, not a confirmed technology-transfer project or contract. Watch for an official forum announcement, agenda, participating companies and projects. No specific event date, venue, supplier, funding commitment or contract has been confirmed."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Hội đồng nhân dân Hải Phòng, report on 28 December 2026 meeting",
+        "url": "https://dbndhaiphong.gov.vn/tin-hoat-dong-hdnd-tp/Chu-tich-HDND-thanh-pho-Le-Van-Hieu-lam-viec-voi-Dai-su-quan-Viet-Nam-tai-Thuy-Sy-2944"
+      },
+      "references": [
+        {
+          "url": "https://baohaiphong.vn/chu-tich-hdnd-thanh-pho-le-van-hieu-lam-viec-voi-dai-su-quan-viet-nam-tai-thuy-sy-562150.html",
+          "label": {
+            "vi": "Báo Hải Phòng, 29 Dec 2026",
+            "en": "Báo Hải Phòng, 29 Dec 2026"
+          }
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/hai-phong-dien-dan-dau-tu-thuy-si-thang-6-2027-editorial.svg",
+          "alt": {
+            "vi": "Đồ họa dữ liệu gốc Verti, không phải ảnh sự kiện hoặc thí nghiệm: Hải Phòng tìm cơ hội kết nối đầu tư với Thụy Sĩ, hướng tới diễn đàn tháng 6/2027",
+            "en": "Original Verti editorial data graphic, not event or experiment imagery: Hai Phong explores Swiss investment links, with a forum proposed for June 2027"
+          },
+          "credit": "Original Verti editorial graphic; source Hội đồng nhân dân Hải Phòng, report on 28 December 2026 meeting. Not event or experiment imagery."
+        }
+      ]
+    },
+    {
       "slug": "riken-sony-cam-bien-tia-x-cmos-xep-chong-3d",
       "category": "future-research",
       "date": "2026-12-30",

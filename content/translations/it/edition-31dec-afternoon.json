@@ -1,0 +1,133 @@
+{
+  "xiaomi-robotics-2-gap-hop-20-gio": {
+    "title": "Xiaomi riferisce 3.294 scatole piegate in 20 ore: resta da verificare l’affidabilità dei robot versatili",
+    "summary": "Il 30 dicembre 2026 Xiaomi ha dichiarato che due robot con Xiaomi-Robotics-2 hanno piegato 3.294 scatole in 20 ore in una stazione della fabbrica di veicoli elettrici. Una valutazione distinta ha ottenuto il 54,2% di successo, non il 100%.",
+    "body": [
+      {
+        "heading": "Dalle dimostrazioni al funzionamento continuo",
+        "paragraphs": [
+          "Xiaomi descrive due robot autonomi impiegati nella stazione di piegatura, controllati da un modello di base robotico versatile. L’azienda riferisce di aver completato oltre 200 compiti in ambienti mai incontrati durante l’addestramento senza ulteriore messa a punto. Tale numero non è un tasso complessivo di successo."
+        ]
+      },
+      {
+        "heading": "Progresso e completamento sono misure diverse",
+        "paragraphs": [
+          "In una valutazione separata di 48 compiti aperti, ripetuti due volte ciascuno, il modello ha concluso con successo 52 prove su 96 (54,2%) con un progresso medio del 78,1%. Per sei compiti complessi, dopo la messa a punto con meno di due ore di dati per compito in media, Xiaomi riferisce un tasso medio di successo più che doppio rispetto ai due modelli di confronto. Non è una garanzia per tutti i compiti."
+        ]
+      },
+      {
+        "heading": "Cosa osservare",
+        "paragraphs": [
+          "La prova di 20 ore indica potenziale in una singola postazione, non affidabilità in tutte le fabbriche. Xiaomi non ha comunicato il numero degli interventi, i costi complessivi o il tasso di scatole difettose. Il rilascio pubblico del modello e i servizi API sono previsti, ma non confermati come disponibili integralmente. Occorrono verifiche indipendenti della ripetibilità, dei costi e del supporto umano."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafico editoriale originale Verti, non un’immagine dell’evento o dell’esperimento: Xiaomi riferisce 3.294 scatole piegate in 20 ore: resta da verificare l’affidabilità dei robot versatili"
+    ],
+    "referenceLabels": []
+  },
+  "hongik-cham-luong-tu-do-khong-cadmi": {
+    "title": "Punti quantici rossi senza cadmio: una resa ottica quasi del 100% non equivale all’efficienza elettrica",
+    "summary": "Un comunicato del 30 dicembre 2026 presenta uno studio dell’Università Hongik (Corea del Sud) pubblicato online il 13 ottobre. I punti quantici rossi hanno raggiunto una resa quantica di fotoluminescenza prossima al 100%, mentre un dispositivo elettrico prototipo ha raggiunto un’efficienza quantica esterna fino al 13,8%.",
+    "body": [
+      {
+        "heading": "Conversione del materiale e protezione superficiale",
+        "paragraphs": [
+          "I ricercatori hanno sostituito parte degli ioni d’argento con rame in nanocristalli preformati contenenti argento, indio, gallio e zolfo. Il nucleo convertito emette a 629 nm; gli strati di GaSx e ZnS restringono la larghezza spettrale a 37 nm e migliorano la stabilità durante prove termiche e con luce ultravioletta. L’abstract nel repository universitario descrive il meccanismo e i risultati."
+        ]
+      },
+      {
+        "heading": "Due misure da distinguere",
+        "paragraphs": [
+          "La resa quantica di fotoluminescenza prossima al 100% confronta i fotoni emessi con quelli assorbiti in condizioni di eccitazione ottica. Il diodo elettroluminescente prototipo usa un meccanismo diverso: ha raggiunto al massimo il 13,8% di efficienza quantica esterna e una luminanza di picco di 14.007 cd/m². Non si può confondere la resa ottica del materiale con l’efficienza elettrica del dispositivo."
+        ]
+      },
+      {
+        "heading": "Prospettive e limiti",
+        "paragraphs": [
+          "Gli emettitori senza cadmio potrebbero ampliare la scelta di materiali per schermi con un’elevata purezza del rosso. Sono risultati di laboratorio e di un prototipo, non schermi commerciali. L’articolo è apparso online il 13 ottobre 2026 ed è stato presentato il 30 dicembre; il DOI originale non si è aperto durante la verifica, ma l’abstract universitario conferma le cifre. Occorre valutare durata, prestazioni ad alta luminosità e riproducibilità in produzione."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafico editoriale originale Verti, non un’immagine dell’evento o dell’esperimento: Punti quantici rossi senza cadmio: una resa ottica quasi del 100% non equivale all’efficienza elettrica"
+    ],
+    "referenceLabels": [
+      "Comunicato editoriale Opto-Electronic Journals, 30/12/2026"
+    ]
+  },
+  "kaist-dien-cuc-vang-keo-dai-ba-lan": {
+    "title": "Elettrodi d’oro mantengono la conducibilità quando la lunghezza triplica",
+    "summary": "KAIST e POSTECH sviluppano un gel lavorabile sotto vuoto per interfacce elettroniche morbide con il corpo.",
+    "body": [
+      {
+        "heading": "Come funziona",
+        "paragraphs": [
+          "Il 30 dicembre il KAIST ha presentato una ricerca con POSTECH, pubblicata online il 17 dicembre su Nature Materials. Il gel, morbido come un tessuto biologico, contiene acqua e glicerolo; regioni idrofobiche limitano la perdita d’acqua durante la deposizione del metallo sotto vuoto. Dopo la deposizione, il gel conservava il 24,8% di acqua in peso. Pieghe microscopiche nello strato d’oro permettono alla resistenza elettrica di rimanere quasi costante passando da 1 a 3 cm (deformazione del 200%)."
+        ]
+      },
+      {
+        "heading": "Importanza e limiti",
+        "paragraphs": [
+          "Il gruppo ha misurato segnali cardiaci e muscolari sulla pelle e sperimentato nei ratti un sistema automatico di monitoraggio della vescica e stimolazione nervosa. Si tratta di dimostrazioni sperimentali, non dell’autorizzazione di un impianto né di produzione su larga scala. Durata, sicurezza, scalabilità ed efficacia nell’uomo devono ancora essere verificate."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafico editoriale originale Verti, non un’immagine dell’evento o dell’esperimento: Elettrodi d’oro mantengono la conducibilità quando la lunghezza triplica"
+    ],
+    "referenceLabels": [
+      "Nature Materials, 17 Dec 2026, indexed abstract",
+      "Journal article DOI"
+    ]
+  },
+  "han-quoc-them-luong-tu-hang-khong-vu-tru-quy-tang-truong": {
+    "title": "La Corea del Sud estende il fondo per la crescita al quantistico e all’aerospazio",
+    "summary": "Il Consiglio dei ministri ha approvato la modifica il 29 dicembre; per il 2027 il volume annuo complessivo previsto del fondo è di 40.000 miliardi di won.",
+    "body": [
+      {
+        "heading": "Ampliamento del perimetro",
+        "paragraphs": [
+          "Il 29 dicembre il governo sudcoreano ha approvato una modifica del decreto attuativo della legge sulla Korea Development Bank, portando da 12 a 14 i settori strategici ammissibili al National Growth Fund. Si aggiungono aerospazio e industria quantistica. Per quest’ultima, gli esempi comprendono calcolo, comunicazioni e sensori quantistici, nonché fornitori di materiali, componenti, attrezzature, sistemi e software correlati. Promulgazione ed entrata in vigore sono previste all’inizio di gennaio 2027."
+        ]
+      },
+      {
+        "heading": "Modello e limiti",
+        "paragraphs": [
+          "Il fondo combina investimenti e finanziamenti per favorire il passaggio dalla ricerca alla dimostrazione, alla produzione e al mercato. Il volume annuo complessivo dovrebbe salire da 30.000 a 40.000 miliardi di won dal 2027. Non si tratta di una somma riservata ai due nuovi settori, di un impegno di erogazione specifico o di un accordo internazionale. Occorrerà seguire i progetti effettivamente approvati, le condizioni di accesso e i finanziamenti erogati."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafico editoriale originale Verti, non un’immagine dell’evento o dell’esperimento: La Corea del Sud estende il fondo per la crescita al quantistico e all’aerospazio"
+    ],
+    "referenceLabels": [
+      "Earlier policy announcement, 10 Dec 2026"
+    ]
+  },
+  "hai-phong-dien-dan-dau-tu-thuy-si-thang-6-2027": {
+    "title": "Hải Phòng esplora contatti per gli investimenti con la Svizzera: ipotizzato un forum nel giugno 2027",
+    "summary": "Una delegazione del Consiglio popolare della città ha discusso di tecnologia e contatti tra imprese con l’ambasciatrice vietnamita in Svizzera.",
+    "body": [
+      {
+        "heading": "Un segnale preliminare",
+        "paragraphs": [
+          "Il 28 dicembre 2026, in Svizzera, una delegazione del Consiglio popolare di Hải Phòng, guidata da Lê Văn Hiệu, ha discusso con l’ambasciatrice vietnamita Châu Mai Anh di contatti tra imprese e promozione degli investimenti. L’ambasciatrice ha espresso l’auspicio di organizzare nel giugno 2027 un forum per presentare Hải Phòng alle imprese svizzere. Tra gli ambiti citati figurano l’alta tecnologia, l’innovazione e le possibili applicazioni dei rivestimenti al plasma per le navi. Il porto in acque profonde e il settore logistico di Hải Phòng offrono un contesto per valutare applicazioni industriali pertinenti."
+        ]
+      },
+      {
+        "heading": "Perché conta e cosa seguire",
+        "paragraphs": [
+          "È un segnale preliminare di promozione degli investimenti, non un progetto di trasferimento tecnologico o un contratto confermato. Da seguire: annuncio ufficiale del forum, programma, imprese e progetti partecipanti. Non risultano confermati una data precisa, una sede, un fornitore, un impegno finanziario o un contratto."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafico editoriale originale Verti, non un’immagine dell’evento o dell’esperimento: Hải Phòng esplora contatti per gli investimenti con la Svizzera: ipotizzato un forum nel giugno 2027"
+    ],
+    "referenceLabels": [
+      "Báo Hải Phòng, 29 Dec 2026"
+    ]
+  }
+}
