@@ -1,0 +1,19 @@
+{
+  "parent": "280e46fdbc51e0b42d219224ba1392b2ee800433",
+  "pages": [
+    "articles/thuy-si-luat-sang-che-2027-han-yeu-cau-tham-dinh/",
+    "en/articles/thuy-si-luat-sang-che-2027-han-yeu-cau-tham-dinh/",
+    "fr/articles/thuy-si-luat-sang-che-2027-han-yeu-cau-tham-dinh/",
+    "de/articles/thuy-si-luat-sang-che-2027-han-yeu-cau-tham-dinh/",
+    "it/articles/thuy-si-luat-sang-che-2027-han-yeu-cau-tham-dinh/",
+    "images/thuy-si-luat-sang-che-2027-han-yeu-cau-tham-dinh-editorial.png"
+  ],
+  "expected_sha256": {
+    "articles/thuy-si-luat-sang-che-2027-han-yeu-cau-tham-dinh/": "5d831e0c1de5dbabe007134ecec49de2448e9c33e3c2def612c44a628b1b5954",
+    "en/articles/thuy-si-luat-sang-che-2027-han-yeu-cau-tham-dinh/": "15de7f28bb24b1afc84b2ad2b4b266fc28c59f52b89175f0e4aaf897ad60a3e7",
+    "fr/articles/thuy-si-luat-sang-che-2027-han-yeu-cau-tham-dinh/": "a8b73336b0848933cfd9467d58c1102706f7e62100c2787c85414baffbeaacfd",
+    "de/articles/thuy-si-luat-sang-che-2027-han-yeu-cau-tham-dinh/": "53c0d5627391163d1ef2fd795af1b939b81815084efda9ff952a22203bda4fae",
+    "it/articles/thuy-si-luat-sang-che-2027-han-yeu-cau-tham-dinh/": "6ad90b4be977068e101f0bd699274b2eb4f5d9286c05075fc6fd1eee4d10445e",
+    "images/thuy-si-luat-sang-che-2027-han-yeu-cau-tham-dinh-editorial.png": "945dc19c9ef0d2569d159d6b458388c884e2ada50ac978cce2d7fed85a288959"
+  }
+}
