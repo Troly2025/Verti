@@ -1,0 +1,19 @@
+{
+  "parent": "9f2869f25a197b63d00cd505973a5980ddf04ca9",
+  "pages": [
+    "articles/staboo-nghe-an-chuan-bi-trao-chung-nhan-dau-tu-2027/",
+    "en/articles/staboo-nghe-an-chuan-bi-trao-chung-nhan-dau-tu-2027/",
+    "fr/articles/staboo-nghe-an-chuan-bi-trao-chung-nhan-dau-tu-2027/",
+    "de/articles/staboo-nghe-an-chuan-bi-trao-chung-nhan-dau-tu-2027/",
+    "it/articles/staboo-nghe-an-chuan-bi-trao-chung-nhan-dau-tu-2027/",
+    "images/staboo-nghe-an-chuan-bi-trao-chung-nhan-dau-tu-2027-editorial.svg"
+  ],
+  "expected_sha256": {
+    "articles/staboo-nghe-an-chuan-bi-trao-chung-nhan-dau-tu-2027/": "92334186c893ccfb82993cc17ffbfe824e5bef1723287306f4edd7a039077fdb",
+    "en/articles/staboo-nghe-an-chuan-bi-trao-chung-nhan-dau-tu-2027/": "8a7c4312e779add3daf0981d4a211207867e77109472864c1b8b58a0b9466ce3",
+    "fr/articles/staboo-nghe-an-chuan-bi-trao-chung-nhan-dau-tu-2027/": "57daea575527140a5d981f341a0b2846a05acc03b35616aac69598a55aa9c258",
+    "de/articles/staboo-nghe-an-chuan-bi-trao-chung-nhan-dau-tu-2027/": "6fb2f08dac8e9d66d14a8f4bd081f037b37fb78b39ddbe899e5fd88edab3e961",
+    "it/articles/staboo-nghe-an-chuan-bi-trao-chung-nhan-dau-tu-2027/": "1916d46b70856db40533cb3ea67a48cecc0fb4a9933f3a0dc2f6da54bbd9a999",
+    "images/staboo-nghe-an-chuan-bi-trao-chung-nhan-dau-tu-2027-editorial.svg": "1eadfac3c44630737ef522990a73a6c412b2344e35bcadc0bb2e897cd4691db0"
+  }
+}
