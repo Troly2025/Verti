@@ -1,0 +1,17 @@
+{
+  "parent": "c7dfe44a212806ec406a782abceb454f1873b586",
+  "pages": [
+    "articles/viet-nam-thi-diem-tin-dung-tai-san-tri-tue-vpbank-natif/",
+    "en/articles/viet-nam-thi-diem-tin-dung-tai-san-tri-tue-vpbank-natif/",
+    "fr/articles/viet-nam-thi-diem-tin-dung-tai-san-tri-tue-vpbank-natif/",
+    "de/articles/viet-nam-thi-diem-tin-dung-tai-san-tri-tue-vpbank-natif/",
+    "it/articles/viet-nam-thi-diem-tin-dung-tai-san-tri-tue-vpbank-natif/"
+  ],
+  "expected_sha256": {
+    "articles/viet-nam-thi-diem-tin-dung-tai-san-tri-tue-vpbank-natif/": "488426846d7dd5585ccf6f67fd2414198c56e4a0637c629a9ec27b4e6792ac1e",
+    "en/articles/viet-nam-thi-diem-tin-dung-tai-san-tri-tue-vpbank-natif/": "42d4f7db9e8bd2563c5981f8be7c0264148c0fdf6e0debd45f325fa0ab277f9d",
+    "fr/articles/viet-nam-thi-diem-tin-dung-tai-san-tri-tue-vpbank-natif/": "4fa821e3f021dc05d1d892adec6133456898d06406ff994b95679b5595519b02",
+    "de/articles/viet-nam-thi-diem-tin-dung-tai-san-tri-tue-vpbank-natif/": "d21a85378258a63259a9a4cf5a6c246455b1c007b51ad01bfdb6072d7108049b",
+    "it/articles/viet-nam-thi-diem-tin-dung-tai-san-tri-tue-vpbank-natif/": "e549b57c286b70297a332894ff07a238e48f04c71e44dd2b1d9a29ceaaf3de83"
+  }
+}
