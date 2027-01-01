@@ -1,6 +1,124 @@
 {
   "articles": [
     {
+      "slug": "thuy-si-luat-sang-che-2027-han-yeu-cau-tham-dinh",
+      "category": "wipo-news",
+      "date": "2027-01-01",
+      "originalSourceDate": "2027-01-01",
+      "status": "published",
+      "title": {
+        "vi": "Luật sáng chế mới của Thụy Sĩ: sáu tháng để yêu cầu thẩm định tính từ ngày nào?",
+        "en": "Swiss patent reform: which date starts the six-month examination clock?"
+      },
+      "summary": {
+        "vi": "Ngày 1/1/2027, Thụy Sĩ áp dụng luật sửa đổi. Cơ chế tra cứu mới, thẩm định theo lựa chọn và quy định chuyển tiếp làm thay đổi cách doanh nghiệp quản lý thời hạn và chi phí.",
+        "en": "The revised Swiss law took effect on 1 January 2027. Its search, examination choices and transitional arrangements change how applicants manage deadlines and costs."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Báo cáo tra cứu không phải quyết định cấp bằng",
+            "paragraphs": [
+              "Theo IPI, đơn theo chế độ mới có thể được thẩm định một phần hoặc đầy đủ. Tra cứu tình trạng kỹ thuật giúp người nộp đơn đánh giá khả năng tiếp tục; thẩm định một phần không kết luận tính mới và trình độ sáng tạo. Chỉ thẩm định đầy đủ mới xem xét thêm hai điều kiện đó. Không được suy từ một báo cáo được công bố rằng bằng đã qua thẩm định đầy đủ."
+            ]
+          },
+          {
+            "heading": "Mốc sáu tháng bắt đầu từ công bố của IPI",
+            "paragraphs": [
+              "Điều 58b quy định yêu cầu thẩm định trong vòng sáu tháng kể từ khi IPI công bố báo cáo tra cứu hoặc thông báo không lập báo cáo. Với đơn PCT thuộc Điều 135 ở giai đoạn quốc gia Thụy Sĩ, tính từ báo cáo bổ sung của IPI hoặc thông báo tương ứng, không từ ngày WIPO công bố đơn quốc tế. Bên thứ ba có thể yêu cầu thẩm định đầy đủ nhưng chỉ khi người nộp đơn yêu cầu thẩm định một phần đúng hạn. Bên thứ ba không trở thành một bên trong thủ tục. Cơ chế này khác với việc kháng cáo một quyết định cấp bằng."
+            ]
+          },
+          {
+            "heading": "Chi phí: so sánh trên cùng phạm vi",
+            "paragraphs": [
+              "IPI nêu phí nộp đơn thông thường 200 CHF (bao gồm 15 yêu cầu bảo hộ), phí tra cứu 500 CHF, phí thẩm định một phần 400 CHF, và thêm 300 CHF nếu yêu cầu thẩm định đầy đủ. Cộng ba khoản cơ bản là 1.100 CHF, hoặc 1.400 CHF nếu chọn thẩm định đầy đủ. Đây là phép cộng minh họa, không phải toàn bộ chi phí sở hữu bằng: chưa tính phí duy trì, yêu cầu bảo hộ vượt số lượng, tư vấn hay các khoản phát sinh. Một số hồ sơ chuyển tiếp chưa trả phí thẩm định có phí tra cứu 400 CHF."
+            ]
+          },
+          {
+            "heading": "Hồ sơ chuyển tiếp: đừng lấy 1/4 làm hạn chung",
+            "paragraphs": [
+              "Đơn chờ mà chưa trả phí thẩm định thường sang chế độ mới. Đơn đã trả phí trước 1/1/2027 và không bị đình hoãn có thể tiếp tục theo luật cũ. Chủ đơn thuộc nhóm ngoại lệ có thể yêu cầu chuyển sang chế độ mới chậm nhất ngày 1/4/2027 hoặc trước khi kết thúc thẩm định nếu IPI báo mốc sớm hơn. Các thông báo còn hiệu lực không tự mất hiệu lực. Cổng nộp đơn trực tuyến mới dự kiến từ 7/1, không phải ngày hiệu lực luật."
+            ]
+          },
+          {
+            "heading": "Việc cần theo dõi",
+            "paragraphs": [
+              "Đối với doanh nghiệp Việt Nam quan tâm bảo hộ tại Thụy Sĩ, hãy kiểm tra loại đơn, chế độ đang áp dụng, mốc công bố của chính IPI và hồ sơ phí. Thời hạn sáu tháng thuộc thủ tục quốc gia Thụy Sĩ, không phải quy tắc PCT toàn cầu. Điều 46a loại trừ cơ chế tiếp tục thủ tục thông thường nếu bỏ lỡ hạn Điều 58b(3); không nên tự tính hạn cho một hồ sơ cụ thể nếu chưa kiểm đầy đủ."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "A search report is not a grant",
+            "paragraphs": [
+              "Under the new Swiss procedure, the search gives applicants information on prior art. Partial examination does not determine novelty or inventive step; full examination additionally assesses those two requirements. Publication of a search report therefore does not establish that a Swiss patent has passed full substantive examination."
+            ]
+          },
+          {
+            "heading": "The six-month period runs from IPI publication",
+            "paragraphs": [
+              "Article 58b requires the examination request within six months of the IPI publishing its search report or notice that no report will be prepared. For relevant PCT applications in the Swiss national phase under Article 135, the starting point is the IPI supplementary report or corresponding notice, not WIPO international publication. A third party can seek full examination only if the applicant requests partial examination on time; third parties do not become parties to the proceedings. This is distinct from an appeal against a grant."
+            ]
+          },
+          {
+            "heading": "Comparing official fees on the same basis",
+            "paragraphs": [
+              "IPI identifies a CHF 200 filing fee covering 15 claims, CHF 500 for the search and CHF 400 for partial examination. An additional CHF 300 covers full examination. These components total CHF 1,100 or CHF 1,400, respectively. The illustrative totals exclude renewals, excess claims, advisers and other charges. Some transitional applications without a paid examination fee have a CHF 400 search fee."
+            ]
+          },
+          {
+            "heading": "Transition is not a universal April deadline",
+            "paragraphs": [
+              "Most pending applications with no examination fee paid move to the new regime. Applications whose examination fee was paid before 1 January 2027 and were not suspended can remain under the old rules. Eligible applicants can opt in by 1 April 2027, or before an earlier notified completion of examination. Existing valid notices should not be ignored. The new online filing service opens 7 January; the law is already in force."
+            ]
+          },
+          {
+            "heading": "What applicants should check next",
+            "paragraphs": [
+              "Vietnamese businesses considering protection in Switzerland should identify the application category, applicable regime, actual IPI publication date and fee records. The six-month rule is Swiss national procedure, not a universal PCT deadline. Article 46a excludes ordinary further processing for missing Article 58b(3)'s time limit; check a particular file rather than applying these general examples mechanically."
+            ]
+          }
+        ]
+      },
+      "source": {
+        "name": "Swiss Federal Institute of Intellectual Property – reform FAQ",
+        "url": "https://www.ige.ch/en/protecting-your-ip/patents/apply-in-switzerland/patent-law-2027"
+      },
+      "references": [
+        {
+          "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/oc/2026/232/fr/pdf-a/fedlex-data-admin-ch-eli-oc-2026-232-fr-pdf-a.pdf#page=8",
+          "label": {
+            "vi": "Luật sáng chế Thụy Sĩ, Điều 58b, 59c, 150",
+            "en": "Swiss Patent Act, Arts 58b, 59c, 150"
+          }
+        },
+        {
+          "url": "https://www.ige.ch/en/protecting-your-ip/patents/apply-in-switzerland/substantive-examination/full-examination",
+          "label": {
+            "vi": "IPI: thẩm định đầy đủ",
+            "en": "IPI: full examination"
+          }
+        },
+        {
+          "url": "https://www.ige.ch/en/protecting-your-ip/patents/apply-in-switzerland/the-application-procedure/filing-an-application",
+          "label": {
+            "vi": "IPI: nộp đơn sáng chế",
+            "en": "IPI: filing an application"
+          }
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/thuy-si-luat-sang-che-2027-han-yeu-cau-tham-dinh-editorial.png",
+          "alt": {
+            "vi": "Sơ đồ Verti gốc: hạn yêu cầu thẩm định và chi phí minh họa của Thụy Sĩ, 2027",
+            "en": "Original Verti diagram: Swiss examination request clock and illustrative 2027 fees"
+          },
+          "credit": "Original Verti editorial diagram based on cited IPI and federal law; not a photograph."
+        }
+      ]
+    },
+    {
       "slug": "wipo-nice-locarno-2027-hieu-luc-phan-loai",
       "category": "wipo-news",
       "date": "2027-01-01",
