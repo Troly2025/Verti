@@ -902,7 +902,7 @@
           {
             "heading": "Đòn bẩy vốn không phải số tiền đã giải ngân",
             "paragraphs": [
-              "Theo thông báo của Bộ ngày 29/12, NATIF đã lựa chọn 18 dự án trong quý IV/2026, với kinh phí hỗ trợ khoảng 145 tỷ đồng và vốn đầu tư doanh nghiệp khoảng 3.600 tỷ đồng. Tỷ lệ xấp xỉ 25 lần là quan hệ giữa hai giá trị được công bố, không phải tỷ lệ lợi nhuận hoặc số tiền đã được giải ngân. Tại sự kiện ngày 30/12, Quỹ công bố hợp tác với VPBank, BIDV, HDBank, đồng thời nêu bốn doanh nghiệp được hỗ trợ lãi suất."
+              "Theo báo cáo của Bộ và Cổng thông tin Chính phủ, NATIF đã lựa chọn 18 dự án trong quý IV/2026, với tổng kinh phí hỗ trợ lãi suất khoảng 145 tỷ đồng trong giai đoạn 2026–2031; dự kiến huy động khoảng 3.600 tỷ đồng vốn đầu tư của doanh nghiệp. Tỷ lệ khoảng 25 lần so sánh các khoản dự kiến, không phải lợi nhuận, tiền đã giải ngân hoặc giá trị khoản vay của thí điểm sở hữu trí tuệ. Ngày 30/12, Quỹ công bố hợp tác với VPBank, BIDV và HDBank, đồng thời nêu bốn doanh nghiệp được hỗ trợ lãi suất."
             ]
           },
           {
@@ -928,7 +928,7 @@
           {
             "heading": "Leverage is not disbursement",
             "paragraphs": [
-              "The ministry's 29 December announcement states that NATIF selected 18 projects in the fourth quarter of 2026, with approximately VND145 billion in support and VND3.6 trillion in enterprise investment. The roughly 25-fold ratio compares those announced amounts; it is neither a return on investment nor verified disbursement. On 30 December the fund announced cooperation with VPBank, BIDV and HDBank, and identified four companies receiving interest support."
+              "Ministry and Government reports state that NATIF selected 18 projects in Q4 2026, with approximately VND 145 billion in planned interest support over 2026–2031, expected to mobilise around VND 3.6 trillion in business investment. The roughly 25-fold ratio compares announced estimates; it is not a return on investment, verified payment or the value of the separate IP-backed lending pilot. On 30 December the fund announced cooperation with VPBank, BIDV and HDBank, and identified four interest-support beneficiaries."
             ]
           },
           {
@@ -947,8 +947,8 @@
         {
           "url": "https://mst.gov.vn/bo-khcn-cong-bo-hai-giai-phap-tai-chinh-moi-cho-doanh-nghiep-vao-ngay-30-12-197261229154205538.htm",
           "label": {
-            "vi": "MOST 29 December 2026",
-            "en": "MOST 29 December 2026"
+            "vi": "MOST - thông báo trước sự kiện",
+            "en": "MOST - pre-event announcement"
           }
         },
         {
@@ -956,6 +956,13 @@
           "label": {
             "vi": "IP Viet Nam 31 December 2026",
             "en": "IP Viet Nam 31 December 2026"
+          }
+        },
+        {
+          "url": "https://baochinhphu.vn/lan-dau-thi-diem-cho-vay-dua-tren-quyen-so-huu-tri-tue-102261230143441855.htm",
+          "label": {
+            "vi": "Cổng thông tin Chính phủ, 30/12/2026",
+            "en": "Government portal, 30 December 2026"
           }
         }
       ],
