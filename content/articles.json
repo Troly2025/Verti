@@ -1,6 +1,693 @@
 {
   "articles": [
     {
+      "slug": "banyan-ai-tra-cuu-125000-bien-du-lieu",
+      "category": "frontier-tech",
+      "date": "2027-01-02",
+      "originalSourceDate": "2026-12-31",
+      "source": {
+        "name": "Hugging Face",
+        "url": "https://huggingface.co/blog/agentic-resource-discovery"
+      },
+      "references": [
+        {
+          "url": "https://agenticresourcediscovery.org/spec/",
+          "label": {
+            "vi": "ARD 1.0 specification",
+            "en": "ARD 1.0 specification"
+          }
+        },
+        {
+          "url": "https://huggingface.co/spaces/huggingface/banyan-search",
+          "label": {
+            "vi": "Banyan Search",
+            "en": "Banyan Search"
+          }
+        }
+      ],
+      "status": "published",
+      "title": {
+        "vi": "Banyan: tìm số liệu gốc thay vì để AI đoán nguồn",
+        "en": "Banyan: finding official data rather than guessing its source"
+      },
+      "summary": {
+        "vi": "Danh mục hơn 125.000 biến dữ liệu công khai giúp tác nhân xác định nơi lấy số liệu và điều kiện sử dụng.",
+        "en": "A catalogue of over 125,000 public variables helps agents discover publishers and understand data context."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Điều mới",
+            "paragraphs": [
+              "Ngày 31/12/2026, Hugging Face công bố Banyan trên nền giao thức khám phá tài nguyên tác nhân ARD 1.0 và định dạng tri thức mở OKF. Danh mục mô tả hơn 125.000 biến, gồm dữ liệu của các cơ quan thống kê, SEC, Eurostat và Ngân hàng Thế giới. Công cụ hướng tác nhân tới đơn vị công bố gốc, không thay thế bảng số liệu của đơn vị đó."
+            ]
+          },
+          {
+            "heading": "Vì sao quan trọng",
+            "paragraphs": [
+              "Trong phép thử nội bộ của nhà phát triển trên 18 câu hỏi nhiều bước, thời gian trung bình giảm 65%, từ 130,8 xuống 45,9 giây; chi phí suy luận trung bình giảm 50%, từ 4,30 xuống 2,15 cent Mỹ. Ý nghĩa là siêu dữ liệu có cấu trúc có thể giảm công tìm kiếm nguồn và cách diễn giải."
+            ]
+          },
+          {
+            "heading": "Giới hạn",
+            "paragraphs": [
+              "Mười tám câu hỏi chưa đại diện cho mọi nhu cầu thống kê. Các tỷ lệ do nhà phát triển báo cáo, không là cam kết tiết kiệm phổ quát hay bảo đảm mọi số liệu đều chính xác. Chưa có bằng chứng nền tảng đã tích hợp tại Việt Nam."
+            ]
+          },
+          {
+            "heading": "Điều cần theo dõi tiếp",
+            "paragraphs": [
+              "Theo dõi kiểm toán độc lập, danh mục mở rộng, việc ghi nhận nguồn nhất quán và khả năng đối chiếu phiên bản, đơn vị, thời kỳ số liệu trong năm 2027."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What is new",
+            "paragraphs": [
+              "On 31 December 2026, Hugging Face announced Banyan, built on Agentic Resource Discovery (ARD) 1.0 and the Open Knowledge Format (OKF). Its catalogue describes over 125,000 variables, including data from statistical offices, the SEC, Eurostat and the World Bank. Agents are directed to original publishers rather than a substitute copy of their tables."
+            ]
+          },
+          {
+            "heading": "Why it matters",
+            "paragraphs": [
+              "Developer tests on 18 multi-step questions reported a 65% reduction in average elapsed time, from 130.8 to 45.9 seconds, and a 50% reduction in mean inference cost, from 4.30 to 2.15 US cents. Structured metadata may reduce the effort required to locate and interpret unfamiliar data."
+            ]
+          },
+          {
+            "heading": "Limits",
+            "paragraphs": [
+              "Eighteen questions cannot represent every statistical need. These are developer-reported results, not guaranteed savings or accuracy. No Vietnamese integration is established."
+            ]
+          },
+          {
+            "heading": "What to watch",
+            "paragraphs": [
+              "In 2027, watch for independent audits, broader coverage, consistent source attribution and checks of data versions, units and reporting periods."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/banyan-ai-tra-cuu-125000-bien-du-lieu-editorial.png",
+          "alt": {
+            "vi": "Sơ đồ dữ liệu biên tập Verti: Banyan: tìm số liệu gốc thay vì để AI đoán nguồn",
+            "en": "Original Verti editorial diagram: Banyan: finding official data rather than guessing its source"
+          },
+          "credit": "Original Verti editorial data diagram based on cited sources; not a photograph."
+        }
+      ]
+    },
+    {
+      "slug": "huawei-2027-ha-tang-ai-chuoi-cung-ung",
+      "category": "frontier-tech",
+      "date": "2027-01-02",
+      "originalSourceDate": "2026-12-30",
+      "source": {
+        "name": "Huawei official New Year message",
+        "url": "https://www.huawei.com/en/special-release/new-year-message-2027"
+      },
+      "references": [],
+      "status": "published",
+      "title": {
+        "vi": "Huawei năm 2027: hạ tầng AI và nguồn cung bán dẫn trở thành ưu tiên",
+        "en": "Huawei’s 2027 strategy prioritizes AI infrastructure and semiconductor supply"
+      },
+      "summary": {
+        "vi": "Thông điệp chiến lược cho thấy trọng tâm là khả năng cung ứng và doanh thu phần cứng, không phải công bố một chip mới.",
+        "en": "The company’s New Year message emphasizes supply resilience and hardware revenues rather than a new chip launch."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Điều mới",
+            "paragraphs": [
+              "Trong thông điệp năm mới 2027 được đưa tin ngày 30/12/2026, Chủ tịch luân phiên Huawei Từ Trực Quân nhấn mạnh đầu tư nguồn lực vào hạ tầng tính toán AI, chiến lược phần cứng và hợp tác nhà cung cấp. Theo công ty, hệ thống Atlas 950 đã bắt đầu phục vụ doanh nghiệp Internet và phòng nghiên cứu mô hình ở quy mô lớn."
+            ]
+          },
+          {
+            "heading": "Vì sao quan trọng",
+            "paragraphs": [
+              "Hạ tầng AI không chỉ cần chip xử lý mà còn cần nguồn cung thiết bị, vật liệu, mạng và phần mềm tương thích ổn định. Huawei cảnh báo tình trạng khan hiếm tiến trình, thiết bị và vật liệu bán dẫn tiên tiến còn kéo dài. Với doanh nghiệp công nghiệp, giảm nguy cơ chậm nguồn cung có thể quan trọng không kém hiệu năng thiết kế."
+            ]
+          },
+          {
+            "heading": "Giới hạn",
+            "paragraphs": [
+              "Đây là định hướng do doanh nghiệp tự công bố. Chưa có số lượng Atlas 950 giao thực tế được kiểm chứng độc lập, cam kết đầu tư vốn mới định lượng hay kết quả hiệu năng độc lập trong thông điệp. Không coi đây là đột phá chip mới."
+            ]
+          },
+          {
+            "heading": "Điều cần theo dõi tiếp",
+            "paragraphs": [
+              "Theo dõi các hợp đồng nhà cung cấp, số hệ thống thực tế được triển khai, tính tương thích phần mềm và số liệu tài chính công bố trong năm 2027."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What is new",
+            "paragraphs": [
+              "In Huawei’s 2027 New Year message, reported on 30 December 2026, rotating chairman Eric Xu prioritizes computing infrastructure, hardware and supplier cooperation. The company says Atlas 950 systems have begun serving internet companies and model labs at scale."
+            ]
+          },
+          {
+            "heading": "Why it matters",
+            "paragraphs": [
+              "AI infrastructure depends not only on computing chips but also on stable equipment, materials, networking and software compatibility. Huawei warns that advanced semiconductor processes, equipment and materials will remain scarce. For industrial companies, avoiding supply delays can matter as much as design performance."
+            ]
+          },
+          {
+            "heading": "Limits",
+            "paragraphs": [
+              "This is a corporate strategy statement. It supplies no independently verified Atlas 950 shipment volumes, quantified new capital commitment or independent performance results. It should not be read as a new chip breakthrough."
+            ]
+          },
+          {
+            "heading": "What to watch",
+            "paragraphs": [
+              "Watch for supplier contracts, actual deployments, software compatibility and published financial data during 2027."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/huawei-2027-ha-tang-ai-chuoi-cung-ung-editorial.png",
+          "alt": {
+            "vi": "Sơ đồ dữ liệu biên tập Verti: Huawei năm 2027: hạ tầng AI và nguồn cung bán dẫn trở thành ưu tiên",
+            "en": "Original Verti editorial diagram: Huawei’s 2027 strategy prioritizes AI infrastructure and semiconductor supply"
+          },
+          "credit": "Original Verti editorial data diagram based on cited sources; not a photograph."
+        }
+      ]
+    },
+    {
+      "slug": "optix-lich-hoi-thao-nghien-cuu-khong-gian-2027",
+      "category": "frontier-tech",
+      "date": "2027-01-02",
+      "originalSourceDate": "2026-12-09",
+      "source": {
+        "name": "DARPA official event notice",
+        "url": "https://www.darpa.mil/events/2027/proposers-day-optix"
+      },
+      "references": [],
+      "status": "published",
+      "title": {
+        "vi": "OPTIX: lịch hội thảo nghiên cứu ngày 14/1/2027 tại Hoa Kỳ",
+        "en": "OPTIX: research workshop scheduled for 14 January 2027 in the United States"
+      },
+      "summary": {
+        "vi": "Lịch chính thức nêu hạn đăng ký 6/1 và sự kiện trực tiếp 14/1; đây chưa phải kết quả nghiên cứu hay thông báo cấp tài trợ.",
+        "en": "The official notice lists a 6 January registration deadline and 14 January meeting; neither establishes a research result or award."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Điều mới",
+            "paragraphs": [
+              "DARPA đăng thông báo sự kiện DARPA-SN-27-06 ngày 9/12/2026. Trang chính thức ghi hạn đăng ký 6/1/2027, chưa nêu giờ đóng, và hội thảo trực tiếp từ 08:00 đến 16:00 giờ miền Đông Hoa Kỳ ngày 14/1/2027 tại Executive Conference Center, Arlington, Virginia."
+            ]
+          },
+          {
+            "heading": "Vì sao quan trọng",
+            "paragraphs": [
+              "Đây là một mốc theo dõi chính sách nghiên cứu công khai liên quan đến năng lượng mặt trời trong không gian. Sự kiện dự kiến giới thiệu chương trình và giải đáp câu hỏi; không đồng nghĩa đã có công nghệ thương mại hay ngân sách trao cho tổ chức cụ thể."
+            ]
+          },
+          {
+            "heading": "Giới hạn",
+            "paragraphs": [
+              "DARPA là cơ quan nghiên cứu quốc phòng Hoa Kỳ. Bài chỉ đưa tin lịch và ý nghĩa nghiên cứu dân sự chung, không trình bày hướng dẫn kỹ thuật. Chưa xác minh hồ sơ gọi đề xuất đầy đủ, khả năng tham gia của tổ chức Việt Nam hoặc kết quả tài trợ."
+            ]
+          },
+          {
+            "heading": "Điều cần theo dõi tiếp",
+            "paragraphs": [
+              "Cần theo dõi thông báo chính thức về việc thay đổi lịch và các công bố công khai sau hội thảo. Không coi mốc đăng ký là hạn nộp đề xuất nghiên cứu."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What is new",
+            "paragraphs": [
+              "DARPA published event notice DARPA-SN-27-06 on 9 December 2026. The official page lists a registration deadline of 6 January 2027 with no specific cutoff time and an in-person meeting on 14 January, 08:00–16:00 US Eastern time, at the Executive Conference Center in Arlington, Virginia."
+            ]
+          },
+          {
+            "heading": "Why it matters",
+            "paragraphs": [
+              "This is a public research-policy milestone concerning solar energy in space. The event is intended to present the programme and gather questions; it does not establish a commercial product or an award to a particular organization."
+            ]
+          },
+          {
+            "heading": "Limits",
+            "paragraphs": [
+              "DARPA is a US defense research agency. This article reports only public scheduling and general civilian research relevance, not technical guidance. The full solicitation, eligibility of Vietnamese institutions and award outcomes have not been verified."
+            ]
+          },
+          {
+            "heading": "What to watch",
+            "paragraphs": [
+              "Watch official announcements for schedule changes and subsequent public disclosures. Do not confuse event registration with a proposal submission deadline."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/optix-lich-hoi-thao-nghien-cuu-khong-gian-2027-editorial.png",
+          "alt": {
+            "vi": "Sơ đồ dữ liệu biên tập Verti: OPTIX: lịch hội thảo nghiên cứu ngày 14/1/2027 tại Hoa Kỳ",
+            "en": "Original Verti editorial diagram: OPTIX: research workshop scheduled for 14 January 2027 in the United States"
+          },
+          "credit": "Original Verti editorial data diagram based on cited sources; not a photograph."
+        }
+      ]
+    },
+    {
+      "slug": "personalosworld-ai-ca-nhan-nhieu-phien",
+      "category": "frontier-tech",
+      "date": "2027-01-02",
+      "originalSourceDate": "2026-12-31",
+      "source": {
+        "name": "PersonalOSWorld arXiv",
+        "url": "https://arxiv.org/html/2612.51073v1"
+      },
+      "references": [],
+      "status": "published",
+      "title": {
+        "vi": "PersonalOSWorld: vì sao trợ lý AI vẫn vướng công việc kéo dài nhiều phiên?",
+        "en": "PersonalOSWorld: why do personal AI agents still struggle across sessions?"
+      },
+      "summary": {
+        "vi": "Hoàn thành từng bước chưa đồng nghĩa với hoàn thành nhiệm vụ cho người dùng.",
+        "en": "Completing individual steps does not necessarily mean finishing the user’s job."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Điều mới",
+            "paragraphs": [
+              "Ngày 31/12/2026, nhóm Đại học Thanh Hoa giới thiệu PersonalOSWorld, bộ chuẩn 102 nhiệm vụ trải qua 4–8 phiên trong 46 môi trường đời sống cá nhân mô phỏng, có giao diện ứng dụng thật. Trong tám mô hình được thử, hệ thống đạt kết quả tốt nhất ghi nhận tỷ lệ qua các bước thành phần 64,7% và tỷ lệ hoàn thành toàn bộ nhiệm vụ 24,5% dưới quy tắc cấp quyền và an toàn nghiêm ngặt."
+            ]
+          },
+          {
+            "heading": "Vì sao quan trọng",
+            "paragraphs": [
+              "Sự chênh lệch phản ánh khó khăn khi phải nối các bước qua thời gian: giữ đúng bối cảnh, cập nhật trạng thái và tuân thủ quyền của người dùng. Một hệ thống hoàn thành nhiều bước vẫn có thể không hoàn thành công việc cuối cùng nếu quên ràng buộc hoặc bỏ sót bước sau."
+            ]
+          },
+          {
+            "heading": "Giới hạn",
+            "paragraphs": [
+              "Đây là bản thảo trước phản biện với người dùng mô phỏng, không phải đánh giá mọi trợ lý thương mại hay mọi tình huống cá nhân. Hai tỷ lệ dùng hai mức đánh giá khác nhau, không phải một phép đo tốc độ hay mức độ hài lòng."
+            ]
+          },
+          {
+            "heading": "Điều cần theo dõi tiếp",
+            "paragraphs": [
+              "Cần theo dõi thử nghiệm độc lập, khả năng tiếp tục sau gián đoạn và hoàn thành trọn vẹn công việc mà không hành động trái quyền."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What is new",
+            "paragraphs": [
+              "On 31 December 2026, Tsinghua researchers introduced PersonalOSWorld: 102 tasks spanning four to eight sessions in 46 simulated personal worlds, with real application interfaces. Of eight tested models, the strongest achieved a 64.7% subtask pass rate and a 24.5% full-task pass rate under strict authorization and safety rules."
+            ]
+          },
+          {
+            "heading": "Why it matters",
+            "paragraphs": [
+              "The gap illustrates the difficulty of connecting work over time: retaining relevant context, tracking changing state and respecting the user’s permissions. An agent can complete many steps yet fail to deliver if it forgets a constraint or misses a subsequent action."
+            ]
+          },
+          {
+            "heading": "Limits",
+            "paragraphs": [
+              "This is a preprint with simulated users, not a census of commercial assistants or personal situations. The percentages refer to different evaluation levels, not speed or satisfaction scores."
+            ]
+          },
+          {
+            "heading": "What to watch",
+            "paragraphs": [
+              "Look for independent trials, reliable resumption after interruptions and completion without unauthorized actions."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/personalosworld-ai-ca-nhan-nhieu-phien-editorial.png",
+          "alt": {
+            "vi": "Sơ đồ dữ liệu biên tập Verti: PersonalOSWorld: vì sao trợ lý AI vẫn vướng công việc kéo dài nhiều phiên?",
+            "en": "Original Verti editorial diagram: PersonalOSWorld: why do personal AI agents still struggle across sessions?"
+          },
+          "credit": "Original Verti editorial data diagram based on cited sources; not a photograph."
+        }
+      ]
+    },
+    {
+      "slug": "robust-rsi-diem-ai-va-loi-huan-luyen",
+      "category": "frontier-tech",
+      "date": "2027-01-02",
+      "originalSourceDate": "2026-12-31",
+      "source": {
+        "name": "Robust-RSI arXiv",
+        "url": "https://arxiv.org/html/2612.50976v1"
+      },
+      "references": [
+        {
+          "url": "https://github.com/SAIL-Research-Lab/Robust-RSI",
+          "label": {
+            "vi": "Research repository",
+            "en": "Research repository"
+          }
+        }
+      ],
+      "status": "published",
+      "title": {
+        "vi": "Robust-RSI: điểm AI tăng nhưng phần mềm huấn luyện có thể kém đi",
+        "en": "Robust-RSI: higher AI scores can hide weaker training software"
+      },
+      "summary": {
+        "vi": "Một phép thử mới cho thấy tăng điểm không đồng nghĩa với giữ được các bản sửa lỗi.",
+        "en": "A new benchmark separates model improvement from the preservation of valid repairs."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Điều mới",
+            "paragraphs": [
+              "Ngày 31/12/2026, nhóm nghiên cứu gồm Đại học Giao thông Thượng Hải, Shanghai AI Lab và UC Berkeley công bố Robust-RSI, bộ chuẩn gồm 116 môi trường huấn luyện thực thi được. Với 10 lỗi được chủ động cài vào quy trình, tăng ngân sách lượt thử từ 0 lên 10 làm điểm trung bình trên tập kiểm thử riêng tăng 14,9 điểm, trong khi tỷ lệ lỗi được sửa giảm từ 89,5% xuống 75,3%."
+            ]
+          },
+          {
+            "heading": "Vì sao quan trọng",
+            "paragraphs": [
+              "Đây là sự khác nhau giữa cải thiện kết quả và bảo đảm chất lượng quy trình. Một mô hình mới đạt điểm cao hơn có thể thừa hưởng lỗi của phiên bản trước, hoặc bỏ mất bản sửa từng có. Vì thế, lựa chọn theo một chỉ số duy nhất chưa đủ để bảo đảm hệ thống tự cải thiện đáng tin cậy."
+            ]
+          },
+          {
+            "heading": "Giới hạn",
+            "paragraphs": [
+              "Đây là bản thảo trước phản biện, thử nghiệm trên ba hệ thống tác nhân và các lỗi được đưa vào có chủ đích. Không thể suy rộng thành kết luận mọi công cụ AI đều suy giảm hay AI có thể tự nâng trí tuệ vô hạn."
+            ]
+          },
+          {
+            "heading": "Điều cần theo dõi tiếp",
+            "paragraphs": [
+              "Theo dõi kiểm chứng độc lập năm 2027, việc giữ bản sửa qua nhiều vòng thí nghiệm và các phép kiểm trên quy trình huấn luyện lớn hơn."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What is new",
+            "paragraphs": [
+              "On 31 December 2026, researchers including Shanghai Jiao Tong University, Shanghai AI Lab and UC Berkeley introduced Robust-RSI, comprising 116 executable training environments. With ten injected faults, moving the trial budget from zero to ten raised the mean held-out score by 14.9 points, while the repair rate fell from 89.5% to 75.3%."
+            ]
+          },
+          {
+            "heading": "Why it matters",
+            "paragraphs": [
+              "A better outcome is not necessarily a healthier process. A higher-scoring model may inherit defects from an earlier version or lose repairs that once worked. Ranking candidates by one aggregate metric is therefore insufficient evidence of dependable self-improvement."
+            ]
+          },
+          {
+            "heading": "Limits",
+            "paragraphs": [
+              "The preprint involves three agent systems and deliberately injected faults. It does not show that every AI tool deteriorates or that intelligence can grow without limit."
+            ]
+          },
+          {
+            "heading": "What to watch",
+            "paragraphs": [
+              "Watch for independent replication in 2027, preservation of repairs across iterations and testing on larger training pipelines."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/robust-rsi-diem-ai-va-loi-huan-luyen-editorial.png",
+          "alt": {
+            "vi": "Sơ đồ dữ liệu biên tập Verti: Robust-RSI: điểm AI tăng nhưng phần mềm huấn luyện có thể kém đi",
+            "en": "Original Verti editorial diagram: Robust-RSI: higher AI scores can hide weaker training software"
+          },
+          "credit": "Original Verti editorial data diagram based on cited sources; not a photograph."
+        }
+      ]
+    },
+    {
+      "slug": "toronto-ai-mo-phong-vat-ly-tu-video",
+      "category": "frontier-tech",
+      "date": "2027-01-02",
+      "originalSourceDate": "2026-12-31",
+      "source": {
+        "name": "University of Toronto arXiv",
+        "url": "https://arxiv.org/html/2612.51061v1"
+      },
+      "references": [],
+      "status": "published",
+      "title": {
+        "vi": "AI học từ chuyển động thật để chỉnh mô hình vật lý: kết quả Toronto nói gì?",
+        "en": "AI learns from real motion to revise physical models: what did Toronto show?"
+      },
+      "summary": {
+        "vi": "Một nghiên cứu thiết kế trình mô phỏng có thể sửa đổi dựa trên video robot thật, nhưng chưa tự làm thí nghiệm vật lý.",
+        "en": "Researchers evolved an editable simulator from real robot videos; autonomous physical experiments remain unproven."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Điều mới",
+            "paragraphs": [
+              "Ngày 31/12/2026, nhóm Đại học Toronto báo cáo gần 10.000 giờ tác nhân để cải thiện trình mô phỏng dựa trên video chuyển động robot. Hệ thống vượt hai trình mô phỏng thông thường trong 16/20 thí nghiệm phòng thí nghiệm đã công bố được dùng để so sánh. Nhóm còn kiểm thử điều khiển robot qua 40 nhiệm vụ trong trình mô phỏng."
+            ]
+          },
+          {
+            "heading": "Vì sao quan trọng",
+            "paragraphs": [
+              "Mô hình vật lý thể hiện bằng mã có thể tạo ra giả thuyết kiểm tra được về chuyển động, thay vì chỉ tạo video trông hợp lý. Đây là hướng đáng theo dõi cho robot công nghiệp và bản sao số dân sự, nơi sai số dự đoán cần được giải thích trước khi sử dụng thực tế."
+            ]
+          },
+          {
+            "heading": "Giới hạn",
+            "paragraphs": [
+              "Kết quả là bản thảo trước phản biện; các bộ giải dựa trên cơ học đã biết, tác nhân chưa tự thực hiện thí nghiệm vật lý. Bốn mươi nhiệm vụ là thử nghiệm trong mô phỏng, không phải 40 ứng dụng robot thật. Số giờ tác nhân không đồng nghĩa với chi phí kinh tế đã xác minh."
+            ]
+          },
+          {
+            "heading": "Điều cần theo dõi tiếp",
+            "paragraphs": [
+              "Theo dõi kiểm chứng độc lập, sai số trên tình huống thực tế chưa từng gặp, chi phí tính toán và thử nghiệm robot thật trong 2027–2028."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What is new",
+            "paragraphs": [
+              "On 31 December 2026, University of Toronto researchers reported nearly 10,000 agent-hours of simulator refinement using recorded robot motion. The resulting system outperformed two conventional simulators on 16 of 20 published lab experiments in their comparison. Robot control was also evaluated on 40 tasks within the simulator."
+            ]
+          },
+          {
+            "heading": "Why it matters",
+            "paragraphs": [
+              "A code-based physical model can express testable hypotheses about motion rather than merely produce plausible images. This is worth following for civilian industrial robotics and digital twins, where prediction errors need explanation before practical use."
+            ]
+          },
+          {
+            "heading": "Limits",
+            "paragraphs": [
+              "The work is a preprint. Its solvers draw on known mechanics and the agents have not conducted physical experiments themselves. The 40 tasks were simulated, not 40 real-world deployments. Agent-hours do not establish verified economic cost."
+            ]
+          },
+          {
+            "heading": "What to watch",
+            "paragraphs": [
+              "Watch in 2027–2028 for independent validation, unseen real-world scenarios, computing costs and physical robot testing."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/toronto-ai-mo-phong-vat-ly-tu-video-editorial.png",
+          "alt": {
+            "vi": "Sơ đồ dữ liệu biên tập Verti: AI học từ chuyển động thật để chỉnh mô hình vật lý: kết quả Toronto nói gì?",
+            "en": "Original Verti editorial diagram: AI learns from real motion to revise physical models: what did Toronto show?"
+          },
+          "credit": "Original Verti editorial data diagram based on cited sources; not a photograph."
+        }
+      ]
+    },
+    {
+      "slug": "polar-initiative-han-bieu-thi-quan-tam-hop-tac-vung-cuc-2027",
+      "category": "cooperation",
+      "date": "2027-01-02",
+      "originalSourceDate": "2026-12-07",
+      "source": {
+        "name": "Polar Initiative — Expression of interest",
+        "url": "https://www.thepolarinitiative.org/en/expression-of-interest-85"
+      },
+      "references": [
+        {
+          "url": "https://www.thepolarinitiative.org/en/news/press-release/polar-initiative-launches-call-to-action-and-opens-expression-of-interest-towards-ipy-5-086",
+          "label": {
+            "vi": "Polar Initiative — 7 December press release",
+            "en": "Polar Initiative — 7 December press release"
+          }
+        }
+      ],
+      "status": "published",
+      "title": {
+        "vi": "Hạn 02/01/2027: Polar Initiative tìm đối tác nghiên cứu vùng cực",
+        "en": "2 January 2027 deadline: Polar Initiative seeks polar research partners"
+      },
+      "summary": {
+        "vi": "Ngày 02/01 là hạn biểu thị quan tâm cho 17 ý tưởng hướng tới Năm Quốc tế vùng cực lần thứ năm, không phải kết quả tuyển chọn.",
+        "en": "2 January is the expression-of-interest deadline for 17 potential ideas towards the Fifth International Polar Year, not an award decision."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Từ ý tưởng đến chương trình",
+            "paragraphs": [
+              "Thông cáo 07/12/2026 dựa trên hội nghị Monaco tháng 2/2026 với 170 người từ 31 quốc gia và vùng lãnh thổ; 17 ý tưởng tiềm năng thuộc 5 trụ cột: rủi ro hành tinh và ngoại giao khoa học, dữ liệu số, vai trò bản địa và đồng kiến tạo tri thức, quản trị, tri thức và tham gia công chúng."
+            ]
+          },
+          {
+            "heading": "Cách hình thành hợp tác",
+            "paragraphs": [
+              "Cá nhân và tổ chức có thể nêu đóng góp, năng lực và đối tác dự kiến mà chưa cần liên danh chính thức, kế hoạch chi tiết hay ngân sách. Người được chọn dự kiến trao đổi đầu tháng 2/2027, sau đó mới hình thành nhóm và lựa chọn một số khoản hỗ trợ phát triển."
+            ]
+          },
+          {
+            "heading": "Điều cần theo dõi",
+            "paragraphs": [
+              "Chưa công bố người nhận, mức tài trợ hay giải ngân. Tham gia không bảo đảm kinh phí hoặc công nhận chính thức IPY-5 (2032–2033). Cần theo dõi các nhóm, ngân sách và quy trình IPY-5 riêng."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "From ideas to programmes",
+            "paragraphs": [
+              "The 7 December 2026 announcement builds on the February Monaco symposium with 170 participants from 31 countries and territories. It identified 17 potential ideas across five pillars: planetary risk and science diplomacy, digital data, Indigenous leadership and co-production, governance, and knowledge and citizen engagement."
+            ]
+          },
+          {
+            "heading": "Building collaboration",
+            "paragraphs": [
+              "Individuals and organisations describe contributions, expertise and prospective partners without a formal consortium, detailed plan or budget. Selected respondents are expected to join talks in early February 2027, before groups and a limited portfolio of development grants are selected."
+            ]
+          },
+          {
+            "heading": "What to watch",
+            "paragraphs": [
+              "No recipient, award amount or disbursement is established. Participation does not guarantee funding or official IPY-5 endorsement (2032–2033). Watch groups, funding and the separate official process."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/polar-initiative-han-bieu-thi-quan-tam-hop-tac-vung-cuc-2027-editorial.png",
+          "alt": {
+            "vi": "Sơ đồ dữ liệu biên tập Verti: Hạn 02/01/2027: Polar Initiative tìm đối tác nghiên cứu vùng cực",
+            "en": "Original Verti editorial diagram: 2 January 2027 deadline: Polar Initiative seeks polar research partners"
+          },
+          "credit": "Original Verti editorial data diagram based on cited sources; not a photograph."
+        }
+      ]
+    },
+    {
+      "slug": "vi-luu-dieu-khien-phan-loai-giot-texas-glasgow",
+      "category": "future-research",
+      "date": "2027-01-02",
+      "originalSourceDate": "2027-01-01",
+      "source": {
+        "name": "Droplet — Texas A&M",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/dro2.70091"
+      },
+      "references": [
+        {
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/dro2.70090",
+          "label": {
+            "vi": "Droplet — University of Glasgow",
+            "en": "Droplet — University of Glasgow"
+          }
+        }
+      ],
+      "status": "published",
+      "title": {
+        "vi": "Hai hướng kiểm soát giọt trong vi lưu: giảm vỡ giọt và phân loại linh hoạt hơn",
+        "en": "Two approaches to droplet control: preserving integrity and improving sorting"
+      },
+      "summary": {
+        "vi": "Hai nghiên cứu công bố ngày 01/01/2027 tại Droplet báo cáo kiểm soát giọt bằng van vi lưu và phân loại bằng sóng âm, với các chỉ tiêu khác nhau.",
+        "en": "Two Droplet papers first published on 1 January 2027 report microfluidic transport and acoustic sorting with distinct experimental metrics."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Giữ nguyên giọt khi vận chuyển",
+            "paragraphs": [
+              "Nhóm Texas A&M báo cáo van vi lưu SLOPE có khả năng điều tiết dòng, thay vì chỉ đóng hay mở. Trong thử nghiệm, mức gián đoạn tính toàn vẹn của giọt giảm tới hệ số 7,7 so với van cửa nâng. Thử nghiệm này không phải chứng nhận độ tin cậy hay bảo đảm không có lỗi."
+            ]
+          },
+          {
+            "heading": "Phân loại ở phạm vi thể tích khác nhau",
+            "paragraphs": [
+              "Nhóm Đại học Glasgow báo cáo phân loại giọt mô hình đánh dấu huỳnh quang bằng âm học. Với 0,8–160 pL, tỷ lệ thu hồi tối ưu đạt 100%, độ tinh khiết 96%; khi mở rộng lên 494 pL, thu hồi giảm còn 99%; khi bao gồm giọt 20 fL, thu hồi còn 81% và độ tinh khiết 91%. Đây là các chỉ tiêu khác nhau."
+            ]
+          },
+          {
+            "heading": "Triển vọng và giới hạn",
+            "paragraphs": [
+              "Hai công trình không phải thử nghiệm đối đầu, chưa chứng minh dây chuyền tích hợp hay ứng dụng lâm sàng. Cần theo dõi độ lặp lại, vận hành dài hạn và năng suất thực tế."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "Preserving droplets",
+            "paragraphs": [
+              "Texas A&M researchers describe SLOPE, a microfluidic valve with adjustable rather than binary control. Tests reported up to a 7.7-fold reduction in droplet disruption compared with lifting-gate valves. This does not guarantee zero failures or certify reliability."
+            ]
+          },
+          {
+            "heading": "Sorting different volumes",
+            "paragraphs": [
+              "University of Glasgow researchers report acoustic sorting of fluorescent model droplets. At 0.8–160 pL, optimum recovery was 100%, purity 96%. Including droplets up to 494 pL gave 99% recovery; including 20 fL droplets gave 81% recovery and 91% purity. These metrics are distinct."
+            ]
+          },
+          {
+            "heading": "Outlook and limits",
+            "paragraphs": [
+              "The studies are not a head-to-head comparison and do not establish an integrated production line or clinical readiness. Watch reproducibility, long-run stability, integration and throughput."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/vi-luu-dieu-khien-phan-loai-giot-texas-glasgow-editorial.png",
+          "alt": {
+            "vi": "Sơ đồ dữ liệu biên tập Verti: Hai hướng kiểm soát giọt trong vi lưu: giảm vỡ giọt và phân loại linh hoạt hơn",
+            "en": "Original Verti editorial diagram: Two approaches to droplet control: preserving integrity and improving sorting"
+          },
+          "credit": "Original Verti editorial data diagram based on cited sources; not a photograph."
+        }
+      ]
+    },
+    {
       "slug": "wipo-phi-madrid-canada-colombia-hague-canada-2027",
       "category": "wipo-news",
       "date": "2027-01-01",

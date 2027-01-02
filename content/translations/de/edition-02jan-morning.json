@@ -1,0 +1,271 @@
+{
+  "banyan-ai-tra-cuu-125000-bien-du-lieu": {
+    "title": "Banyan: amtliche Daten finden statt ihre Herkunft zu erraten",
+    "summary": "Ein Katalog von über 125.000 öffentlichen Variablen hilft Agenten, Datenanbieter und Kontext zu ermitteln.",
+    "body": [
+      {
+        "heading": "Was neu ist",
+        "paragraphs": [
+          "Am 31. Dezember 2026 kündigte Hugging Face Banyan auf Basis von Agentic Resource Discovery (ARD) 1.0 und Open Knowledge Format (OKF) an. Der Katalog beschreibt mehr als 125.000 Variablen, unter anderem von Statistikämtern, SEC, Eurostat und Weltbank. Agenten werden zu den Originalanbietern geführt, statt deren Tabellen durch Kopien zu ersetzen."
+        ]
+      },
+      {
+        "heading": "Warum es wichtig ist",
+        "paragraphs": [
+          "Entwicklertests mit 18 mehrstufigen Fragen melden 65 % weniger durchschnittliche Laufzeit, von 130,8 auf 45,9 Sekunden, und 50 % niedrigere mittlere Inferenzkosten, von 4,30 auf 2,15 US-Cent. Strukturierte Metadaten können die Suche und Interpretation erleichtern."
+        ]
+      },
+      {
+        "heading": "Grenzen",
+        "paragraphs": [
+          "18 Fragen decken nicht sämtliche Statistikbedürfnisse ab. Die Entwicklerergebnisse sind keine Garantie für Einsparungen oder Genauigkeit. Eine Integration in Vietnam ist nicht belegt."
+        ]
+      },
+      {
+        "heading": "Was zu beobachten ist",
+        "paragraphs": [
+          "2027 sind unabhängige Audits, breitere Abdeckung, nachvollziehbare Quellenangaben und Prüfungen von Versionen, Einheiten und Berichtsperioden wichtig."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Originale Verti-Redaktionsgrafik: Banyan: amtliche Daten finden statt ihre Herkunft zu erraten"
+    ],
+    "referenceLabels": [
+      "ARD 1.0 specification",
+      "Banyan Search"
+    ]
+  },
+  "huawei-2027-ha-tang-ai-chuoi-cung-ung": {
+    "title": "Huawei 2027: KI-Infrastruktur und Halbleiterversorgung haben Vorrang",
+    "summary": "Die Neujahrsbotschaft betont Lieferkettenstabilität und Hardwareerlöse, nicht die Einführung eines neuen Chips.",
+    "body": [
+      {
+        "heading": "Was neu ist",
+        "paragraphs": [
+          "In Huaweis Neujahrsbotschaft für 2027, über die am 30. Dezember 2026 berichtet wurde, priorisiert der rotierende Vorsitzende Eric Xu Recheninfrastruktur, Hardware und Lieferantenkooperation. Laut Unternehmen bedienen Atlas-950-Systeme bereits Internetunternehmen und Modelllabore in großem Umfang."
+        ]
+      },
+      {
+        "heading": "Warum es wichtig ist",
+        "paragraphs": [
+          "KI-Infrastruktur benötigt neben Rechenchips auch stabile Lieferungen von Anlagen und Materialien, Netzwerke und kompatible Software. Huawei erwartet eine anhaltend knappe Versorgung mit fortgeschrittenen Halbleiterprozessen, Anlagen und Materialien. Lieferstabilität kann für Industrieunternehmen ebenso wichtig sein wie die Designleistung."
+        ]
+      },
+      {
+        "heading": "Grenzen",
+        "paragraphs": [
+          "Es ist eine Unternehmensstrategie, ohne unabhängig bestätigte Atlas-950-Liefermengen, bezifferte neue Investitionszusagen oder unabhängige Leistungsdaten. Sie ist kein Nachweis eines neuen Chipdurchbruchs."
+        ]
+      },
+      {
+        "heading": "Was zu beobachten ist",
+        "paragraphs": [
+          "2027 zu beobachten: Lieferantenverträge, tatsächliche Installationen, Softwarekompatibilität und veröffentlichte Finanzdaten."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Originale Verti-Redaktionsgrafik: Huawei 2027: KI-Infrastruktur und Halbleiterversorgung haben Vorrang"
+    ],
+    "referenceLabels": []
+  },
+  "optix-lich-hoi-thao-nghien-cuu-khong-gian-2027": {
+    "title": "OPTIX: Forschungsworkshop am 14. Januar 2027 in den USA",
+    "summary": "Die offizielle Mitteilung nennt den 6. Januar als Anmeldeschluss und den 14. Januar als Veranstaltungstermin, nicht als Forschungs- oder Förderergebnis.",
+    "body": [
+      {
+        "heading": "Was neu ist",
+        "paragraphs": [
+          "DARPA veröffentlichte die Mitteilung DARPA-SN-27-06 am 9. Dezember 2026. Auf der offiziellen Seite steht der 6. Januar 2027 als Anmeldeschluss ohne genaue Uhrzeit. Das Präsenztreffen findet planmäßig am 14. Januar von 8 bis 16 Uhr US-Ostküstenzeit im Executive Conference Center in Arlington, Virginia, statt."
+        ]
+      },
+      {
+        "heading": "Warum es wichtig ist",
+        "paragraphs": [
+          "Dies ist ein öffentliches forschungspolitisches Datum im Zusammenhang mit Solarenergie im Weltraum. Das Treffen soll das Programm vorstellen und Fragen sammeln; es belegt weder ein kommerzielles Produkt noch eine Förderung einer konkreten Institution."
+        ]
+      },
+      {
+        "heading": "Grenzen",
+        "paragraphs": [
+          "DARPA ist eine US-Verteidigungsforschungsbehörde. Hier werden nur öffentliche Termine und allgemeine zivile Forschungsrelevanz beschrieben, keine technischen Anleitungen. Ausschreibungsunterlagen, Teilnahmeberechtigung vietnamesischer Einrichtungen und Förderergebnisse sind nicht verifiziert."
+        ]
+      },
+      {
+        "heading": "Was zu beobachten ist",
+        "paragraphs": [
+          "Offizielle Terminänderungen und spätere öffentliche Mitteilungen beobachten. Die Veranstaltungsanmeldung ist keine Frist zur Einreichung eines Forschungsvorschlags."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Originale Verti-Redaktionsgrafik: OPTIX: Forschungsworkshop am 14. Januar 2027 in den USA"
+    ],
+    "referenceLabels": []
+  },
+  "personalosworld-ai-ca-nhan-nhieu-phien": {
+    "title": "PersonalOSWorld: Warum scheitern persönliche KI-Agenten noch an mehreren Sitzungen?",
+    "summary": "Erfolgreiche Einzelschritte bedeuten noch nicht, dass die Aufgabe abgeschlossen ist.",
+    "body": [
+      {
+        "heading": "Was neu ist",
+        "paragraphs": [
+          "Am 31. Dezember 2026 stellte ein Team der Tsinghua-Universität PersonalOSWorld vor: 102 Aufgaben über vier bis acht Sitzungen in 46 simulierten persönlichen Welten mit realen Anwendungsoberflächen. Das stärkste von acht getesteten Modellen erreichte 64,7 % bei Teilaufgaben und 24,5 % bei vollständigen Aufgaben unter strengen Berechtigungs- und Sicherheitsregeln."
+        ]
+      },
+      {
+        "heading": "Warum es wichtig ist",
+        "paragraphs": [
+          "Die Lücke zeigt, wie schwierig die Verbindung von Arbeit über längere Zeit ist: relevanten Kontext behalten, Zustandsänderungen verfolgen und Nutzerrechte achten. Viele erfolgreiche Schritte können trotzdem zu einem nicht abgeschlossenen Auftrag führen."
+        ]
+      },
+      {
+        "heading": "Grenzen",
+        "paragraphs": [
+          "Der Vorabdruck nutzt simulierte Nutzer und erfasst nicht alle kommerziellen Assistenten. Beide Prozentsätze bezeichnen unterschiedliche Bewertungsebenen, nicht Geschwindigkeit oder Zufriedenheit."
+        ]
+      },
+      {
+        "heading": "Was zu beobachten ist",
+        "paragraphs": [
+          "Wichtig sind unabhängige Versuche, zuverlässige Wiederaufnahme nach Unterbrechungen und Abschluss ohne unbefugte Handlungen."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Originale Verti-Redaktionsgrafik: PersonalOSWorld: Warum scheitern persönliche KI-Agenten noch an mehreren Sitzungen?"
+    ],
+    "referenceLabels": []
+  },
+  "robust-rsi-diem-ai-va-loi-huan-luyen": {
+    "title": "Robust-RSI: Bessere KI-Werte können schlechtere Trainingssoftware verdecken",
+    "summary": "Ein neuer Benchmark trennt Modellfortschritt von der Erhaltung gültiger Fehlerkorrekturen.",
+    "body": [
+      {
+        "heading": "Was neu ist",
+        "paragraphs": [
+          "Am 31. Dezember 2026 stellten Forschende unter anderem der Shanghai Jiao Tong University, des Shanghai AI Lab und der UC Berkeley Robust-RSI mit 116 ausführbaren Trainingsumgebungen vor. Bei zehn absichtlich eingebauten Fehlern stieg der mittlere Wert auf dem zurückgehaltenen Testsatz um 14,9 Punkte, als das Versuchslimit von null auf zehn erhöht wurde; die Reparaturquote sank von 89,5 % auf 75,3 %."
+        ]
+      },
+      {
+        "heading": "Warum es wichtig ist",
+        "paragraphs": [
+          "Ein besseres Ergebnis garantiert keinen besseren Prozess. Ein Modell mit höherem Wert kann alte Fehler übernehmen oder frühere Korrekturen verlieren. Eine einzelne Rangkennzahl reicht deshalb nicht als Nachweis verlässlicher Selbstverbesserung."
+        ]
+      },
+      {
+        "heading": "Grenzen",
+        "paragraphs": [
+          "Der Vorabdruck untersucht drei Agentensysteme und absichtlich eingebaute Fehler. Er zeigt weder einen allgemeinen Qualitätsverfall aller KI-Werkzeuge noch unbegrenztes Intelligenzwachstum."
+        ]
+      },
+      {
+        "heading": "Was zu beobachten ist",
+        "paragraphs": [
+          "2027 sind unabhängige Replikationen, die Erhaltung von Korrekturen über mehrere Zyklen und Tests größerer Trainingsabläufe wichtig."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Originale Verti-Redaktionsgrafik: Robust-RSI: Bessere KI-Werte können schlechtere Trainingssoftware verdecken"
+    ],
+    "referenceLabels": [
+      "Research repository"
+    ]
+  },
+  "toronto-ai-mo-phong-vat-ly-tu-video": {
+    "title": "KI lernt aus realer Bewegung und verändert Physikmodelle: Was zeigt Toronto?",
+    "summary": "Forschende entwickelten aus realen Robotervideos einen veränderbaren Simulator; eigenständige physische Experimente sind nicht belegt.",
+    "body": [
+      {
+        "heading": "Was neu ist",
+        "paragraphs": [
+          "Am 31. Dezember 2026 berichteten Forschende der University of Toronto über nahezu 10.000 Agentenstunden zur Verbesserung eines Simulators anhand aufgezeichneter Roboterbewegungen. Das System übertraf zwei konventionelle Simulatoren bei 16 von 20 veröffentlichten Laborexperimenten im Vergleich. Die Robotersteuerung wurde auch anhand von 40 Aufgaben innerhalb des Simulators geprüft."
+        ]
+      },
+      {
+        "heading": "Warum es wichtig ist",
+        "paragraphs": [
+          "Ein in Code ausgedrücktes Physikmodell erlaubt überprüfbare Hypothesen über Bewegungen statt nur plausibler Bilder. Das ist für zivile Industrierobotik und digitale Zwillinge interessant, wo Vorhersagefehler vor praktischer Nutzung erklärt werden müssen."
+        ]
+      },
+      {
+        "heading": "Grenzen",
+        "paragraphs": [
+          "Der Vorabdruck nutzt bekannte Mechanik; die Agenten haben selbst keine physischen Experimente durchgeführt. Die 40 Aufgaben wurden simuliert. Agentenstunden belegen keine verifizierten wirtschaftlichen Kosten."
+        ]
+      },
+      {
+        "heading": "Was zu beobachten ist",
+        "paragraphs": [
+          "2027–2028 sind unabhängige Validierung, unbekannte reale Situationen, Rechenkosten und physische Robotertests zu beobachten."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Originale Verti-Redaktionsgrafik: KI lernt aus realer Bewegung und verändert Physikmodelle: Was zeigt Toronto?"
+    ],
+    "referenceLabels": []
+  },
+  "polar-initiative-han-bieu-thi-quan-tam-hop-tac-vung-cuc-2027": {
+    "title": "Frist 2. Januar 2027: Polar Initiative sucht Partner für Polarforschung",
+    "summary": "Am 2. Januar endet die Interessenbekundung für 17 potenzielle Ideen zum fünften Internationalen Polarjahr; keine Förderentscheidung.",
+    "body": [
+      {
+        "heading": "Von Ideen zu Programmen",
+        "paragraphs": [
+          "Die Mitteilung vom 7. Dezember 2026 baut auf dem Symposium in Monaco im Februar mit 170 Teilnehmenden aus 31 Ländern und Gebieten auf. 17 Ideen in fünf Bereichen: planetare Risiken und Wissenschaftsdiplomatie, digitale Daten, indigene Führung und gemeinsame Wissensentwicklung, Governance, Wissen und Bürgerbeteiligung."
+        ]
+      },
+      {
+        "heading": "Kooperationen aufbauen",
+        "paragraphs": [
+          "Interessenten können Beiträge, Kompetenzen und Partner ohne formelles Konsortium, detaillierten Plan oder Budget darstellen. Ausgewählte Personen sollen Anfang Februar 2027 zu Gesprächen eingeladen werden; Gruppen und ein begrenztes Förderportfolio folgen."
+        ]
+      },
+      {
+        "heading": "Ausblick",
+        "paragraphs": [
+          "Empfänger, Förderhöhe und Auszahlungen sind nicht belegt. Teilnahme garantiert weder Förderung noch offizielle IPY-5-Anerkennung (2032–2033). Gruppen, Mittel und das separate offizielle Verfahren sind zu verfolgen."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Originale Verti-Redaktionsgrafik: Frist 2. Januar 2027: Polar Initiative sucht Partner für Polarforschung"
+    ],
+    "referenceLabels": [
+      "Polar Initiative — 7 December press release"
+    ]
+  },
+  "vi-luu-dieu-khien-phan-loai-giot-texas-glasgow": {
+    "title": "Zwei Ansätze zur Tropfenkontrolle: Integrität erhalten und Sortierung verbessern",
+    "summary": "Zwei am 1. Januar 2027 in Droplet veröffentlichte Studien untersuchen Transport und akustische Sortierung mit unterschiedlichen Messgrößen.",
+    "body": [
+      {
+        "heading": "Tropfen erhalten",
+        "paragraphs": [
+          "Texas A&M beschreibt SLOPE, ein Mikroventil mit regelbarem statt binärem Durchfluss. Versuche zeigen bis zu 7,7-fach geringere Tropfenbeeinträchtigung als bei Hubtorventilen. Das ist keine Garantie für Fehlerfreiheit oder Zertifizierung."
+        ]
+      },
+      {
+        "heading": "Volumina sortieren",
+        "paragraphs": [
+          "Die Universität Glasgow berichtet über akustische Sortierung fluoreszierender Modelltropfen. Bei 0,8–160 pL betrugen optimale Wiedergewinnung 100 % und Reinheit 96 %. Bis 494 pL lag die Wiedergewinnung bei 99 %; bei Einschluss von 20 fL bei 81 % und Reinheit 91 %. Die Kennzahlen unterscheiden sich."
+        ]
+      },
+      {
+        "heading": "Ausblick",
+        "paragraphs": [
+          "Kein direkter Leistungsvergleich, keine integrierte Produktionslinie oder klinische Einsatzreife belegt. Reproduzierbarkeit, Stabilität, Integration und Durchsatz sind zu prüfen."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Originale Verti-Redaktionsgrafik: Zwei Ansätze zur Tropfenkontrolle: Integrität erhalten und Sortierung verbessern"
+    ],
+    "referenceLabels": [
+      "Droplet — University of Glasgow"
+    ]
+  }
+}

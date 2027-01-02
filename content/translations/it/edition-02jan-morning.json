@@ -1,0 +1,271 @@
+{
+  "banyan-ai-tra-cuu-125000-bien-du-lieu": {
+    "title": "Banyan: trovare dati ufficiali anziché indovinarne l’origine",
+    "summary": "Un catalogo di oltre 125.000 variabili pubbliche aiuta gli agenti a individuare fonti e contesto.",
+    "body": [
+      {
+        "heading": "La novità",
+        "paragraphs": [
+          "Il 31 dicembre 2026 Hugging Face ha annunciato Banyan, basato su Agentic Resource Discovery (ARD) 1.0 e Open Knowledge Format (OKF). Il catalogo descrive oltre 125.000 variabili, fra cui dati di uffici statistici, SEC, Eurostat e Banca mondiale. Gli agenti vengono indirizzati ai produttori originali, non a una copia sostitutiva delle loro tabelle."
+        ]
+      },
+      {
+        "heading": "Perché conta",
+        "paragraphs": [
+          "Su 18 domande articolate in più fasi, i test degli sviluppatori riportano una riduzione del 65% del tempo medio, da 130,8 a 45,9 secondi, e del 50% del costo medio di inferenza, da 4,30 a 2,15 centesimi di dollaro. I metadati strutturati possono facilitare ricerca e interpretazione."
+        ]
+      },
+      {
+        "heading": "Limiti",
+        "paragraphs": [
+          "Diciotto domande non rappresentano ogni esigenza statistica. I risultati riportati dagli sviluppatori non garantiscono risparmio o accuratezza. Non è documentata un’integrazione in Vietnam."
+        ]
+      },
+      {
+        "heading": "Da seguire",
+        "paragraphs": [
+          "Nel 2027: verifiche indipendenti, maggiore copertura, attribuzione coerente e controllo di versioni, unità e periodi statistici."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafico editoriale originale Verti: Banyan: trovare dati ufficiali anziché indovinarne l’origine"
+    ],
+    "referenceLabels": [
+      "ARD 1.0 specification",
+      "Banyan Search"
+    ]
+  },
+  "huawei-2027-ha-tang-ai-chuoi-cung-ung": {
+    "title": "Huawei nel 2027: priorità all’infrastruttura IA e alle forniture di semiconduttori",
+    "summary": "Il messaggio di Capodanno sottolinea resilienza delle forniture e ricavi hardware, non il lancio di un nuovo chip.",
+    "body": [
+      {
+        "heading": "La novità",
+        "paragraphs": [
+          "Nel messaggio per il 2027, riportato il 30 dicembre 2026, il presidente a rotazione Eric Xu dà priorità alle infrastrutture di calcolo, all’hardware e alla collaborazione con i fornitori. Secondo Huawei, i sistemi Atlas 950 hanno iniziato a servire su larga scala aziende Internet e laboratori di modelli."
+        ]
+      },
+      {
+        "heading": "Perché conta",
+        "paragraphs": [
+          "L’infrastruttura IA dipende dai chip di calcolo ma anche dalla disponibilità stabile di attrezzature, materiali, reti e software compatibili. Huawei prevede una scarsità prolungata di processi, attrezzature e materiali avanzati per semiconduttori. Per le imprese industriali la continuità delle forniture può contare quanto le prestazioni progettuali."
+        ]
+      },
+      {
+        "heading": "Limiti",
+        "paragraphs": [
+          "È una dichiarazione strategica aziendale, senza volumi di consegna Atlas 950 verificati indipendentemente, nuovi investimenti quantificati o dati indipendenti di prestazione. Non dimostra una nuova svolta nei chip."
+        ]
+      },
+      {
+        "heading": "Da seguire",
+        "paragraphs": [
+          "Da seguire nel 2027: contratti dei fornitori, installazioni effettive, compatibilità software e dati finanziari pubblicati."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafico editoriale originale Verti: Huawei nel 2027: priorità all’infrastruttura IA e alle forniture di semiconduttori"
+    ],
+    "referenceLabels": []
+  },
+  "optix-lich-hoi-thao-nghien-cuu-khong-gian-2027": {
+    "title": "OPTIX: incontro di ricerca previsto il 14 gennaio 2027 negli Stati Uniti",
+    "summary": "L’avviso ufficiale indica il 6 gennaio per l’iscrizione e il 14 gennaio per l’incontro, non un risultato o un finanziamento assegnato.",
+    "body": [
+      {
+        "heading": "La novità",
+        "paragraphs": [
+          "DARPA ha pubblicato l’avviso DARPA-SN-27-06 il 9 dicembre 2026. La pagina ufficiale indica la chiusura delle iscrizioni il 6 gennaio 2027 senza orario preciso e l’incontro in presenza il 14 gennaio, dalle 8 alle 16 ora della costa orientale statunitense, presso l’Executive Conference Center di Arlington, Virginia."
+        ]
+      },
+      {
+        "heading": "Perché conta",
+        "paragraphs": [
+          "È una tappa pubblica di politica della ricerca riguardante l’energia solare nello spazio. L’evento mira a presentare il programma e raccogliere domande, non dimostra l’esistenza di un prodotto commerciale o l’assegnazione di fondi."
+        ]
+      },
+      {
+        "heading": "Limiti",
+        "paragraphs": [
+          "DARPA è un’agenzia statunitense di ricerca per la difesa. L’articolo tratta solo il calendario pubblico e la rilevanza civile generale, senza indicazioni tecniche. Il bando completo, l’ammissibilità vietnamita e gli esiti dei finanziamenti non sono verificati."
+        ]
+      },
+      {
+        "heading": "Da seguire",
+        "paragraphs": [
+          "Da seguire eventuali modifiche ufficiali del calendario e successive comunicazioni pubbliche. L’iscrizione all’evento non è il termine per presentare una proposta di ricerca."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafico editoriale originale Verti: OPTIX: incontro di ricerca previsto il 14 gennaio 2027 negli Stati Uniti"
+    ],
+    "referenceLabels": []
+  },
+  "personalosworld-ai-ca-nhan-nhieu-phien": {
+    "title": "PersonalOSWorld: perché gli agenti IA personali faticano ancora su più sessioni?",
+    "summary": "Completare singole fasi non equivale a finire il lavoro dell’utente.",
+    "body": [
+      {
+        "heading": "La novità",
+        "paragraphs": [
+          "Il 31 dicembre 2026 un gruppo della Tsinghua ha presentato PersonalOSWorld: 102 compiti distribuiti su quattro-otto sessioni in 46 ambienti personali simulati, con interfacce applicative reali. Il migliore degli otto modelli testati ottiene il 64,7% nelle sottoattività e il 24,5% nei compiti completi, con regole rigorose di autorizzazione e sicurezza."
+        ]
+      },
+      {
+        "heading": "Perché conta",
+        "paragraphs": [
+          "Il divario mostra quanto sia difficile collegare il lavoro nel tempo: conservare il contesto rilevante, seguire i cambiamenti di stato e rispettare i permessi dell’utente. Molte fasi riuscite possono comunque lasciare incompleto il lavoro finale."
+        ]
+      },
+      {
+        "heading": "Limiti",
+        "paragraphs": [
+          "Il preprint utilizza utenti simulati e non misura tutti gli assistenti commerciali. Le percentuali riguardano livelli di valutazione diversi, non velocità o soddisfazione."
+        ]
+      },
+      {
+        "heading": "Da seguire",
+        "paragraphs": [
+          "Da seguire: prove indipendenti, ripresa affidabile dopo interruzioni e completamento senza azioni non autorizzate."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafico editoriale originale Verti: PersonalOSWorld: perché gli agenti IA personali faticano ancora su più sessioni?"
+    ],
+    "referenceLabels": []
+  },
+  "robust-rsi-diem-ai-va-loi-huan-luyen": {
+    "title": "Robust-RSI: punteggi IA migliori possono nascondere software di addestramento peggiore",
+    "summary": "Un nuovo benchmark distingue il progresso del modello dalla conservazione delle correzioni valide.",
+    "body": [
+      {
+        "heading": "La novità",
+        "paragraphs": [
+          "Il 31 dicembre 2026 ricercatori, fra cui quelli della Shanghai Jiao Tong University, dello Shanghai AI Lab e di Berkeley, hanno presentato Robust-RSI con 116 ambienti di addestramento eseguibili. Con dieci errori introdotti intenzionalmente, passando da zero a dieci prove consentite il punteggio medio sul set di test separato è salito di 14,9 punti, mentre il tasso di correzione è sceso dall’89,5% al 75,3%."
+        ]
+      },
+      {
+        "heading": "Perché conta",
+        "paragraphs": [
+          "Un risultato migliore non garantisce un processo migliore. Un modello con punteggio superiore può ereditare errori o perdere correzioni precedenti. Una sola metrica non basta dunque a dimostrare un auto-miglioramento affidabile."
+        ]
+      },
+      {
+        "heading": "Limiti",
+        "paragraphs": [
+          "Il preprint riguarda tre sistemi di agenti e difetti inseriti intenzionalmente. Non dimostra né un deterioramento universale degli strumenti IA né una crescita illimitata dell’intelligenza."
+        ]
+      },
+      {
+        "heading": "Da seguire",
+        "paragraphs": [
+          "Nel 2027 sarà importante osservare repliche indipendenti, conservazione delle correzioni tra cicli e prove su pipeline di addestramento più grandi."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafico editoriale originale Verti: Robust-RSI: punteggi IA migliori possono nascondere software di addestramento peggiore"
+    ],
+    "referenceLabels": [
+      "Research repository"
+    ]
+  },
+  "toronto-ai-mo-phong-vat-ly-tu-video": {
+    "title": "L’IA impara dal movimento reale per modificare modelli fisici: cosa mostra Toronto?",
+    "summary": "I ricercatori hanno sviluppato un simulatore modificabile da video di robot reali, senza dimostrare esperimenti fisici autonomi.",
+    "body": [
+      {
+        "heading": "La novità",
+        "paragraphs": [
+          "Il 31 dicembre 2026 ricercatori dell’Università di Toronto hanno riferito quasi 10.000 ore-agente per migliorare un simulatore sulla base di movimenti robotici registrati. Il sistema supera due simulatori convenzionali in 16 dei 20 esperimenti di laboratorio pubblicati usati nel confronto. Il controllo robotico è stato valutato anche in 40 compiti nel simulatore."
+        ]
+      },
+      {
+        "heading": "Perché conta",
+        "paragraphs": [
+          "Un modello fisico espresso in codice permette ipotesi verificabili sul movimento anziché semplici immagini plausibili. È un approccio interessante per robotica industriale civile e gemelli digitali."
+        ]
+      },
+      {
+        "heading": "Limiti",
+        "paragraphs": [
+          "Il preprint utilizza meccanica nota e gli agenti non hanno condotto autonomamente esperimenti fisici. I 40 compiti erano simulati. Le ore-agente non dimostrano costi economici verificati."
+        ]
+      },
+      {
+        "heading": "Da seguire",
+        "paragraphs": [
+          "Nel 2027–2028: validazione indipendente, situazioni reali inedite, costi computazionali e prove con robot fisici."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafico editoriale originale Verti: L’IA impara dal movimento reale per modificare modelli fisici: cosa mostra Toronto?"
+    ],
+    "referenceLabels": []
+  },
+  "polar-initiative-han-bieu-thi-quan-tam-hop-tac-vung-cuc-2027": {
+    "title": "Scadenza 2 gennaio 2027: la Polar Initiative cerca partner per la ricerca polare",
+    "summary": "Il 2 gennaio scade la manifestazione d’interesse per 17 idee verso il quinto Anno polare internazionale, non una decisione di finanziamento.",
+    "body": [
+      {
+        "heading": "Dalle idee ai programmi",
+        "paragraphs": [
+          "Il comunicato del 7 dicembre 2026 si basa sul simposio di Monaco di febbraio con 170 partecipanti da 31 paesi e territori. Diciassette idee in cinque pilastri: rischi planetari e diplomazia scientifica, dati digitali, leadership indigena e conoscenza condivisa, governance, conoscenza e partecipazione pubblica."
+        ]
+      },
+      {
+        "heading": "Costruire collaborazioni",
+        "paragraphs": [
+          "Persone e organizzazioni indicano contributi, competenze e partner senza consorzio formale, piano dettagliato o budget. Gli interessati selezionati saranno invitati a colloqui all’inizio di febbraio 2027, prima della formazione dei gruppi e di un portafoglio limitato di sovvenzioni."
+        ]
+      },
+      {
+        "heading": "Da seguire",
+        "paragraphs": [
+          "Non sono accertati beneficiari, importi o erogazioni. Partecipare non garantisce finanziamento né riconoscimento IPY-5 (2032–2033). Seguire gruppi, risorse e iter ufficiale distinto."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafico editoriale originale Verti: Scadenza 2 gennaio 2027: la Polar Initiative cerca partner per la ricerca polare"
+    ],
+    "referenceLabels": [
+      "Polar Initiative — 7 December press release"
+    ]
+  },
+  "vi-luu-dieu-khien-phan-loai-giot-texas-glasgow": {
+    "title": "Due approcci al controllo delle goccioline: preservare l’integrità e migliorare la selezione",
+    "summary": "Due studi su Droplet pubblicati il 1° gennaio 2027 esaminano il trasporto e la separazione acustica, con indicatori diversi.",
+    "body": [
+      {
+        "heading": "Preservare le goccioline",
+        "paragraphs": [
+          "Texas A&M presenta SLOPE, una microvalvola a flusso regolabile. Nei test la perturbazione si riduce fino a un fattore 7,7 rispetto alle valvole a paratoia mobile. Non è garanzia di assenza di errori né certificazione."
+        ]
+      },
+      {
+        "heading": "Separare volumi diversi",
+        "paragraphs": [
+          "L’Università di Glasgow riferisce la separazione acustica di goccioline modello fluorescenti. Da 0,8 a 160 pL, recupero ottimale 100% e purezza 96%. Fino a 494 pL il recupero è 99%; includendo 20 fL, recupero 81% e purezza 91%. Gli indicatori sono distinti."
+        ]
+      },
+      {
+        "heading": "Prospettive e limiti",
+        "paragraphs": [
+          "Non si tratta di un confronto diretto; non è dimostrata una linea integrata né la prontezza clinica. Da seguire: riproducibilità, stabilità, integrazione e produttività."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Grafico editoriale originale Verti: Due approcci al controllo delle goccioline: preservare l’integrità e migliorare la selezione"
+    ],
+    "referenceLabels": [
+      "Droplet — University of Glasgow"
+    ]
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "banyan-ai-tra-cuu-125000-bien-du-lieu": {
+    "title": "Banyan : retrouver les données officielles plutôt que deviner leur origine",
+    "summary": "Un catalogue de plus de 125 000 variables publiques aide les agents à identifier les producteurs et le contexte des données.",
+    "body": [
+      {
+        "heading": "La nouveauté",
+        "paragraphs": [
+          "Le 31 décembre 2026, Hugging Face a annoncé Banyan, fondé sur Agentic Resource Discovery (ARD) 1.0 et Open Knowledge Format (OKF). Le catalogue décrit plus de 125 000 variables provenant notamment d’offices statistiques, de la SEC, d’Eurostat et de la Banque mondiale. Les agents sont orientés vers les producteurs originaux plutôt que vers une copie de leurs tableaux."
+        ]
+      },
+      {
+        "heading": "Pourquoi cela compte",
+        "paragraphs": [
+          "Sur 18 questions à plusieurs étapes, les tests du développeur font état d’une baisse de 65 % du temps moyen, de 130,8 à 45,9 secondes, et de 50 % du coût moyen d’inférence, de 4,30 à 2,15 cents américains. Les métadonnées structurées pourraient faciliter la recherche et l’interprétation des sources."
+        ]
+      },
+      {
+        "heading": "Limites",
+        "paragraphs": [
+          "Dix-huit questions ne représentent pas tous les besoins statistiques. Ces résultats proviennent du développeur et ne garantissent ni les économies ni l’exactitude. Aucune intégration vietnamienne n’est établie."
+        ]
+      },
+      {
+        "heading": "À suivre",
+        "paragraphs": [
+          "À suivre en 2027 : audits indépendants, couverture élargie, attribution cohérente et vérification des versions, unités et périodes statistiques."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial original Verti : Banyan : retrouver les données officielles plutôt que deviner leur origine"
+    ],
+    "referenceLabels": [
+      "ARD 1.0 specification",
+      "Banyan Search"
+    ]
+  },
+  "huawei-2027-ha-tang-ai-chuoi-cung-ung": {
+    "title": "Huawei en 2027 : priorité aux infrastructures IA et à l’approvisionnement en semi-conducteurs",
+    "summary": "Le message de Nouvel An insiste sur la résilience des approvisionnements et les revenus matériels, sans annoncer de nouvelle puce.",
+    "body": [
+      {
+        "heading": "La nouveauté",
+        "paragraphs": [
+          "Dans son message pour 2027, relayé le 30 décembre 2026, le président tournant de Huawei, Eric Xu, met l’accent sur les infrastructures de calcul, le matériel et la coopération avec les fournisseurs. Selon l’entreprise, les systèmes Atlas 950 servent déjà à grande échelle des entreprises Internet et des laboratoires de modèles."
+        ]
+      },
+      {
+        "heading": "Pourquoi cela compte",
+        "paragraphs": [
+          "Les infrastructures IA nécessitent non seulement des puces de calcul, mais aussi des équipements, matériaux, réseaux et logiciels compatibles. Huawei avertit que les procédés, équipements et matériaux avancés resteront sous tension. La résilience des approvisionnements peut être aussi importante que les performances de conception."
+        ]
+      },
+      {
+        "heading": "Limites",
+        "paragraphs": [
+          "Il s’agit d’une déclaration stratégique de l’entreprise, sans volumes Atlas 950 livrés vérifiés indépendamment, sans nouvel engagement d’investissement quantifié ni résultats indépendants de performance. Ce n’est pas une annonce de percée technologique."
+        ]
+      },
+      {
+        "heading": "À suivre",
+        "paragraphs": [
+          "À suivre en 2027 : contrats fournisseurs, déploiements réels, compatibilité logicielle et données financières publiées."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial original Verti : Huawei en 2027 : priorité aux infrastructures IA et à l’approvisionnement en semi-conducteurs"
+    ],
+    "referenceLabels": []
+  },
+  "optix-lich-hoi-thao-nghien-cuu-khong-gian-2027": {
+    "title": "OPTIX : atelier de recherche prévu le 14 janvier 2027 aux États-Unis",
+    "summary": "L’avis officiel fixe une inscription au 6 janvier et une réunion au 14 janvier ; il ne s’agit ni de résultat ni d’attribution de financement.",
+    "body": [
+      {
+        "heading": "La nouveauté",
+        "paragraphs": [
+          "La DARPA a publié l’avis DARPA-SN-27-06 le 9 décembre 2026. La page officielle indique une clôture des inscriptions le 6 janvier 2027, sans heure précise, et une réunion en présentiel le 14 janvier de 8 h à 16 h, heure de l’Est des États-Unis, à l’Executive Conference Center d’Arlington, en Virginie."
+        ]
+      },
+      {
+        "heading": "Pourquoi cela compte",
+        "paragraphs": [
+          "Ce jalon public de politique de recherche concerne l’énergie solaire dans l’espace. L’événement doit présenter le programme et recueillir des questions ; il ne prouve ni l’existence d’un produit commercial ni l’attribution d’un financement."
+        ]
+      },
+      {
+        "heading": "Limites",
+        "paragraphs": [
+          "La DARPA est un organisme américain de recherche de défense. Cet article ne traite que du calendrier public et de l’intérêt civil général, sans instruction technique. Le dossier complet, l’éligibilité vietnamienne et les résultats des financements ne sont pas vérifiés."
+        ]
+      },
+      {
+        "heading": "À suivre",
+        "paragraphs": [
+          "À suivre : modifications officielles du calendrier et publications ultérieures. Ne pas confondre inscription à l’événement et dépôt d’une proposition."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial original Verti : OPTIX : atelier de recherche prévu le 14 janvier 2027 aux États-Unis"
+    ],
+    "referenceLabels": []
+  },
+  "personalosworld-ai-ca-nhan-nhieu-phien": {
+    "title": "PersonalOSWorld : pourquoi les assistants IA peinent-ils encore sur plusieurs sessions ?",
+    "summary": "Réussir des étapes isolées ne garantit pas que la tâche de l’utilisateur soit achevée.",
+    "body": [
+      {
+        "heading": "La nouveauté",
+        "paragraphs": [
+          "Le 31 décembre 2026, une équipe de Tsinghua a présenté PersonalOSWorld : 102 tâches sur quatre à huit sessions dans 46 univers personnels simulés, avec de vraies interfaces applicatives. Sur huit modèles testés, le meilleur réussit 64,7 % des sous-tâches et 24,5 % des tâches complètes, sous des règles strictes d’autorisation et de sécurité."
+        ]
+      },
+      {
+        "heading": "Pourquoi cela compte",
+        "paragraphs": [
+          "Cet écart illustre la difficulté à relier le travail dans le temps : conserver le contexte utile, suivre l’évolution de l’état et respecter les permissions de l’utilisateur. Un agent peut réussir plusieurs étapes mais échouer à livrer le résultat final."
+        ]
+      },
+      {
+        "heading": "Limites",
+        "paragraphs": [
+          "Cette prépublication utilise des utilisateurs simulés : elle ne mesure pas tous les assistants commerciaux. Les deux taux concernent des niveaux d’évaluation différents, non la vitesse ou la satisfaction."
+        ]
+      },
+      {
+        "heading": "À suivre",
+        "paragraphs": [
+          "À suivre : essais indépendants, reprise fiable après interruption et achèvement sans action non autorisée."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial original Verti : PersonalOSWorld : pourquoi les assistants IA peinent-ils encore sur plusieurs sessions ?"
+    ],
+    "referenceLabels": []
+  },
+  "robust-rsi-diem-ai-va-loi-huan-luyen": {
+    "title": "Robust-RSI : des scores IA en hausse peuvent masquer un logiciel d’entraînement dégradé",
+    "summary": "Un nouveau banc d’essai distingue les progrès du modèle de la conservation des corrections.",
+    "body": [
+      {
+        "heading": "La nouveauté",
+        "paragraphs": [
+          "Le 31 décembre 2026, des chercheurs notamment de Shanghai Jiao Tong, du Shanghai AI Lab et de Berkeley ont présenté Robust-RSI : 116 environnements d’entraînement exécutables. Avec dix défauts introduits volontairement, passer de zéro à dix essais autorisés augmente le score moyen sur le jeu de test réservé de 14,9 points, mais fait baisser le taux de correction de 89,5 % à 75,3 %."
+        ]
+      },
+      {
+        "heading": "Pourquoi cela compte",
+        "paragraphs": [
+          "Un meilleur résultat ne garantit pas un meilleur processus. Un modèle mieux classé peut hériter de défauts ou perdre des corrections antérieures. Le classement selon une seule mesure ne suffit donc pas à établir une auto-amélioration fiable."
+        ]
+      },
+      {
+        "heading": "Limites",
+        "paragraphs": [
+          "Il s’agit d’une prépublication portant sur trois systèmes d’agents et des défauts introduits intentionnellement. Elle ne démontre ni une dégradation universelle des outils d’IA ni une croissance illimitée de leur intelligence."
+        ]
+      },
+      {
+        "heading": "À suivre",
+        "paragraphs": [
+          "À suivre en 2027 : réplications indépendantes, conservation des corrections entre cycles et essais sur des chaînes d’entraînement plus vastes."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial original Verti : Robust-RSI : des scores IA en hausse peuvent masquer un logiciel d’entraînement dégradé"
+    ],
+    "referenceLabels": [
+      "Research repository"
+    ]
+  },
+  "toronto-ai-mo-phong-vat-ly-tu-video": {
+    "title": "L’IA apprend de mouvements réels pour modifier des modèles physiques : les résultats de Toronto",
+    "summary": "Des chercheurs ont fait évoluer un simulateur modifiable à partir de vidéos de robots réels, sans expérience physique autonome démontrée.",
+    "body": [
+      {
+        "heading": "La nouveauté",
+        "paragraphs": [
+          "Le 31 décembre 2026, des chercheurs de l’Université de Toronto ont annoncé près de 10 000 heures-agent consacrées à améliorer un simulateur à partir de mouvements de robots filmés. Le système dépasse deux simulateurs classiques dans 16 des 20 expériences de laboratoire publiées utilisées pour la comparaison. Le contrôle robotique a aussi été évalué sur 40 tâches dans le simulateur."
+        ]
+      },
+      {
+        "heading": "Pourquoi cela compte",
+        "paragraphs": [
+          "Un modèle physique exprimé en code peut formuler des hypothèses vérifiables sur les mouvements, plutôt que simplement produire des images plausibles. Cette piste intéresse la robotique industrielle civile et les jumeaux numériques."
+        ]
+      },
+      {
+        "heading": "Limites",
+        "paragraphs": [
+          "Il s’agit d’une prépublication. Les solveurs s’appuient sur la mécanique connue et les agents n’ont pas mené eux-mêmes d’expériences physiques. Les 40 tâches étaient simulées ; le nombre d’heures-agent ne constitue pas un coût économique établi."
+        ]
+      },
+      {
+        "heading": "À suivre",
+        "paragraphs": [
+          "À suivre en 2027–2028 : validation indépendante, situations réelles inédites, coûts de calcul et essais sur des robots physiques."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial original Verti : L’IA apprend de mouvements réels pour modifier des modèles physiques : les résultats de Toronto"
+    ],
+    "referenceLabels": []
+  },
+  "polar-initiative-han-bieu-thi-quan-tam-hop-tac-vung-cuc-2027": {
+    "title": "Échéance du 2 janvier 2027 : la Polar Initiative recherche des partenaires polaires",
+    "summary": "Le 2 janvier est la date limite de manifestation d’intérêt pour 17 idées potentielles en vue de la cinquième Année polaire internationale, non une attribution.",
+    "body": [
+      {
+        "heading": "Des idées aux programmes",
+        "paragraphs": [
+          "Le communiqué du 7 décembre 2026 s’appuie sur le symposium de Monaco de février avec 170 participants de 31 pays et territoires. Dix-sept idées relèvent de cinq axes : risques et diplomatie scientifique, données numériques, leadership autochtone et coproduction, gouvernance, connaissances et participation citoyenne."
+        ]
+      },
+      {
+        "heading": "Former des partenariats",
+        "paragraphs": [
+          "Personnes et organisations décrivent leurs contributions et partenaires sans consortium formel, plan détaillé ni budget. Des échanges ciblés sont prévus début février 2027, avant la formation de groupes et d’un portefeuille limité de subventions."
+        ]
+      },
+      {
+        "heading": "À suivre",
+        "paragraphs": [
+          "Aucun bénéficiaire, montant ni décaissement établi. La participation ne garantit ni aide ni reconnaissance IPY-5 (2032–2033). Suivre les groupes, les financements et la procédure officielle distincte."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial original Verti : Échéance du 2 janvier 2027 : la Polar Initiative recherche des partenaires polaires"
+    ],
+    "referenceLabels": [
+      "Polar Initiative — 7 December press release"
+    ]
+  },
+  "vi-luu-dieu-khien-phan-loai-giot-texas-glasgow": {
+    "title": "Deux pistes pour contrôler les gouttelettes : préserver leur intégrité et améliorer le tri",
+    "summary": "Deux études de Droplet publiées le 1er janvier 2027 examinent le transport et le tri acoustique, avec des indicateurs distincts.",
+    "body": [
+      {
+        "heading": "Préserver les gouttelettes",
+        "paragraphs": [
+          "Texas A&M présente SLOPE, une microvanne à débit réglable plutôt que binaire. Les essais indiquent jusqu’à 7,7 fois moins de perturbations que pour les microvannes à clapet levant. Ce n’est ni une garantie d’absence d’erreurs ni une certification."
+        ]
+      },
+      {
+        "heading": "Trier différents volumes",
+        "paragraphs": [
+          "L’Université de Glasgow présente le tri acoustique de gouttelettes modèles fluorescentes. De 0,8 à 160 pL, la récupération optimale atteint 100 % et la pureté 96 %. Jusqu’à 494 pL, la récupération est de 99 % ; avec les gouttes de 20 fL, elle est de 81 % et la pureté 91 %. Ces indicateurs diffèrent."
+        ]
+      },
+      {
+        "heading": "Perspectives et limites",
+        "paragraphs": [
+          "Il ne s’agit ni d’un essai comparatif direct ni d’une chaîne intégrée ou prête pour la clinique. À suivre : reproductibilité, stabilité, intégration et cadence."
+        ]
+      }
+    ],
+    "imageAlts": [
+      "Graphique éditorial original Verti : Deux pistes pour contrôler les gouttelettes : préserver leur intégrité et améliorer le tri"
+    ],
+    "referenceLabels": [
+      "Droplet — University of Glasgow"
+    ]
+  }
+}
