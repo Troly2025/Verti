@@ -1,6 +1,518 @@
 {
   "articles": [
     {
+      "slug": "eu-indonesia-cepa-ipa-ap-dung-tam-thoi-2027",
+      "category": "wto-news",
+      "date": "2027-01-02",
+      "originalSourceDate": "2026-11-21",
+      "source": {
+        "name": "European Commission",
+        "url": "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/indonesia/eu-indonesia-agreements_en"
+      },
+      "references": [],
+      "status": "published",
+      "title": {
+        "vi": "Hiệp định EU–Indonesia: CEPA và IPA bắt đầu áp dụng tạm thời",
+        "en": "EU–Indonesia CEPA and IPA enter provisional application"
+      },
+      "summary": {
+        "vi": "Từ 1/1/2027, hai hiệp định có phạm vi khác nhau bắt đầu áp dụng tạm thời, theo Ủy ban châu Âu.",
+        "en": "Two distinct agreements began provisional application on 1 January 2027, according to the European Commission."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Điều mới",
+            "paragraphs": [
+              "Hai hiệp định được ký ngày 21/11/2026. Ủy ban châu Âu xác nhận Hiệp định Đối tác kinh tế toàn diện (CEPA) và Hiệp định Bảo hộ đầu tư (IPA) được áp dụng tạm thời từ 1/1/2027. Đây là mốc thực thi được rà soát ngày 2/1, không phải ký kết mới."
+            ]
+          },
+          {
+            "heading": "Vì sao đáng chú ý",
+            "paragraphs": [
+              "CEPA liên quan đến quan hệ thương mại; IPA liên quan đến bảo hộ đầu tư. Phải đối chiếu từng điều khoản, các phụ lục và phạm vi áp dụng tạm thời. Một thay đổi thương mại có thể làm thay đổi chi phí và lựa chọn nguồn cung của doanh nghiệp."
+            ]
+          },
+          {
+            "heading": "Giới hạn và hàm ý Việt Nam",
+            "paragraphs": [
+              "Đối với Việt Nam, EVFTA là khuôn khổ riêng. Không thể kết luận mọi mặt hàng Indonesia đương nhiên có lợi thế hơn Việt Nam. So sánh thuế theo mã hàng, quy tắc xuất xứ, lộ trình cắt giảm và chi phí tuân thủ."
+            ]
+          },
+          {
+            "heading": "Điều cần theo dõi tiếp",
+            "paragraphs": [
+              "Theo dõi phê chuẩn chính thức, văn bản thực thi hải quan và dữ liệu thương mại theo mặt hàng. Áp dụng tạm thời không đồng nghĩa toàn bộ quá trình phê chuẩn đã hoàn tất."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What is new",
+            "paragraphs": [
+              "The agreements were signed on 21 November 2026. The Commission confirms provisional application of the Comprehensive Economic Partnership Agreement (CEPA) and Investment Protection Agreement (IPA) from 1 January 2027. This is an implementation milestone checked on 2 January, not a new signature."
+            ]
+          },
+          {
+            "heading": "Why it matters",
+            "paragraphs": [
+              "CEPA concerns trade relations; IPA concerns investment protection. Individual provisions, annexes and the scope of provisional application need to be checked. Trade changes may affect sourcing choices and costs."
+            ]
+          },
+          {
+            "heading": "Limits and implications",
+            "paragraphs": [
+              "Vietnam’s EVFTA is a distinct framework. Indonesian products do not automatically gain an advantage over all Vietnamese products. Compare individual tariff lines, origin rules, staging and compliance costs."
+            ]
+          },
+          {
+            "heading": "What to watch",
+            "paragraphs": [
+              "Watch formal ratification, customs implementation and product-level trade data. Provisional application does not establish completion of all ratification procedures."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/eu-indonesia-cepa-ipa-ap-dung-tam-thoi-2027-editorial.png",
+          "alt": {
+            "vi": "Hiệp định EU–Indonesia: CEPA và IPA bắt đầu áp dụng tạm thời — đồ họa biên tập",
+            "en": "EU–Indonesia CEPA and IPA enter provisional application — editorial diagram"
+          },
+          "credit": "Original Verti editorial data diagram based on cited sources; not a photograph."
+        }
+      ]
+    },
+    {
+      "slug": "eu-danh-muc-hang-hoa-cn-2027-quy-dinh-2163",
+      "category": "wto-news",
+      "date": "2027-01-02",
+      "originalSourceDate": "2026-12-17",
+      "source": {
+        "name": "European Commission – Access2Markets",
+        "url": "https://trade.ec.europa.eu/access-to-markets/en/news/combined-nomenclature-and-common-customs-tariff-applicable-eu-1-january-2027"
+      },
+      "references": [],
+      "status": "published",
+      "title": {
+        "vi": "EU cập nhật mã hàng CN 2027 từ ngày 1/1",
+        "en": "EU customs: the 2027 Combined Nomenclature applies from 1 January"
+      },
+      "summary": {
+        "vi": "Danh mục kết hợp và biểu thuế quan chung mới của EU có hiệu lực từ 1/1/2027 theo Quy định 2026/2163.",
+        "en": "The revised Combined Nomenclature and Common Customs Tariff apply under Regulation 2026/2163."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Điều mới",
+            "paragraphs": [
+              "Ủy ban châu Âu đăng thông tin ngày 17/12/2026 về danh mục kết hợp (CN) và biểu thuế chung áp dụng từ 1/1/2027. Quy định 2026/2163 được công bố ngày 30/10/2026. Đây là thay đổi kỹ thuật quan trọng cho khai báo hải quan."
+            ]
+          },
+          {
+            "heading": "Vì sao đáng chú ý",
+            "paragraphs": [
+              "Các điểm cập nhật liên quan đến một số hàng hóa trong lĩnh vực điện gió, pin, nam châm và vật liệu tái chế. Phải đối chiếu chính xác mô tả và mã tương ứng, không áp dụng toàn bộ một ngành theo ví dụ."
+            ]
+          },
+          {
+            "heading": "Giới hạn và hàm ý Việt Nam",
+            "paragraphs": [
+              "Nhà xuất khẩu Việt Nam nên rà danh mục sản phẩm, chứng từ và mã sử dụng trên hệ thống của đối tác nhập khẩu. Mã CN mới không tự động thay đổi mức ưu đãi EVFTA; điều kiện xuất xứ và các quy định khác vẫn cần kiểm tra."
+            ]
+          },
+          {
+            "heading": "Điều cần theo dõi tiếp",
+            "paragraphs": [
+              "Theo dõi bảng đối chiếu mã cũ–mới, hướng dẫn phân loại và biểu thuế tại thời điểm khai báo. Với mặt hàng chưa rõ mã, cần xác nhận chuyên môn trước khi khai."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What is new",
+            "paragraphs": [
+              "The Commission’s 17 December 2026 notice describes the new Combined Nomenclature (CN) and Common Customs Tariff applicable from 1 January 2027. Regulation 2026/2163 was published on 30 October 2026. It is an important technical change for customs declarations."
+            ]
+          },
+          {
+            "heading": "Why it matters",
+            "paragraphs": [
+              "Selected updates concern products in wind power, batteries, magnets and recycled materials. Exact descriptions and codes need checking rather than generalising examples to entire sectors."
+            ]
+          },
+          {
+            "heading": "Limits and implications",
+            "paragraphs": [
+              "Vietnamese exporters should review product lists, documentation and their importing partners’ declarations. A new CN code does not automatically change EVFTA preferences; origin conditions and other measures still need checking."
+            ]
+          },
+          {
+            "heading": "What to watch",
+            "paragraphs": [
+              "Monitor old-to-new code correspondence, classification guidance and tariffs at the declaration date. Obtain specialist confirmation for ambiguous items."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/eu-danh-muc-hang-hoa-cn-2027-quy-dinh-2163-editorial.png",
+          "alt": {
+            "vi": "EU cập nhật mã hàng CN 2027 từ ngày 1/1 — đồ họa biên tập",
+            "en": "EU customs: the 2027 Combined Nomenclature applies from 1 January — editorial diagram"
+          },
+          "credit": "Original Verti editorial data diagram based on cited sources; not a photograph."
+        }
+      ]
+    },
+    {
+      "slug": "san-ho-thu-tinh-mat-do-va-phuc-hoi-2027",
+      "category": "future-research",
+      "date": "2027-01-02",
+      "originalSourceDate": "2027-01-02",
+      "source": {
+        "name": "Ecology – Buccheri et al.",
+        "url": "https://esajournals.onlinelibrary.wiley.com/doi/10.1002/ecy.70661"
+      },
+      "references": [],
+      "status": "published",
+      "title": {
+        "vi": "Mật độ san hô và khả năng thụ tinh: phục hồi cần phù hợp từng loài",
+        "en": "Coral fertilisation depends on species and density, study finds"
+      },
+      "summary": {
+        "vi": "Nghiên cứu tổng hợp 28 loài cho thấy khác biệt lớn về hiệu quả thụ tinh giữa các vùng và loài san hô.",
+        "en": "A synthesis of 28 species reveals substantial differences in fertilisation efficiency across coral species and regions."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Điều mới",
+            "paragraphs": [
+              "Buccheri và cộng sự công bố nghiên cứu trên Ecology ngày 2/1/2027, tổng hợp 33 quan sát từ 12 nghiên cứu đã qua bình duyệt, 28 loài và ý kiến 18 chuyên gia. Họ xem xét hiệu quả thụ tinh trong tương quan với mật độ tự nhiên."
+            ]
+          },
+          {
+            "heading": "Vì sao đáng chú ý",
+            "paragraphs": [
+              "Các loài thường sống ở mật độ thấp có xu hướng thụ tinh hiệu quả hơn. Trong họ Acroporidae, nồng độ tinh trùng cần để đạt 50% thụ tinh ở nhóm Caribe và Tây Đại Tây Dương được báo cáo cao khoảng 80 lần nhóm Australia và 20 lần nhóm châu Á. Đây là so sánh trong dữ liệu nghiên cứu, không phải quy luật chung."
+            ]
+          },
+          {
+            "heading": "Giới hạn và hàm ý Việt Nam",
+            "paragraphs": [
+              "Phục hồi rạn cần cân nhắc khoảng cách cá thể, đồng bộ sinh sản, dòng nước và khác biệt loài. Không nên lấy một ngưỡng mật độ hoặc nồng độ áp dụng cho mọi rạn. Chưa có thử nghiệm tại Việt Nam được xác nhận trong nghiên cứu này."
+            ]
+          },
+          {
+            "heading": "Điều cần theo dõi tiếp",
+            "paragraphs": [
+              "Theo dõi kiểm chứng tại thực địa và dữ liệu các quần thể địa phương, đặc biệt ở vùng biển Việt Nam. Kết quả hỗ trợ thiết kế giả thuyết và thử nghiệm, không bảo đảm thành công phục hồi."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What is new",
+            "paragraphs": [
+              "Buccheri and colleagues published an Ecology study on 2 January 2027 combining 33 observations from 12 peer-reviewed studies, 28 species and input from 18 experts. They examined fertilisation efficiency in relation to natural density."
+            ]
+          },
+          {
+            "heading": "Why it matters",
+            "paragraphs": [
+              "Species occurring at low densities tended to fertilise more efficiently. Within Acroporidae, sperm concentrations associated with 50% fertilisation in Caribbean and western Atlantic groups were reported around 80 times the Australian group and 20 times the Asian group. These are study comparisons, not universal laws."
+            ]
+          },
+          {
+            "heading": "Limits and implications",
+            "paragraphs": [
+              "Reef restoration should consider spacing, synchronised spawning, currents and species differences. One common concentration or density threshold cannot be assumed. No Vietnamese field test is established by this paper."
+            ]
+          },
+          {
+            "heading": "What to watch",
+            "paragraphs": [
+              "Watch site-specific validation and population data, including Vietnamese waters. The work informs hypotheses and restoration design, not guaranteed success."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/san-ho-thu-tinh-mat-do-va-phuc-hoi-2027-editorial.png",
+          "alt": {
+            "vi": "Mật độ san hô và khả năng thụ tinh: phục hồi cần phù hợp từng loài — đồ họa biên tập",
+            "en": "Coral fertilisation depends on species and density, study finds — editorial diagram"
+          },
+          "credit": "Original Verti editorial data diagram based on cited sources; not a photograph."
+        }
+      ]
+    },
+    {
+      "slug": "cay-ra-hoa-khi-hau-herbarium-2027",
+      "category": "future-research",
+      "date": "2027-01-02",
+      "originalSourceDate": "2027-01-02",
+      "source": {
+        "name": "Ecology – Yi Liu et al.",
+        "url": "https://esajournals.onlinelibrary.wiley.com/doi/10.1002/ecy.70672"
+      },
+      "references": [],
+      "status": "published",
+      "title": {
+        "vi": "Cây ra hoa trước biến đổi khí hậu: dữ liệu hơn 259.000 mẫu tiêu bản",
+        "en": "Tree flowering and climate: more than 259,000 herbarium records"
+      },
+      "summary": {
+        "vi": "Nghiên cứu 74 loài cây thụ phấn nhờ gió ở Mỹ so sánh phản ứng theo không gian và thời gian.",
+        "en": "A study of 74 wind-pollinated tree species in the US compares spatial and temporal responses."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Điều mới",
+            "paragraphs": [
+              "Nghiên cứu Yi Liu và cộng sự công bố ngày 2/1/2027 trên Ecology sử dụng 259.293 mẫu tiêu bản của 74 loài cây thụ phấn nhờ gió tại Mỹ. Phân tích quan sát so sánh thay đổi thời điểm ra hoa theo khí hậu giữa các địa điểm và qua thời gian."
+            ]
+          },
+          {
+            "heading": "Vì sao đáng chú ý",
+            "paragraphs": [
+              "77% số loài có phản ứng nhất quán theo không gian và thời gian đối với nhiệt độ mùa xuân. Bằng chứng thích nghi địa phương khác nhau giữa nhiệt độ mùa đông (26%) và mùa xuân (16%). Tín hiệu phát sinh loài trên 0,5 cho thấy lịch sử tiến hóa có thể quan trọng."
+            ]
+          },
+          {
+            "heading": "Giới hạn và hàm ý Việt Nam",
+            "paragraphs": [
+              "Dữ liệu tiêu bản có giới hạn về lấy mẫu, địa điểm và điều kiện lịch sử. Không thể suy luận nguyên nhân tuyệt đối hoặc dùng tỷ lệ trên làm dự báo cho cây nhiệt đới Việt Nam. Hiểu sự lệch pha ra hoa có thể hữu ích cho nghiên cứu dị ứng, sinh thái và thích nghi."
+            ]
+          },
+          {
+            "heading": "Điều cần theo dõi tiếp",
+            "paragraphs": [
+              "Theo dõi nghiên cứu dài hạn và bộ mẫu chuẩn hóa tại Việt Nam. So sánh khí hậu, loài và thời kỳ riêng trước khi dùng để quản lý đa dạng sinh học."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What is new",
+            "paragraphs": [
+              "Published in Ecology on 2 January 2027, the study by Yi Liu and colleagues uses 259,293 herbarium records of 74 US wind-pollinated tree species. Its observational analysis compares flowering responses to climate across places and time."
+            ]
+          },
+          {
+            "heading": "Why it matters",
+            "paragraphs": [
+              "77% of species showed consistent spatial and temporal responses to spring temperature. Evidence for local adaptation differed between winter (26%) and spring (16%) temperature. A phylogenetic signal above 0.5 suggests evolutionary history may matter."
+            ]
+          },
+          {
+            "heading": "Limits and implications",
+            "paragraphs": [
+              "Herbarium evidence has sampling, location and historical limitations. It cannot establish universal causality or make direct forecasts for Vietnamese tropical trees. Flowering shifts may inform allergy, ecological and adaptation research."
+            ]
+          },
+          {
+            "heading": "What to watch",
+            "paragraphs": [
+              "Watch long-term studies and standardised Vietnamese records. Compare climate, species and periods before using the results in biodiversity management."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/cay-ra-hoa-khi-hau-herbarium-2027-editorial.png",
+          "alt": {
+            "vi": "Cây ra hoa trước biến đổi khí hậu: dữ liệu hơn 259.000 mẫu tiêu bản — đồ họa biên tập",
+            "en": "Tree flowering and climate: more than 259,000 herbarium records — editorial diagram"
+          },
+          "credit": "Original Verti editorial data diagram based on cited sources; not a photograph."
+        }
+      ]
+    },
+    {
+      "slug": "vgain-tuyen-chon-de-xuat-ai-dot-1-2027",
+      "category": "cooperation",
+      "date": "2027-01-02",
+      "originalSourceDate": "2027-01-01",
+      "source": {
+        "name": "Bộ Khoa học và Công nghệ – MST",
+        "url": "https://mst.gov.vn/thong-bao-ve-viec-tuyen-chon-de-xuat-tham-gia-cac-hoat-dong-cua-mang-luoi-chuyen-gia-tri-tue-nhan-tao-ai-viet-nam-toan-cau-dot-1-nam-2027-197270101111047995.htm"
+      },
+      "references": [],
+      "status": "published",
+      "title": {
+        "vi": "VGAIN mở đợt tuyển chọn đề xuất AI 2027: hạn 14/3",
+        "en": "VGAIN opens its first 2027 AI project call: 14 March deadline"
+      },
+      "summary": {
+        "vi": "Đợt 1 của Mạng lưới chuyên gia trí tuệ nhân tạo Việt Nam toàn cầu hướng tới giảng dạy, đào tạo tiến sĩ, nghiên cứu và thí điểm AI.",
+        "en": "The Vietnam Global AI Network seeks teaching, doctoral supervision and AI research or pilot proposals."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Điều mới",
+            "paragraphs": [
+              "Thông báo của Bộ Khoa học và Công nghệ ngày 1/1/2027 mời chuyên gia Việt Nam trong và ngoài nước, kể cả người chưa là thành viên mạng lưới, đề xuất các hoạt động. Ba nhóm là giảng dạy, hướng dẫn đào tạo tiến sĩ, nghiên cứu hoặc thí điểm AI."
+            ]
+          },
+          {
+            "heading": "Vì sao đáng chú ý",
+            "paragraphs": [
+              "Hạn nộp 23:59 ngày 14/3/2027 giờ Việt Nam. Lịch đánh giá dự kiến từ 15/3 đến 14/4, công bố kết quả 15/4, triển khai hoạt động được phê duyệt từ tháng 5. Cần đọc yêu cầu và biểu mẫu của thông báo gốc."
+            ]
+          },
+          {
+            "heading": "Giới hạn và hàm ý Việt Nam",
+            "paragraphs": [
+              "Các chuyên gia Việt Nam ở Thụy Sĩ có thể cân nhắc năng lực đào tạo, nhóm nghiên cứu và đối tác tại Việt Nam trước khi đề xuất. Đây là cơ hội tham gia tuyển chọn, không phải khoản tài trợ hoặc hợp đồng đã được cấp."
+            ]
+          },
+          {
+            "heading": "Điều cần theo dõi tiếp",
+            "paragraphs": [
+              "Theo dõi hướng dẫn nộp hồ sơ, điều kiện đánh giá và kết quả chính thức. Chỉ khẳng định hoạt động được tài trợ hoặc triển khai khi có quyết định cụ thể."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What is new",
+            "paragraphs": [
+              "Vietnam’s Ministry of Science and Technology issued the notice on 1 January 2027 inviting Vietnamese experts, domestic or overseas, including non-members, to propose activities. The three streams are teaching, doctoral supervision and AI research or pilots."
+            ]
+          },
+          {
+            "heading": "Why it matters",
+            "paragraphs": [
+              "Applications close on 14 March 2027 at 23:59 Vietnam time. Review is scheduled for 15 March to 14 April, results for 15 April and approved activities from May. Check the original notice and forms for requirements."
+            ]
+          },
+          {
+            "heading": "Limits and implications",
+            "paragraphs": [
+              "Vietnamese experts based in Switzerland can consider their teaching capabilities, research groups and Vietnamese partners before proposing activities. Selection is an opportunity to participate, not an awarded grant or contract."
+            ]
+          },
+          {
+            "heading": "What to watch",
+            "paragraphs": [
+              "Watch submission guidance, assessment conditions and official outcomes. Funding or implementation should be claimed only upon a specific decision."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/vgain-tuyen-chon-de-xuat-ai-dot-1-2027-editorial.png",
+          "alt": {
+            "vi": "VGAIN mở đợt tuyển chọn đề xuất AI 2027: hạn 14/3 — đồ họa biên tập",
+            "en": "VGAIN opens its first 2027 AI project call: 14 March deadline — editorial diagram"
+          },
+          "credit": "Original Verti editorial data diagram based on cited sources; not a photograph."
+        }
+      ]
+    },
+    {
+      "slug": "viet-nam-xac-thuc-nguoi-ban-truc-tuyen-nghi-dinh-248-2027",
+      "category": "cooperation",
+      "date": "2027-01-02",
+      "originalSourceDate": "2026-06-30",
+      "source": {
+        "name": "Chính phủ Việt Nam – Nghị định 248/2026/NĐ-CP",
+        "url": "https://vanban.chinhphu.vn/?docid=218747&pageid=27160"
+      },
+      "references": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/248-ndcp.signed.pdf",
+          "label": {
+            "vi": "Văn bản ký chính thức, Điều 18, 31, 32, 52 và 53",
+            "en": "Signed decree, Articles 18, 31, 32, 52 and 53"
+          }
+        }
+      ],
+      "status": "published",
+      "title": {
+        "vi": "Việt Nam áp dụng xác thực danh tính người bán trực tuyến từ 1/1/2027",
+        "en": "Vietnam implements online seller identity verification from 1 January 2027"
+      },
+      "summary": {
+        "vi": "Nghĩa vụ xác thực điện tử người bán và người livestream bán hàng theo Nghị định 248/2026/NĐ-CP bắt đầu áp dụng.",
+        "en": "Electronic identity verification of sellers and livestream sellers begins under Decree 248/2026/NĐ-CP."
+      },
+      "body": {
+        "vi": [
+          {
+            "heading": "Điều mới",
+            "paragraphs": [
+              "Nghị định ban hành ngày 30/6/2026 và có hiệu lực chung từ 1/7/2026. Điều 52 khoản 2 quy định chủ quản nền tảng thương mại điện tử thực hiện xác thực điện tử danh tính người bán và người livestream bán hàng từ 1/1/2027. Điều 53 cho phép một số nền tảng đã đăng ký hoặc thông báo tiếp tục hoạt động trong phạm vi đã xác nhận tới 30/6/2027, không miễn toàn bộ nghĩa vụ mới."
+            ]
+          },
+          {
+            "heading": "Vì sao đáng chú ý",
+            "paragraphs": [
+              "Điều 18 khoản 1 về nền tảng trung gian quy định đối với người bán cá nhân nước ngoài xác thực tên, số hộ chiếu, quốc gia hoặc vùng lãnh thổ qua giấy tờ hợp pháp còn hiệu lực ít nhất sáu tháng từ ngày xét duyệt. Tổ chức nước ngoài cần thông tin tên, địa chỉ trụ sở, quốc gia hoặc vùng lãnh thổ và tên, hộ chiếu người đại diện theo pháp luật hoặc giấy tờ tương đương. Không áp dụng chung cho mọi người xem tin hoặc livestream đưa tin."
+            ]
+          },
+          {
+            "heading": "Giới hạn và hàm ý Việt Nam",
+            "paragraphs": [
+              "Điều 31–32 quy định riêng đăng ký với Bộ Công Thương đối với các loại nền tảng nước ngoài thuộc phạm vi: lựa chọn tiếng Việt, tên miền .vn hoặc ít nhất 100.000 giao dịch với người mua Việt Nam trong năm. Hai tiêu chí ngôn ngữ/tên miền phải đăng ký trước khi vận hành; đạt ngưỡng giao dịch thì trong 60 ngày. Đây không phải tiêu chí miễn xác thực người bán."
+            ]
+          },
+          {
+            "heading": "Điều cần theo dõi tiếp",
+            "paragraphs": [
+              "Doanh nghiệp Thụy Sĩ và Việt Nam có thể rà hồ sơ, vai trò nền tảng và nhu cầu công nghệ xác thực. Chưa có bằng chứng về hợp đồng hay dự án hợp tác mới. Theo dõi hướng dẫn chính thức và thực tiễn, không dùng bài này thay tư vấn pháp lý."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "heading": "What is new",
+            "paragraphs": [
+              "Issued on 30 June 2026, the decree generally took effect on 1 July 2026. Article 52(2) requires e-commerce platform operators to implement electronic identity verification of sellers and livestream sellers from 1 January 2027. Article 53 allows certain previously confirmed platforms to operate within their existing scope through 30 June 2027, not a blanket exemption."
+            ]
+          },
+          {
+            "heading": "Why it matters",
+            "paragraphs": [
+              "Article 18(1) for intermediary platforms requires verification of foreign individual sellers’ name, passport number and country or territory using lawful documents valid at least six months from review. Foreign organisations require name, head office address, country or territory and the legal representative’s name and passport or equivalent document. Ordinary news viewers and news livestreaming are not automatically covered."
+            ]
+          },
+          {
+            "heading": "Limits and implications",
+            "paragraphs": [
+              "Articles 31–32 separately concern registration of specified foreign platforms with the Ministry of Industry and Trade: Vietnamese language selection, .vn domain, or at least 100,000 transactions with buyers in Vietnam in a calendar year. Language/domain cases require confirmation before operations; threshold cases require registration within 60 days. These are not seller-verification exemptions."
+            ]
+          },
+          {
+            "heading": "What to watch",
+            "paragraphs": [
+              "Swiss and Vietnamese businesses can assess documentation, platform roles and identity technology needs. No new procurement or bilateral project is established. Watch official guidance and implementation; this is not legal advice."
+            ]
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "/images/viet-nam-xac-thuc-nguoi-ban-truc-tuyen-nghi-dinh-248-2027-editorial.png",
+          "alt": {
+            "vi": "Việt Nam áp dụng xác thực danh tính người bán trực tuyến từ 1/1/2027 — đồ họa biên tập",
+            "en": "Vietnam implements online seller identity verification from 1 January 2027 — editorial diagram"
+          },
+          "credit": "Original Verti editorial data diagram based on cited sources; not a photograph."
+        }
+      ]
+    },
+    {
       "slug": "banyan-ai-tra-cuu-125000-bien-du-lieu",
       "category": "frontier-tech",
       "date": "2027-01-02",
@@ -4223,6 +4735,12 @@
             "paragraphs": [
               "Cà phê, cao su, gỗ và một số sản phẩm từ các nguyên liệu này là những ví dụ liên quan. Tra mã hàng tại Phụ lục I và hướng dẫn cập nhật thay vì suy đoán mọi sản phẩm chế biến đều thuộc phạm vi. Mốc thực thi không đồng nghĩa hàng Việt tự động bị từ chối, hay mọi lô hàng đã được xác nhận đáp ứng."
             ]
+          },
+          {
+            "heading": "Giới hạn và hàm ý Việt Nam",
+            "paragraphs": [
+              "Lưu ý phạm vi và thời điểm: các sản phẩm bổ sung theo Quy định 2026/2102 áp dụng từ 30/12/2027 bất kể quy mô doanh nghiệp; các sản phẩm loại bỏ không còn thuộc phạm vi từ 18/9/2026. Tre và mây không phải nguyên liệu gỗ trong EUDR, nhưng hàng kết hợp gỗ–tre không tự động được miễn; cần kiểm tra mã CN, mô tả Phụ lục I hiện hành và cấu thành nguyên liệu. Với gỗ thuộc EUTR sản xuất trước 29/6/2023, nếu đưa ra thị trường đến hết 30/12/2029, EUTR vẫn áp dụng; từ 31/12/2029 áp dụng Điều 3 EUDR."
+            ]
           }
         ],
         "en": [
@@ -4242,6 +4760,12 @@
             "heading": "Scope:",
             "paragraphs": [
               "Coffee, rubber, wood and selected derived goods are relevant examples. Check the current Annex I product code and implementation guidance. Today's milestone is neither automatic rejection of Vietnamese goods nor evidence that all shipments comply."
+            ]
+          },
+          {
+            "heading": "Limits and implications",
+            "paragraphs": [
+              "Scope and timing qualification: products added by Regulation 2026/2102 apply from 30 December 2027 regardless of enterprise size; removed products were excluded from 18 September 2026. Bamboo and rattan are not EUDR wood commodities, but mixed wood–bamboo articles are not automatically exempt: check the exact CN code, current Annex I description and bill of materials. EUTR-covered timber produced before 29 June 2023 and placed on the market through 30 December 2029 remains under EUTR; Article 3 EUDR applies from 31 December 2029."
             ]
           }
         ]
@@ -4287,6 +4811,13 @@
           "label": {
             "vi": "Hướng dẫn EUDR của Ủy ban châu Âu – mục 3 (20/7/2026)",
             "en": "European Commission EUDR guidance – section 3 (20 July 2026)"
+          }
+        },
+        {
+          "url": "https://eur-lex.europa.eu/eli/reg/2023/1115/2026-09-18/eng/pdf#page=40",
+          "label": {
+            "vi": "EUDR hợp nhất, Điều 37–38",
+            "en": "Consolidated EUDR, Articles 37–38"
           }
         }
       ]
